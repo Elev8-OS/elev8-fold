@@ -138,6 +138,136 @@
       "lang": "en",
       "cadence": "daily",
       "status": "candidate"
+    },
+    {
+      "id": "source:gnews-kurzzeit-dach",
+      "name": "Google News: Kurzzeitvermietung Regeln (DACH)",
+      "kind": "feed",
+      "url": "https://news.google.com",
+      "feed": "https://news.google.com/rss/search?q=Kurzzeitvermietung%20OR%20Airbnb%20OR%20Ferienwohnungen%20Regel%20OR%20Gesetz%20OR%20Steuer%20when%3A2d&hl=de&gl=CH&ceid=CH:de",
+      "lang": "de",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "id": "source:gnews-kurzzeit-staedte",
+      "name": "Google News: Airbnb in Wien, Tirol, Berlin, München",
+      "kind": "feed",
+      "url": "https://news.google.com",
+      "feed": "https://news.google.com/rss/search?q=Kurzzeitvermietung%20OR%20Airbnb%20Wien%20OR%20Tirol%20OR%20Salzburg%20OR%20Berlin%20OR%20M%C3%BCnchen%20OR%20Z%C3%BCrich%20OR%20Luzern%20when%3A2d&hl=de&gl=AT&ceid=AT:de",
+      "lang": "de",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "id": "source:gnews-plattformen",
+      "name": "Google News: Airbnb, Booking.com, Vrbo",
+      "kind": "feed",
+      "url": "https://news.google.com",
+      "feed": "https://news.google.com/rss/search?q=Airbnb%20OR%20%22Booking.com%22%20OR%20Vrbo%20hosts%20OR%20commission%20OR%20fees%20OR%20policy%20when%3A2d&hl=en&gl=US&ceid=US:en",
+      "lang": "en",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "id": "source:gnews-str-europa",
+      "name": "Google News: short-term rental rules Europe",
+      "kind": "feed",
+      "url": "https://news.google.com",
+      "feed": "https://news.google.com/rss/search?q=%22short-term%20rental%22%20OR%20%22short-term%20rentals%22%20OR%20%22holiday%20lets%22%20EU%20OR%20Spain%20OR%20Italy%20OR%20Portugal%20OR%20Greece%20OR%20France%20OR%20Ireland%20when%3A2d&hl=en&gl=GB&ceid=GB:en",
+      "lang": "en",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "id": "source:gnews-bali",
+      "name": "Google News: Bali Pariwisata, Vila, Akomodasi",
+      "kind": "feed",
+      "url": "https://news.google.com",
+      "feed": "https://news.google.com/rss/search?q=Bali%20vila%20OR%20akomodasi%20OR%20Airbnb%20OR%20wisatawan%20OR%20PHR%20OR%20pungutan%20when%3A2d&hl=id&gl=ID&ceid=ID:id",
+      "lang": "id",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "id": "source:ehha",
+      "name": "European Holiday Home Association (EHHA)",
+      "kind": "feed",
+      "url": "https://ehha.eu",
+      "feed": "https://ehha.eu/feed/",
+      "lang": "en",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "id": "source:hospitalitynet",
+      "name": "Hospitality Net",
+      "kind": "feed",
+      "url": "https://www.hospitalitynet.org",
+      "feed": "https://www.hospitalitynet.org/rss/news.xml",
+      "lang": "en",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "id": "source:antara-bali",
+      "name": "Antara Bali",
+      "kind": "feed",
+      "url": "https://bali.antaranews.com",
+      "feed": "https://bali.antaranews.com/rss/terkini.xml",
+      "lang": "id",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "id": "source:nusabali",
+      "name": "NusaBali",
+      "kind": "feed",
+      "url": "https://www.nusabali.com",
+      "feed": "https://www.nusabali.com/rss",
+      "lang": "id",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "id": "source:skift-airbnb",
+      "name": "Skift: Airbnb",
+      "kind": "feed",
+      "url": "https://skift.com/tag/airbnb/",
+      "feed": "https://skift.com/tag/airbnb/feed/",
+      "lang": "en",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "id": "source:skift-booking-holdings",
+      "name": "Skift: Booking Holdings",
+      "kind": "feed",
+      "url": "https://skift.com/tag/booking-holdings/",
+      "feed": "https://skift.com/tag/booking-holdings/feed/",
+      "lang": "en",
+      "cadence": "daily",
+      "status": "candidate"
+    },
+    {
+      "id": "source:hostfully-blog",
+      "name": "Hostfully Blog",
+      "kind": "feed",
+      "url": "https://www.hostfully.com/blog/",
+      "feed": "https://www.hostfully.com/blog/feed/",
+      "lang": "en",
+      "cadence": "weekly",
+      "status": "candidate"
+    },
+    {
+      "id": "source:lodgify-blog",
+      "name": "Lodgify Blog",
+      "kind": "feed",
+      "url": "https://www.lodgify.com/blog/",
+      "feed": "https://www.lodgify.com/blog/feed/",
+      "lang": "en",
+      "cadence": "weekly",
+      "status": "candidate"
     }
   ]
 }

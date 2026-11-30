@@ -13,6 +13,10 @@ quiet_window: "04:45-07:25"
 artifact_url: "https://claude.ai/artifact/1K9BigbztoRRakTdiPQaHw"
 watch: ["Airbnb", "Booking.com", "PriceLabs", "Elev8", "Hostaway", "Guesty"]
 regions: ["Schweiz", "Deutschland", "Österreich", "EU", "Bali", "Indonesien"]
+min_stories: 3
+max_stories: 6
+max_in_brief: 12
+max_pages: 14
 ---
 
 Gründer oder Produktverantwortlicher bei Elev8, einer Plattform für Kurzzeitvermietung und Property Management mit Sitz in Bali und Arbeitsort Zürich. Die Zeitung soll jeden Morgen zeigen, was sich bei den Vermietungsplattformen (Airbnb, Booking.com), bei Preisgestaltung und Property-Management-Software, in der Regulierung der Kurzzeitvermietung (Schweiz, DACH, EU, Bali/Indonesien) und bei KI im Gästeservice verändert hat, und was davon für Elev8, seine Kunden und seine Produktentscheide zählt.
