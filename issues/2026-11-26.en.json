@@ -1,0 +1,99 @@
+{
+ "date": "2026-11-26",
+ "lang": "en",
+ "stories": [
+  {
+   "kicker": "Regulation · EU",
+   "headline": "Hotels and unions want EU baseline rules for commercial hosts",
+   "deck": "The planned EU law on affordable housing allows restrictions on short-term rental only in areas with housing shortages. On 25 November, HOTREC and EFFAT demanded more: minimum standards regardless of housing pressure, and labour standards that also cover cleaners and property managers. For the latter, platforms should take responsibility.",
+   "stat": {
+    "num": "8:1",
+    "text": "Housing price relative to income: one of three conditions for an area to count as under stress (EPRS)"
+   },
+   "paragraphs": [
+    "The European Commission proposed the Affordable Housing Act on 9 September (COM(2026) 599). It is designed as a regulation. It gives authorities a legal basis to restrict short-term rental and the use of homes as second homes. This applies only in designated «Gebiete mit Wohnungsstress», and even there only if the authority wants it. The basis is an analysis by the European Parliament's research service (EPRS) of 11 November.",
+    "The criteria according to EPRS: the housing price is eight times income or more, the ratio has risen over ten years, and it has not eased in three years. Anyone who occasionally rents out their own main residence is exempt. The proposal creates no new obligations for landlords. According to AK Europa, restrictions apply for five years at most. According to the law firm scin, an authority must also implement registration and the removal of non-compliant listings under EU Regulation 2024/1028. That regulation has applied since 20 May 2026.",
+    "The European hotel association HOTREC and the union federation EFFAT support the framework. In their joint statement, however, they criticise that it remains open whether authorities must restrict when the criteria are met. They also want baseline rules regardless of housing pressure. These include minimum standards for safety, liability, hygiene and guest protection. Added to this are labour standards and collective labour agreements for everyone who works in short-term rental, «including cleaners, property managers, reception and maintenance staff». Platforms should ensure that hosts comply with these standards and remove hosts who have been convicted of serious violations. In addition, 2024/1028 should be strengthened, including with social data.",
+    "The other side: according to EPRS, the European Holiday Home Association (EHHA) doubts that the law will make housing cheaper or bring legal certainty. In the consultation before the proposal, Airbnb had asked to avoid blanket restrictions and to target individual neighbourhoods. The trade union confederation ETUC considers the proposal not far-reaching enough (AK Europa). In Parliament, the Internal Market Committee IMCO leads, with co-rapporteurs Dirk Gotink (EPP) and Georgia Tramacere (S&D). No source gives a voting date. This account relies on the associations' own statement, the EPRS analysis, AK Europa and a law firm note."
+   ],
+   "from_memory": "On 16 September, HotellerieSuisse called in a position paper for a nationwide registration requirement and national minimum standards, but no blanket bans or rigid limits. Around 70 percent of Swiss short-term rental offers are now run professionally or semi-professionally, compared with around 20 percent in 2019.",
+   "my_read": "The proposal makes implementing 2024/1028 in the affected area a precondition for any restriction. An authority therefore needs registers and data first, before it may intervene. The associations want to expand this register, including with social data. Their second demand goes further: platforms should be responsible for the labour standards of their hosts. They do not say how this should work. One possible consequence, which no source names and the editors derive: Airbnb and Booking.com could demand proof of cleaning and operations staff. Such information today sits in PMS and task planning, so in systems like Elev8. For now this is only a lobbying demand and not legal text. Whether Parliament takes it up will show in the IMCO report. Switzerland is not an EU member, so neither rule applies there directly. Here the debate runs through HotellerieSuisse and Motion 24.4165 for a national data survey, which is still pending in the Council of States.",
+   "sources": [
+    "HOTREC",
+    "EFFAT",
+    "EPRS",
+    "AK Europa",
+    "scin",
+    "HotellerieSuisse"
+   ]
+  },
+  {
+   "kicker": "Distribution · Google",
+   "headline": "Google wants to move Hotel Ads into search campaigns",
+   "deck": "Google is moving hotel campaigns into «Search campaigns for Travel». Bids as a percentage of the room price are dropped; the free booking links stay. Whether holiday rentals are also affected, the sources read do not say.",
+   "stat": {
+    "num": "Q4 2026",
+    "text": "start according to Google help notice; a guide gives mid-first-half 2027"
+   },
+   "paragraphs": [
+    "According to a notice on the Google Ads help pages, hotel campaigns will be moved into «Search campaigns for Travel» from the fourth quarter of 2026. According to Hospitality.today, Search Engine Roundtable found the notice on 18 November. A Google spokesperson told Skift that bids, reporting and the AI Max automation would come together on one platform. The change affects only the purchase of ads; the free booking links remain untouched. All three reports read (Skift, Hospitality.today, Relevant Audience) rely on Google's own statements. Of Skift, only the freely accessible beginning was available.",
+    "For bids, Enhanced CPC and CPC% are dropped, meaning bids as a percentage of the room price. According to Relevant Audience, commission-based bids are being phased out. What remains are fixed click prices or automatic bids. The latter need conversion tracking with full booking value. The multiplier for length of stay is also dropped. According to Hospitality.today, a bid of 2 dollars for a five-night search stays at 2 dollars, unless someone sets a 400 percent adjustment. A campaign can in future serve text ads, sponsored hotel cards and booking links together. The hotel cards can be targeted by keyword.",
+    "On the timeline, the accounts contradict each other. According to the help page, the switch begins in the fourth quarter of 2026. Each account receives its date by email and can switch earlier itself. A Google migration guide, by contrast, names mid-first-half 2027 for the automatic switch, according to Relevant Audience. The Hotel Center feed remains the data source. None of the sources mentions holiday rentals in the parts read. The editors did not read the help page itself."
+   ],
+   "from_memory": "On 2 July 2026, Lodgify named a listing on Google Vacation Rentals as a feature of its Professional plan (from 42 dollars a month) in a vendor comparison. According to Lodgify, Hospitable also offers the listing from its Professional plan. So Google is already a sold channel for PMS.",
+   "my_read": "The switch affects hotels that pay Google for ads. For free listings, Google says the free booking links stay. Whether this also applies to listings on Google Vacation Rentals via a PMS is a deduction by the editors. The picture differs for direct booking sites that run ads. There, the bid as a percentage of revenue disappears, which comes closest to the commission logic of landlords. Without conversion tracking with booking value, only the manual click price remains, and the booking engine and website must supply this tracking. Whether Google plans the same switch for holiday rentals is not documented. That is the open question for Elev8 customers with their own website.",
+   "sources": [
+    "Google",
+    "Skift",
+    "Hospitality.today",
+    "Relevant Audience",
+    "Lodgify"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Platforms · Expedia",
+   "headline": "Expedia buys Kiwi.com",
+   "text": "Expedia Group signed an agreement on 25 November to acquire the Czech online travel agency Kiwi.com. Neither names a price. Closing is expected in the first half of 2027. According to Skift, Kiwi had revenue of 227 million euros in 2025. Both sources name only flights, for end customers and B2B partners. They do not mention accommodation.",
+   "sources": [
+    "Expedia Group (Business Wire)",
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Switzerland · Tourism policy",
+   "headline": "The federal government wants to steer guests, not just win them",
+   "text": "At the Tourismus Forum Schweiz on 24 November, Richard Kämpf, head of tourism policy at the Seco, announced that the mandate of Switzerland Tourism will be expanded to include demand steering. The Federal Council is to adopt the new tourism strategy in spring 2027. Kämpf also said that better data is needed on short-term rental and the actual use of housing. The Seco wants to build a measurement and monitoring system on the effects of tourism. The report comes from only one source.",
+   "sources": [
+    "htr.ch"
+   ]
+  },
+  {
+   "kicker": "Bali · Figures",
+   "headline": "Koster expects 5.9 percent growth",
+   "text": "Governor Wayan Koster expects economic growth of 5.9 percent for Bali in 2026 (2025: 5.82 percent). In the third quarter it was 5.85 percent according to Koster, citing the statistics office BPS. According to him, 19,000 to 25,000 foreign and 12,000 to 15,000 domestic visitors currently arrive daily. Tourism contributes around 66 percent of regional economic output. The visitor numbers are his statement, not a statistic.",
+   "sources": [
+    "Balinetizen"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.7,
+   "move": "→"
+  },
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→"
+  },
+  {
+   "name": "PMS consolidation",
+   "p": 0.6,
+   "move": "→"
+  }
+ ],
+ "letter": "The EU proposal for affordable housing now sits with Parliament and the Council. According to scin, the procedure is likely to take more than a year. Should the paper report every step in committee, or only once a text is fixed? And do Elev8 customers run Google ads for their direct booking sites? That determines whether the Google switch continues to be followed."
+}

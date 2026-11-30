@@ -59,3 +59,11 @@ Jede Tagesausgabe erscheint auf Deutsch und Englisch; der Leser schaltet mit dem
 
 ## Website
 Die Ausgaben erscheinen zusätzlich auf der Website (Railway-Service `elev8-fold-web`, gebaut aus `web/` bei jedem Push auf `main`; passwortgeschützt). Nach dem Veröffentlichen jeder Tagesausgabe: `python3 site/issue_json.py .work/pages.html --date <D> --merge issues/<D>.json` (nachdem `issues/<D>.json` wie gewohnt geschrieben ist) und `python3 site/issue_json.py .work/pages_en.html --date <D> --lang en > issues/<D>.en.json`; dann `node web/build.js` als Probe (muss ohne Fehler durchlaufen), committen und mit `sync --push` pushen. Die Wochenvorschau erscheint über `issues/<D>-week.json` automatisch. Auf die Website kommen nur fertige Ausgaben, nie `reader.md`, Graph, Archiv oder Run-Logs (`.dockerignore`).
+
+## Redaktion (Agenten)
+Die Redaktion tritt mit festen Namen auf (Liste und Aufgaben: `web/src/desk.json`, auf der Website unter «Redaktion»). Jeder Lauf verwendet sie:
+- **Meridian** ist die Chefredaktion (der Lauf selbst): plant, bewertet, schreibt, führt die Thesen.
+- **Reporter** (Sonnet-Agenten): **Atlas** (Plattformen und Vertrieb), **Lex** (Regulierung), **Stack** (PMS, Channel Manager, Pricing), **Echo** (KI im Gästeservice), **Tide** (Märkte und Zahlen, liefert die Seite Märkte und Ausblick), **Compass** (Termine, Radar, Frühsignale). Die Stapel werden nach Thema auf diese Reporter verteilt; die Regel «keine Firma und keine Quelle in zwei Stapeln» geht vor. Jeder Reporter bekommt seinen Namen und seine Aufgabe in den Auftrag (Agent-Beschreibung «Lex: …»). Wer an einem Tag nichts hat, wird nicht gestartet.
+- **Proof** macht den Desk Check, **Contra** die Gegenlesung, **Lingua** die Übersetzung (Sonnet-Agent: übersetzt `.work/pages.html` treu nach `.work/pages_en.html`, Regeln im Abschnitt «Bilingual edition»; Meridian prüft Stichproben), **Mnemo** ist der Gedächtnis-Lauf am Samstag.
+- In `issues/<D>.json` bekommt jede Geschichte ein Feld `desk`: die Namen der Reporter, deren Berichte sie getragen haben (z.B. `["Lex", "Compass"]`); die Website zeigt daraus «Recherche: … · Text: Meridian». Im Run-Log stehen die Reporter mit Namen.
+- Die Namen gehören KI-Agenten. Nirgends werden sie als Menschen ausgegeben; neue Rollen oder Namen nur mit Eintrag in `web/src/desk.json`.

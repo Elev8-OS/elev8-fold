@@ -1,0 +1,103 @@
+{
+ "date": "2026-11-25",
+ "lang": "en",
+ "stories": [
+  {
+   "kicker": "Markets · Switzerland",
+   "headline": "Holiday rentals lose 9 percent in summer too",
+   "deck": "Para-hotel accommodation grows by 1.1 percent in the third quarter. This is due to campsites and group accommodation. Commercially let holiday rentals fall by 9 percent to 2.0 million nights. In the second quarter and in the first half-year, the decline was 8.9 percent each time.",
+   "stat": {
+    "num": "−9%",
+    "text": ""
+   },
+   "paragraphs": [
+    "On Tuesday, the Federal Statistical Office published the provisional figures for the summer quarter. Para-hotel accommodation counted 7.6 million overnight stays, 4.6 million of them from Swiss guests. According to the agency text from AWP/SDA (nau.ch, Moneycab, Radio BEO), that is 1.1 percent more than in the previous year.",
+    "The segments diverge. Campsites: plus 5.5 percent to 3.4 million. Collective accommodation such as youth hostels and SAC huts: plus 5.2 percent to 2.2 million, 79 percent of them Swiss. Holiday rentals: minus 9 percent to 2.0 million. There, foreign guests are slightly in the majority, domestic demand is at 1.0 million. Over nine months, holiday rentals lose 8.9 percent and end at 5.7 million nights. All para-hotel accommodation, at 15.8 million, is 1.1 percent below the previous year.",
+    "The FSO page itself gives only levels, no rates. All rates of change come from a single agency report (AWP/SDA), which three media outlets carry with identical wording. As a rough cross-check: htr.ch reported in November 2025 around 2.2 million in holiday rentals for the third quarter of 2025.",
+    "Important for the reading: the statistic covers only commercially managed holiday rentals. Whether and to what extent apartments that private individuals offer only via Airbnb or Booking.com appear in it, the report does not say. Absolute hotel figures for October and the summer season follow on 7 December.",
+    "The evidence points to a real decline in demand for commercial holiday rentals. The decline is equally large over three quarters, and already in the second quarter camping (+4.7 %) and group accommodation (+3.2 %) rose while holiday rentals fell. Guests are thus switching the type of accommodation. That supply is instead migrating to the platforms is possible but unproven. Rising listing numbers as in Bern (see page 2) count offers, not nights, and are not suitable as proof of this. For Elev8, this could mean: to the extent that customers let holiday rentals commercially, they have been losing nights to other accommodation types for at least half a year. Whether their own platform data show the same is answered by no public source. The next test is the FSO summer balance on 7 December."
+   ],
+   "from_memory": "Already in the second quarter of 2026, the FSO reported 985,460 overnight stays for holiday rentals, 8.9 percent fewer than in the previous year. In the first half-year it was 3.69 million, also minus 8.9 percent (Keystone-SDA report on the FSO statistics for the second quarter of 2026, in the paper's archive). The decline is thus not a summer effect, it runs through the whole year.",
+   "my_read": "The evidence points to a real decline in demand for commercial holiday rentals. The decline is equally large over three quarters, and already in the second quarter camping (+4.7 %) and group accommodation (+3.2 %) rose while holiday rentals fell. Guests are thus switching the type of accommodation. That supply is instead migrating to the platforms is possible but unproven. Rising listing numbers as in Bern (see page 2) count offers, not nights, and are not suitable as proof of this. For Elev8, this could mean: to the extent that customers let holiday rentals commercially, they have been losing nights to other accommodation types for at least half a year. Whether their own platform data show the same is answered by no public source. The next test is the FSO summer balance on 7 December.",
+   "sources": [
+    "BFS",
+    "AWP/SDA (nau.ch, Moneycab, Radio BEO)",
+    "htr.ch"
+   ]
+  },
+  {
+   "kicker": "Regulation · Switzerland",
+   "headline": "Bern: Lex Airbnb can come in 2027, the SP wants more",
+   "deck": "According to Keystone-SDA, the administrative court has dismissed the appeal against Bern's old-town rule. The homeowners' association is not appealing further. The rule can enter into force at the earliest at the start of 2027. The SP is already demanding the Zurich mechanism for the whole city.",
+   "stat": {
+    "num": "623",
+    "text": ""
+   },
+   "paragraphs": [
+    "Voters adopted the Lex Airbnb in February 2022 with over 80 percent. The homeowners' association (HEV) Bern and surroundings challenged it; almost five years after the yes vote, the city can now implement it. All reports on this go back to a report by the agency Keystone-SDA; the editors have not read the ruling itself. The cantonal administrative court found that the rule does interfere with the guarantee of property and economic freedom, but is proportionate. It refers to the Federal Supreme Court ruling of April 2026 on the Zurich regulation. HEV President Simone Richner told the agency Keystone-SDA on 16 November that it was waiving an appeal because the Federal Supreme Court had clarified the essential questions.",
+    "Content: on certain floors of the Upper and Lower Old Town, second homes may not be repeatedly rented out for less than three months if more than 90 overnight stays per calendar year accumulate. According to a reply by the municipal executive to a city council initiative, the rule can enter into force at the earliest at the start of 2027 (Baublatt, htr.ch, nau.ch and Hauptstadt, all citing SDA).",
+    "The old town is only the beginning. On 7 November, nau.ch reported on an SP postulate: the municipal executive is to examine the «Zürcher Mechanismus». Under it, short-term rental no longer counts as residential use. Anyone renting to guests in the residential zone changes the use of the apartment and needs a building application. A reporting obligation applies in every case. In Zurich these rules have applied since September. After one month there were 338 reports, the city created five positions and wants to carry out on-site checks from next year. An extension of the 90-night rule to all of Bern was rejected by the municipal executive in 2025. Whether it wants to examine the Zurich path is open.",
+    "The Federal Supreme Court ruling on Zurich becomes a template: the Bern court bases its weighing on it, and the SP wants the Zurich model for the whole city. For landlords in Swiss cities, the risk shifts from prohibition to the question of proof: reporting obligation and building application in Zurich since September, a 90-night limit in the Bern old town from 2027 at the earliest. Both rules presuppose that nights per apartment and calendar year can be documented. This figure arises in booking and administration systems. For Elev8, this could be a reason to check how many customers rent in such zones."
+   ],
+   "from_memory": "On 23 September, the Basel motion author Ivo Balmer (SP) referred to the Federal Supreme Court ruling on Zurich in his motion for a registration requirement (cash.ch/AWP). At that time it was an argument in parliament. Now the Bern administrative court also refers to it.",
+   "my_read": "The Federal Supreme Court ruling on Zurich becomes a template: the Bern court bases its weighing on it, and the SP wants the Zurich model for the whole city. For landlords in Swiss cities, the risk shifts from prohibition to the question of proof: reporting obligation and building application in Zurich since September, a 90-night limit in the Bern old town from 2027 at the earliest. Both rules presuppose that nights per apartment and calendar year can be documented. This figure arises in booking and administration systems. For Elev8, this could be a reason to check how many customers rent in such zones.",
+   "sources": [
+    "Keystone-SDA (htr.ch, nau.ch, Baublatt, Hauptstadt)",
+    "nau.ch"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulation · Spain",
+   "headline": "Barcelona: 20 percent fewer Airbnb listings",
+   "text": "Deputy Mayor Laia Bonet said on 9 November that Airbnb listings in Barcelona had fallen by 20 percent in a year. That is around 4,000 fewer, 60 percent of them illegal. The city reports around 300 illegal listings per month to Airbnb. Spanish Property Insight, citing 20 Minutos, gives around 15,200 listings, the lowest level since 2015. The editors have this figure only from that source. By November 2028, around 10,000 licences for tourist apartments are due to expire. Both reports rely on the same figures from the city.",
+   "sources": [
+    "Metrópoli Abierta",
+    "Spanish Property Insight"
+   ]
+  },
+  {
+   "kicker": "Platforms · Germany",
+   "headline": "Airbnb and DTV fund twelve rural projects with one million euros",
+   "text": "In the «NaturMomente» competition, twelve projects in rural regions of Germany receive 50,000 or 100,000 euros each. Airbnb cites its own figures: almost two thirds of the domestic nights of German Airbnb guests fell in rural regions in 2025. DTV President Reinhard Meyer says the funding does not replace public tourism funding. This is image care, but shows where Airbnb wants to steer supply in Germany: away from the regulated cities.",
+   "sources": [
+    "Tageskarte"
+   ]
+  },
+  {
+   "kicker": "AI · Guest service",
+   "headline": "Conduit 3.23: AI replies only after approval",
+   "text": "The AI provider from San Francisco announced version 3.23 on 24 November. New are AI replies held back before sending, Facebook Messenger, guest portals with check-in steps and task triggers. Conduit sees itself as a layer alongside the PMS, not as a replacement. According to a case study published by Conduit, Haven Vacation Rentals automates 90 instead of 40 percent across around 270 properties. This is a paid press release, the figure has been checked by no one. For the thesis on AI guest service it does not count, because Conduit is not a large PMS.",
+   "sources": [
+    "ABNewswire (press release)"
+   ]
+  },
+  {
+   "kicker": "Platforms · Security",
+   "headline": "Booking security chief: attacks target channel managers",
+   "text": "Marnie Wilking, Chief Security Officer of Booking.com, said on the TNW podcast (recorded on 12 November at Web Summit) that AI enables phishing in many languages and with flawless grammar. Attackers steal logins from hotels and partners. Increasingly they target the supply chain: PMS, travel agencies and connectivity providers that synchronise calendars between Booking.com, Airbnb and Vrbo. Booking requires two-factor login for partners. She gave no figures.",
+   "sources": [
+    "TNW"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.7,
+   "move": "→"
+  },
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→"
+  },
+  {
+   "name": "PMS consolidation",
+   "p": 0.6,
+   "move": "→"
+  }
+ ],
+ "letter": "The FSO statistic on holiday rentals covers only commercially managed properties. Are Elev8's customers in Switzerland more likely to be agencies and rental offices, or owners sitting directly on the platforms? That determines how much space these figures get in future."
+}

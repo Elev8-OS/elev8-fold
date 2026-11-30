@@ -1,0 +1,102 @@
+{
+ "date": "2026-11-23",
+ "lang": "en",
+ "stories": [
+  {
+   "kicker": "Regulation · EU",
+   "headline": "Spain: 8,352 listings without a valid number must go",
+   "deck": "The Ministry of Consumer Affairs demands that two large platforms delete them. Because blocked listings remain visible abroad, the ministry has sent the city of Madrid the data on the listings blocked in October so that it can demand a block abroad as well.",
+   "stat": {
+    "num": "8352",
+    "text": "listings without or with a wrong registration number, demand of 12 November (Ministerio de Consumo)"
+   },
+   "paragraphs": [
+    "On 12 November, Spain's Ministry of Consumer Affairs called on two large holiday rental platforms to remove 8,352 listings. The ministry's statement does not name the platforms. 7,199 listings concern one, 1,153 the other. 7,227 have no registration number, 1,125 a wrong one: expired numbers for room rentals that are used for whole apartments.",
+    "It is the second wave in three weeks. On 22 October, the ministry demanded, via the reporting channels of the Digital Services Act, the deletion of 8,318 listings that were advertised as seasonal rentals but allowed bookings of under 31 nights, most of them in Madrid (6,523 in the city). A platform subsequently blocked 4,443 Madrid listings in Spain; according to the statement of 12 November, they remain visible from foreign IP addresses. Andrés Barragán, Secretary General for Consumer Affairs and Gambling, has therefore sent the city of Madrid every listing with ID and URL, so that it can demand the block abroad as well from the platform, based on EU Regulation 2022/2065.",
+    "For the October wave, Europa Press names Airbnb as one of the platforms. Airbnb said it had implemented the measures demanded, but criticised the lack of clear rules and conflicts of competence between the authorities, which, according to Airbnb, caused „unnecessary confusion“ for hosts, providers, platforms and travellers (Europa Press, translated). In the statement of 22 October, the ministry recalls its fine of 64 million euros against Airbnb and threatens proceedings if the demand is not complied with. Neither statement names a deadline or a fine amount; the figure of up to 100,000 euros appears only at Moncloa.com, without a source.",
+    "The source situation is thin: one primary source, no independent cross-check. All reports reproduce the ministry's statements, which the editors read in the original: for the statement of 12 November EFE (via Infobae), Moncloa.com and Spanish Property Insight, for the October wave Demócrata (Europa Press). The editors found no original reporting by the media."
+   ],
+   "from_memory": "On 16 October, Mayor Ludwig announced that platforms such as Airbnb and Booking.com would have to „überprüfen und ungültige Inserate“ remove (ORF Wien). The state parliament has since passed the law; the register applies from January 2027, for existing listings from April. What Vienna regulates by law, Madrid is already demanding by order.",
+   "my_read": "What is new is that Spain objects not only to missing numbers but also to 1,125 unsuitable ones, for example a room number for a whole apartment. For a PMS this means (an assumption of the editors): the registration number becomes a data field whose content is checked, not just its presence, and a wrong entry can get the listing deleted. The October case shows that Spain wants to enforce such blocks beyond its borders as well.",
+   "sources": [
+    "Ministerio de Consumo",
+    "EFE",
+    "Demócrata (Europa Press)"
+   ]
+  },
+  {
+   "kicker": "Platforms · Fees",
+   "headline": "Vrbo's 12 percent applies, Hospitable passes it on to guests",
+   "deck": "This paper reported the changeover on Thursday. New: Vrbo's help page confirms it and cites up to 15 percent in parts of Europe, and Hospitable has automatically raised the Vrbo markups of eligible listings.",
+   "stat": {
+    "num": "12 %",
+    "text": "Vrbo commission on rent plus cleaning and pet fees, previously 5 % with PMS connection (Hostaway)"
+   },
+   "paragraphs": [
+    "On Thursday the editors could not check whether the changeover took effect. Vrbo's own help page and Hospitable now confirm it: 12 percent on rent and host fees such as cleaning or pets, excluding taxes and deposits. According to Vrbo's help page, payment processing is included when Vrbo collects itself; in parts of Europe, Australia and New Zealand it can be up to 15 percent for Professional Plan hosts. Vrbo announced this on 29 September (Skift, Futurestay), and it has been in effect since Thursday, 29 October.",
+    "Until now, hosts connected to a PMS paid 5 percent, the others 5 percent plus a 3 percent payment fee (Hostaway). Subscription customers switch when their annual contract expires; Vrbo is discontinuing the subscription model. According to Hostaway, the booking date counts, not the stay date. Hospitable writes that the changeover is rolling out in stages, account by account.",
+    "The PMS providers respond with prices. Hostaway calculates that a host who previously paid 5 percent must add a markup of about 7.95 percent to receive the same payout, and offers a Vrbo-specific markup for this. Hospitable automatically raised the Vrbo markups of eligible listings on 29 October, unless the customer objected by 28 October, and calculates: a 10 percent markup at 8 percent commission becomes 15 percent at 12.",
+    "Two points are open. First, the payment fee: on 2 October Futurestay still saw an additional 3 percent line on Vrbo's help page, which would raise Vrbo's share to about 15 instead of 12 percent; today's page no longer shows it. Second, only Futurestay reports new host terms: prices on Vrbo would have to be at least as low as on the host's own website and other channels, and Vrbo could charge commission on direct bookings made within 30 days of a Vrbo inquiry. The editors have not checked this in Vrbo's terms themselves. The sources are Vrbo itself, Skift (29 September) and three software providers that repeat Vrbo's announcement and sell tools to their customers; Rental Scale-Up blocks retrieval."
+   ],
+   "from_memory": "According to AirDNA, around 55 percent of Vrbo listings worldwide run through a PMS (Skift, 29 September). For this majority, the commission rises from 5 to 12 percent, and the PMS providers decide on the markup for them.",
+   "my_read": "For channel managers, the commission per channel becomes a pricing function: Hospitable has shown that a PMS can shift the platform fee to the guest price via opt-out. Whether this is compatible with Vrbo's rules is open. The parity clause reported by Futurestay requires Vrbo prices that are at least as low as on the host's own website; a Vrbo-only markup makes Vrbo more expensive. Hostaway and Hospitable nevertheless keep offering such markups without mentioning a conflict, and nothing has been enforced. For Elev8 and its customers, two questions therefore decide, which only Vrbo's own terms answer: Does the parity apply, and do the 12 percent really include the payment fee?",
+   "sources": [
+    "Vrbo",
+    "Skift",
+    "Hostaway",
+    "Hospitable",
+    "Futurestay"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulation · Switzerland",
+   "headline": "Geneva controls Airbnb with software instead of a new authority",
+   "text": "On Thursday, 5 November, the Geneva Grand Council adopted a motion on the control of short-term rentals by 65 to 31 votes, but watered it down: no new oversight, no inventory of all listings, only a report in twelve months. The State Council wants to introduce by ordinance an official number that platforms must display, extend guest registration to all hosts and automatically alert the housing office at 90 nights; according to State Councillor Nicolas Walder, the credit has been approved. All reports come from the agency Keystone-ATS; no entry into force is stated.",
+   "sources": [
+    "La Télé",
+    "Le Temps",
+    "Swissinfo (Keystone-ATS)"
+   ]
+  },
+  {
+   "kicker": "Platforms · Airbnb",
+   "headline": "Chesky hints at a price guarantee for holiday rentals",
+   "text": "On X, Airbnb CEO Brian Chesky wrote: „You presume we could never offer a price-match guarantee.“ Nothing has been announced; Airbnb so far offers the guarantee only for selected hotels (credit of up to 400 dollars, NerdWallet, May). Skift had an AI agent compare 16 listings with the hosts' websites: in 10 cases direct was cheaper, by up to 42 percent; a small sample, and taxes and fees were shown differently. Only Skift reports both.",
+   "sources": [
+    "Skift",
+    "NerdWallet"
+   ]
+  },
+  {
+   "kicker": "PMS · Deals",
+   "headline": "Belated: Guesty has bought Smily",
+   "text": "On 17 September, Guesty already announced the completion of its acquisition of Smily (formerly BookingSync), a leading PMS and channel manager in France. Guesty does not name the price; the five founders are investing part of the proceeds in Guesty shares. Smily is a Premier Plus partner in Booking.com's Connectivity Program in 2026. The editors had overlooked the deal when opening the thesis on PMS consolidation.",
+   "sources": [
+    "Guesty"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "PMS consolidation",
+   "p": 0.6,
+   "move": "↑",
+   "why": "Guesty bought Smily on 17 September, before the thesis was opened. Evidence for the base rate, not a hit within the window."
+  },
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Nothing new since Wednesday."
+  },
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.7,
+   "move": "→",
+   "why": "Nothing new with a date since Thursday."
+  }
+ ],
+ "letter": "The thesis „PMS consolidation“ asks whether a large PMS will acquire another by the end of June 2027. Guesty already did that with Smily in September, before the thesis was opened. Should the thesis count only deals from 18 November (as I read it now), or should I frame it more sharply, for example with a buyer from outside the industry? And: does Vrbo matter at all for Elev8 customers, or are Airbnb and Booking.com enough?"
+}

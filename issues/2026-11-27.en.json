@@ -1,0 +1,105 @@
+{
+ "date": "2026-11-27",
+ "lang": "en",
+ "stories": [
+  {
+   "kicker": "Distribution · Booking Holdings",
+   "headline": "Booking's AI agent also books at Expedia, Booking.com bans outside agents",
+   "deck": "Vayo, the AI travel startup of Booking Holdings, has been booking entire trips since 17 November, for now in a closed beta. If Booking.com has the best offer, every user immediately gets Genius level 3 prices. Who bears the share above 10 percent, nobody has said so far.",
+   "stat": {
+    "num": "bis 20%",
+    "text": "Genius level 3 discount on selected stays for Vayo users when Booking.com has the best offer (Skift)"
+   },
+   "paragraphs": [
+    "Booking Holdings launched Vayo on 14 October. Since 17 November the agent books flights, hotels, rental cars, restaurants and activities. The traveller approves each booking. Hotels, rental cars and activities run through a direct connection to Booking.com, restaurants through OpenTable, tickets through SeatGeek. Flights, rail, ferries and parking are booked by the agent operating the providers' websites, where they allow it. Where they do not, it hands the checkout back to the traveller. According to GeekWire, it also books at Expedia this way, without integration or partnership.",
+    "Vayo is not the merchant of record. Payment is made to the respective provider; Vayo names no commissions (GeekWire). Booking Holdings plans to invest 100 million dollars, depending on progress and market conditions (Skift). There are no figures on users or bookings. That Vayo also books holiday rentals appears only in the company announcement, as reproduced by Unite.AI. The announcement itself could not be accessed.",
+    "The discount: normally, Genius level 3 requires 15 stays in two years, according to Hospitality.today. For partners, 10 percent is mandatory; more is, according to Hospitality.today citing Booking.com's partner page, the property's choice. Who pays the difference on Vayo bookings, nobody has said, according to Hospitality.today.",
+    "The contrast: Booking.com's customer terms have banned bookings by AI assistants without explicit written permission since 15 September 2025. Hospitality.today reported this on 12 November; the editors did not read the terms themselves. Booking.com has had its own app in ChatGPT since October 2025. Expedia's terms contain the usual ban on robots and scrapers, but no clause specifically for AI assistants. So at Expedia, Vayo uses a route that Booking.com bans for third parties without permission. Vayo has not been blocked anywhere so far, the company says (GeekWire). All statements about Vayo come from Vayo itself, from the announcement and from answers to GeekWire. Skift, GeekWire and Hospitality.today report on it; Hospitality.today puts the discount in context."
+   ],
+   "from_memory": "In a report of 15 November, Citizens analysts tested the booking agents Instinct and Meta's Muse. They found them disappointing, but rated Expedia as the most at risk, then Booking Holdings, and Airbnb as the best protected (Skift column of 18 November, reported here on 19 November).",
+   "my_read": "For Vayo users, Genius level 3 applies, without a booking history. Discounts above 10 percent come, according to Hospitality.today, from the rates of the properties that offer them. Whether this is also the case for Vayo bookings, and whether properties can control it, is open. For hosts with high Genius discounts, the margin on such bookings depends on it. Whether Genius prices also apply to holiday rentals, no source says. The second point: the big platforms regulate AI access through permissions. Booking.com admits only agents with a contract; United, Delta and Amazon handle it similarly, according to Hospitality.today; Expedia is more open. Whether an agent books on a direct booking site therefore also depends on bot protection and terms, not only on price. This may also affect the booking sites of Elev8 customers; that is the editors' assessment. For now Vayo is a beta without figures.",
+   "sources": [
+    "Skift",
+    "GeekWire",
+    "Hospitality.today",
+    "Unite.AI"
+   ]
+  },
+  {
+   "kicker": "Distribution · Google",
+   "headline": "Google discloses how AI agents are to book directly with the hotel",
+   "deck": "With the Universal Commerce Protocol for accommodation, Google wants to complete bookings in the search AI mode directly with the property. The first version books one room; the payment provider must process Google's tokens. Google's sign-up page so far offers only a waitlist.",
+   "stat": {
+    "num": "1",
+    "text": "room per booking in the first stage; several rooms are a possible later extension (Google)"
+   },
+   "paragraphs": [
+    "Google describes the standard on its developer pages as an open standard for direct bookings, including in the search AI mode. «In den kommenden Monaten» Google wants to adopt it for hotel booking in AI mode; a date is missing. According to Hospitality.today, the draft has been online since 25 September. The trade outlet evaluated it on 25 November.",
+    "According to Google's FAQ, the first stage checks availability and books one room. The property's payment service provider must process Google's tokens; Google Pay on the own website is not required. Price and availability are checked in real time before booking. The property remains the merchant of record. The integration does not affect ranking, Google writes. According to Hospitality.today, which evaluated the draft, payment can be made immediately, later or on site. Cancellation terms are binding, rate names must not contradict them, and the guest completes the booking themselves. Google has not published fees; the rules count as a draft. Onboarding and specification are «coming soon». The editors did not read the draft itself, only Google's developer pages.",
+    "So far the AI mode books in the USA, since 27 August through ten launch partners, five OTAs and five chains (Hospitality.today). For the pilot of the new standard, Amadeus said on 10 November at an investor conference in London that within a few months 12,000 of around 60,000 hotels had signed up on its systems. That is Amadeus' own count, reported by Hotel Analyst and Hospitality.today. Whether an agent can operate a hotel site at all is a second question. In the test by Terence Ronson (Pertlink) on 18 and 19 October, Marriott, IHG and Accor let the agent through in all runs, Choice both assistants tested. Hyatt blocked Claude on every site; ChatGPT got as far as the payment page at the Andaz Singapore. Bot protection decided, not robots.txt. Two assistants were tested at chains; nothing was booked. The Google pages read mention neither holiday rentals nor PMS."
+   ],
+   "from_memory": "On 20 November, Skift had the AI agent Instinct compare 16 Airbnb listings with the landlords' websites. In 10 cases the direct booking was cheaper, by up to 42 percent. A small sample; taxes and fees were shown differently (reported here on 23 November). So the direct route can be the cheaper one for agents.",
+   "my_read": "Google is building a route on which an agent books with the property itself, in addition to the OTAs. That is the counterpart to partnerships like Booking.com's app in ChatGPT or Expedia's participation in Meta's Muse. For holiday rentals this route does not exist yet: Google's pages speak of hotels and rooms, and connection runs through reservation systems and property feeds. If Google extends the standard to holiday accommodation, the interface would sit with PMS and booking engines, so with providers like Elev8. The requirements are already readable: a token-capable payment provider, binding cancellation rules, one room per booking. It remains open whether Google charges fees. Whether the direct route is cheaper than the OTA commission depends on that.",
+   "sources": [
+    "Google for Developers",
+    "Hospitality.today"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Competition · Booking Holdings",
+   "headline": "Booking wants to challenge the Etraveli ruling",
+   "text": "On 18 November, Booking Holdings announced it would appeal the ruling of the EU General Court of 9 September. The court had upheld the European Commission's 2023 ban on the Etraveli acquisition (around 1.63 billion euros). It criticised arithmetic errors by the Commission: correctly calculated, Booking's share of online hotel intermediation would have risen by only a few tenths of a percentage point. It upheld the ban anyway, because even a small increase can entrench a dominant position. Booking disputes, among other things, the market definition: guests also book directly, at travel agencies or on other platforms. The Commission had classed Booking as dominant on the more narrowly defined market of online hotel intermediation in the EEA. Both reports rely on Booking's announcement.",
+   "sources": [
+    "Tageskarte",
+    "MS-Aktuell"
+   ]
+  },
+  {
+   "kicker": "Regulation · Switzerland",
+   "headline": "Added later: court backs Interlaken's 90-night initiative",
+   "text": "The Bern Administrative Court has dismissed an owner's appeal against the initiative of the SP Bödeli-Jungfrau, published on 1 October according to the page date. The initiative would allow apartments to be rented to holiday guests for at most 90 nights a year. Exempt are up to five beds if the landlord lives in the same building all year. The court points to the housing shortage and falling vacancy. Because the initiative is a simple suggestion, the municipality retains latitude in shaping it. An appeal to the Federal Supreme Court is possible. In Matten an identical initiative was adopted, in Wilderswil it was withdrawn, and Bönigen and Unterseen are preparing tightenings. Only one source was read.",
+   "sources": [
+    "cash.ch (AWP)"
+   ]
+  },
+  {
+   "kicker": "Platforms · Booking.com",
+   "headline": "Added later: Booking clarifies that virtual cards go to the main owner",
+   "text": "A changed payment agreement from Booking Hospitality Financial Services has applied since 10 November. According to Direzione Hotel, virtual credit cards are explicitly issued only to the main owner of the property, not to affiliated partners. The affiliated partner is newly defined as someone who may receive payments; previously, it was whoever manages or receives reservations. The payment obligation arises only once Booking has collected from the third party. Anyone who did not terminate by 10 November has agreed. For managers who settle accounts on behalf of owners, this may affect cash flow; that is the editors' assessment, the source does not say it. The only source is a trade outlet; the editors did not read the agreement itself.",
+   "sources": [
+    "Direzione Hotel"
+   ]
+  },
+  {
+   "kicker": "AI · Guest service",
+   "headline": "Nine AI phone assistants for holiday rental hosts compared",
+   "text": "The comparison comes from Conduit, which is itself on the list and places itself second. Conduit bundles voice from 18 dollars per unit and month. At ProhostAI, the AI phone costs from 30 dollars a month extra, for around 200 minutes. Akia offers AI voice only in the Max plan. Ody has no direct PMS connection and works through Make, webhooks or an API. All prices are vendor statements.",
+   "sources": [
+    "Conduit"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Conduit's comparison (from the vendor itself) names AI phone as only an add-on or in a higher plan at two of nine vendors; that does not change the picture."
+  },
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.7,
+   "move": "→",
+   "why": "Nothing new."
+  },
+  {
+   "name": "PMS consolidation",
+   "p": 0.6,
+   "move": "→",
+   "why": "Nothing new."
+  }
+ ],
+ "letter": "AI agents and direct booking were both main stories today. Should the paper run this as its own focus, with a thesis on whether in 2027 an AI agent demonstrably books holiday rentals directly with the manager?"
+}

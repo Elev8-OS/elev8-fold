@@ -1,0 +1,107 @@
+{
+ "date": "2026-11-19",
+ "lang": "en",
+ "stories": [
+  {
+   "kicker": "Platforms · Booking Holdings",
+   "headline": "Booking bundles its B2B business, Priceline stays out, according to Skift",
+   "deck": "From January 2027 a new Booking Partner Division will sell the inventory of Booking.com and Agoda to banks, airlines and travel platforms. Priceline is missing, according to Skift because of a possible lawsuit by the US agency FTC.",
+   "stat": {
+    "num": "4,7 Mio.",
+    "text": "properties in the new division's portfolio, plus over 33 million listings (Booking Holdings)"
+   },
+   "paragraphs": [
+    "Booking Holdings announced the Booking Partner Division on 18 November. It is formed from Booking.com Strategic Partnerships and Rocket Travel by Agoda and is to be operational from January 2027 (press release; TNW and Quartz repeat it). Customers are banks, financial institutions, airlines, online travel agencies, travel-tech platforms, affiliates and publishers. They get white-label sites, API access, brand offers and hotel chain rates. The portfolio: over 4.7 million properties, over 33 million listings, more than 500 airlines and over 200 car rental companies.",
+    "Omri Morgenshtern becomes head; he remains Agoda CEO and leads the division from New York (Skift). According to CNBC, cited by TNW and Quartz, he estimates the addressable market at around 2 trillion dollars and plans an AI agent for partners, with no date. He named no revenue or profit targets.",
+    "What the press release does not say is reported by Skift alone: originally the Priceline Partner Network was also to join the division. Because of a possible FTC lawsuit against Priceline, it now stays separate; Morgenshtern spoke of „operational complexities“. In the third quarter Booking booked a charge of 1 billion dollars because of the possible FTC lawsuit. According to Skift it concerns allegations about disclosure, fees, customer service and billing."
+   ],
+   "from_memory": "On 21 October 2026 the EU Commission opened formal DSA proceedings against Booking.com over fraudulent listings, phishing using booking data and unlabelled paid placements (EU-Kommission, PhocusWire; reported in the issue of 18 November). So Brussels is formally investigating, and in the US an FTC lawsuit against Priceline threatens.",
+   "my_read": "The division keeps selling demand on: inventory goes by white label and API to banks, airlines and travel portals. On the connection of the supply side, through which a channel manager such as Elev8 transmits listings to Booking.com, the sources say nothing, neither changes nor protection of existing arrangements. If the division also resells holiday rentals, and no source excludes them from the 33 million listings, Elev8 customers reach more resale channels via Booking. Whether new rate or content requirements for providers follow is open. To watch is whether Booking reports the B2B figures separately in future, as Skift expects. Then it becomes measurable how large this channel is. The FTC charge of 1 billion dollars concerns Priceline and the US. But it shows how expensive fee and price disclosures can become, and that could also affect listings with separately shown cleaning and service fees.",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/booking-holdings-stellt-die-booking-partner-division-vor-um-innovationen-im-b2b-reisesektor-voranzutreiben-302941968.html",
+    "https://skift.com/2026/11/18/booking-holdings-leaves-priceline-out-of-b2b-unit-amid-ftc-scrutiny/",
+    "https://thenextweb.com/news/booking-holdings-merges-its-b2b-travel-units-into-a-new-partner-division",
+    "https://qz.com/booking-holdings-partner-division-b2b-travel-agoda-111826"
+   ]
+  },
+  {
+   "kicker": "Regulation · Bali",
+   "headline": "Bali relies on the platforms as licence control",
+   "deck": "Jakarta threatened around 1600 unlicensed accommodations with removal from Airbnb, Booking.com, Agoda and Tiket.com. According to Governor Koster, around 5000 villa businesses applied for a licence in 2025 and 2026. The paper adds this development today.",
+   "stat": {
+    "num": "5000",
+    "text": "villa businesses applied for a licence in 2025–2026, Governor Wayan Koster said on 21 September (IDN Times, Balinetizen)"
+   },
+   "paragraphs": [
+    "The facts are not from today, but they are new in this paper, and they directly concern Elev8's home market. On 26 May 2026 Tourism Minister Widianti Putri Wardhana announced in Jakarta that around 1600 unlicensed accommodations would be removed from Agoda, Booking.com, Airbnb and Tiket.com from 1 August (Kanal Bali). Four days later Deputy Minister Ni Luh Puspa softened this at the Bali & Beyond Travel Fair: the ministry deletes nothing itself and closes no villas. It demands of the platforms that every provider has a business number (NIB) and the necessary permits. The deadline was moved from March to mid-2026, and the ministry is building an API for checking with the platforms (detikBali, Kanal Bali).",
+    "The province followed. On 8 May Koster received the platforms at his residence Jayasabha with two demands: list only legal businesses and help with collecting the tourism levy for foreign guests (Balinetizen). On 21 September he reported to the provincial parliament that eight large platforms, including Airbnb, Agoda and Booking.com, had committed to marketing only licensed accommodations. He threatened sanctions against platforms that continue to market unlicensed ones. The control covers Badung, Denpasar, Gianyar and Tabanan; in 2025 and 2026 around 5000 businesses applied for a licence (IDN Times, Balinetizen). In January Koster had already announced that the platforms would be brought in step by step (Merdeka). Everything rests on two government bodies, the ministry and the governor; the editors found no confirmation from the platforms and no independent count. Whether the 1600 listings were actually deleted is not said by any of the sources read."
+   ],
+   "from_memory": "On 18 November the paper reported that Vienna, with the register act, which according to ORF Wien was passed by the Landtag, will oblige platforms such as Airbnb and Booking.com from 1 January 2027 to check registration numbers and remove invalid listings (ORF Wien, Stadt Wien). Vienna also sets fines of up to 50,000 euros against hosts; Bali has so far had commitments from the platforms. Both start at the same lever: the platform.",
+   "my_read": "If the platforms honour their commitment, the licence in Bali becomes a mandatory field of the listing. A property without an NIB then risks no longer being displayed, regardless of whether an authority ever checks. For customers without a licence the risk shifts from a fine to lost revenue. For a PMS the licence number thus becomes property data that the channels can demand, as in Vienna from January. Open is how strictly the platforms check: Jakarta relies on an API and cooperation, not on closures. The thesis „Bali registration takes hold“ rises from 40 to 70 percent. However, these measures predate 18 November, the day the thesis was opened. They show that the authorities are acting, but do not retroactively fulfil the thesis. Its condition will be sharpened on Saturday.",
+   "sources": [
+    "https://kanalbali.id/terancam-dihapus-dari-platform-online-ribuan-vila-ilegal-di-bali-diminta-urus-izin/",
+    "https://www.detik.com/bali/bisnis/d-8511410/kemenpar-ogah-tutup-vila-ilegal-di-bali-akan-dampingi-urus-izin",
+    "https://bali.idntimes.com/news/bali/5-ribu-vila-di-bali-ajukan-izin-usai-penertiban-online-travel-agent-00-pfsg1-ck7vhz",
+    "https://www.balinetizen.com/penertiban-ota-dorong-5-000-villa-di-bali-mengurus-legalitas-usaha/",
+    "https://www.merdeka.com/uang/penertiban-akomodasi-ilegal-bali-gubernur-koster-kumpulkan-ota-untuk-tata-ulang-pariwisata-516507-mvk.html"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Platforms · Airbnb",
+   "headline": "Airbnb courts hotels with a jab at Booking",
+   "text": "Lou Zameryka, Global Head of Hotel Enterprise and Connectivity Partnerships at Airbnb, told Skift on 18 November after his appearance at Phocuswright: „Booking is not hotel-centric.“ Airbnb is built around stays. That is Airbnb's own sales message, and so far only Skift reports it (behind the paywall). In September AirDNA counted 3939 hotels in the new hotel listing format; Chesky then still called hotels a single-digit percentage share of nights (Skift, 21 September).",
+   "sources": [
+    "Skift",
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Platforms · Vrbo",
+   "headline": "Vrbo switches to 12 percent for everyone from 29 October",
+   "text": "Vrbo announced on 29 September that it would move hosts and managers to a uniform commission of 12 percent from 29 October. Until now, managers connected via a PMS paid 5 percent, hosts without a PMS 8 percent (Skift, 29 September). According to AirDNA, around 55 percent of Vrbo listings worldwide run via a PMS. For them the commission rises to more than double. Whether the guest fee of 11–14 percent falls is not confirmed; whether the change took effect as announced, the editors could not verify, as the Vrbo notice was not retrievable.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "AI · Distribution",
+   "headline": "Analysts: AI booking agents hit Expedia hardest, Airbnb least",
+   "text": "In a report of 15 November, Citizens tested the booking agents Instinct and Meta's Muse, found them „underwhelming“ and rates Expedia as most exposed, then Booking Holdings; Airbnb is best protected (according to a Skift column by Rafat Ali). According to its own quarterly report of 5 November, Airbnb plans to roll out its own AI agent in the first half of 2027.",
+   "sources": [
+    "Skift",
+    "Airbnb"
+   ]
+  },
+  {
+   "kicker": "AI · Guest service",
+   "headline": "HostBuddy AI links pet screening with the guest chat",
+   "text": "PetScreening and the AI messaging provider HostBuddy AI announced an integration on 12 November. Guests are guided automatically through the screening of pets and assistance animals in the chat, and updates go to the host via action items, Slack, email, SMS or WhatsApp. The figure „24 Prozent mehr Umsatz pro Buchung“ for pet-friendly listings is given by the release without a source.",
+   "sources": [
+    "PR Newswire (company release)"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.7,
+   "move": "↑",
+   "why": "Jakarta set platforms a deletion deadline, eight platforms committed to listing only licensed ones."
+  },
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Nothing new from the five large providers."
+  },
+  {
+   "name": "PMS consolidation",
+   "p": 0.45,
+   "move": "→",
+   "why": "No new acquisition found."
+  }
+ ],
+ "letter": "Today Bali is on page 2, although the facts date from May to September: the paper did not have them until now. Is such a catch-up useful, or should Bali appear only with fresh reports? And should the paper regularly read Indonesian sources such as detikBali and IDN Times Bali?"
+}

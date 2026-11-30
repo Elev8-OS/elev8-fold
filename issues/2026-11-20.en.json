@@ -1,0 +1,92 @@
+{
+ "date": "2026-11-20",
+ "lang": "en",
+ "stories": [
+  {
+   "kicker": "Platforms · Airbnb",
+   "headline": "Airbnb's house rules apply from today, and the check-out instructions disappear from the editor",
+   "deck": "Deadlines and sanctions were here on Wednesday. New is Airbnb's own host page: it shows what changes technically in the listing.",
+   "stat": {
+    "num": "7",
+    "text": "standard house rules in the listing editor; everything else runs as „Zusätzliche Regeln“ (Airbnb)"
+   },
+   "paragraphs": [
+    "For bookings from today, 20 November, Airbnb's new house rules policy applies. The BBC reports on Friday that Airbnb has begun reviewing listings. The deadlines (at least 20 days, one appeal, first review wave until March 2027) were in this paper on Wednesday.",
+    "New is what Airbnb's undated resource page for hosts states. First: „Der Abschnitt mit den Anweisungen für den Check-out wurde aus dem Inserate-Editor entfernt.“ Locking up is now one of the seven standard rules; further check-out notes, such as switching off appliances, can be added again as „Zusätzliche Regeln“ under „Vor dem Check-out“. Second: contracts are permitted only in a few cases (law, insurance, owners' association, long-term stay, Airbnb Luxe, optional amenities) and must be uploaded in the listing settings; Airbnb does not enforce them. Third: the limits are concrete. Putting dishes in the sink yes, washing them no; collecting towels yes, stripping beds no; separating trash in the house yes, taking it out of the house no.",
+    "The host perspective comes from the BBC and Frommer’s: hosts say they could pass cleaning costs on to guests. The BBC names as background to the anger Airbnb's commission increases „in the last year“, with no order of magnitude, and hosts who are investing in their own direct booking sites. The statements about the editor rest on Airbnb's page alone."
+   ],
+   "from_memory": "On 28 October Fortune reported that some hosts were planning a booking stop for today, the day the rules take effect. Whether it takes place and how large it is, no source read documents by press time.",
+   "my_read": "For Elev8 the open question is technical: what happens to check-out instructions that a PMS has so far written through the interface into the removed editor field? No source read says whether Airbnb automatically turns them into „Zusätzliche Regeln“ or whether they must be entered anew. According to Airbnb, content is not lost, but it must be in the right place, and there are at least 20 days for that. The review hits managers with many listings hardest, because each objection comes individually by email; a notice on the listing page threatens only if a rejected rule stays in place.",
+   "sources": [
+    "Airbnb",
+    "BBC",
+    "Frommer’s",
+    "Fortune"
+   ]
+  },
+  {
+   "kicker": "Platforms · Airbnb vs. Booking.com",
+   "headline": "Airbnb hires Booking people and courts hotels",
+   "deck": "The jab at Booking.com was reported by this paper on Thursday. New is who runs Airbnb's hotel business: two managers with long Booking histories.",
+   "stat": {
+    "num": "60+",
+    "text": "destinations with boutique and independent hotels on Airbnb (Airbnb, Q3 letter of 5 November)"
+   },
+   "paragraphs": [
+    "On Thursday Lou Zameryka's remark from Phocuswright that Booking is „not hotel-centric“ appeared here (Skift, 18 November). Zameryka is Airbnb's global head of hotel enterprise and connectivity partnerships. Hotel Dive (16 November) and Tageskarte (9 November) show who is behind the attack.",
+    "Pepijn Rijvers has been Chief Business Officer since September and is responsible for Homes, Hotels and international expansion; he previously led the accommodation business at Booking.com and most recently came from Tripadvisor (Hotel Dive, Tageskarte, Airbnb release). Andrea D’Amico, Vice President of Hotels since June, was at Booking.com for over 18 years, according to Hotel Dive; he names franchised and branded hotels as the likely next step. In the third quarter Airbnb signed a deal with Lark Hotels for more than 75 properties.",
+    "Where the sources diverge: according to Hotel Dive, Chesky expects „multiple billions“ of hotel revenue in the coming years; both reports rest on the analyst call of 5 November, and Tageskarte notes that he gave neither a timetable nor a formal forecast for it. Airbnb has published nothing on commissions and terms for hotels. The perspective is throughout that of Airbnb and the hotel press; no voice from Booking.com was found."
+   ],
+   "from_memory": "Airbnb's Q3 release of 5 November, in the archive since Wednesday: hotels make up „a single-digit percentage of total nights booked“, but around 35 percent of guests whose first Airbnb booking is a hotel „return to book a home“. In September AirDNA counted 3939 hotels in the new hotel format, according to Skift (reported on Thursday). Hotels are a feeder for Airbnb's core business.",
+   "my_read": "For holiday rentals this is first a question of supply: every hotel-room night in Airbnb's search results competes with a listing from Elev8 customers. That Airbnb is deploying former Booking managers suggests that hotel connectivity (channel manager connection) will also be expanded; that would be the relevant point for a PMS with hotel or boutique customers. In the sources read, this is documented only through Zameryka's title. The terms are the test: as long as they are unknown, it remains open whether Airbnb attacks on price or on reach.",
+   "sources": [
+    "Hotel Dive",
+    "Tageskarte",
+    "Airbnb",
+    "Skift"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulation · Vienna",
+   "headline": "Vienna register: start depends on a federal interface",
+   "text": "Addendum to Wednesday: according to the Landtag minutes and Vienna.at, the decision on the short-term rental register act was taken on 20 October, against the votes of the ÖVP, and not only in November, as the city had announced in September. According to Vienna.at, the planned start on 1 January 2027 (ORF) still depends on a technical interface that the federal government must provide.",
+   "sources": [
+    "Wiener Landtag",
+    "Vienna.at",
+    "ORF Wien"
+   ]
+  },
+  {
+   "kicker": "Regulation · Switzerland",
+   "headline": "Basel wants registration, Bern not yet",
+   "text": "Added later because the paper did not yet exist in September: on 23 September the Basel Grosser Rat referred a motion by Ivo Balmer (SP) for a registration requirement before rental begins to the government by 68 to 24 votes; that is not yet a law. At the federal level, motion 24.4165 (de Quattro) demands only a national data collection; the Nationalrat (National Council) agreed in the summer and referred it to the committee; the editors found no decision by the Ständerat (Council of States).",
+   "sources": [
+    "htr.ch / Keystone-SDA",
+    "HotellerieSuisse"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.7,
+   "move": "→",
+   "why": "Nothing new with a date since Thursday."
+  },
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "No new standard-plan feature."
+  },
+  {
+   "name": "PMS consolidation",
+   "p": 0.45,
+   "move": "→",
+   "why": "No acquisition."
+  }
+ ],
+ "letter": "Today the paper adds the Basel motion from September, because Swiss rules matter to you. Do you want such additions, or only what is new since the last issue? And: do your customers' check-out instructions run today through the Airbnb editor field that is being dropped? One sentence on this helps the paper weigh the topic correctly."
+}

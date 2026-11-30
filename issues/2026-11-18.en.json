@@ -1,0 +1,109 @@
+{
+ "date": "2026-11-18",
+ "lang": "en",
+ "stories": [
+  {
+   "kicker": "Platforms · Airbnb",
+   "headline": "Airbnb's new house rules take effect on Friday",
+   "deck": "For bookings from 20 November, hosts generally may no longer impose cleaning chores on guests. Airbnb has already softened the rule once after protests.",
+   "stat": {
+    "num": "20.11.",
+    "text": "Deadline: applies to bookings from this date (Skift, Fortune)"
+   },
+   "paragraphs": [
+    "From Friday, 20 November, new house rules apply worldwide on Airbnb to all bookings from that date; existing bookings are not affected (Fortune). Hosts will then choose from seven standard rules and may „generally not“ ask guests to wash dishes, strip beds or take out the trash (Skift). Fines for rule violations are no longer allowed, and rules may not be added after booking, whether by message, by notice or in person (Fortune). According to Skift, repeated violations can cost a notice on the listing, reduced visibility, cancelled bookings or Superhost status, up to suspension of the account.",
+    "The protest was loud. According to Fortune, a petition on Change.org had over 10,000 signatures on 28 October; some hosts are calling for a booking stop on 20 November, others are threatening higher prices. On 3 November Airbnb partly gave way, Skift alone reports (16 November): „Bitten“ become „zusätzliche Regeln“ that guests should follow, and hosts may require a separate rental agreement if their insurance demands it. The core remains: no cleaning duties at checkout, no fines.",
+    "From 20 November until March 2027 Airbnb will review the rules of listings; hosts have at least 20 days to change a rule that is objected to, and one appeal per rule (Skift). The editors could not retrieve the page with the policy text itself; the information rests on Skift and Fortune. Fortune notes that Airbnb does not cap cleaning fees."
+   ],
+   "from_memory": "This is the first issue; the paper's memory begins today. From the next issues, a dated statement from earlier issues will appear here.",
+   "my_read": "Where hosts have so far passed checkout tasks on to guests, they land with the cleaning team; no source documents how much that is. The costs can be passed on through the cleaning fee, which Airbnb does not cap. The more delicate point for Elev8 is the texts. Rules that arrive only after booking by message are expressly not allowed from Friday; that hits exactly the automated checkout messages and AI replies that today write „please strip the beds“. Whether and how Airbnb checks messages is not said by the sources read. Sanctions threaten only for repeated violations, after a grace period of at least 20 days to correct them.",
+   "sources": [
+    "Skift",
+    "Fortune"
+   ]
+  },
+  {
+   "kicker": "Regulation · Austria",
+   "headline": "Vienna: no listing without a registration number, deadline end of March",
+   "deck": "According to ORF Wien, the Landtag has passed the short-term rental register act. From 1 January 2027 new listings need a number, existing ones from April.",
+   "stat": {
+    "num": "31.3.2027",
+    "text": "End of the transition period for existing hosts (Stadt Wien, ORF)"
+   },
+   "paragraphs": [
+    "From 1 January 2027, every apartment rented short-term in Vienna must carry a number from a new electronic register. „Wer keine Nummer hat, darf nicht inserieren“, ORF Wien reports on 20 October under the title „Landtag beschloss neue AirBnB-Regeln“. Those who already rent today have until the end of March 2027; from April, those without registration face being shut out. The number also applies below 90 days of rental a year (DFZ, Kosmo). Platforms are to run spot checks, according to the city and DFZ, remove impermissible listings and inform the Magistrat. Registration is not automatic: the city first checks whether there are grounds against the short-term rental (Kosmo).",
+    "There are also stricter rules for rezoning: at least 80 percent of a building's usable floor area must serve residential purposes. For violations of the register act the city cites fines of up to 50,000 euros; for repeated violations of the building code, a minimum fine of 2,000 euros. Whether the 90-day rule of 2024 stays unchanged is open: ORF says it does, DFZ and Kosmo report a narrower exemption for private landlords.",
+    "The sources contradict each other in detail. The City of Vienna's page still speaks of a decision „im November 2026“, the Floridsdorfer Zeitung of 20 October only of a committee decision. ORF Wien and Kosmo report the Landtag decision, with Kosmo naming the votes of SPÖ, NEOS, FPÖ and the Greens, which is exactly the committee vote according to DFZ. The editors have not seen the legal text or the Landesgesetzblatt. For the cut-off date of the retroactivity for rezonings, the city names „seit dem Sommer 2026“, ORF 10 October, DFZ 11 October. The association of apartment landlords disputes Ludwig's reasoning that rezonings circumvent rules."
+   ],
+   "from_memory": null,
+   "my_read": "For Elev8 customers with Vienna properties, the registration number becomes a mandatory field per listing and channel from 2027; if it is missing at the end of March, the listing disappears from the platforms. Because the city checks before issuing it, the number is not just a formality: properties without approval can drop out of the offer entirely. In the editors' assessment: the pattern of register number, platform control and duty to delete is the same one the EU regulation on short-term rental data provides for, and is likely to follow in further cities.",
+   "sources": [
+    "Stadt Wien",
+    "ORF Wien",
+    "DFZ",
+    "Kosmo"
+   ]
+  },
+  {
+   "kicker": "Platforms · Regulation EU",
+   "headline": "Brussels examines Booking.com under the DSA",
+   "deck": "On 21 October the EU Commission opened formal proceedings: fraudulent listings, phishing using booking data and paid placements without an advertising label.",
+   "stat": null,
+   "paragraphs": [
+    "The EU Commission is examining whether Booking.com violates the Digital Services Act. It opened formal proceedings on 21 October, according to The Next Web the first of this kind against the platform. It concerns three points: fraudulent and non-compliant listings, phishing that exploits booking and guest data, and paid ranking boosts that are not clearly labelled as advertising.",
+    "The Commission can impose interim measures, find a violation or make commitments from Booking.com binding. Fines can reach up to 6 percent of worldwide annual turnover; there is no deadline (The Next Web). Booking.com says it is cooperating fully (PhocusWire). Henna Virkkunen, the Commission's Executive Vice-President for Tech Sovereignty, Security and Democracy, is quoted: „Europeans should be able to book their holidays without fear of being scammed“ (PhocusWire, The Next Web).",
+    "PhocusWire recalls a data incident in April in which unauthorised persons accessed reservation data; the editors, not the source, draw a link to the proceedings. Booking.com has been classed as a very large online platform since April 2023. The sources are a short notice from the Commission and two trade media; no counter-position beyond Booking's statement of cooperation was found."
+   ],
+   "from_memory": null,
+   "my_read": "Two of the three points concern the routes through which hosts and their software work with Booking.com: listing checks and the passing of booking and guest data to hosts, including messaging. If Booking.com offers commitments to end the proceedings, they would likely start exactly there; more verification of listings and restrictions in the messaging channel would be the obvious consequences for PMS such as Elev8. That is an assessment, not an announcement. Whether the third point, paid placements, also affects host programmes such as Visibility Booster, the sources do not say.",
+   "sources": [
+    "EU-Kommission",
+    "PhocusWire",
+    "The Next Web"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Platforms · Airbnb",
+   "headline": "Airbnb raises revenue by 19 percent and plans the AI agent for 2027",
+   "text": "For the third quarter Airbnb reports 4.9 billion dollars in revenue (+19 percent) and raises its full-year outlook to high-teens growth; in addition there is a share buyback of up to 12 billion dollars. Airbnb plans to roll out the AI travel agent for guests in the first half of 2027; sponsored listings are to follow only afterwards. Airbnb already resolves around 40 percent of support cases without humans.",
+   "sources": [
+    "Airbnb",
+    "PhocusWire"
+   ]
+  },
+  {
+   "kicker": "AI in guest service",
+   "headline": "AI replies in PMS: plenty of drafts, little standard",
+   "text": "A look at the five large PMS shows: according to competitors' comparison pages, Hospitable fully automates guest messages only in its most expensive plan, Mogul; Lodgify offers an AI writing assistant for drafts and is testing an „AI Co-Host“ in early access; Smoobu names only AI translation on its blog. For Hostaway and Guesty, the sources read contained only statements from competitors. Guesty discontinued its entry-level product „Guesty For Hosts“ as of 31 May 2026 (Recal).",
+   "sources": [
+    "Smoobu",
+    "Lodgify",
+    "Conduit",
+    "Recal"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "↓",
+   "why": "None of the five providers demonstrably offers AI replies in the standard plan."
+  },
+  {
+   "name": "PMS consolidation",
+   "p": 0.45,
+   "move": "→",
+   "why": "Nothing new."
+  },
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.4,
+   "move": "→",
+   "why": "Nothing new dated from this week."
+  }
+ ],
+ "letter": "This is the first issue. Two questions: Is the mix of platforms and regulation weighted correctly, or are you missing something on Bali and the Swiss market? And should „My read“ at Elev8 become more concrete, that is, also address product decisions?"
+}

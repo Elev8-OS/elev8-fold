@@ -1,0 +1,200 @@
+{
+ "title": "Elev8 Fold",
+ "place": "Zurich",
+ "kind": "Week ahead",
+ "issued": "Sunday, 29 November 2026",
+ "week_label": "30 November – 6 December",
+ "lede": "A quiet week: Ireland opens its register for short-term rental, the winter session begins in Bern without an Airbnb item, and Guesty demonstrates its AI agents in Milan.",
+ "days": [
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "title": "Winter session of the Swiss Federal Assembly begins (until 18 December)",
+     "kind": "regulatory",
+     "why": "The previews of the National Council and the Council of States name no item on short-term rental. They do not show whether the de Quattro motion (data basis for short-term rental, 24.4165) is on the Council of States' agenda. In the budget, the National Council's finance committee proposes 5.6 million francs less for Switzerland Tourism's national promotion in long-haul markets."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "title": "Ireland: national register for short-term rental opens",
+     "kind": "regulatory",
+     "why": "The registration requirement under the EU regulation on short-term rental data takes effect: registration with Fáilte Ireland by 31 December, number in every listing. The same mechanism (number in the listing, checks by platforms) arrives in Vienna from January."
+    },
+    {
+     "title": "BPS Bali: foreign guest arrivals in October",
+     "kind": "results",
+     "confirmed": false,
+     "why": "Date only from the prior-year pattern (the October 2025 figures came on 1 December 2025). First figure on demand in Bali in the low season."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "items": []
+  },
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "title": "SCALE Italy in Milan, Guesty shows AI agents live",
+     "kind": "conference",
+     "confirmed": false,
+     "why": "Date only from Guesty's event page. Guesty promotes agents that take over guest communication and operations. Whether this is included in the standard plan is the decisive question for the thesis on AI guest service."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "items": []
+  },
+  {
+   "date": "2026-12-05",
+   "items": []
+  },
+  {
+   "date": "2026-12-06",
+   "items": []
+  }
+ ],
+ "later": [
+  {
+   "date": "7 Dec",
+   "title": "BFS: hotel overnight stays October and summer season 2026"
+  },
+  {
+   "date": "7–9 Dec",
+   "title": "VR DARM, conference on data and revenue management for holiday rental hosts (Atlanta)"
+  },
+  {
+   "date": "8 Dec",
+   "title": "Booking Holdings CFO Ewout Steenbergen at the Nasdaq Investor Conference in London (11:30 GMT)"
+  },
+  {
+   "date": "10 Dec",
+   "title": "Hostfully webinar with PriceLabs on revenue metrics"
+  },
+  {
+   "date": "18 Dec",
+   "title": "Final votes of the winter session, budget 2027 incl. Switzerland Tourism"
+  },
+  {
+   "date": "31 Dec",
+   "title": "Ireland: registration deadline for all short-term rental hosts"
+  },
+  {
+   "date": "1 Jan",
+   "title": "Vienna: registration requirement (WKVRG) applies; Bali: new minimum wages, Badung 4.9 million rupiah"
+  }
+ ],
+ "watch": [
+  {
+   "what": "Guesty at SCALE Italy",
+   "signal": "A product or pricing page that lists AI replies for guests in the standard plan, not only as a demo or add-on.",
+   "theses": [
+    "AI guest service becomes standard"
+   ]
+  },
+  {
+   "what": "Steenbergen in London on 8 December",
+   "signal": "Statements on the new Partner Division and on whether Booking keeps blocking outside AI agents or gives partners access.",
+   "theses": []
+  },
+  {
+   "what": "Authorities in Bali and Jakarta at year-end",
+   "signal": "A new deadline or sanction against platforms or villa operators without a licence, for example in the province's 2027 budget with the higher target for the tourist levy.",
+   "theses": [
+    "Bali registration takes hold"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali registration takes hold",
+   "claim": "Between 18.11.2026 and 30.06.2027, an Indonesian authority (national or Bali province) announces a new deadline or enforcement measure for registration, licence or tax for villa and short-term rentals in Bali that explicitly concerns online platforms or operators.",
+   "p": 0.7,
+   "history": [
+    0.4,
+    0.7
+   ],
+   "resolves": "2027-06-30",
+   "why": "Unchanged since a week ago. The only new item is the 2027 minimum wage, which raises operating costs but does not affect registration."
+  },
+  {
+   "name": "AI guest service becomes standard",
+   "claim": "By 31.03.2027, at least three of the large PMS vendors (Hostaway, Guesty, Hospitable, Lodgify, Smoobu) offer a generally available AI feature for guest messages in their standard plans, officially announced on the product page or in the newsroom.",
+   "p": 0.6,
+   "history": [
+    0.7,
+    0.6
+   ],
+   "resolves": "2027-03-31",
+   "why": "Unchanged. A vendor comparison (Conduit, 26.11.) shows AI telephony as an add-on or top plan, not as standard."
+  },
+  {
+   "name": "PMS consolidation",
+   "claim": "By 30.06.2027, at least one large PMS or channel manager vendor for short-term rental publicly announces an acquisition of another PMS vendor or an acquisition by a larger buyer.",
+   "p": 0.6,
+   "history": [
+    0.45,
+    0.6
+   ],
+   "resolves": "2027-06-30",
+   "why": "From 45 to 60 percent: Guesty already acquired Smily in September, such deals are not an exception."
+  }
+ ],
+ "record": {
+  "theses_resolved": 0,
+  "signals_published": 0,
+  "signals_confirmed": 0
+ },
+ "sources": [
+  {
+   "title": "parlament.ch: Winter session 2026",
+   "url": "https://www.parlament.ch/agenda/Pages/wintersession-2026.aspx?lang=1031"
+  },
+  {
+   "title": "parlament.ch: National Council session preview (PDF)",
+   "url": "https://www.parlament.ch/centers/documents/de/Vorschau%20NR%20WS%202026.pdf"
+  },
+  {
+   "title": "parlament.ch: Council of States session preview (PDF)",
+   "url": "https://www.parlament.ch/centers/documents/de/Vorschau%20WS%20SR%202026.pdf"
+  },
+  {
+   "title": "gov.ie: Short-term let register to come into effect from December 2026",
+   "url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/press-releases/short-term-let-register-to-come-into-effect-from-december-2026/"
+  },
+  {
+   "title": "Guesty: Incontra Guesty a SCALE Italy 2026",
+   "url": "https://www.guesty.com/event-lp/incontra-guesty-a-scale-italy-2026/"
+  },
+  {
+   "title": "Booking Holdings: Nasdaq 55th Investor Conference (PR Newswire)",
+   "url": "https://www.tradingview.com/news/prnewswire:9e3de6f96d521:0-booking-holdings-inc-to-present-at-the-nasdaq-55th-investor-conference/"
+  },
+  {
+   "title": "PriceLabs: 2026 Vacation Rental Events & Conferences",
+   "url": "https://hello.pricelabs.co/vacation-rental-industry-events/"
+  },
+  {
+   "title": "Hostfully: Webinars",
+   "url": "https://www.hostfully.com/resources/webinars/"
+  },
+  {
+   "title": "CNBC Indonesia: UMK Bali 2027",
+   "url": "https://www.cnbcindonesia.com/news/20261127110454-4-788982/sah-bali-ketok-umk-2027-tertinggi-rp49-juta-bukan-di-denpasar"
+  },
+  {
+   "title": "BCA Sekuritas: foreign visitors October 2025 (BPS publication pattern)",
+   "url": "https://bcasekuritas.co.id/en/latest-news/news/kunjungan-wisman-pada-oktober-2025-capai-133-juta-kunjungan"
+  },
+  {
+   "title": "City of Vienna: registration requirement from 1 January 2027",
+   "url": "https://www.wien.gv.at/kontakt/wohnungen-kurzzeitvermietung-registrierungspflicht"
+  }
+ ]
+}
