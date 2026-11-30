@@ -164,7 +164,7 @@
       "name": "Google News: Airbnb, Booking.com, Vrbo",
       "kind": "feed",
       "url": "https://news.google.com",
-      "feed": "https://news.google.com/rss/search?q=Airbnb%20OR%20%22Booking.com%22%20OR%20Vrbo%20hosts%20OR%20commission%20OR%20fees%20OR%20policy%20when%3A2d&hl=en&gl=US&ceid=US:en",
+      "feed": "https://news.google.com/rss/search?q=%22Airbnb%20hosts%22%20OR%20%22Airbnb%20fees%22%20OR%20%22Booking.com%20commission%22%20OR%20%22Booking.com%20partners%22%20OR%20%22Vrbo%20hosts%22%20OR%20%22short-term%20rental%20platform%22%20when%3A3d&hl=en-US&gl=US&ceid=US:en",
       "lang": "en",
       "cadence": "daily",
       "status": "candidate"
