@@ -44,3 +44,11 @@ Skip: Reisetipps und Destinations-Listicles, Gästeanekdoten und Hostgeschichten
 
 ## Voice
 Deutsch, sachlich und direkt, ohne Floskeln. Kurze Sätze, Zahlen und Daten zuerst. „My read" bleibt Analyse und sagt klar, was die Nachricht für Elev8 und dessen Kunden bedeuten könnte, gibt aber keine Handlungsanweisungen, solange das Antwortfeld nichts anderes verlangt.
+
+## Extra pages
+**Märkte und Ausblick** (feste Seite in jeder Ausgabe, nach „Kurz notiert“, vor der Rückseite; Kicker „Märkte und Ausblick“). Zwei Teile:
+
+1. **Markt im Fokus**, ein Markt pro Wochentag: Montag Bali, Dienstag Schweiz (Städte und Berggebiete), Mittwoch Deutschland und Österreich, Donnerstag EU-Märkte, die Elev8-Kunden berühren (z.B. Spanien, Italien, Portugal, Griechenland), Freitag der Markt mit der grössten Bewegung der Woche. Inhalt: die neuesten Zahlen mit Quelle und Zeitraum (Auslastung, ADR, RevPAR, Angebot, Buchungsvorlauf, Ankünfte, Logiernächte), dann ein **Ausblick** auf die kommenden ein bis drei Monate: Saison (Hoch- und Nebensaison, Feiertage, Events, Flugverbindungen) und vor allem Regeln, die in Kraft treten oder kommen könnten, und was sie für Angebot, Preise und Betrieb bedeuten können. Gibt es keine neuen Zahlen, sagt die Seite das in einem Satz und bleibt beim Ausblick.
+2. **Regulierungs-Radar**: eine Liste der Regeländerungen der nächsten 90 Tage in den Regionen des Lesers (Schweiz, DACH, EU, Bali/Indonesien), sortiert nach Datum. Je Eintrag: Datum, Ort, Regel, Stand (vorgeschlagen, beschlossen, in Kraft), was sich für Gastgeber, Plattformen oder PMS ändert, Quelle. Neue Einträge seit der letzten Ausgabe werden als neu markiert. Quelle sind die Event- und Policy-Knoten im Graphen, ergänzt durch die Suche; jeder neue Termin wird als Event-Knoten gespeichert.
+
+Regeln für die Seite: Jede Zahl mit Quelle und Zeitraum, keine erfundenen Prognosen. Der Ausblick ist als Einschätzung der Redaktion gekennzeichnet und nennt die Bedingung („Wenn der Rat am 2. Dezember eine Richtlinie wählt, dann …“). Szenarien sind erlaubt, Zahlenprognosen nur, wenn eine Quelle sie liefert (dann mit Quelle). Was schon in einer Geschichte derselben Ausgabe steht, wird hier nur verwiesen, nicht wiederholt. Die Seite zählt nicht gegen die Story-Bar, aber gegen `max_pages`.
