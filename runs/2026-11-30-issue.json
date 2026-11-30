@@ -184,5 +184,41 @@
   "Phocuswire blocked (403)"
  ],
  "conflicts": [],
- "differently": "Thin weekend: start the corroboration search for EU items earlier; Bali sources need direct feed reading rather than WebSearch."
+ "differently": "Thin weekend: start the corroboration search for EU items earlier; Bali sources need direct feed reading rather than WebSearch.",
+ "second_edition": {
+  "reason": "reader request in chat: larger issue, more sources, fixed page Märkte und Ausblick; issue rebuilt and republished (artifact version 12)",
+  "sources_added": 13,
+  "sources_read": 12,
+  "new_items": 198,
+  "noise": "gnews-plattformen very noisy (crime, stocks); query narrowed",
+  "reporters": [
+   {
+    "batch": "F DACH/Spain politics",
+    "result": "profil Triiiple Towers (ad-hoc-news = rewrite), TeleBärn Bern (programme blurb only), Mallorca Zeitung (teaser only, election not named), Berliner Morgenpost"
+   },
+   {
+    "batch": "G Bali market",
+    "result": "BPS Aug via Bali Post, Antara Q3, AirDNA, Nataru targets; RRI items unreadable via Google redirect"
+   },
+   {
+    "batch": "H platforms/radar",
+    "result": "Zürich 4.1.2027, Tirol Q1 2027, Greece suspension; Hospitality Net 403 (DB Max skipped)"
+   }
+  ],
+  "story_3": {
+   "name": "Wien Triiiple Towers",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 3,
+   "total": 9,
+   "note": "single origin; filled min_stories=3, first paragraph says so"
+  },
+  "desk_check": "no wrong numbers; softened 'mehr als die Hälfte scheitert', PP wording, AirDNA reliability",
+  "problems": [
+   "Google News redirect sometimes yields no text (RRI)",
+   "hospitalitynet article pages 403 (feed works)",
+   "reporters G and H used WebFetch"
+  ]
+ }
 }

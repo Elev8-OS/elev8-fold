@@ -43,6 +43,27 @@
     "depth": 2,
     "total": 8
    }
+  },
+  {
+   "kicker": "Regulierung · Wien",
+   "headline": "Wien: In den Triiiple Towers klagen Airbnb-Vermieter ihre Nachbarn",
+   "deck": "Wer in Wien mehr als 90 Tage im Jahr kurzzeitvermietet, braucht eine Ausnahmebewilligung und die schriftliche Zustimmung aller Miteigentümer. In einem Wohnturm in Erdberg holen sich vier Eigentümer diese Zustimmungen per Anwaltsbrief und Klage. Ab 1. Jänner kommt die Registrierungspflicht dazu.",
+   "body": "Die Geschichte beruht auf einem einzigen Bericht: profil vom 29. November. Ad-hoc-news.de hat ihn mit denselben Zahlen nacherzählt, das ist kein zweiter Ursprung.\n\nSeit 2024 verlangt § 129 Abs. 1a der Wiener Bauordnung für Kurzzeitvermietung an mehr als 90 Tagen eine Ausnahmebewilligung, dazu die schriftliche Zustimmung aller Miteigentümer. In den Triiiple Towers (Turm 3 mit 671 Mikro-Appartements, Türme 1 und 2 mit knapp 500 Eigentumswohnungen) schicken Kanzleien im Auftrag von vier Eigentümern seit rund einem Jahr eingeschriebene Briefe: Die Miteigentümer sollen binnen 14 Tagen erneut zustimmen. Laut profil hatten die Käufer schon im Wohnungseigentumsvertrag zugestimmt. Wer sich weigerte, wurde geklagt und hat bisher verloren; ein OGH-Entscheid vom März 2026 gibt laut profil den Vermietern recht. Die Aktenzahl nennt profil nicht.\n\nDie Baupolizei leitete nach einer Kontrolle im Sommer 2025 40 Strafverfahren ein. Ihr Leiter Ilja Messner sagt, die Novelle von Bauordnung und Registergesetz schaffe «Klarheit und Erleichterung». Die Grünen wollen mehr: Georg Prack verlangt, die Kurzzeitvermietung in Wohngebäuden zu untersagen.",
+   "from_memory": "Der Wiener Landtag beschloss das Kurzzeitvermietungsregistergesetz am 20. Oktober. Ab 1. Jänner 2027 braucht jedes Inserat eine Registrierungsnummer, für bestehende Inserate gilt eine Übergangsfrist bis Ende März; Plattformen müssen Inserate ohne Nummer unterbinden. Die technische Umsetzung hing laut einem Bericht vom 20. November noch an einer Schnittstelle des Bundes (hier am 18. und 20. November gemeldet).",
+   "stat": "45%der 1322 Anträge auf eine Ausnahmebewilligung wurden in Wien 2026 bewilligt; häufigster Ablehnungsgrund: fehlende Unterschriften (profil)",
+   "my_read": "Das Register prüft eine Nummer, die Bauordnung verlangt Unterschriften. Wer in Wien vermieten will, muss also zwei Hürden nehmen, und die zweite liegt bei den Nachbarn. Dass 55 Prozent der Anträge nicht bewilligt wurden und fehlende Unterschriften der häufigste Grund sind, zeigt: Das Nadelöhr ist das Eigentum, nicht die Behörde. Der OGH-Entscheid stärkt Vermieter, deren Kaufvertrag die Zustimmung schon enthält; ohne solche Klausel bleibt der Weg schwer. Für Verwalter in Wien ist der Bestand an bewilligten Wohnungen damit begrenzt und kaum zu erweitern. Für Software heisst das nach Einschätzung der Redaktion: Nummer, Bewilligung und 90-Tage-Zähler gehören zusammen in die Stammdaten einer Wiener Einheit. Kommt die Umwidmung zur Wohnzone, die die Grünen fordern, fällt auch dieser Bestand weg.",
+   "sources": [
+    "profil",
+    "Stadt Wien"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 0,
+    "depth": 3,
+    "total": 9,
+    "note": "single report; filled to min_stories"
+   }
   }
  ],
  "in_brief": [
@@ -104,6 +125,14 @@
    "sources": [
     "TechFlow"
    ]
+  },
+  {
+   "kicker": "Regulierung · Spanien",
+   "headline": "Spaniens Parteien zur Ferienvermietung: von Zurückhaltung bis 21 Prozent",
+   "text": "Laut der Mallorca Zeitung (nur der Vorspann war frei lesbar) will Frente Amplio Lizenzen für Ferienvermietung in angespannten Gebieten binnen drei Jahren auslaufen lassen, 21 Prozent Mehrwertsteuer erheben und Verträge bis 30 Tage als touristisch behandeln. Die PSOE will eine progressive Steuer auf Wohnungen grosser Eigentümer und Fonds, Vox die Ausbreitung regulieren und illegale Wohnungen stärker kontrollieren, ohne konkrete Grenzen; die PP hält sich zurück. Welche Wahl gemeint ist und wer regieren wird, steht im lesbaren Teil nicht.",
+   "sources": [
+    "Mallorca Zeitung"
+   ]
   }
  ],
  "theses": [
@@ -127,5 +156,72 @@
   }
  ],
  "heard": [],
- "letter": "Heute stehen zwei Regulierungsgeschichten vorne, beide ausserhalb der Schweiz und Balis. Sollen solche EU- und Spanien-Themen bei dünner Nachrichtenlage Geschichten werden, oder lieber Kurzmeldungen? Und zählt für die These zur PMS-Konsolidierung auch ein Kauf durch ein Portal mit eigenem PMS wie Holidu?"
+ "letter": "Heute neu: die feste Seite «Märkte und Ausblick», zum Start mit Bali und dem Regulierungs-Radar. Stimmen Umfang und Tiefe so, oder lieber kürzer? Und zählt für die These zur PMS-Konsolidierung auch ein Kauf durch ein Portal mit eigenem PMS wie Holidu?",
+ "markets": {
+  "focus": "Bali",
+  "headline": "Bali: Hotels voll wie im Vorjahr, Ferienwohnungen sortieren sich neu",
+  "text": "id=\"p5\">\n    Märkte und Ausblick\n    Bali: Hotels voll wie im Vorjahr, Ferienwohnungen sortieren sich neu\n    Montag ist Bali-Tag. Die letzten amtlichen Zahlen stammen vom August, die Nataru-Saison um Weihnachten und Neujahr beginnt verhalten. 2027 wird vor allem die Lohnrechnung teurer.\n    68,19%Auslastung der Sternehotels in Bali im August 2026, nach 69,54 Prozent im August 2025 (BPS Bali, via Bali Post)\n    Die Zahlen. Laut BPS Bali kamen von Januar bis August 4 586 959 ausländische Gäste direkt nach Bali, 1,62 Prozent weniger als im Vorjahr; davon 1 138 634 aus Australien. Im August überholte Frankreich (41 937) Indien (34 830). Die Nicht-Sterne-Unterkünfte, zu denen viele Villen zählen, lagen im August bei 43,16 Prozent Auslastung, 7,1 Punkte unter dem Vorjahr. Im dritten Quartal wuchs der Bereich Unterkunft und Gastronomie noch um 6,23 Prozent, nach 10,94 Prozent ein Jahr zuvor (BPS via Antara, 30. November).\n    Für Ferienwohnungen meldet AirDNA für die zwölf Monate bis Oktober 58 Prozent Auslastung, 127 Dollar ADR und 46 104 aktive Inserate, 47,8 Prozent weniger als ein Jahr zuvor, bei 16,3 Prozent tieferer ADR. AirROI kommt laut Rise Real Bali für die zwölf Monate bis September auf nur 36 Prozent Auslastung. Die Methoden unterscheiden sich, und AirDNAs eigene Zahlen passen schlecht zusammen; belastbar ist am ehesten die Richtung bei den Inseraten.\n    Die Saison. Die Branche peilt für Weihnachten und Neujahr 80 Prozent Auslastung an (GlobalBusiness, 13. November). In Karangasem lag sie Mitte November bei 30 Prozent, Ziel 70 (Radar Bali). Die Wassersportanbieter in Tanjung Benoa zählen 10 bis 15 Gäste am Tag statt bis zu 200 in der Hochsaison und hoffen ab Dezember auf Inlandgäste (NusaBali). Der Reiseverband ASITA Bali erwartet 2027 ein besseres Jahr, verschobene Reisen würden neu gebucht. Zahlen nennt er keine.\n    AusblickEinschätzung der Redaktion. Die Hotels halten das Vorjahresniveau, die Villen und Nicht-Sterne-Betriebe nicht. Dass laut AirDNA fast die Hälfte der aktiven Inserate verschwunden ist, passt zur Löschfrist für unlizenzierte Inserate vom 1. August; belegt ist der Zusammenhang nicht. Wenn die Provinz das höhere Ziel für die Touristenabgabe im Budget 2027 durchbringt, steigt der Druck, die Abgabe auch über Unterkünfte und Plattformen einzuziehen. Für Elev8-Kunden heisst das: Lizenz, Abgabe und höhere Mindestlöhne ab Januar treffen dieselben Betriebe, die in der Nebensaison schon schwächer laufen. Die These «Bali-Registrierung greift» bleibt bei 70 Prozent.",
+  "radar": [
+   {
+    "when": "1. Dezember · Spanien · in Kraft",
+    "rule": "10 Prozent Mehrwertsteuer auf Ferienwohnungen bis 30 Nächte",
+    "text": "Siehe Seite 1. Vermieter registrieren sich und rechnen selbst ab.",
+    "source": "Agencia Tributaria"
+   },
+   {
+    "when": "1. bis 31. Dezember · Irland · in Kraft",
+    "rule": "Register öffnet, Frist 31. Dezember, ab dann Plattformpflichten",
+    "text": "Nummer in jedem Inserat; Plattformen prüfen und melden Daten. Siehe Kurz notiert.",
+    "source": "gov.ie"
+   },
+   {
+    "when": "2. Dezember · EU · Beratung",
+    "rule": "Rat fragt: Affordable Housing Act als Richtlinie?",
+    "text": "Siehe Seite 2. Entscheidet über die Rechtsform der EU-Regeln zu Beschränkungen.",
+    "source": "Agence Europe"
+   },
+   {
+    "when": "1. Jänner · Wien · beschlossen",
+    "rule": "Registrierungspflicht (WKVRG), Übergangsfrist bis 31. März",
+    "text": "Ohne Nummer kein Inserat; Plattformen müssen sperren. Siehe Seite 3.",
+    "source": "Stadt Wien"
+   },
+   {
+    "when": "1. Jänner · Bali · festgelegt",
+    "rule": "Neue Mindestlöhne: Provinz 4 559 287 Rupiah, Hotelsektor 4 644 907",
+    "text": "Für Badung und Denpasar sind 4,9 Millionen und 4 787 251 Rupiah empfohlen. Trifft Reinigung und Betrieb jeder Villa.",
+    "source": "CNBC Indonesia"
+   },
+   {
+    "when": "frühestens Anfang 2027 · Bern · beschlossen, Datum offen",
+    "rule": "Lex Airbnb für die Altstadt",
+    "text": "Laut Baublatt frühestens Anfang 2027 in Kraft; ein TeleBärn-Programmhinweis nannte «ab Neujahr» 90 Nächte im Jahr für Zweitwohnungen.",
+    "source": "Baublatt · TeleBärn"
+   },
+   {
+    "when": "4. Jänner · Zürich · Frist · neu",
+    "rule": "Stadtrat muss Gegenvorschlag zur Airbnb-Initiative vorlegen",
+    "text": "Die Initiative «Wohnraum schützen» zielt auf eine Obergrenze von 90 Nächten. Mit dem Gegenvorschlag zeigt sich, ob Zürich über die seit September geltenden Zonenregeln hinausgeht.",
+    "source": "Stadt Zürich"
+   },
+   {
+    "when": "19. Jänner · Griechenland · Verfahren",
+    "rule": "Wettbewerbskommission berät im Plenum über Booking.com",
+    "text": "Teil der Klagen von Hotels gegen Booking.com (hier am 24. November gemeldet).",
+    "source": "Hellenic Competition Commission"
+   },
+   {
+    "when": "1. Quartal 2027 · Tirol · geplant · neu",
+    "rule": "Registrierungspflicht nach EU-Verordnung soll kommen",
+    "text": "Laut Hoteliervereinigung ÖHV plant Tirol die Umsetzung im ersten Quartal; Gesetzestext, Datum und Strafen sind nicht veröffentlicht.",
+    "source": "ÖHV (OTS)"
+   },
+   {
+    "when": "ohne Datum · Bali · vorgeschlagen",
+    "rule": "Touristenabgabe: Budgetziel 2027 von 600 Milliarden Rupiah",
+    "text": "Nach 369 Milliarden 2025 und erwarteten 403 Milliarden 2026; die Abgabe beträgt 150 000 Rupiah pro ausländischem Gast. Ob das Budget so beschlossen ist, ist offen.",
+    "source": "Asia Hotelier"
+   }
+  ]
+ }
 }
