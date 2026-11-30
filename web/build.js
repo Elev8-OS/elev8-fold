@@ -304,6 +304,7 @@ write('thesen/index.html', layout({ title: 'Elev8 Fold · Thesen', active: '/the
 write('radar/index.html', layout({ title: 'Elev8 Fold · Radar', active: '/radar/', bodyClass: 'doc', body: page('', radarBlock('de'), radarBlock('en')) }));
 write('redaktion/index.html', layout({ title: 'Elev8 Fold · Redaktion', active: '/redaktion/', bodyClass: 'doc', body: page('', newsroomBlock('de'), newsroomBlock('en')) }));
 write('login.html', loginHTML);
+write('version.json', JSON.stringify({ latest: latest.date, issues: issues.length, built: new Date().toISOString() }));
 write('404.html', layout({ title: 'Elev8 Fold · 404', active: '', bodyClass: 'doc', body: page('', '<p class="eyebrow">404</p><h1 class="title">Diese Seite gibt es nicht.</h1><p class="lede"><a href="/">Zur aktuellen Ausgabe →</a></p>', '<p class="eyebrow">404</p><h1 class="title">This page does not exist.</h1><p class="lede"><a href="/">To today\'s edition →</a></p>') }));
 const enCount = issues.filter(d => d.en).length;
 console.log(`built ${issues.length} issues (${enCount} with English), ${weeks.length} week-ahead, ${idx.length} search entries -> ${path.relative(ROOT, DIST)}`);

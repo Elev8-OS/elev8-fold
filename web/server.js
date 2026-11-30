@@ -59,6 +59,7 @@ const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://x');
   const ip = (req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
   if (url.pathname === '/healthz') return send(res, 200, 'ok', { 'Content-Type': 'text/plain' });
+  if (url.pathname === '/version.json') return serveFile(req, res, path.join(DIST, 'version.json'));
   if (url.pathname === '/assets/site.css') return serveFile(req, res, path.join(DIST, 'assets/site.css'));
 
   if (url.pathname === '/login' && req.method === 'POST') {
