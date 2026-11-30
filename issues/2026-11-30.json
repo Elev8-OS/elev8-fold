@@ -1,0 +1,131 @@
+{
+ "number": 11,
+ "date": "2026-11-30",
+ "stories": [
+  {
+   "kicker": "Regulierung · Spanien",
+   "headline": "Spanien: Ab morgen 10 Prozent Mehrwertsteuer auf Ferienwohnungen",
+   "deck": "Ab dem 1. Dezember ist die Vermietung möblierter Wohnungen an denselben Gast für 30 Nächte oder weniger nicht mehr von der Mehrwertsteuer befreit, auch ohne Hotelservice. Abrechnen muss nach bisheriger Lesart der Vermieter, nicht die Plattform.",
+   "body": "Die Grundlage ist Artikel 7 des Real Decreto-ley 29/2026 vom 6. Oktober. Die Agencia Tributaria schreibt: «Con efectos desde el 1 de diciembre de 2026, se excluyen de la exención los arrendamientos de apartamentos o viviendas amueblados». Betroffen sind Aufenthalte bis 30 Nächte in Wohnungen, die nicht der Hauptwohnsitz des Vermieters sind. Der Satz ist der reduzierte von 10 Prozent. Laut FTN News gilt die Regel nicht auf den Kanaren, in Ceuta und Melilla.\n\nBefreit bleiben laut FTN News Mieten ab 31 Nächten ohne Hotelservice sowie Zimmer in der eigenen Wohnung des Vermieters. Vorgeschlagen war ursprünglich 21 Prozent; nach Verhandlungen der Parteien wurden es 10 (Majorca Daily Bulletin; wer wann verhandelte, steht dort nicht).\n\nWer zahlt: Vermieter müssen sich bei der Steuerbehörde registrieren und Mehrwertsteuer abrechnen (Short Term Rentalz). FTN News schreibt unter Berufung auf die Konsumentenorganisation OCU, die Plattformen seien nur Vermittler, die Steuer bleibe beim Eigentümer. Dass Airbnb oder Booking.com sie einziehen, steht in keiner Quelle.\n\nOffen ist, was mit bestehenden Buchungen geschieht. Das Majorca Daily Bulletin schreibt, massgeblich sei das Aufenthaltsdatum, also träfe die Steuer auch früh gebuchte Weihnachtsaufenthalte. FTN News schreibt mit der OCU, das Buchungsdatum allein sei unerheblich, die Steuer werde fällig, wenn die Zahlung vertraglich fällig ist. Ein vor dem 1. Dezember voll bezahlter Aufenthalt könne anders behandelt werden. Höhere Preise für bereits vereinbarte Aufenthalte erlaube die Steuer nicht automatisch. Die Agencia Tributaria äussert sich auf ihrer Seite dazu nicht.\n\nLaut Majorca Daily Bulletin sind allein auf den Balearen über 26 000 registrierte Ferienwohnungen betroffen; die PSIB schätzt die Einnahmen dort auf rund 100 Millionen Euro im Jahr. FTN News nennt aus der INE-Statistik 341 001 Ferienwohnungen in Spanien im Mai 2026, 10,7 Prozent weniger als ein Jahr zuvor.",
+   "from_memory": "Dasselbe Dekret, vom Ministerrat am 6. Oktober beschlossen, änderte auch das Mietrecht: Saisonmieten müssen seither mindestens 31 Tage dauern. Darauf stützte das Konsumministerium im Oktober seine Löschaufforderungen an Plattformen (hier am 23. November gemeldet). Die neue Steuergrenze von 30 Nächten liegt genau darunter.",
+   "stat": "35:34Stimmen, mit denen der Ständige Ausschuss des Congreso das Dekret am 12. November bestätigte (nur FTN News nennt die Zahl)",
+   "my_read": "Mit demselben Dekret setzt Spanien zwei Grenzen auf dieselbe Zahl: Mietrechtlich ist ab 31 Tagen Saisonmiete, steuerlich bleibt ab 31 Nächten ohne Hotelservice die Befreiung. Damit entscheidet die Aufenthaltsdauer einer Buchung in Spanien künftig auch über die Mehrwertsteuer. Nach Einschätzung der Redaktion heisst das: Wer für Verwalter in Spanien Buchungen, Preise und Rechnungen führt, muss pro Buchung Dauer und Zahlungsdatum sauber festhalten; die Quellen selbst nennen nur die Pflicht der Eigentümer, sich zu registrieren und abzurechnen. Für Elev8-Kunden in der Schweiz und auf Bali gilt die Regel nicht. Offen bleibt die Übergangsregel: Solange das Majorca Daily Bulletin und die OCU sie verschieden lesen und die Steuerbehörde schweigt, tragen Vermieter mit Dezember-Aufenthalten aus älteren Buchungen das Risiko.",
+   "sources": [
+    "Agencia Tributaria",
+    "FTN News",
+    "Short Term Rentalz",
+    "Majorca Daily Bulletin"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 3,
+    "depth": 2,
+    "total": 10
+   }
+  },
+  {
+   "kicker": "Regulierung · EU",
+   "headline": "EU-Wohnungsgesetz: Zehn Parlamente rügen, der Rat fragt nach einer Richtlinie",
+   "deck": "Der Affordable Housing Act soll Behörden in angespannten Wohnungsmärkten Beschränkungen der Kurzzeitvermietung erlauben. Am Mittwoch will die irische Ratspräsidentschaft die Mitgliedstaaten fragen, ob sie statt der Verordnung eine Richtlinie wollen. Ob die nationalen Parlamente die «Gelbe Karte» erreicht haben, sagen zwei Quellen verschieden.",
+   "body": "Agence Europe berichtet, die Präsidentschaft wolle die EU27 am 2. Dezember fragen, ob sie eine Richtlinie vorziehen. Mehrere Staaten sollen das bereits gesagt haben. Die Parlamente von Polen, Portugal, Tschechien, Frankreich, Estland, Luxemburg, Finnland, der Slowakei, Italien und Deutschland haben die Wahl einer Verordnung angefochten. Laut der irischen Präsidentschaft reichen diese Einwände aber nicht für das Verfahren der «Gelben Karte». Über die Rechtsform hat sie noch nicht entschieden.\n\nDie Bayerische Staatszeitung schrieb am 29. November das Gegenteil: Bundestag, Bundesrat und weitere Parlamente, «insgesamt sind es elf», hätten eine Subsidiaritätsrüge geschickt. Das Quorum von einem Drittel, 18 von 54 Stimmen, sei bei den Kurzzeitvermietungen erreicht; die Kommission müsse den Vorschlag nun prüfen. Bei der Gelben Karte kann die Kommission den Vorschlag beibehalten, ändern oder zurückziehen. Die Redaktion hat die Liste der Stellungnahmen nicht selbst gezählt.\n\nDer Kern des Vorschlags: Ein Gebiet gilt als angespannt, wenn das Verhältnis von Wohnungspreis zu Einkommen mindestens 8 zu 1 beträgt, in zehn Jahren gestiegen ist und keine Entspannung in drei Jahren absehbar ist (Bayerische Staatszeitung). Bayerns Europaminister Florian Herrmann (CSU) sagt, die Kommission überschreite ihre Gesetzgebungskompetenz. Der Bayerische Städtetag lehnt den Vorschlag «strikt» ab, München schliesst sich an. Der CSU-Europaabgeordnete Markus Ferber hält es für unwahrscheinlich, dass der Vorschlag «so oder ähnlich beschlossen wird».\n\nHotels und Gewerkschaften wollten, wie hier am 26. November gemeldet, mehr EU-Regeln. Bayern und seine Städte wollen gar keine im Wohnungsrecht. Zu den Plattformen äussert sich keine der beiden heutigen Quellen.",
+   "from_memory": "Laut einem Briefing des Wissenschaftlichen Dienstes des EU-Parlaments vom 11. November wollte der Gemeindeverband CEMR statt einer einheitlichen Definition von Wohnungsdruck einen ortsbezogenen Ansatz. Housing Europe warnte, wenn ein Gebiet Wohnungsdruck über mehrere Jahre nachweisen müsse, werde Eingreifen nur reaktiv. Beides spricht für mehr nationalen Spielraum, also für eine Richtlinie.",
+   "stat": "",
+   "my_read": "Die Gelbe Karte ist umstritten, die Richtung aber nicht: Der Druck geht weg von einer einheitlichen Verordnung. Eine Richtlinie hiesse, dass jeder Staat die Kriterien für Beschränkungen selbst umsetzt, mit eigener Frist und eigenem Wortlaut. Für Plattformen und Software wäre das nach Einschätzung der Redaktion mehr Aufwand als eine Verordnung, ähnlich wie heute bei den Registrierungspflichten, die jede Gemeinde anders regelt. Für Elev8 betrifft das direkt nur Kunden in der EU, Österreich und Deutschland eingeschlossen; die Schweiz steht ausserhalb. Am Mittwoch zeigt sich, wie viele Staaten eine Richtlinie wollen. Ändert die Kommission den Vorschlag, ist ein Beschluss vor 2028 unwahrscheinlich; das ist die Einschätzung der Redaktion.",
+   "sources": [
+    "Agence Europe",
+    "Bayerische Staatszeitung"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 1,
+    "depth": 2,
+    "total": 8
+   }
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulierung · Irland",
+   "headline": "Irlands Register öffnet morgen, Plattformpflichten ab 31. Dezember",
+   "text": "Das nationale Register für Kurzzeitvermietung öffnet am 1. Dezember, Vermieter müssen sich bis 31. Dezember registrieren. Ab dann müssen Plattformen laut Regierung die Nummer in jedem Inserat zeigen, Angaben stichprobenweise prüfen und in der Regel monatlich Nächte, Gäste, URL und Nummer an die zentrale digitale Meldestelle bei Fáilte Ireland liefern. Fáilte Ireland kann Inserate ohne gültige Nummer sperren lassen; bei schweren Verstössen drohen Plattformen laut Irish Times bis 2 Prozent des weltweiten Umsatzes. Der Dáil verabschiedete das Gesetz am 12. November mit 83 zu 71 Stimmen.",
+   "sources": [
+    "gov.ie",
+    "Irish Times"
+   ]
+  },
+  {
+   "kicker": "PMS · Übernahmen",
+   "headline": "Holidu kauft das spanische Landferien-Portal CasasRurales.net",
+   "text": "Holidu übernimmt das Portal mit rund 31 000 Inseraten in Spanien und Frankreich, der Preis ist nicht bekannt. Die Gastgeber sollen nach und nach Holidus PMS-Technik bekommen. Laut Short Term Rentalz ist es nach Clubrural, Cybevasion, BestFewo und Gites.com eine weitere Übernahme. Für die These zur PMS-Konsolidierung zählt sie nicht: gekauft wurde ein Portal, kein PMS. Laut El Demócrata gab Holidu den Kauf am 19. November bekannt; beide Berichte stützen sich auf diese Ankündigung.",
+   "sources": [
+    "Short Term Rentalz",
+    "El Demócrata"
+   ]
+  },
+  {
+   "kicker": "PMS · KI",
+   "headline": "Hospitable: eigener MCP-Server und Treuepunkte",
+   "text": "Zum zehnjährigen Bestehen nennt Hospitable über 90 000 Nutzer, 80 Prozent mehr Abonnenten seit Ende 2024 und 108 Millionen Gästenachrichten im Jahr 2025. Neu sind ein offizieller MCP-Server, über den KI-Assistenten auf das PMS zugreifen können (laut Hospitable der erste eines Kurzzeitvermietungs-PMS), ein Marktplatz für Property Manager und Treuepunkte, die mit dem Abo verrechnet werden. Alle Zahlen stammen aus der Firmenmitteilung.",
+   "sources": [
+    "EIN Presswire (Mitteilung Hospitable)"
+   ]
+  },
+  {
+   "kicker": "Vertrieb · KI",
+   "headline": "Agoda: «Nobody knows», wie KI-Buchung Geld verdient",
+   "text": "Agoda-COO Ittai Chorev nennt KI-Buchung «definitely disruptive», das Geschäftsmodell sei aber unklar. Dass KI-Plattformen derzeit gratis sind, sei «great for us». Agoda ist einer der ersten asiatischen Partner von Metas Agent Muse. Auf den Telefonkonferenzen vom 3. November nannte Booking Holdings KI-Verweise «significantly less than 1%» der Booking.com-Übernachtungen, Airbnb sprach von einer «very non-material number» an Agenten-Buchungen.",
+   "sources": [
+    "Skift",
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "Vertrieb · Booking Holdings",
+   "headline": "Lola streicht das 5-Dollar-Abo",
+   "text": "Der KI-Reiseplaner Lola, im Besitz von Booking Holdings, hat sein Plus-Abo für 5 Dollar im Monat gestrichen. Es bleiben eine Gratisstufe und VIP für 25 Dollar mit bis zu 15 Prozent Rabatt auf 4- und 5-Sterne-Hotels. Gründer Steve Hafner nannte an der Phocuswright rund 15 000 Nutzer und 14 Angestellte. Die Raten kommen über Booking.com, Priceline, Agoda und Nuitée.",
+   "sources": [
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "KI · Gästeservice",
+   "headline": "Localbird startet KI-Concierge Luna für 26 000 Ferienwohnungen",
+   "text": "Luna erreicht Gäste ab der Buchung über WhatsApp, SMS, E-Mail und Messenger und verkauft Erlebnisse; Verwalter erhalten eine Provision. Localbird arbeitet nach eigenen Angaben mit über 2500 Gastgebern und Verwaltern in den USA und Lateinamerika und ist an Guesty, Hostaway, Hospitable, Lodgify, Hostfully und OwnerRez angebunden. Laut eigener Studie fallen 74 Prozent der Erlebnisbuchungen vor dem Check-in an.",
+   "sources": [
+    "Short Term Rentalz"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Airbnb",
+   "headline": "Bernstein rechnet mit 2,9 Milliarden aus Airbnbs Langzeitmiete",
+   "text": "Laut einer Analystennotiz vom 25. November, bekannt nur über die Zusammenfassung von TechFlow, könnte Airbnb mit Mieten ab zwölf Monaten bis 2035 jährlich rund 2,9 Milliarden Dollar zusätzlich umsetzen, bei 8 Prozent Marktanteil in den USA und 5 Prozent Kommission. Bernstein erwartet einen eigenen Einstieg in der App und tiefere Gebühren. Aufenthalte ab 28 Nächten machen laut Notiz rund 15 Prozent der Buchungen aus, nach 24 Prozent Anfang 2021. Es ist ein Modell der Analysten, keine Ankündigung von Airbnb.",
+   "sources": [
+    "TechFlow"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.7,
+   "trend": "→",
+   "why": "Nichts Neues seit Freitag."
+  },
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.6,
+   "trend": "→",
+   "why": "Hostaway und Hospitable melden KI-Funktionen ohne Tarifangabe."
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.6,
+   "trend": "→",
+   "why": "Holidu kauft ein Portal, kein PMS."
+  }
+ ],
+ "heard": [],
+ "letter": "Heute stehen zwei Regulierungsgeschichten vorne, beide ausserhalb der Schweiz und Balis. Sollen solche EU- und Spanien-Themen bei dünner Nachrichtenlage Geschichten werden, oder lieber Kurzmeldungen? Und zählt für die These zur PMS-Konsolidierung auch ein Kauf durch ein Portal mit eigenem PMS wie Holidu?"
+}

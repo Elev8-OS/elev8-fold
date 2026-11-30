@@ -1,0 +1,188 @@
+{
+ "kind": "issue",
+ "date": "2026-11-30",
+ "start": "2026-11-30T03:46:00Z",
+ "end": "2026-11-30T04:00:07Z",
+ "engine": "submodule not checked out at start; git submodule update --init engine worked (pinned 37492401)",
+ "environment_cached": false,
+ "environment": "pymupdf/playwright/faster_whisper missing; ran engine/tools/env_setup.sh in background; requests/feedparser/trafilatura/onnxruntime available after",
+ "headless_browser": "not needed/not checked; phocuswire returned 403 (Cloudflare) to fetch.py",
+ "sources": {
+  "read": 13,
+  "ok": 13,
+  "failed": [],
+  "new_items": 62,
+  "undated_backlog_dropped": 273,
+  "note": "mostly weekend/older items; hospitality.today and shorttermrentalz dominated"
+ },
+ "replies": "none new",
+ "web_searches": [
+  "Airbnb news 28-30 Nov",
+  "Booking.com hosts late Nov",
+  "Kurzzeitvermietung DACH Nov",
+  "Bali STR late Nov",
+  "Hostaway/Guesty/PriceLabs/Hospitable Nov",
+  "EU STR data regulation Dec",
+  "Airbnb Booking Ferienwohnung 29.11.",
+  "Vrbo Expedia this week",
+  "Bali vila ilegal PHR Nov",
+  "AI guest messaging launch Nov",
+  "Spain VAT 10% STR",
+  "Wien Register Landtag",
+  "Booking Q3 call AI <1%",
+  "Airbnb Q3 call non-material",
+  "AHA yellow card subsidiarity"
+ ],
+ "reporters": [
+  {
+   "batch": "A Spain VAT",
+   "articles": 4,
+   "result": "policy:es-vat-10-short-term-rentals-2026, AEAT primary, FTN, STRz, MDB; no skips"
+  },
+  {
+   "batch": "B PMS deals",
+   "articles": 3,
+   "skipped": [
+    "IHM/Force24: publisher's own vendor choice"
+   ],
+   "result": "Holidu/CasasRurales (+El Demócrata), Hospitable 10y, Truvi"
+  },
+  {
+   "batch": "C AI/OTAs",
+   "articles": 5,
+   "result": "Agoda COO (Skift, teaser only 1069 chars), Lola, Localbird Luna, Hostaway AI checklist, hospitality.today 2027 habits"
+  },
+  {
+   "batch": "D EU/Ireland/Airbnb/Wintersession",
+   "articles": 5,
+   "result": "BSZ AHA, Irish Times x2, enterprise.gov.ie, TechFlow Bernstein; Wintersession: nothing relevant"
+  },
+  {
+   "batch": "E Bali/DACH 25-30 Nov",
+   "articles": 0,
+   "result": "nothing new dated 25-30 Nov; reporter used WebFetch (against RUN.md) for searching"
+  }
+ ],
+ "candidates": [
+  {
+   "name": "Spanien 10% MwSt Ferienwohnungen ab 1.12.",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 2,
+   "total": 10,
+   "origins_detail": "AEAT primary (2) + FTN + STRz + MDB",
+   "decision": "story 1"
+  },
+  {
+   "name": "EU AHA: Parlamente rügen, Rat fragt 2.12. nach Richtlinie",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 1,
+   "depth": 2,
+   "total": 8,
+   "origins_detail": "Agence Europe + BSZ (independent; disagree on yellow card)",
+   "corroboration": "WebSearch 'AHA reasoned opinions yellow card' found Agence Europe",
+   "decision": "story 2"
+  },
+  {
+   "name": "KI-Agenten buchen kaum (Agoda COO, Booking <1%, Airbnb)",
+   "impact": 2,
+   "novelty": 1,
+   "origins": 2,
+   "depth": 2,
+   "total": 7,
+   "corroboration": "WebSearch Booking/Airbnb Q3 calls confirm quotes; phocuswire 403",
+   "decision": "in brief (overlaps 27.11 lead)"
+  },
+  {
+   "name": "Irland Register öffnet 1.12.",
+   "impact": 2,
+   "novelty": 1,
+   "origins": 2,
+   "depth": 2,
+   "total": 7,
+   "decision": "in brief (in week-ahead)"
+  },
+  {
+   "name": "Holidu kauft CasasRurales.net",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 1,
+   "total": 5,
+   "decision": "in brief (both reports from one announcement)"
+  },
+  {
+   "name": "Hospitable 10 Jahre, MCP-Server",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 1,
+   "total": 4,
+   "decision": "in brief"
+  },
+  {
+   "name": "Lola streicht Plus-Abo",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 1,
+   "total": 4,
+   "decision": "in brief"
+  },
+  {
+   "name": "Localbird Luna",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 1,
+   "total": 4,
+   "decision": "in brief"
+  },
+  {
+   "name": "Bernstein Airbnb Living",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 1,
+   "total": 4,
+   "decision": "in brief (secondary source)"
+  },
+  {
+   "name": "Truvi pet damage",
+   "decision": "dropped (low)"
+  },
+  {
+   "name": "Booking Partner Division (patterns)",
+   "decision": "dropped: printed 19.11"
+  }
+ ],
+ "dossiers": {
+  "story 1": [
+   "policy:es-vat-10-short-term-rentals-2026",
+   "policy:rdl-29-2026"
+  ],
+  "story 2": [
+   "policy:eu-affordable-housing-act-com-2026-599"
+  ]
+ },
+ "desk_check": "Changed: deck hedged on who owes VAT; MDB attribution wording; Spain mem replaced (8318 listings already printed 23.11) with the 31-day rule of same decree; My read Spain: dropped registration-number claim; EU: shortened repeat of HOTREC/EFFAT, mem now CEMR + Housing Europe instead of Airbnb (printed 26.11); Holidu and Ireland wording fixed.",
+ "rival_read": "Held partly: Spain My read overreached (same-booking-data, 'where EU regulation heads'); rewritten as editor's estimate, vote marked single-source.",
+ "grounding_refusals": [],
+ "theses": "all unchanged (Bali 0.7, KI 0.6, PMS 0.6); no EVIDENCE edges added",
+ "signals": "none published; none open",
+ "rules_counted": [
+  "Seitenbeschriftungen gleich deutsch schreiben: helpful",
+  "Vor dem Lesen die Arbeit früherer Läufe zusammenführen: helpful",
+  "Einmal zitierte Medien als citation anlegen: helpful"
+ ],
+ "artifact_publish": "first publish refused (live version not viewed: Sunday week-ahead); republished unchanged after review, version 11",
+ "problems": [
+  "Reporter D wrote edge e:7ce3efbd567a8084 with src European Commission for a claim made by BSZ (yellow card reached) — fix on dreaming day",
+  "Agence Europe article date only month-level (2026-11)",
+  "Phocuswire blocked (403)"
+ ],
+ "conflicts": [],
+ "differently": "Thin weekend: start the corroboration search for EU items earlier; Bali sources need direct feed reading rather than WebSearch."
+}
