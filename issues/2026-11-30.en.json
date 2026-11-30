@@ -1,0 +1,268 @@
+{
+ "stories": [
+  {
+   "kicker": "Regulation · Spain",
+   "headline": "Spain: 10 percent VAT on holiday lets from tomorrow",
+   "deck": "From 1 December, letting a furnished flat to the same guest for 30 nights or fewer is no longer exempt from VAT, even without hotel services. On the current reading, the landlord accounts for it, not the platform.",
+   "stat": {
+    "num": "35:34",
+    "text": "votes by which the Standing Committee of the Congreso confirmed the decree on 12 November (only FTN News gives the count)"
+   },
+   "paragraphs": [
+    "The basis is Article 7 of Royal Decree-law 29/2026 of 6 October. The Agencia Tributaria writes: «Con efectos desde el 1 de diciembre de 2026, se excluyen de la exención los arrendamientos de apartamentos o viviendas amueblados». It covers stays of up to 30 nights in homes that are not the landlord's main residence. The rate is the reduced 10 percent. According to FTN News the rule does not apply in the Canary Islands, Ceuta and Melilla.",
+    "According to FTN News, lets of 31 nights or more without hotel services stay exempt, as do rooms in the landlord's own home. The rate was first proposed at 21 percent and became 10 after negotiations between the parties (Majorca Daily Bulletin, which does not say who negotiated or when).",
+    "Who pays: landlords must register with the tax agency and file VAT returns (Short Term Rentalz). FTN News, citing the consumer organisation OCU, writes that platforms are only intermediaries and the tax stays with the owner. No source says Airbnb or Booking.com will collect it.",
+    "What happens to existing bookings is open. The Majorca Daily Bulletin writes that the stay date decides, so the tax would also hit Christmas stays booked early. FTN News, with the OCU, writes that the booking date alone is irrelevant: the tax falls due when payment is contractually due. A stay paid in full before 1 December might be treated differently. The tax does not automatically allow higher prices for stays already agreed. The Agencia Tributaria's page does not address this.",
+    "According to the Majorca Daily Bulletin, more than 26,000 registered holiday homes are affected on the Balearics alone; the PSIB puts the revenue there at around 100 million euros a year. FTN News cites INE figures of 341,001 holiday homes in Spain in May 2026, 10.7 percent fewer than a year earlier."
+   ],
+   "from_memory": "The same decree, adopted by the Council of Ministers on 6 October, also changed tenancy law: seasonal lets must now last at least 31 days. The consumer ministry based its October removal demands to platforms on that rule (reported here on 23 November). The new 30-night tax line sits right below it.",
+   "my_read": "With one decree Spain puts two thresholds on the same number: under tenancy law, 31 days and more is a seasonal let; for tax, the exemption remains from 31 nights without hotel services. The length of a booking in Spain now also decides VAT. In the editors' assessment that means anyone running bookings, prices and invoices for managers in Spain must record each booking's length and payment date cleanly; the sources themselves only name the owners' duty to register and file. The rule does not apply to Elev8 customers in Switzerland and Bali. The transition rule remains open: as long as the Majorca Daily Bulletin and the OCU read it differently and the tax agency is silent, landlords with December stays from older bookings carry the risk.",
+   "sources": [
+    "Agencia Tributaria",
+    "FTN News",
+    "Short Term Rentalz",
+    "Majorca Daily Bulletin"
+   ]
+  },
+  {
+   "kicker": "Regulation · EU",
+   "headline": "EU housing law: ten parliaments object, the Council asks about a directive",
+   "deck": "The Affordable Housing Act would let authorities in stressed housing markets restrict short-term rentals. On Wednesday the Irish Council Presidency wants to ask member states whether they would prefer a directive to a regulation. Two sources disagree on whether national parliaments have reached the \"yellow card\".",
+   "stat": null,
+   "paragraphs": [
+    "Agence Europe reports that the Presidency will ask the EU27 on 2 December whether they prefer a directive. Several states are said to have said so already. The parliaments of Poland, Portugal, the Czech Republic, France, Estonia, Luxembourg, Finland, Slovakia, Italy and Germany have challenged the choice of a regulation. According to the Irish Presidency, however, these objections are not enough to trigger the \"yellow card\" procedure. It has not yet decided on the legal form.",
+    "The Bayerische Staatszeitung wrote the opposite on 29 November: the Bundestag, the Bundesrat and other parliaments, «insgesamt sind es elf», had sent a subsidiarity objection. The one-third quorum, 18 of 54 votes, had been reached on short-term rentals, and the Commission now had to review the proposal. Under the yellow card, the Commission can maintain, amend or withdraw a proposal. The editors have not counted the list of opinions themselves.",
+    "The core of the proposal: an area counts as stressed when the ratio of house prices to income is at least 8 to 1, has risen over ten years, and no easing is expected within three years (Bayerische Staatszeitung). Bavaria's Europe minister Florian Herrmann (CSU) says the Commission is overstepping its legislative competence. The Bavarian association of cities rejects the proposal «strikt», and Munich concurs. CSU MEP Markus Ferber considers it unlikely that the proposal will be adopted «so oder ähnlich».",
+    "Hotels and unions wanted more EU rules, as reported here on 26 November. Bavaria and its cities want none in housing law. Neither of today's sources says anything about the platforms."
+   ],
+   "from_memory": "According to a European Parliament Research Service briefing of 11 November, the municipal association CEMR wanted a place-based approach instead of a single definition of housing stress. Housing Europe warned that requiring an area to prove housing stress over several years would make intervention merely reactive. Both point to more national leeway, i.e. a directive.",
+   "my_read": "The yellow card is disputed; the direction is not: pressure is moving away from a uniform regulation. A directive would mean each state transposes the criteria for restrictions itself, with its own deadline and wording. In the editors' assessment that would mean more work for platforms and software than a regulation, much like today's registration duties that every municipality handles differently. For Elev8 this only directly affects customers in the EU, Austria and Germany included; Switzerland is outside. Wednesday will show how many states want a directive. If the Commission amends the proposal, adoption before 2028 is unlikely; that is the editors' assessment.",
+   "sources": [
+    "Agence Europe",
+    "Bayerische Staatszeitung"
+   ]
+  },
+  {
+   "kicker": "Regulation · Vienna",
+   "headline": "Vienna: in the Triiiple Towers, Airbnb landlords sue their neighbours",
+   "deck": "In Vienna, anyone letting short-term for more than 90 days a year needs an exemption permit and the written consent of all co-owners. In a residential tower in Erdberg, four owners are collecting those consents by lawyer's letter and lawsuit. From 1 January the registration duty comes on top.",
+   "stat": {
+    "num": "45%",
+    "text": "of 1,322 applications for an exemption permit were approved in Vienna in 2026; most common reason for refusal: missing signatures (profil)"
+   },
+   "paragraphs": [
+    "This story rests on a single report: profil of 29 November. Ad-hoc-news.de retold it with the same figures; that is not a second origin.",
+    "Since 2024, § 129 (1a) of the Vienna building code requires an exemption permit for short-term letting on more than 90 days, plus the written consent of all co-owners. In the Triiiple Towers (tower 3 with 671 micro-apartments, towers 1 and 2 with almost 500 owner-occupied flats), law firms acting for four owners have been sending registered letters for about a year: co-owners are asked to consent again within 14 days. According to profil, buyers had already consented in the condominium contract. Those who refused were sued and have all lost so far; a Supreme Court (OGH) ruling of March 2026 sides with the landlords, according to profil. profil gives no file number.",
+    "The building police opened 40 penalty proceedings after an inspection in summer 2025. Its head, Ilja Messner, says the amendments to the building code and the register law create «Klarheit und Erleichterung». The Greens want more: Georg Prack demands a ban on short-term letting in residential buildings."
+   ],
+   "from_memory": "The Vienna state parliament passed the short-term rental register law on 20 October. From 1 January 2027 every listing needs a registration number, with a transition period for existing listings until the end of March; platforms must block listings without a number. According to a report of 20 November, technical implementation still depended on a federal interface (reported here on 18 and 20 November).",
+   "my_read": "The register checks a number; the building code demands signatures. Anyone wanting to let in Vienna faces two hurdles, and the second lies with the neighbours. That 55 percent of applications were not approved, with missing signatures the most common reason, shows the bottleneck is ownership, not the authority. The OGH ruling strengthens landlords whose purchase contract already contains consent; without such a clause the path stays hard. For managers in Vienna, the stock of approved flats is thus limited and hard to expand. For software, in the editors' assessment, number, permit and 90-day counter belong together in the master data of a Vienna unit. If the rezoning to residential zone the Greens demand comes, this stock disappears too.",
+   "sources": [
+    "profil",
+    "City of Vienna"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulation · Ireland",
+   "headline": "Ireland's register opens tomorrow, platform duties from 31 December",
+   "text": "The national short-term letting register opens on 1 December; hosts must register by 31 December. From then on, according to the government, platforms must show the number in every listing, spot-check details and send nights, guests, URL and number, usually monthly, to the central digital entry point at Fáilte Ireland. Fáilte Ireland can have listings without a valid number blocked; for serious breaches platforms face fines of up to 2 percent of worldwide turnover, according to the Irish Times. The Dáil passed the bill on 12 November by 83 votes to 71.",
+   "sources": [
+    "gov.ie",
+    "Irish Times"
+   ]
+  },
+  {
+   "kicker": "PMS · Deals",
+   "headline": "Holidu buys the Spanish rural rental portal CasasRurales.net",
+   "text": "Holidu is taking over the portal with around 31,000 listings in Spain and France; the price is not known. Hosts are to get Holidu's PMS technology step by step. According to Short Term Rentalz it follows Clubrural, Cybevasion, BestFewo and Gites.com. It does not count for the PMS consolidation thesis: Holidu bought a portal, not a PMS. According to El Demócrata, Holidu announced the deal on 19 November; both reports rest on that announcement.",
+   "sources": [
+    "Short Term Rentalz",
+    "El Demócrata"
+   ]
+  },
+  {
+   "kicker": "PMS · AI",
+   "headline": "Hospitable: its own MCP server and loyalty points",
+   "text": "For its tenth anniversary, Hospitable cites over 90,000 users, 80 percent more subscribers since the end of 2024 and 108 million guest messages in 2025. New are an official MCP server through which AI assistants can access the PMS (the first for a short-term rental PMS, says Hospitable), a marketplace for property managers, and points that are credited against the subscription. All figures come from the company's release.",
+   "sources": [
+    "EIN Presswire (Hospitable release)"
+   ]
+  },
+  {
+   "kicker": "Distribution · AI",
+   "headline": "Agoda: \"Nobody knows\" how AI booking will make money",
+   "text": "Agoda COO Ittai Chorev calls AI booking «definitely disruptive», but says the business model is unclear. That AI platforms are currently free is «great for us». Agoda is one of the first Asian partners of Meta's agent Muse. On the 3 November earnings calls, Booking Holdings put AI referrals at «significantly less than 1%» of Booking.com room nights, and Airbnb spoke of a «very non-material number» of agent bookings.",
+   "sources": [
+    "Skift",
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "Distribution · Booking Holdings",
+   "headline": "Lola drops its 5-dollar plan",
+   "text": "The AI trip planner Lola, owned by Booking Holdings, has dropped its 5-dollar-a-month Plus plan. A free tier remains, plus VIP at 25 dollars with up to 15 percent off 4- and 5-star hotels. Founder Steve Hafner cited around 15,000 users and 14 staff at Phocuswright. Rates come via Booking.com, Priceline, Agoda and Nuitée.",
+   "sources": [
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "AI · Guest service",
+   "headline": "Localbird launches AI concierge Luna for 26,000 vacation rentals",
+   "text": "Luna reaches guests from booking via WhatsApp, SMS, email and Messenger and sells experiences; managers earn a commission. By its own account Localbird works with over 2,500 hosts and managers in the US and Latin America and integrates with Guesty, Hostaway, Hospitable, Lodgify, Hostfully and OwnerRez. Its own research says 74 percent of experience bookings happen before check-in.",
+   "sources": [
+    "Short Term Rentalz"
+   ]
+  },
+  {
+   "kicker": "Platforms · Airbnb",
+   "headline": "Bernstein sees 2.9 billion from Airbnb's long-term rentals",
+   "text": "According to an analyst note of 25 November, known only through TechFlow's summary, Airbnb could add around 2.9 billion dollars of annual revenue by 2035 from rentals of twelve months or more, at an 8 percent US market share and 5 percent commission. Bernstein expects a separate entry point in the app and lower fees. Stays of 28 nights or more make up about 15 percent of bookings, after 24 percent in early 2021, according to the note. It is an analysts' model, not an Airbnb announcement.",
+   "sources": [
+    "TechFlow"
+   ]
+  },
+  {
+   "kicker": "Regulation · Spain",
+   "headline": "Spain's parties on holiday lets: from restraint to 21 percent",
+   "text": "According to the Mallorca Zeitung (only the standfirst was freely readable), Frente Amplio wants holiday-let licences in stressed areas phased out within three years, 21 percent VAT, and contracts of up to 30 days treated as tourist lets. The PSOE wants a progressive tax on homes of large owners and funds; Vox wants to regulate the spread and control illegal flats more, without concrete limits; the PP holds back. Which election is meant and who will govern is not in the readable part.",
+   "sources": [
+    "Mallorca Zeitung"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Bali: hotels as full as last year, holiday rentals are reshuffling",
+  "deck": "Monday is Bali day. The latest official figures are from August; the Nataru season around Christmas and New Year starts slowly. In 2027 it is above all the wage bill that rises.",
+  "stat": {
+   "num": "68.19%",
+   "text": "star-hotel occupancy in Bali in August 2026, after 69.54 percent in August 2025 (BPS Bali, via Bali Post)"
+  },
+  "paragraphs": [
+   "The figures. According to BPS Bali, 4,586,959 foreign visitors arrived directly in Bali from January to August, 1.62 percent fewer than a year earlier; 1,138,634 of them from Australia. In August, France (41,937) overtook India (34,830). Non-star accommodation, which includes many villas, ran at 43.16 percent occupancy in August, 7.1 points below the previous year. In the third quarter, accommodation and food services still grew by 6.23 percent, after 10.94 percent a year earlier (BPS via Antara, 30 November).",
+   "For holiday rentals, AirDNA reports 58 percent occupancy, a 127-dollar ADR and 46,104 active listings for the twelve months to October, 47.8 percent fewer listings than a year earlier, with ADR down 16.3 percent. AirROI, via Rise Real Bali, finds only 36 percent occupancy for the twelve months to September. The methods differ, and AirDNA's own figures fit poorly together; the direction of listings is the most reliable number.",
+   "The season. The industry targets 80 percent occupancy for Christmas and New Year (GlobalBusiness, 13 November). In Karangasem it stood at 30 percent in mid-November, target 70 (Radar Bali). Watersports operators in Tanjung Benoa count 10 to 15 guests a day instead of up to 200 in high season and hope for domestic guests from December (NusaBali). The travel agents' association ASITA Bali expects a better 2027, with postponed trips being rebooked. It gives no figures."
+  ],
+  "outlook": "The editors' assessment. Hotels are holding last year's level; villas and non-star operators are not. That according to AirDNA almost half of active listings have disappeared fits the 1 August removal deadline for unlicensed listings; the link is not proven. If the province gets the higher tourist-levy target through in the 2027 budget, pressure will rise to collect the levy via accommodation and platforms too. For Elev8 customers this means licence, levy and higher minimum wages from January hit the same operators that already run weaker in the low season. The thesis \"Bali registration takes hold\" stays at 70 percent.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "1 December · Spain · in force",
+    "headline": "10 percent VAT on holiday lets up to 30 nights",
+    "text": "See page 1. Landlords register and file themselves.",
+    "sources": [
+     "Agencia Tributaria"
+    ]
+   },
+   {
+    "kicker": "1–31 December · Ireland · in force",
+    "headline": "Register opens, deadline 31 December, platform duties from then",
+    "text": "Number in every listing; platforms check and report data. See In brief.",
+    "sources": [
+     "gov.ie"
+    ]
+   },
+   {
+    "kicker": "2 December · EU · deliberation",
+    "headline": "Council asks: Affordable Housing Act as a directive?",
+    "text": "See page 2. Decides the legal form of the EU rules on restrictions.",
+    "sources": [
+     "Agence Europe"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna · adopted",
+    "headline": "Registration duty (WKVRG), transition until 31 March",
+    "text": "No number, no listing; platforms must block. See page 3.",
+    "sources": [
+     "City of Vienna"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · set",
+    "headline": "New minimum wages: province 4,559,287 rupiah, hotel sector 4,644,907",
+    "text": "For Badung and Denpasar, 4.9 million and 4,787,251 rupiah are recommended. Hits cleaning and operations of every villa.",
+    "sources": [
+     "CNBC Indonesia"
+    ]
+   },
+   {
+    "kicker": "early 2027 at the earliest · Bern · adopted, date open",
+    "headline": "Lex Airbnb for the old town",
+    "text": "According to Baublatt in force from early 2027 at the earliest; a TeleBärn programme note said 90 nights a year for second homes «ab Neujahr».",
+    "sources": [
+     "Baublatt",
+     "TeleBärn"
+    ]
+   },
+   {
+    "kicker": "4 January · Zurich · deadline · new",
+    "headline": "City council must present counter-proposal to the Airbnb initiative",
+    "text": "The initiative \"Wohnraum schützen\" aims at a 90-night cap. The counter-proposal will show whether Zurich goes beyond the zoning rules in force since September.",
+    "sources": [
+     "City of Zurich"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · proceedings",
+    "headline": "Competition commission plenary on Booking.com",
+    "text": "Part of the hotels' cases against Booking.com (reported here on 24 November).",
+    "sources": [
+     "Hellenic Competition Commission"
+    ]
+   },
+   {
+    "kicker": "Q1 2027 · Tyrol · planned · new",
+    "headline": "Registration duty under the EU regulation to come",
+    "text": "According to the hoteliers' association ÖHV, Tyrol plans implementation in the first quarter; law text, date and penalties are not published.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "no date · Bali · proposed",
+    "headline": "Tourist levy: 2027 budget target of 600 billion rupiah",
+    "text": "After 369 billion in 2025 and an expected 403 billion in 2026; the levy is 150,000 rupiah per foreign visitor. Whether the budget has been adopted as proposed is open.",
+    "sources": [
+     "Asia Hotelier"
+    ]
+   }
+  ],
+  "sources": [
+   "BPS Bali",
+   "AirDNA",
+   "Antara",
+   "GlobalBusiness",
+   "Radar Bali",
+   "NusaBali",
+   "SWA"
+  ]
+ },
+ "theses": [
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.7,
+   "move": "→",
+   "why": "Nothing new since Friday; the search found no report from Bali over the weekend."
+  },
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Hostaway and Hospitable announce new AI features but name no plan."
+  },
+  {
+   "name": "PMS consolidation",
+   "p": 0.6,
+   "move": "→",
+   "why": "Holidu bought a portal, not a PMS; by the wording that does not count."
+  }
+ ],
+ "letter": "New today: the fixed page \"Markets and outlook\", starting with Bali and the regulation radar, and this English version (DE/EN switch below). Are scope and depth right, or would you prefer it shorter? And for the PMS consolidation thesis, does a purchase by a portal with its own PMS, like Holidu, count?",
+ "links": [],
+ "cover_date": "Monday, 30 November 2026",
+ "date": "2026-11-30",
+ "lang": "en"
+}

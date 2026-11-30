@@ -1,0 +1,7 @@
+# Only web/, issues/, sources.json and theses.json are needed for the website image.
+*
+!web/
+!issues/
+!sources.json
+!theses.json
+web/dist/

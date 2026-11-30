@@ -6,9 +6,18 @@
    "kicker": "Regulierung · Spanien",
    "headline": "Spanien: Ab morgen 10 Prozent Mehrwertsteuer auf Ferienwohnungen",
    "deck": "Ab dem 1. Dezember ist die Vermietung möblierter Wohnungen an denselben Gast für 30 Nächte oder weniger nicht mehr von der Mehrwertsteuer befreit, auch ohne Hotelservice. Abrechnen muss nach bisheriger Lesart der Vermieter, nicht die Plattform.",
-   "body": "Die Grundlage ist Artikel 7 des Real Decreto-ley 29/2026 vom 6. Oktober. Die Agencia Tributaria schreibt: «Con efectos desde el 1 de diciembre de 2026, se excluyen de la exención los arrendamientos de apartamentos o viviendas amueblados». Betroffen sind Aufenthalte bis 30 Nächte in Wohnungen, die nicht der Hauptwohnsitz des Vermieters sind. Der Satz ist der reduzierte von 10 Prozent. Laut FTN News gilt die Regel nicht auf den Kanaren, in Ceuta und Melilla.\n\nBefreit bleiben laut FTN News Mieten ab 31 Nächten ohne Hotelservice sowie Zimmer in der eigenen Wohnung des Vermieters. Vorgeschlagen war ursprünglich 21 Prozent; nach Verhandlungen der Parteien wurden es 10 (Majorca Daily Bulletin; wer wann verhandelte, steht dort nicht).\n\nWer zahlt: Vermieter müssen sich bei der Steuerbehörde registrieren und Mehrwertsteuer abrechnen (Short Term Rentalz). FTN News schreibt unter Berufung auf die Konsumentenorganisation OCU, die Plattformen seien nur Vermittler, die Steuer bleibe beim Eigentümer. Dass Airbnb oder Booking.com sie einziehen, steht in keiner Quelle.\n\nOffen ist, was mit bestehenden Buchungen geschieht. Das Majorca Daily Bulletin schreibt, massgeblich sei das Aufenthaltsdatum, also träfe die Steuer auch früh gebuchte Weihnachtsaufenthalte. FTN News schreibt mit der OCU, das Buchungsdatum allein sei unerheblich, die Steuer werde fällig, wenn die Zahlung vertraglich fällig ist. Ein vor dem 1. Dezember voll bezahlter Aufenthalt könne anders behandelt werden. Höhere Preise für bereits vereinbarte Aufenthalte erlaube die Steuer nicht automatisch. Die Agencia Tributaria äussert sich auf ihrer Seite dazu nicht.\n\nLaut Majorca Daily Bulletin sind allein auf den Balearen über 26 000 registrierte Ferienwohnungen betroffen; die PSIB schätzt die Einnahmen dort auf rund 100 Millionen Euro im Jahr. FTN News nennt aus der INE-Statistik 341 001 Ferienwohnungen in Spanien im Mai 2026, 10,7 Prozent weniger als ein Jahr zuvor.",
+   "stat": {
+    "num": "35:34",
+    "text": "Stimmen, mit denen der Ständige Ausschuss des Congreso das Dekret am 12. November bestätigte (nur FTN News nennt die Zahl)"
+   },
+   "paragraphs": [
+    "Die Grundlage ist Artikel 7 des Real Decreto-ley 29/2026 vom 6. Oktober. Die Agencia Tributaria schreibt: «Con efectos desde el 1 de diciembre de 2026, se excluyen de la exención los arrendamientos de apartamentos o viviendas amueblados». Betroffen sind Aufenthalte bis 30 Nächte in Wohnungen, die nicht der Hauptwohnsitz des Vermieters sind. Der Satz ist der reduzierte von 10 Prozent. Laut FTN News gilt die Regel nicht auf den Kanaren, in Ceuta und Melilla.",
+    "Befreit bleiben laut FTN News Mieten ab 31 Nächten ohne Hotelservice sowie Zimmer in der eigenen Wohnung des Vermieters. Vorgeschlagen war ursprünglich 21 Prozent; nach Verhandlungen der Parteien wurden es 10 (Majorca Daily Bulletin; wer wann verhandelte, steht dort nicht).",
+    "Wer zahlt: Vermieter müssen sich bei der Steuerbehörde registrieren und Mehrwertsteuer abrechnen (Short Term Rentalz). FTN News schreibt unter Berufung auf die Konsumentenorganisation OCU, die Plattformen seien nur Vermittler, die Steuer bleibe beim Eigentümer. Dass Airbnb oder Booking.com sie einziehen, steht in keiner Quelle.",
+    "Offen ist, was mit bestehenden Buchungen geschieht. Das Majorca Daily Bulletin schreibt, massgeblich sei das Aufenthaltsdatum, also träfe die Steuer auch früh gebuchte Weihnachtsaufenthalte. FTN News schreibt mit der OCU, das Buchungsdatum allein sei unerheblich, die Steuer werde fällig, wenn die Zahlung vertraglich fällig ist. Ein vor dem 1. Dezember voll bezahlter Aufenthalt könne anders behandelt werden. Höhere Preise für bereits vereinbarte Aufenthalte erlaube die Steuer nicht automatisch. Die Agencia Tributaria äussert sich auf ihrer Seite dazu nicht.",
+    "Laut Majorca Daily Bulletin sind allein auf den Balearen über 26 000 registrierte Ferienwohnungen betroffen; die PSIB schätzt die Einnahmen dort auf rund 100 Millionen Euro im Jahr. FTN News nennt aus der INE-Statistik 341 001 Ferienwohnungen in Spanien im Mai 2026, 10,7 Prozent weniger als ein Jahr zuvor."
+   ],
    "from_memory": "Dasselbe Dekret, vom Ministerrat am 6. Oktober beschlossen, änderte auch das Mietrecht: Saisonmieten müssen seither mindestens 31 Tage dauern. Darauf stützte das Konsumministerium im Oktober seine Löschaufforderungen an Plattformen (hier am 23. November gemeldet). Die neue Steuergrenze von 30 Nächten liegt genau darunter.",
-   "stat": "35:34Stimmen, mit denen der Ständige Ausschuss des Congreso das Dekret am 12. November bestätigte (nur FTN News nennt die Zahl)",
    "my_read": "Mit demselben Dekret setzt Spanien zwei Grenzen auf dieselbe Zahl: Mietrechtlich ist ab 31 Tagen Saisonmiete, steuerlich bleibt ab 31 Nächten ohne Hotelservice die Befreiung. Damit entscheidet die Aufenthaltsdauer einer Buchung in Spanien künftig auch über die Mehrwertsteuer. Nach Einschätzung der Redaktion heisst das: Wer für Verwalter in Spanien Buchungen, Preise und Rechnungen führt, muss pro Buchung Dauer und Zahlungsdatum sauber festhalten; die Quellen selbst nennen nur die Pflicht der Eigentümer, sich zu registrieren und abzurechnen. Für Elev8-Kunden in der Schweiz und auf Bali gilt die Regel nicht. Offen bleibt die Übergangsregel: Solange das Majorca Daily Bulletin und die OCU sie verschieden lesen und die Steuerbehörde schweigt, tragen Vermieter mit Dezember-Aufenthalten aus älteren Buchungen das Risiko.",
    "sources": [
     "Agencia Tributaria",
@@ -22,15 +31,22 @@
     "origins": 3,
     "depth": 2,
     "total": 10
-   }
+   },
+   "body": "Die Grundlage ist Artikel 7 des Real Decreto-ley 29/2026 vom 6. Oktober. Die Agencia Tributaria schreibt: «Con efectos desde el 1 de diciembre de 2026, se excluyen de la exención los arrendamientos de apartamentos o viviendas amueblados». Betroffen sind Aufenthalte bis 30 Nächte in Wohnungen, die nicht der Hauptwohnsitz des Vermieters sind. Der Satz ist der reduzierte von 10 Prozent. Laut FTN News gilt die Regel nicht auf den Kanaren, in Ceuta und Melilla.\n\nBefreit bleiben laut FTN News Mieten ab 31 Nächten ohne Hotelservice sowie Zimmer in der eigenen Wohnung des Vermieters. Vorgeschlagen war ursprünglich 21 Prozent; nach Verhandlungen der Parteien wurden es 10 (Majorca Daily Bulletin; wer wann verhandelte, steht dort nicht).\n\nWer zahlt: Vermieter müssen sich bei der Steuerbehörde registrieren und Mehrwertsteuer abrechnen (Short Term Rentalz). FTN News schreibt unter Berufung auf die Konsumentenorganisation OCU, die Plattformen seien nur Vermittler, die Steuer bleibe beim Eigentümer. Dass Airbnb oder Booking.com sie einziehen, steht in keiner Quelle.\n\nOffen ist, was mit bestehenden Buchungen geschieht. Das Majorca Daily Bulletin schreibt, massgeblich sei das Aufenthaltsdatum, also träfe die Steuer auch früh gebuchte Weihnachtsaufenthalte. FTN News schreibt mit der OCU, das Buchungsdatum allein sei unerheblich, die Steuer werde fällig, wenn die Zahlung vertraglich fällig ist. Ein vor dem 1. Dezember voll bezahlter Aufenthalt könne anders behandelt werden. Höhere Preise für bereits vereinbarte Aufenthalte erlaube die Steuer nicht automatisch. Die Agencia Tributaria äussert sich auf ihrer Seite dazu nicht.\n\nLaut Majorca Daily Bulletin sind allein auf den Balearen über 26 000 registrierte Ferienwohnungen betroffen; die PSIB schätzt die Einnahmen dort auf rund 100 Millionen Euro im Jahr. FTN News nennt aus der INE-Statistik 341 001 Ferienwohnungen in Spanien im Mai 2026, 10,7 Prozent weniger als ein Jahr zuvor.",
+   "stat_text": "35:34 Stimmen, mit denen der Ständige Ausschuss des Congreso das Dekret am 12. November bestätigte (nur FTN News nennt die Zahl)"
   },
   {
    "kicker": "Regulierung · EU",
    "headline": "EU-Wohnungsgesetz: Zehn Parlamente rügen, der Rat fragt nach einer Richtlinie",
    "deck": "Der Affordable Housing Act soll Behörden in angespannten Wohnungsmärkten Beschränkungen der Kurzzeitvermietung erlauben. Am Mittwoch will die irische Ratspräsidentschaft die Mitgliedstaaten fragen, ob sie statt der Verordnung eine Richtlinie wollen. Ob die nationalen Parlamente die «Gelbe Karte» erreicht haben, sagen zwei Quellen verschieden.",
-   "body": "Agence Europe berichtet, die Präsidentschaft wolle die EU27 am 2. Dezember fragen, ob sie eine Richtlinie vorziehen. Mehrere Staaten sollen das bereits gesagt haben. Die Parlamente von Polen, Portugal, Tschechien, Frankreich, Estland, Luxemburg, Finnland, der Slowakei, Italien und Deutschland haben die Wahl einer Verordnung angefochten. Laut der irischen Präsidentschaft reichen diese Einwände aber nicht für das Verfahren der «Gelben Karte». Über die Rechtsform hat sie noch nicht entschieden.\n\nDie Bayerische Staatszeitung schrieb am 29. November das Gegenteil: Bundestag, Bundesrat und weitere Parlamente, «insgesamt sind es elf», hätten eine Subsidiaritätsrüge geschickt. Das Quorum von einem Drittel, 18 von 54 Stimmen, sei bei den Kurzzeitvermietungen erreicht; die Kommission müsse den Vorschlag nun prüfen. Bei der Gelben Karte kann die Kommission den Vorschlag beibehalten, ändern oder zurückziehen. Die Redaktion hat die Liste der Stellungnahmen nicht selbst gezählt.\n\nDer Kern des Vorschlags: Ein Gebiet gilt als angespannt, wenn das Verhältnis von Wohnungspreis zu Einkommen mindestens 8 zu 1 beträgt, in zehn Jahren gestiegen ist und keine Entspannung in drei Jahren absehbar ist (Bayerische Staatszeitung). Bayerns Europaminister Florian Herrmann (CSU) sagt, die Kommission überschreite ihre Gesetzgebungskompetenz. Der Bayerische Städtetag lehnt den Vorschlag «strikt» ab, München schliesst sich an. Der CSU-Europaabgeordnete Markus Ferber hält es für unwahrscheinlich, dass der Vorschlag «so oder ähnlich beschlossen wird».\n\nHotels und Gewerkschaften wollten, wie hier am 26. November gemeldet, mehr EU-Regeln. Bayern und seine Städte wollen gar keine im Wohnungsrecht. Zu den Plattformen äussert sich keine der beiden heutigen Quellen.",
+   "stat": null,
+   "paragraphs": [
+    "Agence Europe berichtet, die Präsidentschaft wolle die EU27 am 2. Dezember fragen, ob sie eine Richtlinie vorziehen. Mehrere Staaten sollen das bereits gesagt haben. Die Parlamente von Polen, Portugal, Tschechien, Frankreich, Estland, Luxemburg, Finnland, der Slowakei, Italien und Deutschland haben die Wahl einer Verordnung angefochten. Laut der irischen Präsidentschaft reichen diese Einwände aber nicht für das Verfahren der «Gelben Karte». Über die Rechtsform hat sie noch nicht entschieden.",
+    "Die Bayerische Staatszeitung schrieb am 29. November das Gegenteil: Bundestag, Bundesrat und weitere Parlamente, «insgesamt sind es elf», hätten eine Subsidiaritätsrüge geschickt. Das Quorum von einem Drittel, 18 von 54 Stimmen, sei bei den Kurzzeitvermietungen erreicht; die Kommission müsse den Vorschlag nun prüfen. Bei der Gelben Karte kann die Kommission den Vorschlag beibehalten, ändern oder zurückziehen. Die Redaktion hat die Liste der Stellungnahmen nicht selbst gezählt.",
+    "Der Kern des Vorschlags: Ein Gebiet gilt als angespannt, wenn das Verhältnis von Wohnungspreis zu Einkommen mindestens 8 zu 1 beträgt, in zehn Jahren gestiegen ist und keine Entspannung in drei Jahren absehbar ist (Bayerische Staatszeitung). Bayerns Europaminister Florian Herrmann (CSU) sagt, die Kommission überschreite ihre Gesetzgebungskompetenz. Der Bayerische Städtetag lehnt den Vorschlag «strikt» ab, München schliesst sich an. Der CSU-Europaabgeordnete Markus Ferber hält es für unwahrscheinlich, dass der Vorschlag «so oder ähnlich beschlossen wird».",
+    "Hotels und Gewerkschaften wollten, wie hier am 26. November gemeldet, mehr EU-Regeln. Bayern und seine Städte wollen gar keine im Wohnungsrecht. Zu den Plattformen äussert sich keine der beiden heutigen Quellen."
+   ],
    "from_memory": "Laut einem Briefing des Wissenschaftlichen Dienstes des EU-Parlaments vom 11. November wollte der Gemeindeverband CEMR statt einer einheitlichen Definition von Wohnungsdruck einen ortsbezogenen Ansatz. Housing Europe warnte, wenn ein Gebiet Wohnungsdruck über mehrere Jahre nachweisen müsse, werde Eingreifen nur reaktiv. Beides spricht für mehr nationalen Spielraum, also für eine Richtlinie.",
-   "stat": "",
    "my_read": "Die Gelbe Karte ist umstritten, die Richtung aber nicht: Der Druck geht weg von einer einheitlichen Verordnung. Eine Richtlinie hiesse, dass jeder Staat die Kriterien für Beschränkungen selbst umsetzt, mit eigener Frist und eigenem Wortlaut. Für Plattformen und Software wäre das nach Einschätzung der Redaktion mehr Aufwand als eine Verordnung, ähnlich wie heute bei den Registrierungspflichten, die jede Gemeinde anders regelt. Für Elev8 betrifft das direkt nur Kunden in der EU, Österreich und Deutschland eingeschlossen; die Schweiz steht ausserhalb. Am Mittwoch zeigt sich, wie viele Staaten eine Richtlinie wollen. Ändert die Kommission den Vorschlag, ist ein Beschluss vor 2028 unwahrscheinlich; das ist die Einschätzung der Redaktion.",
    "sources": [
     "Agence Europe",
@@ -42,15 +58,23 @@
     "origins": 1,
     "depth": 2,
     "total": 8
-   }
+   },
+   "body": "Agence Europe berichtet, die Präsidentschaft wolle die EU27 am 2. Dezember fragen, ob sie eine Richtlinie vorziehen. Mehrere Staaten sollen das bereits gesagt haben. Die Parlamente von Polen, Portugal, Tschechien, Frankreich, Estland, Luxemburg, Finnland, der Slowakei, Italien und Deutschland haben die Wahl einer Verordnung angefochten. Laut der irischen Präsidentschaft reichen diese Einwände aber nicht für das Verfahren der «Gelben Karte». Über die Rechtsform hat sie noch nicht entschieden.\n\nDie Bayerische Staatszeitung schrieb am 29. November das Gegenteil: Bundestag, Bundesrat und weitere Parlamente, «insgesamt sind es elf», hätten eine Subsidiaritätsrüge geschickt. Das Quorum von einem Drittel, 18 von 54 Stimmen, sei bei den Kurzzeitvermietungen erreicht; die Kommission müsse den Vorschlag nun prüfen. Bei der Gelben Karte kann die Kommission den Vorschlag beibehalten, ändern oder zurückziehen. Die Redaktion hat die Liste der Stellungnahmen nicht selbst gezählt.\n\nDer Kern des Vorschlags: Ein Gebiet gilt als angespannt, wenn das Verhältnis von Wohnungspreis zu Einkommen mindestens 8 zu 1 beträgt, in zehn Jahren gestiegen ist und keine Entspannung in drei Jahren absehbar ist (Bayerische Staatszeitung). Bayerns Europaminister Florian Herrmann (CSU) sagt, die Kommission überschreite ihre Gesetzgebungskompetenz. Der Bayerische Städtetag lehnt den Vorschlag «strikt» ab, München schliesst sich an. Der CSU-Europaabgeordnete Markus Ferber hält es für unwahrscheinlich, dass der Vorschlag «so oder ähnlich beschlossen wird».\n\nHotels und Gewerkschaften wollten, wie hier am 26. November gemeldet, mehr EU-Regeln. Bayern und seine Städte wollen gar keine im Wohnungsrecht. Zu den Plattformen äussert sich keine der beiden heutigen Quellen."
   },
   {
    "kicker": "Regulierung · Wien",
    "headline": "Wien: In den Triiiple Towers klagen Airbnb-Vermieter ihre Nachbarn",
    "deck": "Wer in Wien mehr als 90 Tage im Jahr kurzzeitvermietet, braucht eine Ausnahmebewilligung und die schriftliche Zustimmung aller Miteigentümer. In einem Wohnturm in Erdberg holen sich vier Eigentümer diese Zustimmungen per Anwaltsbrief und Klage. Ab 1. Jänner kommt die Registrierungspflicht dazu.",
-   "body": "Die Geschichte beruht auf einem einzigen Bericht: profil vom 29. November. Ad-hoc-news.de hat ihn mit denselben Zahlen nacherzählt, das ist kein zweiter Ursprung.\n\nSeit 2024 verlangt § 129 Abs. 1a der Wiener Bauordnung für Kurzzeitvermietung an mehr als 90 Tagen eine Ausnahmebewilligung, dazu die schriftliche Zustimmung aller Miteigentümer. In den Triiiple Towers (Turm 3 mit 671 Mikro-Appartements, Türme 1 und 2 mit knapp 500 Eigentumswohnungen) schicken Kanzleien im Auftrag von vier Eigentümern seit rund einem Jahr eingeschriebene Briefe: Die Miteigentümer sollen binnen 14 Tagen erneut zustimmen. Laut profil hatten die Käufer schon im Wohnungseigentumsvertrag zugestimmt. Wer sich weigerte, wurde geklagt und hat bisher verloren; ein OGH-Entscheid vom März 2026 gibt laut profil den Vermietern recht. Die Aktenzahl nennt profil nicht.\n\nDie Baupolizei leitete nach einer Kontrolle im Sommer 2025 40 Strafverfahren ein. Ihr Leiter Ilja Messner sagt, die Novelle von Bauordnung und Registergesetz schaffe «Klarheit und Erleichterung». Die Grünen wollen mehr: Georg Prack verlangt, die Kurzzeitvermietung in Wohngebäuden zu untersagen.",
+   "stat": {
+    "num": "45%",
+    "text": "der 1322 Anträge auf eine Ausnahmebewilligung wurden in Wien 2026 bewilligt; häufigster Ablehnungsgrund: fehlende Unterschriften (profil)"
+   },
+   "paragraphs": [
+    "Die Geschichte beruht auf einem einzigen Bericht: profil vom 29. November. Ad-hoc-news.de hat ihn mit denselben Zahlen nacherzählt, das ist kein zweiter Ursprung.",
+    "Seit 2024 verlangt § 129 Abs. 1a der Wiener Bauordnung für Kurzzeitvermietung an mehr als 90 Tagen eine Ausnahmebewilligung, dazu die schriftliche Zustimmung aller Miteigentümer. In den Triiiple Towers (Turm 3 mit 671 Mikro-Appartements, Türme 1 und 2 mit knapp 500 Eigentumswohnungen) schicken Kanzleien im Auftrag von vier Eigentümern seit rund einem Jahr eingeschriebene Briefe: Die Miteigentümer sollen binnen 14 Tagen erneut zustimmen. Laut profil hatten die Käufer schon im Wohnungseigentumsvertrag zugestimmt. Wer sich weigerte, wurde geklagt und hat bisher verloren; ein OGH-Entscheid vom März 2026 gibt laut profil den Vermietern recht. Die Aktenzahl nennt profil nicht.",
+    "Die Baupolizei leitete nach einer Kontrolle im Sommer 2025 40 Strafverfahren ein. Ihr Leiter Ilja Messner sagt, die Novelle von Bauordnung und Registergesetz schaffe «Klarheit und Erleichterung». Die Grünen wollen mehr: Georg Prack verlangt, die Kurzzeitvermietung in Wohngebäuden zu untersagen."
+   ],
    "from_memory": "Der Wiener Landtag beschloss das Kurzzeitvermietungsregistergesetz am 20. Oktober. Ab 1. Jänner 2027 braucht jedes Inserat eine Registrierungsnummer, für bestehende Inserate gilt eine Übergangsfrist bis Ende März; Plattformen müssen Inserate ohne Nummer unterbinden. Die technische Umsetzung hing laut einem Bericht vom 20. November noch an einer Schnittstelle des Bundes (hier am 18. und 20. November gemeldet).",
-   "stat": "45%der 1322 Anträge auf eine Ausnahmebewilligung wurden in Wien 2026 bewilligt; häufigster Ablehnungsgrund: fehlende Unterschriften (profil)",
    "my_read": "Das Register prüft eine Nummer, die Bauordnung verlangt Unterschriften. Wer in Wien vermieten will, muss also zwei Hürden nehmen, und die zweite liegt bei den Nachbarn. Dass 55 Prozent der Anträge nicht bewilligt wurden und fehlende Unterschriften der häufigste Grund sind, zeigt: Das Nadelöhr ist das Eigentum, nicht die Behörde. Der OGH-Entscheid stärkt Vermieter, deren Kaufvertrag die Zustimmung schon enthält; ohne solche Klausel bleibt der Weg schwer. Für Verwalter in Wien ist der Bestand an bewilligten Wohnungen damit begrenzt und kaum zu erweitern. Für Software heisst das nach Einschätzung der Redaktion: Nummer, Bewilligung und 90-Tage-Zähler gehören zusammen in die Stammdaten einer Wiener Einheit. Kommt die Umwidmung zur Wohnzone, die die Grünen fordern, fällt auch dieser Bestand weg.",
    "sources": [
     "profil",
@@ -63,7 +87,9 @@
     "depth": 3,
     "total": 9,
     "note": "single report; filled to min_stories"
-   }
+   },
+   "body": "Die Geschichte beruht auf einem einzigen Bericht: profil vom 29. November. Ad-hoc-news.de hat ihn mit denselben Zahlen nacherzählt, das ist kein zweiter Ursprung.\n\nSeit 2024 verlangt § 129 Abs. 1a der Wiener Bauordnung für Kurzzeitvermietung an mehr als 90 Tagen eine Ausnahmebewilligung, dazu die schriftliche Zustimmung aller Miteigentümer. In den Triiiple Towers (Turm 3 mit 671 Mikro-Appartements, Türme 1 und 2 mit knapp 500 Eigentumswohnungen) schicken Kanzleien im Auftrag von vier Eigentümern seit rund einem Jahr eingeschriebene Briefe: Die Miteigentümer sollen binnen 14 Tagen erneut zustimmen. Laut profil hatten die Käufer schon im Wohnungseigentumsvertrag zugestimmt. Wer sich weigerte, wurde geklagt und hat bisher verloren; ein OGH-Entscheid vom März 2026 gibt laut profil den Vermietern recht. Die Aktenzahl nennt profil nicht.\n\nDie Baupolizei leitete nach einer Kontrolle im Sommer 2025 40 Strafverfahren ein. Ihr Leiter Ilja Messner sagt, die Novelle von Bauordnung und Registergesetz schaffe «Klarheit und Erleichterung». Die Grünen wollen mehr: Georg Prack verlangt, die Kurzzeitvermietung in Wohngebäuden zu untersagen.",
+   "stat_text": "45% der 1322 Anträge auf eine Ausnahmebewilligung wurden in Wien 2026 bewilligt; häufigster Ablehnungsgrund: fehlende Unterschriften (profil)"
   }
  ],
  "in_brief": [
@@ -139,89 +165,273 @@
   {
    "name": "Bali-Registrierung greift",
    "p": 0.7,
-   "trend": "→",
-   "why": "Nichts Neues seit Freitag."
+   "move": "→",
+   "why": "Nichts Neues seit Freitag; die Suche fand keine Meldung aus Bali vom Wochenende.",
+   "trend": "→"
   },
   {
    "name": "KI-Gästeservice wird Standard",
    "p": 0.6,
-   "trend": "→",
-   "why": "Hostaway und Hospitable melden KI-Funktionen ohne Tarifangabe."
+   "move": "→",
+   "why": "Hostaway und Hospitable melden neue KI-Funktionen, nennen aber keinen Tarif.",
+   "trend": "→"
   },
   {
    "name": "PMS-Konsolidierung",
    "p": 0.6,
-   "trend": "→",
-   "why": "Holidu kauft ein Portal, kein PMS."
+   "move": "→",
+   "why": "Holidu kauft ein Portal, kein PMS; das zählt nach dem Wortlaut nicht.",
+   "trend": "→"
   }
  ],
  "heard": [],
- "letter": "Heute neu: die feste Seite «Märkte und Ausblick», zum Start mit Bali und dem Regulierungs-Radar. Stimmen Umfang und Tiefe so, oder lieber kürzer? Und zählt für die These zur PMS-Konsolidierung auch ein Kauf durch ein Portal mit eigenem PMS wie Holidu?",
+ "letter": "Heute neu: die feste Seite «Märkte und Ausblick», zum Start mit Bali und dem Regulierungs-Radar, und die englische Fassung (Umschalter DE/EN unten). Stimmen Umfang und Tiefe so, oder lieber kürzer? Und zählt für die These zur PMS-Konsolidierung auch ein Kauf durch ein Portal mit eigenem PMS wie Holidu?",
  "markets": {
-  "focus": "Bali",
+  "kicker": "Märkte und Ausblick",
   "headline": "Bali: Hotels voll wie im Vorjahr, Ferienwohnungen sortieren sich neu",
-  "text": "id=\"p5\">\n    Märkte und Ausblick\n    Bali: Hotels voll wie im Vorjahr, Ferienwohnungen sortieren sich neu\n    Montag ist Bali-Tag. Die letzten amtlichen Zahlen stammen vom August, die Nataru-Saison um Weihnachten und Neujahr beginnt verhalten. 2027 wird vor allem die Lohnrechnung teurer.\n    68,19%Auslastung der Sternehotels in Bali im August 2026, nach 69,54 Prozent im August 2025 (BPS Bali, via Bali Post)\n    Die Zahlen. Laut BPS Bali kamen von Januar bis August 4 586 959 ausländische Gäste direkt nach Bali, 1,62 Prozent weniger als im Vorjahr; davon 1 138 634 aus Australien. Im August überholte Frankreich (41 937) Indien (34 830). Die Nicht-Sterne-Unterkünfte, zu denen viele Villen zählen, lagen im August bei 43,16 Prozent Auslastung, 7,1 Punkte unter dem Vorjahr. Im dritten Quartal wuchs der Bereich Unterkunft und Gastronomie noch um 6,23 Prozent, nach 10,94 Prozent ein Jahr zuvor (BPS via Antara, 30. November).\n    Für Ferienwohnungen meldet AirDNA für die zwölf Monate bis Oktober 58 Prozent Auslastung, 127 Dollar ADR und 46 104 aktive Inserate, 47,8 Prozent weniger als ein Jahr zuvor, bei 16,3 Prozent tieferer ADR. AirROI kommt laut Rise Real Bali für die zwölf Monate bis September auf nur 36 Prozent Auslastung. Die Methoden unterscheiden sich, und AirDNAs eigene Zahlen passen schlecht zusammen; belastbar ist am ehesten die Richtung bei den Inseraten.\n    Die Saison. Die Branche peilt für Weihnachten und Neujahr 80 Prozent Auslastung an (GlobalBusiness, 13. November). In Karangasem lag sie Mitte November bei 30 Prozent, Ziel 70 (Radar Bali). Die Wassersportanbieter in Tanjung Benoa zählen 10 bis 15 Gäste am Tag statt bis zu 200 in der Hochsaison und hoffen ab Dezember auf Inlandgäste (NusaBali). Der Reiseverband ASITA Bali erwartet 2027 ein besseres Jahr, verschobene Reisen würden neu gebucht. Zahlen nennt er keine.\n    AusblickEinschätzung der Redaktion. Die Hotels halten das Vorjahresniveau, die Villen und Nicht-Sterne-Betriebe nicht. Dass laut AirDNA fast die Hälfte der aktiven Inserate verschwunden ist, passt zur Löschfrist für unlizenzierte Inserate vom 1. August; belegt ist der Zusammenhang nicht. Wenn die Provinz das höhere Ziel für die Touristenabgabe im Budget 2027 durchbringt, steigt der Druck, die Abgabe auch über Unterkünfte und Plattformen einzuziehen. Für Elev8-Kunden heisst das: Lizenz, Abgabe und höhere Mindestlöhne ab Januar treffen dieselben Betriebe, die in der Nebensaison schon schwächer laufen. Die These «Bali-Registrierung greift» bleibt bei 70 Prozent.",
+  "deck": "Montag ist Bali-Tag. Die letzten amtlichen Zahlen stammen vom August, die Nataru-Saison um Weihnachten und Neujahr beginnt verhalten. 2027 wird vor allem die Lohnrechnung teurer.",
+  "stat": {
+   "num": "68,19%",
+   "text": "Auslastung der Sternehotels in Bali im August 2026, nach 69,54 Prozent im August 2025 (BPS Bali, via Bali Post)"
+  },
+  "paragraphs": [
+   "Die Zahlen. Laut BPS Bali kamen von Januar bis August 4 586 959 ausländische Gäste direkt nach Bali, 1,62 Prozent weniger als im Vorjahr; davon 1 138 634 aus Australien. Im August überholte Frankreich (41 937) Indien (34 830). Die Nicht-Sterne-Unterkünfte, zu denen viele Villen zählen, lagen im August bei 43,16 Prozent Auslastung, 7,1 Punkte unter dem Vorjahr. Im dritten Quartal wuchs der Bereich Unterkunft und Gastronomie noch um 6,23 Prozent, nach 10,94 Prozent ein Jahr zuvor (BPS via Antara, 30. November).",
+   "Für Ferienwohnungen meldet AirDNA für die zwölf Monate bis Oktober 58 Prozent Auslastung, 127 Dollar ADR und 46 104 aktive Inserate, 47,8 Prozent weniger als ein Jahr zuvor, bei 16,3 Prozent tieferer ADR. AirROI kommt laut Rise Real Bali für die zwölf Monate bis September auf nur 36 Prozent Auslastung. Die Methoden unterscheiden sich, und AirDNAs eigene Zahlen passen schlecht zusammen; belastbar ist am ehesten die Richtung bei den Inseraten.",
+   "Die Saison. Die Branche peilt für Weihnachten und Neujahr 80 Prozent Auslastung an (GlobalBusiness, 13. November). In Karangasem lag sie Mitte November bei 30 Prozent, Ziel 70 (Radar Bali). Die Wassersportanbieter in Tanjung Benoa zählen 10 bis 15 Gäste am Tag statt bis zu 200 in der Hochsaison und hoffen ab Dezember auf Inlandgäste (NusaBali). Der Reiseverband ASITA Bali erwartet 2027 ein besseres Jahr, verschobene Reisen würden neu gebucht. Zahlen nennt er keine."
+  ],
+  "outlook": "Einschätzung der Redaktion. Die Hotels halten das Vorjahresniveau, die Villen und Nicht-Sterne-Betriebe nicht. Dass laut AirDNA fast die Hälfte der aktiven Inserate verschwunden ist, passt zur Löschfrist für unlizenzierte Inserate vom 1. August; belegt ist der Zusammenhang nicht. Wenn die Provinz das höhere Ziel für die Touristenabgabe im Budget 2027 durchbringt, steigt der Druck, die Abgabe auch über Unterkünfte und Plattformen einzuziehen. Für Elev8-Kunden heisst das: Lizenz, Abgabe und höhere Mindestlöhne ab Januar treffen dieselben Betriebe, die in der Nebensaison schon schwächer laufen. Die These «Bali-Registrierung greift» bleibt bei 70 Prozent.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
   "radar": [
    {
-    "when": "1. Dezember · Spanien · in Kraft",
-    "rule": "10 Prozent Mehrwertsteuer auf Ferienwohnungen bis 30 Nächte",
+    "kicker": "1. Dezember · Spanien · in Kraft",
+    "headline": "10 Prozent Mehrwertsteuer auf Ferienwohnungen bis 30 Nächte",
     "text": "Siehe Seite 1. Vermieter registrieren sich und rechnen selbst ab.",
-    "source": "Agencia Tributaria"
+    "sources": [
+     "Agencia Tributaria"
+    ]
    },
    {
-    "when": "1. bis 31. Dezember · Irland · in Kraft",
-    "rule": "Register öffnet, Frist 31. Dezember, ab dann Plattformpflichten",
+    "kicker": "1. bis 31. Dezember · Irland · in Kraft",
+    "headline": "Register öffnet, Frist 31. Dezember, ab dann Plattformpflichten",
     "text": "Nummer in jedem Inserat; Plattformen prüfen und melden Daten. Siehe Kurz notiert.",
-    "source": "gov.ie"
+    "sources": [
+     "gov.ie"
+    ]
    },
    {
-    "when": "2. Dezember · EU · Beratung",
-    "rule": "Rat fragt: Affordable Housing Act als Richtlinie?",
+    "kicker": "2. Dezember · EU · Beratung",
+    "headline": "Rat fragt: Affordable Housing Act als Richtlinie?",
     "text": "Siehe Seite 2. Entscheidet über die Rechtsform der EU-Regeln zu Beschränkungen.",
-    "source": "Agence Europe"
+    "sources": [
+     "Agence Europe"
+    ]
    },
    {
-    "when": "1. Jänner · Wien · beschlossen",
-    "rule": "Registrierungspflicht (WKVRG), Übergangsfrist bis 31. März",
+    "kicker": "1. Jänner · Wien · beschlossen",
+    "headline": "Registrierungspflicht (WKVRG), Übergangsfrist bis 31. März",
     "text": "Ohne Nummer kein Inserat; Plattformen müssen sperren. Siehe Seite 3.",
-    "source": "Stadt Wien"
+    "sources": [
+     "Stadt Wien"
+    ]
    },
    {
-    "when": "1. Jänner · Bali · festgelegt",
-    "rule": "Neue Mindestlöhne: Provinz 4 559 287 Rupiah, Hotelsektor 4 644 907",
+    "kicker": "1. Jänner · Bali · festgelegt",
+    "headline": "Neue Mindestlöhne: Provinz 4 559 287 Rupiah, Hotelsektor 4 644 907",
     "text": "Für Badung und Denpasar sind 4,9 Millionen und 4 787 251 Rupiah empfohlen. Trifft Reinigung und Betrieb jeder Villa.",
-    "source": "CNBC Indonesia"
+    "sources": [
+     "CNBC Indonesia"
+    ]
    },
    {
-    "when": "frühestens Anfang 2027 · Bern · beschlossen, Datum offen",
-    "rule": "Lex Airbnb für die Altstadt",
+    "kicker": "frühestens Anfang 2027 · Bern · beschlossen, Datum offen",
+    "headline": "Lex Airbnb für die Altstadt",
     "text": "Laut Baublatt frühestens Anfang 2027 in Kraft; ein TeleBärn-Programmhinweis nannte «ab Neujahr» 90 Nächte im Jahr für Zweitwohnungen.",
-    "source": "Baublatt · TeleBärn"
+    "sources": [
+     "Baublatt",
+     "TeleBärn"
+    ]
    },
    {
-    "when": "4. Jänner · Zürich · Frist · neu",
-    "rule": "Stadtrat muss Gegenvorschlag zur Airbnb-Initiative vorlegen",
+    "kicker": "4. Jänner · Zürich · Frist · neu",
+    "headline": "Stadtrat muss Gegenvorschlag zur Airbnb-Initiative vorlegen",
     "text": "Die Initiative «Wohnraum schützen» zielt auf eine Obergrenze von 90 Nächten. Mit dem Gegenvorschlag zeigt sich, ob Zürich über die seit September geltenden Zonenregeln hinausgeht.",
-    "source": "Stadt Zürich"
+    "sources": [
+     "Stadt Zürich"
+    ]
    },
    {
-    "when": "19. Jänner · Griechenland · Verfahren",
-    "rule": "Wettbewerbskommission berät im Plenum über Booking.com",
+    "kicker": "19. Jänner · Griechenland · Verfahren",
+    "headline": "Wettbewerbskommission berät im Plenum über Booking.com",
     "text": "Teil der Klagen von Hotels gegen Booking.com (hier am 24. November gemeldet).",
-    "source": "Hellenic Competition Commission"
+    "sources": [
+     "Hellenic Competition Commission"
+    ]
    },
    {
-    "when": "1. Quartal 2027 · Tirol · geplant · neu",
-    "rule": "Registrierungspflicht nach EU-Verordnung soll kommen",
+    "kicker": "1. Quartal 2027 · Tirol · geplant · neu",
+    "headline": "Registrierungspflicht nach EU-Verordnung soll kommen",
     "text": "Laut Hoteliervereinigung ÖHV plant Tirol die Umsetzung im ersten Quartal; Gesetzestext, Datum und Strafen sind nicht veröffentlicht.",
-    "source": "ÖHV (OTS)"
+    "sources": [
+     "ÖHV (OTS)"
+    ]
    },
    {
-    "when": "ohne Datum · Bali · vorgeschlagen",
-    "rule": "Touristenabgabe: Budgetziel 2027 von 600 Milliarden Rupiah",
+    "kicker": "ohne Datum · Bali · vorgeschlagen",
+    "headline": "Touristenabgabe: Budgetziel 2027 von 600 Milliarden Rupiah",
     "text": "Nach 369 Milliarden 2025 und erwarteten 403 Milliarden 2026; die Abgabe beträgt 150 000 Rupiah pro ausländischem Gast. Ob das Budget so beschlossen ist, ist offen.",
-    "source": "Asia Hotelier"
+    "sources": [
+     "Asia Hotelier"
+    ]
    }
+  ],
+  "sources": [
+   "BPS Bali",
+   "AirDNA",
+   "Antara",
+   "GlobalBusiness",
+   "Radar Bali",
+   "NusaBali",
+   "SWA"
   ]
- }
+ },
+ "links": [
+  {
+   "url": "https://sede.agenciatributaria.gob.es/Sede/iva/novedades-iva/novedades-normativa-2026/real-decreto-ley-29-2026-octubre.html",
+   "title": "Agencia Tributaria: RDL 29/2026, Mehrwertsteuer"
+  },
+  {
+   "url": "https://ftnnews.com/travel-news/news-from-spain/spain-holiday-rental-vat-december-2026/",
+   "title": "FTN News: Spain Holiday Rental VAT from December 1"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/spain-10-per-cent-short-term-rentals/",
+   "title": "Short Term Rentalz: Spain introduces 10% VAT"
+  },
+  {
+   "url": "https://www.majorcadailybulletin.com/news/local/2026/11/25/147727/countdown-new-holiday-rental-tax-spain-vat-starts-next-tuesday.html",
+   "title": "Majorca Daily Bulletin: Countdown to new holiday rental tax"
+  },
+  {
+   "url": "https://agenceurope.eu/en/bulletin/article/13992/9/affordable-housing-regulation-irish-eu-council-presidency-to-ask-member-states-whether-directive-would-be-better-instrument",
+   "title": "Agence Europe: Council Presidency to ask about a directive"
+  },
+  {
+   "url": "https://www.bayerische-staatszeitung.de/staatszeitung/politik/detailansicht-politik/artikel/gegen-airbnb-und-co-bruessel-will-kompetenzen-im-wohnungsrecht.html",
+   "title": "Bayerische Staatszeitung: Brüssel will Kompetenzen im Wohnungsrecht"
+  },
+  {
+   "url": "https://enterprise.gov.ie/en/what-we-do/trade-investment/tourism/short-term-letting/",
+   "title": "gov.ie: Short-term letting, platform obligations"
+  },
+  {
+   "url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/press-releases/short-term-let-register-to-come-into-effect-from-december-2026/",
+   "title": "gov.ie: Register from December 2026"
+  },
+  {
+   "url": "https://www.irishtimes.com/politics/oireachtas/2026/11/12/short-term-lets-bill-passes-dail-as-taoiseach-criticises-healy-rae-scaremongering/",
+   "title": "Irish Times: Short-term lets bill passes Dáil"
+  },
+  {
+   "url": "https://www.irishtimes.com/ireland/2026/10/06/new-mandatory-register-for-airbnb-and-other-short-term-lettings-to-open-in-december/",
+   "title": "Irish Times: Register to open in December"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/holidu-rural-rental-portal-casasrurales-net/",
+   "title": "Short Term Rentalz: Holidu acquires CasasRurales.net"
+  },
+  {
+   "url": "https://www.democrata.es/en/economy/holidu-buys-casasrurales-net-and-adds-around-31-000-rural-accommodations-to-its-european-network/",
+   "title": "El Demócrata: Holidu buys CasasRurales.net"
+  },
+  {
+   "url": "https://einpresswire.com/article/959234880/hospitable-marks-10-years-helping-property-managers-consolidate-their-tech-stack-and-scale-past-100-properties",
+   "title": "EIN Presswire: Hospitable marks 10 years"
+  },
+  {
+   "url": "https://skift.com/2026/11/27/agodas-coo-on-ai-booking-nobody-knows-the-business-model-yet/",
+   "title": "Skift: Agoda's COO on AI booking"
+  },
+  {
+   "url": "https://www.hospitality.today/article/hotel-commerce-in-2027-five-habits-to-drop",
+   "title": "Hospitality.today: Hotel commerce in 2027"
+  },
+  {
+   "url": "https://www.hospitality.today/article/lolas-founder-says-travel-cant-carry-a-subscription",
+   "title": "Hospitality.today: Lola's founder on subscriptions"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/localbird-luna-ai-concierge/",
+   "title": "Short Term Rentalz: Localbird launches Luna"
+  },
+  {
+   "url": "https://www.techflowpost.com/en-US/article/35761/bernstein-airbnb-living-2035-29bn-tp-234",
+   "title": "TechFlow: Bernstein on Airbnb Living"
+  },
+  {
+   "url": "https://www.profil.at/wirtschaft/triiiple-airbnb-wien-wohnraum-du-hast-ein-hotelzimmer-gekauft/403208606",
+   "title": "Wiener Triiiple Türme: Airbnb-Vermieter klagen andere Eigentümer"
+  },
+  {
+   "url": "https://www.mallorcazeitung.es/wirtschaft-tourismus/2026/11/29/spaniens-parteien-nehmen-nach-der-136863376.html",
+   "title": "Spaniens Parteien nehmen nach der Wahl die Ferienvermietung ins Visier: Das sind ihre Pläne"
+  },
+  {
+   "url": "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/03/volksinitiative-wohnraum-schuetzen-airbnb-und-business-apartments-regulieren-ist-gueltig.html",
+   "title": "Volksinitiative «Wohnraum schützen – Airbnb und Business Apartments regulieren» ist gültig"
+  },
+  {
+   "url": "https://www.ots.at/presseaussendung/OTS_20261117_OTS0076/oehv-begruesst-registrierungspflicht-fuer-kurzzeitvermieter-wien-ist-vorreiter",
+   "title": "ÖHV begrüßt Registrierungspflicht für Kurzzeitvermieter: Wien ist Vorreiter"
+  },
+  {
+   "url": "https://www.balipost.com/news/2026/10/02/585977/Dibandingkan-Tahun-Lalu,Kunjungan-Wisman...html",
+   "title": "Dibandingkan Tahun Lalu, Kunjungan Wisman Bali Turun 1,62 Persen"
+  },
+  {
+   "url": "https://www.airdna.co/vacation-rental-data/app/id/default/bali/overview",
+   "title": "Bali, Default Airbnb & Short-Term Rental Data (2026)"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/418103/bps-catat-ekonomi-bali-triwulan-iii-2026-tetap-tumbuh-di-tengah-tantangan-pariwisata",
+   "title": "BPS catat ekonomi Bali triwulan III 2026 tetap tumbuh di tengah tantangan pariwisata"
+  },
+  {
+   "url": "https://globalbusiness.id/hotel-bali-optimalkan-layanan-nataru-target-hunian-80-jadi-sinyal-positif-pariwisata/",
+   "title": "Hotel Bali Optimalkan Layanan Nataru, Target Hunian 80% Jadi Sinyal Positif Pariwisata"
+  },
+  {
+   "url": "https://radarbali.jawapos.com/pariwisata/2611170011/okupansi-baru-30-persen-phri-karangasem-pasang-target-70-persen-saat-libur-nataru",
+   "title": "Okupansi Baru 30 Persen, PHRI Karangasem Pasang Target 70 Persen Saat Libur Nataru"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/237658/wisata-watersport-tanjung-benoa-masih-lesu-menanti-lonjakan-saat-nataru",
+   "title": "Wisata Watersport Tanjung Benoa Masih Lesu, Menanti Lonjakan saat Nataru"
+  },
+  {
+   "url": "https://swa.co.id/read/480179/asita-bali-optimistis-pariwisata-2027-lebih-baik-pemesanan-wisata-mulai-bergerak",
+   "title": "ASITA Bali Optimistis Pariwisata 2027 Lebih Baik, Pemesanan Wisata Mulai Bergerak"
+  },
+  {
+   "url": "https://asiahotelier.com/news/bali-tourist-levy-2027-target/",
+   "title": "Bali Tourist Levy: A Rp600bn Target for 2027 Means Hotels Must Collect More"
+  },
+  {
+   "url": "https://www.baublatt.ch/baubranche/stadt-bern-kann-lex-airbnb-nach-langem-rechtsstreit-in-kraft-setzen-39900",
+   "title": "Stadt Bern kann Lex Airbnb nach langem Rechtsstreit in Kraft setzen"
+  },
+  {
+   "url": "https://www.telebaern.tv/barner-rundi/einschraenkungen-fuer-airbnb-in-bern-165792079",
+   "title": "Einschränkungen für Airbnb in Bern"
+  },
+  {
+   "url": "https://riserealbali.com/guides/bali-villa-occupancy-rates/",
+   "title": "Bali Villa Occupancy Rates and Seasonality"
+  },
+  {
+   "url": "https://www.cnbcindonesia.com/news/20261127110454-4-788982/sah-bali-ketok-umk-2027-tertinggi-rp49-juta-bukan-di-denpasar",
+   "title": "CNBC Indonesia: UMK Bali 2027"
+  }
+ ],
+ "cover_date": "Montag, 30. November 2026",
+ "lang": "de"
 }

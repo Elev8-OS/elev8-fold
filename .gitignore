@@ -8,3 +8,4 @@ graph/.lock
 graph/vectors.npz.tmp
 backfill/audio/
 backfill/.lock
+web/dist/
