@@ -1,0 +1,66 @@
+{
+ "number": 12,
+ "date": "2026-12-01",
+ "stories": [
+  {
+   "headline": "Booking.com schaltet zum Jahresende alte Schnittstellen ab",
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 1,
+    "depth": 2,
+    "total": 9
+   },
+   "desk": [
+    "Atlas"
+   ]
+  },
+  {
+   "headline": "Irland: Register öffnet erst am Mittwoch, Gastgeber haben zwei Monate Zeit",
+   "score": {
+    "impact": 2,
+    "novelty": 2,
+    "origins": 3,
+    "depth": 3,
+    "total": 10
+   },
+   "desk": [
+    "Lex"
+   ]
+  },
+  {
+   "headline": "Parlament prüft Touristenabgabe für Lombok und Flores, das Finanzministerium stellt Bedingungen",
+   "score": {
+    "impact": 2,
+    "novelty": 2,
+    "origins": 1,
+    "depth": 2,
+    "total": 7
+   },
+   "desk": [
+    "Compass"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.7,
+   "move": "→",
+   "trend": "→"
+  },
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.6,
+   "move": "→",
+   "trend": "→"
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.6,
+   "move": "→",
+   "trend": "→"
+  }
+ ],
+ "heard": []
+}
