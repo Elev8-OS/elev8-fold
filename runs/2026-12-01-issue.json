@@ -2,7 +2,7 @@
  "kind": "issue",
  "date": "2026-12-01",
  "start": "2026-12-01T03:46:00Z",
- "end": null,
+ "end": "2026-12-01T04:16:37Z",
  "engine": "submodule not checked out at start; git submodule update --init engine worked (pinned 37492401)",
  "environment_cached": false,
  "environment": "unprepared: ran engine/tools/env_setup.sh (packages + headless browser); model/ present",
@@ -239,7 +239,7 @@
  ],
  "artifact_publish": "version 14, ok first try (artifact read and viewed before publish)",
  "translation": "Lingua; bilingual.py ok; spot-checked headlines, memory and My read",
- "website": null,
+ "website": "auto-deploy did not fire within 3 min of push (04:12); triggered Railway connect-service-source at 04:15; version.json latest 2026-12-01 at 04:16 (built 04:15:46Z)",
  "problems": [
   "Tide first returned without graph writes; needed a follow-up",
   "checkpoint commits pushed a partial issues/2026-12-01.json to main before the issue was finished (stop hook demanded commits); website may have built a partial issue briefly",
