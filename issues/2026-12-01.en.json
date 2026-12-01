@@ -1,0 +1,329 @@
+{
+ "stories": [
+  {
+   "kicker": "Platforms · Booking.com",
+   "headline": "Booking.com switches off old interfaces at year-end",
+   "deck": "On 31 December Booking.com shuts down four endpoints of the old Content API that channel managers use to maintain a property's description, status and house rules. On 15 February the reviews iFrame follows, and on 31 March the previous retrieval of guest messages.",
+   "stat": {
+    "num": "3",
+    "text": "Shutdown dates in four months: 31 December, 15 February, 31 March (Booking.com, developer documentation)"
+   },
+   "paragraphs": [
+    "The source is Booking.com's own developer page \"Deprecation and sunsetting\", last updated on 24 November. As a primary source it carries the story on its own; the trade press has not yet picked up the dates, and the editors found no second report.",
+    "On 31 December 2026 the following are switched off: OTA_HotelDescriptiveContentNotif (HDCN), with which providers send a property's description and amenities; OTA_HotelSummaryNotif (HSN) for its status; OTA_HotelDescriptiveInfo (HDI), which reads these details back out; and the endpoints for house rules. All four have been marked as deprecated since 31 December 2024; this shutdown has therefore been announced for two years. The dates for reviews and messages are new. The replacements are the modular APIs, the status endpoint of the Property API and the Property Settings API. OTA_HotelInvNotif for room data stays a year longer, until 31 December 2027; Booking.com advises switching to the Rooms API and Facilities API.",
+    "According to the plan, the reviews iFrame has also been deprecated since 30 November. It is switched off on 15 February 2027; after that, hosts can neither read nor answer reviews in the embedded window. The replacement is the Guest Review API. For messages, GET /messages/latest and PUT /messages are deprecated on 27 January and switched off on 31 March 2027. New messages will then be reported by the Connectivity Notification Service instead of providers picking them up.",
+    "The changelog shows two further changes this autumn: since 28 September the Reservations API no longer delivers guests' phone numbers worldwide. Since 26 October, a second account of the provider, active for at least 30 days, must approve every reset of a client secret. The deprecation page also states that Booking.com is phasing out the management of licence numbers via the Content API; the replacement is a separate Licences API. The page gives no shutdown date for it."
+   ],
+   "from_memory": "Booking.com's security chief Marnie Wilking said on 12 November at the Web Summit in Lisbon (TNW podcast) that attackers were also going after the connectivity providers that synchronise calendars across Booking.com, Airbnb and Vrbo (reported here on 25 November).",
+   "my_read": "In the editors' assessment, the three dates hit exactly the parts that a PMS with AI guest service needs at Booking.com: master data, reviews and messages. Functions are not disappearing; they are moving to new interfaces. The biggest rebuild is the last one: from fetching messages to receiving notifications. Anyone who regularly polls for messages today will need a different way of receiving them from April. The new approval requirement for client secrets fits Wilking's warning about attacks on connectivity providers; Booking.com does not draw that connection. Whether Elev8 is connected directly to Booking.com or via a channel manager, the public sources do not say. With a channel manager the work lies with the provider, but outages would still show up in the calendar and inbox of Elev8's customers. The missing phone numbers also change how a guest assistant reaches guests outside the platform. Booking.com does not draw the link to registration; it is an inference by the editors: because Vienna and Ireland require registration numbers in the first quarter and Tyrol plans to (pages 2 and 5), the Licences API is likely to become more important for providers in those countries; it only becomes mandatory once Booking.com names a shutdown date for the old route. How strongly Elev8 is affected depends on the connection route, and that is not known to the editors.",
+   "sources": [
+    "Booking.com Developers",
+    "TNW"
+   ]
+  },
+  {
+   "kicker": "Regulation · Ireland · Correction",
+   "headline": "Ireland: register opens only on Wednesday, hosts have two months",
+   "deck": "The national register for short-term letting opens on 2 December, not on the 1st. Hosts have two months to register; from February 2027 the number must appear in every listing. Monday's issue still gave the old schedule.",
+   "stat": {
+    "num": "€25",
+    "text": "Registration fee per unit, non-refundable (Department, Fáilte Ireland)"
+   },
+   "paragraphs": [
+    "The Irish Department of Enterprise, Tourism and Employment announced the new schedule on 27 November. According to the Department, the Short-Term Letting and Tourism Act 2026 is to be enacted and published today, 1 December; from Wednesday registration runs via shorttermletsregister.ie. All offers for stays of up to 21 consecutive nights are affected. Short Term Rentalz (30 November) and compound.ie (29 November) repeat the same dates; both rely on the Department's announcement.",
+    "According to the Department, registration takes five minutes per unit, after which each unit receives its own number. Anyone who offers a unit on two platforms needs one number, not two (compound.ie). From February 2027 the number must appear in all advertisements and platform listings; stays booked beforehand may go ahead. Anyone letting in places with fewer than 20,000 inhabitants must confirm compliance with building regulations only by 23 October 2028, but must still register within the two months. Everyone else confirms this at registration, as a self-declaration.",
+    "Correction. On 30 November this paper wrote that the register would open on 1 December, that hosts would have to register by 31 December and that the platforms' obligations would apply from then. That was the government's schedule from May, which the Department's page on platform obligations still showed. The announcement of 27 November replaces it. It does not say when the platforms' monthly data delivery begins. compound.ie reported on 29 November that Fáilte Ireland still listed registration as closed."
+   ],
+   "from_memory": "According to the government page on platform obligations, reported here on 30 November, platforms must deliver standardised data such as nights, guest numbers, listing URL and registration number to the central digital reporting point at Fáilte Ireland. Fáilte Ireland can order listings without a valid number to be blocked or removed. The start date of these obligations is open after the schedule change.",
+   "my_read": "A shift of one day and one month is small. But it shows how EU Regulation 2024/1028 is landing: according to the Department, 22 member states are implementing it, each with its own schedule, which changes until a few days before the start. In the first quarter of 2027 Vienna (1 January, transition until the end of March), Ireland (February) and Tyrol (planned) come together; Croatia wants the numbers during 2027. For Elev8, Ireland matters directly only if customers let there. But the lesson applies to every country: the registration number becomes a mandatory field per unit, with date, country and status, and dates from government pages are only reliable after the start. That is the editors' assessment.",
+   "sources": [
+    "DETE (gov.ie)",
+    "Short Term Rentalz",
+    "compound.ie",
+    "Fáilte Ireland"
+   ]
+  },
+  {
+   "kicker": "Regulation · Indonesia",
+   "headline": "Parliament examines tourist levy for Lombok and Flores, Finance Ministry sets conditions",
+   "deck": "The legislative committee of the Indonesian parliament is working on amendments to the provincial laws for West and East Nusa Tenggara that would permit a levy on foreign tourists. The Tourism Ministry is in favour, the Finance Ministry sets conditions.",
+   "stat": {
+    "num": "34.8%",
+    "text": "of foreign visitors paid Bali's levy of 150,000 rupiah in 2025; revenue 369 billion rupiah (Asia Hotelier, October)"
+   },
+   "paragraphs": [
+    "The hearing in the DPR's legislative committee (Baleg) took place on 16 November, two weeks ago; this paper has not reported on it so far. Two outlets report on the same hearing, RCTI+ and IDX Channel, with statements from a different ministry each.",
+    "It concerns amendments to the provincial laws for Nusa Tenggara Barat (NTB, with Lombok) and Nusa Tenggara Timur (NTT, with Labuan Bajo on Flores), UU 20/2022 and UU 21/2022. According to IDX Channel, the formation of a working group was on the plenary's agenda on 12 November. Deputy Tourism Minister Ni Luh Puspa said her ministry supports the levy in order to strengthen the regions' finances; Bali is the pioneer project.",
+    "The Finance Ministry sets conditions. Nufransa Wira Sakti, Director General for Fiscal Balance, demands, according to RCTI+, that the revenue be earmarked, for example for culture and the environment. The law on financial relations between central government and the regions (UU HKPD, Art. 6 para. 1) prohibits taxes outside the defined types. Legal basis, responsibility, those liable to pay and use of the funds would have to be regulated; Bali's solution cannot simply be transferred. Neither of the two sources names an amount or a start date."
+   ],
+   "from_memory": "Bali has charged 150,000 rupiah per foreign visit since February 2024. According to Asia Hotelier of 28 October, the levy raised 369 billion rupiah in 2025, paid by 34.8 percent of visitors; the draft 2027 budget sets the target at 600 billion. At least 150 accommodations have collected the levy since August 2025 for a commission of up to 3 percent.",
+   "my_read": "Bali is becoming the template, but Jakarta speaks with two voices: the Tourism Ministry supports the levy, while the Finance Ministry wants it only with earmarking and a clean legal basis. For hosts on Lombok and in Labuan Bajo this would mean, in the editors' assessment: if the levy comes, the same question arises as in Bali, namely who collects it. Bali reaches only about a third of visitors and lets accommodations help collect. If NTB and NTT adopt that, the levy becomes a field in check-in and in guest communication, not just at the airport. Whether Elev8 customers let outside Bali, the sources do not know. The thesis \"Bali registration takes hold\" is unaffected: it applies to Bali and to registration, not to levies.",
+   "sources": [
+    "RCTI+",
+    "IDX Channel",
+    "Asia Hotelier"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulation · Greece",
+   "headline": "Athens plans zones: no new permits in Plaka, 90 days in Pangrati",
+   "text": "The draft local zoning plan for Athens divides the city into three zones. Red (Plaka, Koukaki, business triangle): no new permits for short-term letting. Orange (Pangrati, Exarchia): at most 90 letting days a year. Green: monitoring only. Properties with more than 20 beds count as hotels. The plan has passed review at the Environment Ministry but is not yet in public consultation; there is no date. The only source is Short Term Rentalz of 24 November.",
+   "sources": [
+    "Short Term Rentalz"
+   ]
+  },
+  {
+   "kicker": "Markets · Portugal",
+   "headline": "Portugal: 4.9 percent fewer registered holiday apartments",
+   "text": "According to a Nova SBE study for the ALEP association, 120,002 holiday apartments were registered in October, down from 126,208 at the end of 2025. According to Idealista, the number could fall to 92,000 to 97,000 once the register is cleaned up and the insurance requirement checked. In Lisbon the number fell 41 percent since 2022 to 11,838, mainly because inactive registrations were deleted. A register thus first shows how many entries were dead.",
+   "sources": [
+    "The Portugal News"
+   ]
+  },
+  {
+   "kicker": "Regulation · Europe",
+   "headline": "Tourist levies 2027: Amsterdam, Norway, Poland, Bilbao, Glasgow",
+   "text": "According to Euronews, Tromsø, Vågan and Stranda introduce a 3 percent tourist tax on 1 January, and Poland is expected to cap the municipal levy at 5 złoty per night. Bilbao charges up to €6.50 per night in holiday apartments from January, Glasgow 5 percent from 25 January. Amsterdam raises it on 1 January from 12 to 16 percent of the overnight price, also for holiday apartments. Later follow Barcelona (€6 surcharge from April), Wales and Aberdeen (April) and Vienna, where the local tax rises from 5 to 8 percent on 1 July 2027 (City of Vienna).",
+   "sources": [
+    "Euronews",
+    "Stadt Wien"
+   ]
+  },
+  {
+   "kicker": "Distribution · AI",
+   "headline": "Skift test: bans on AI agents only work if the agents play along",
+   "text": "Skift had three AI agents book a United flight after United excluded unauthorised agents in November. Meta's Muse and Booking Holdings' Vayo declined, citing their own rules; Instinct got a trip for $769.08 as far as checkout. All three saw live prices. Only the start of the article was freely readable. Booking.com has banned outside agents since September 2025 (reported here on 27 November).",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Distribution · AI",
+   "headline": "Meta's Muse launches in the UK, without hotel partners",
+   "text": "Muse has been available in the UK since 24 November, with partners such as Trainline, Jet2, easyJet and Marks & Spencer, but without an announced partner from hospitality, OTAs or hotel software. Muse books by opening a browser and filling in forms. In the US, Expedia's hotel connection has been live since November; Cloudbeds plans to connect its hotels' booking engines from early 2027.",
+   "sources": [
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "Distribution · Google",
+   "headline": "Google gives hotels a fixed click price",
+   "text": "Hotels that today pay a percentage of the room price per click get a fixed click price when switching to search campaigns: the average of the last 30 days. Those who do not switch themselves will, according to a migration guide, be moved in the first half of 2027; Google's help pages give only the fourth quarter of 2026. A seasonal hotel thus takes the price of its switch month with it, as long as nobody changes it in the account; the price counts as a ceiling. The report does not mention holiday apartments (follow-up to the story of 26 November).",
+   "sources": [
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "Distribution · Prices",
+   "headline": "Cancel and rebook cheaper: 1.09 percent of hotel bookings",
+   "text": "A study by NOVA University Lisbon with around 2 million bookings from 628 Portuguese hotels and holiday accommodations counts bookings that were cancelled within a minute and rebooked more cheaply: 0.67 percent in 2022, 1.09 percent in 2024. On average guests saved €67 or 16 percent. Booking Holdings' agent Vayo aims to detect such price drops. Data from a single provider of reservation systems, Portugal only.",
+   "sources": [
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "Bali · Flights and weather",
+   "headline": "Ngurah Rai with 24 domestic routes, rainy-season peak in January and February",
+   "text": "Since 27 November Wings Air has flown to Jember again and NAM Air daily to Labuan Bajo; the airport thus serves 24 domestic routes with 11 airlines and 65 direct routes in total. The weather agency BMKG expects medium to very high rainfall from December to May, with the peak in Bali in January or February; the dry season begins in May.",
+   "sources": [
+    "Antara"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Switzerland: a winter close to the record, carried by domestic guests",
+  "deck": "Tuesday is Switzerland day. There have been no new official figures since last week; the absolute October figures follow on 7 December. The two forecasting institutes see the winter just under or just over the record.",
+  "stat": {
+   "num": "18.7–18.9",
+   "text": "Million overnight stays expected by KOF (−0.1 percent) and BAK Economics (+0.9 percent) for winter 2026/27 (cash.ch/AWP, swissinfo, October)"
+  },
+  "paragraphs": [
+   "The figures. There are no new official figures; the hotel overnight stays for October (+1.9 percent) and the decline in holiday apartments in the third quarter (−9 percent) appeared here on 24 and 25 November.",
+   "The forecasts. ETH's KOF expects around 18.7 million overnight stays for the winter, 0.1 percent or about 15,000 fewer than in the record winter 2025/26. Domestic guests hold the record level at around 9.5 million, Europe grows by 0.8 percent, long-haul markets lose 1.7 percent; Asia and the Gulf states remain below pre-war levels because of expensive flights. BAK Economics, commissioned by Seco, expects plus 0.9 percent to 18.9 million and cites the Iran war and higher kerosene prices as a brake on long-haul travel.",
+   "The season. For Christmas, New Year, ski season start and school holidays the editors found no current booking levels from Graubünden, Valais or the Bernese Oberland, nor any holiday-apartment data from AirDNA or Airbnb for Switzerland."
+  ],
+  "outlook": "The editors' assessment. If domestic guests carry the winter, holiday apartments in the mountains are likely to benefit more than city apartments; that cities depend more on long-haul markets is an assumption by the editors. Whether holiday apartments make up their summer decline in winter will only be shown by the statistics in spring. On 7 December the BFS delivers the absolute October and summer figures. On the rules, two dates matter: Zurich's city council must present the counter-proposal to the 90-nights initiative by 4 January, and Bern's old-town rule can come into force at the earliest in early 2027. If Zurich goes beyond the zoning rules in force since September, the 90-night limit is on the table in two of the country's largest cities.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "1 December · Spain · in force",
+    "headline": "10 percent VAT on holiday apartments up to 30 nights",
+    "text": "Since today. Landlords register with the tax authority and settle themselves (reported here on 30 November).",
+    "sources": [
+     "Agencia Tributaria"
+    ]
+   },
+   {
+    "kicker": "2 December · Ireland · decided · corrected",
+    "headline": "Register opens, two-month deadline",
+    "text": "Number in all listings from February 2027. See page 2.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "2 December · EU · consultation",
+    "headline": "Council asks: Affordable Housing Act as a directive?",
+    "text": "The Irish presidency asks member states about the legal form of the EU rules on restrictions (reported here on 30 November).",
+    "sources": [
+     "Agence Europe"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · decided · new",
+    "headline": "Old Content API endpoints are switched off",
+    "text": "HDCN, HSN, HDI and house rules. See page 1.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna · decided",
+    "headline": "Registration requirement (WKVRG), transition period until 31 March",
+    "text": "No number, no listing; platforms must block.",
+    "sources": [
+     "Stadt Wien"
+    ]
+   },
+   {
+    "kicker": "1 January · Lower Austria · decided · new",
+    "headline": "Overnight tax rises to €3.10 and €2.70",
+    "text": "In spa municipalities €3.10 instead of €3.00, otherwise €2.70 instead of €2.60 per night. Affects hosts who collect the tax, and thus rates in PMS and billing.",
+    "sources": [
+     "Land Niederösterreich (LGBl. 40/2026)"
+    ]
+   },
+   {
+    "kicker": "1 January · Norway, Amsterdam, Poland · decided, Poland planned · new",
+    "headline": "New and higher tourist levies",
+    "text": "Amsterdam 16 instead of 12 percent; 3 percent in Tromsø, Vågan and Stranda; Poland is expected to cap the municipal levy at 5 złoty. See In brief.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · set",
+    "headline": "New minimum wages",
+    "text": "Province 4,559,287 rupiah; 4.9 million recommended for Badung (reported here on 24 November).",
+    "sources": [
+     "CNBC Indonesia"
+    ]
+   },
+   {
+    "kicker": "early 2027 at the earliest · Bern · decided, date open",
+    "headline": "Lex Airbnb for the old town",
+    "text": "At most 90 overnight stays per year for second homes on certain floors.",
+    "sources": [
+     "Baublatt"
+    ]
+   },
+   {
+    "kicker": "4 January · Zurich · deadline",
+    "headline": "Counter-proposal to the Airbnb initiative",
+    "text": "The \"Wohnraum schützen\" initiative aims at 90 nights a year.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "January · Bilbao · decided · new",
+    "headline": "Tourist levy up to €6.50 per night",
+    "text": "For holiday apartments. See In brief.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · proceedings",
+    "headline": "Competition Commission deliberates on Booking.com",
+    "text": "Part of the hotels' complaints against Booking.com (reported here on 24 November).",
+    "sources": [
+     "Hellenic Competition Commission (via Protothema)"
+    ]
+   },
+   {
+    "kicker": "25 January · Glasgow · decided · new",
+    "headline": "5 percent visitor levy",
+    "text": "See In brief.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · annual deadline · new",
+    "headline": "DAC7 reporting by platforms for 2026",
+    "text": "Platforms report annually by 31 January the income of their providers, including from letting. The 2027 date is derived from the annual deadline.",
+    "sources": [
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "Q1 2027 · Tyrol · planned",
+    "headline": "Registration requirement under the EU regulation",
+    "text": "Statute text, date and penalties have not been published.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "February · Ireland · decided · new",
+    "headline": "Registration number in every listing",
+    "text": "See page 2.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "15 February · Booking.com · decided · new",
+    "headline": "Reviews iFrame is switched off",
+    "text": "The replacement is the Guest Review API. See page 1.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "2027, date open · Croatia · proposed · new",
+    "headline": "Registration numbers under the EU regulation",
+    "text": "According to the Tourism Ministry not before early 2027; the date follows after the new Hospitality Act. Numbers are free and digital.",
+    "sources": [
+     "Croatia Week"
+    ]
+   }
+  ],
+  "sources": [
+   "KOF",
+   "BAK Economics",
+   "BFS",
+   "Stadt Zürich",
+   "Baublatt"
+  ]
+ },
+ "theses": [
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.7,
+   "move": "→",
+   "why": "No new measure in Bali since yesterday; the planned levy in NTB and NTT does not affect the thesis."
+  },
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "No new evidence; none of the five providers has announced anything since yesterday."
+  },
+  {
+   "name": "PMS consolidation",
+   "p": 0.6,
+   "move": "→",
+   "why": "No new deal since yesterday."
+  }
+ ],
+ "letter": "The Booking.com story hinges on a question the public sources do not answer: is Elev8 connected to Booking.com directly via the connectivity API or via a channel manager? And do Lombok and Labuan Bajo count for Elev8, or should the paper limit itself to Bali in Indonesia?",
+ "links": [],
+ "cover_date": "Tuesday, 1 December 2026",
+ "date": "2026-12-01",
+ "lang": "en"
+}

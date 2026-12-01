@@ -1,0 +1,252 @@
+{
+ "kind": "issue",
+ "date": "2026-12-01",
+ "start": "2026-12-01T03:46:00Z",
+ "end": null,
+ "engine": "submodule not checked out at start; git submodule update --init engine worked (pinned 37492401)",
+ "environment_cached": false,
+ "environment": "unprepared: ran engine/tools/env_setup.sh (packages + headless browser); model/ present",
+ "headless_browser": "available; no source rescued (hospitalitynet 403 persisted with browser retry)",
+ "sync": "switched claude/eager-volta-vo3lgg -> main; no merges, no conflicts",
+ "replies": [],
+ "replies_note": "no new replies",
+ "sources": {
+  "read": 17,
+  "ok": 17,
+  "failed": [],
+  "new_items": 208,
+  "after_folding": 206,
+  "undated_backlog_dropped": 93,
+  "note": "mostly weekend items and items already printed; BFS page 80 undated links dropped as backlog"
+ },
+ "reporters": [
+  {
+   "name": "Atlas",
+   "batch": "platforms/distribution",
+   "articles": 8,
+   "skips": [
+    "hospitalitynet Expedia/ChatGPT 403",
+    "Skift x2 teaser only"
+   ],
+   "result": "7 articles, 3 facts; lead: Booking.com Content API sunset (via changelog snippet); Airbnb 'December 7' lead turned out to be the 2020 change"
+  },
+  {
+   "name": "Lex",
+   "batch": "regulation EU/DACH",
+   "articles": 7,
+   "skips": [
+    "Ireland STRz (no text via gnews)",
+    "UK STAA 429",
+    "Montenegro 403",
+    "Edinburgh low"
+   ],
+   "result": "Portugal register -4.9%, Euronews 2027 levies (5 events), Athens zoning plan"
+  },
+  {
+   "name": "Compass",
+   "batch": "Bali regulation + radar",
+   "articles": 7,
+   "skips": [
+    "PHR distribution internal",
+    "Koster sectors",
+    "APBD totals",
+    "perangkat daerah timeout",
+    "Konteks deportation no text"
+   ],
+   "result": "NTB/NTT PWA bills (RCTI+, IDX), NÖ Nächtigungstaxe, Croatia numbers, DAC7; radar 2026-12-01..2027-03-01"
+  },
+  {
+   "name": "Tide",
+   "batch": "markets Switzerland + Bali",
+   "articles": 6,
+   "result": "KOF/BAK winter forecasts, BMKG, Ngurah Rai routes, KeyData UK; wrote to graph only after a second prompt; collapsed-edge mistake fixed by itself"
+  },
+  {
+   "name": "Stack",
+   "batch": "PMS/pricing",
+   "articles": 2,
+   "result": "nothing new since 25 Nov; Hostfully/BlueStar claim unverified"
+  },
+  {
+   "name": "Echo",
+   "batch": "AI guest service",
+   "articles": 4,
+   "result": "Skift agent test (teaser), Muse UK; no new PMS AI launches"
+  }
+ ],
+ "editor_reads": [
+  "Booking.com deprecation page + changelog (primary)",
+  "DETE notice 27 Nov, STRz, compound.ie, Fáilte FAQ (Ireland correction)",
+  "Vienna Ortstaxe news.at/WKO/FAQ (Sept items, not news)"
+ ],
+ "web_searches": [
+  "Airbnb host-only fee software hosts Dec 7 (2020, discarded)",
+  "Booking.com Content API sunset",
+  "Wien Ortstaxe 8 Prozent",
+  "Booking reviews iframe/messages deprecation trade press (none)",
+  "Ireland register opens",
+  "gov.ie register 2 December",
+  "Athens zoning corroboration (none)"
+ ],
+ "candidates": [
+  {
+   "name": "Booking.com connectivity sunsets",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 1,
+   "depth": 2,
+   "total": 9,
+   "corroboration": "WebSearch for trade press: none; primary only (counts 2)",
+   "result": "story 1"
+  },
+  {
+   "name": "Ireland register: 2 Dec, two months, Feb 2027 (correction)",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 1,
+   "depth": 3,
+   "total": 8,
+   "corroboration": "DETE primary; STRz and compound.ie relay it",
+   "result": "story 2"
+  },
+  {
+   "name": "NTB/NTT foreign tourist levy bills",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 1,
+   "depth": 2,
+   "total": 7,
+   "corroboration": "RCTI+ and IDX Channel on same hearing",
+   "result": "story 3 (fills min_stories)"
+  },
+  {
+   "name": "Athens zoning plan",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 2,
+   "total": 6,
+   "corroboration": "WebSearch: only older suspension coverage",
+   "result": "in brief"
+  },
+  {
+   "name": "Portugal register -4.9%",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 1,
+   "total": 6,
+   "result": "in brief"
+  },
+  {
+   "name": "2027 tourist levies (Euronews)",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 1,
+   "total": 5,
+   "result": "in brief + radar"
+  },
+  {
+   "name": "Skift AI agent test",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 2,
+   "total": 5,
+   "result": "in brief (teaser)"
+  },
+  {
+   "name": "Muse UK",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 2,
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "name": "Google fixed CPC",
+   "impact": 1,
+   "novelty": 1,
+   "origins": 0,
+   "depth": 2,
+   "total": 4,
+   "result": "in brief"
+  },
+  {
+   "name": "Cancel-and-rebook study",
+   "impact": 1,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 1,
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "name": "Ngurah Rai routes + BMKG",
+   "impact": 1,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 1,
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "name": "Vienna Ortstaxe 8% July 2027",
+   "impact": 2,
+   "novelty": 0,
+   "origins": 2,
+   "depth": 1,
+   "result": "Sept news, in brief line only"
+  },
+  {
+   "name": "patterns: Airbnb, Booking Partner Division, Bali Nataru",
+   "result": "no new development beyond printed"
+  }
+ ],
+ "dossiers": {
+  "story1": [
+   "company:booking-com",
+   "topic:booking-ai-fraud-partners"
+  ],
+  "story2": [
+   "policy:ie-short-term-let-register",
+   "regulator:failte-ireland"
+  ],
+  "story3": [
+   "policy:id-pwa-ntb-ntt-uu-provinsi",
+   "policy:bali-pwa-levy-2027-target"
+  ]
+ },
+ "desk_check": "Proof: ~25 fixes: Licences API claim attributed to deprecation page with no sunset date; iframe 'laut Plan'; speculative client-secret link moved to My read; Tirol 'plant'; Ireland act 'soll erlassen werden'; Indonesia headline softened ('prüft'), 'Steuern', 'Provision bis zu 3 %', same-hearing not independent, two ministries; Muse 'ohne Hotelpartner'; cancel-rebook 'Hotels und Ferienunterkünfte'; markets numbers cut to one line; Poland 'geplant'; NÖ Ferienwohnungen softened; Amsterdam 12->16 % added (verified in Euronews text); missing radar sources added",
+ "rival_read": "Contra: 31 Dec sunsets announced two years ago; Licences/KI links are editor inference; exposure depends on connection path. Did not change the reading; story now says the 31 Dec shutdown was announced in Dec 2024, labels the inference",
+ "grounding_refusals": [],
+ "corrections": [
+  "Ireland register: 30 Nov issue said opens 1 Dec / register by 31 Dec / platform duties from 31 Dec; DETE 27 Nov notice: opens 2 Dec, two months, numbers on listings from Feb 2027. Old event edge e:b297c38de6c0e64d invalidated; correction printed on p2"
+ ],
+ "theses": "no moves (70/60/60)",
+ "signals": [
+  "signal:booking-connectivity-sunsets-2026-12 (kind other)"
+ ],
+ "rules_counted": [
+  "Vor dem Lesen ... zusammenführen +1",
+  "Seitenbeschriftungen gleich deutsch +1",
+  "Agenturmeldungen zählen als ein Ursprung +1",
+  "Seite Märkte und Ausblick: Termine als Event-Knoten +1",
+  "Agenten mit festen Namen +1",
+  "Umfangreichere Ausgabe +1"
+ ],
+ "artifact_publish": "version 14, ok first try (artifact read and viewed before publish)",
+ "translation": "Lingua; bilingual.py ok; spot-checked headlines, memory and My read",
+ "website": null,
+ "problems": [
+  "Tide first returned without graph writes; needed a follow-up",
+  "checkpoint commits pushed a partial issues/2026-12-01.json to main before the issue was finished (stop hook demanded commits); website may have built a partial issue briefly",
+  "hospitalitynet article pages 403 even with browser",
+  "Google News links often yield no text"
+ ],
+ "engine_issues": [],
+ "conflicts": [],
+ "differently": "Do not commit issues/<D>.json until the issue is final (website builds from it). Read Booking.com's developer deprecation page weekly as an early-signal source; consider adding it to sources.json."
+}
