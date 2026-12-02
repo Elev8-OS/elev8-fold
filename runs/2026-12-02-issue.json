@@ -2,7 +2,7 @@
  "kind": "issue",
  "date": "2026-12-02",
  "start": "2026-12-02T03:46:00Z",
- "end": "2026-12-02T04:10:00Z",
+ "end": "2026-12-02T04:21:00Z",
  "engine": "submodule not checked out at start; git submodule update --init engine worked (pinned 37492401)",
  "environment_cached": false,
  "environment": "unprepared: ran engine/tools/env_setup.sh in background (packages + headless browser); model/ present",
@@ -10,45 +10,208 @@
  "sync": "switched claude/eager-volta-s216ur -> main; no merges, no conflicts",
  "replies": [],
  "replies_note": "no new replies",
- "sources": {"read": 23, "ok": 23, "failed": [], "new_items": 192, "after_folding": 189, "undated_backlog_dropped": 235},
+ "sources": {
+  "read": 23,
+  "ok": 23,
+  "failed": [],
+  "new_items": 192,
+  "after_folding": 189,
+  "undated_backlog_dropped": 235
+ },
  "reporters": [
-  {"name": "Atlas", "batch": "platforms", "articles": 2, "result": "Booking.com Nancy taxe de séjour ruling (20 Oct, 863k EUR, appeal announced); 72h search on Airbnb/Booking/Vrbo found nothing new"},
-  {"name": "Lex", "batch": "DACH regulation", "articles": 9, "result": "Zürich business apartments (691 Anzeigen, 5670 apartments, taskforce), Davos Wohnungskompromiss (52.51%), Winterberg Zweckentfremdungssatzungen; 22 facts"},
-  {"name": "Compass", "batch": "EU regulation + radar", "articles": 7, "result": "Spain RDL 29/2026 IBI surcharge + IRNR (Idealista), Spain election (Skift teaser), Dublin 2500 since 2019, Ireland deadline variants, Italy tourist tax; AHA Council 2 Dec outcome not found; CoR 3 Dec event"},
-  {"name": "Tide", "batch": "markets (Bali, DE/AT)", "articles": 13, "result": "BPS Bali Jan-Oct arrivals -0.8%, domestic +2.86%, UMP +42.15%; Destatis Sept, platform data 2025; Statistik Austria summer 85.68m; ÖW/WKÖ winter outlook"},
-  {"name": "Stack", "batch": "PMS/pricing", "articles": 3, "result": "Hosthub acquires Primehost (primary blog + Greek PR relays), Flex buys Selfbook (Skift only); hospitalitynet 403"},
-  {"name": "Echo", "batch": "AI guest service", "articles": 2, "result": "htr VSTM survey teaser only; hospitalitynet 403; no story candidate"}
+  {
+   "name": "Atlas",
+   "batch": "platforms",
+   "articles": 2,
+   "result": "Booking.com Nancy taxe de séjour ruling (20 Oct, 863k EUR, appeal announced); 72h search on Airbnb/Booking/Vrbo found nothing new"
+  },
+  {
+   "name": "Lex",
+   "batch": "DACH regulation",
+   "articles": 9,
+   "result": "Zürich business apartments (691 Anzeigen, 5670 apartments, taskforce), Davos Wohnungskompromiss (52.51%), Winterberg Zweckentfremdungssatzungen; 22 facts"
+  },
+  {
+   "name": "Compass",
+   "batch": "EU regulation + radar",
+   "articles": 7,
+   "result": "Spain RDL 29/2026 IBI surcharge + IRNR (Idealista), Spain election (Skift teaser), Dublin 2500 since 2019, Ireland deadline variants, Italy tourist tax; AHA Council 2 Dec outcome not found; CoR 3 Dec event"
+  },
+  {
+   "name": "Tide",
+   "batch": "markets (Bali, DE/AT)",
+   "articles": 13,
+   "result": "BPS Bali Jan-Oct arrivals -0.8%, domestic +2.86%, UMP +42.15%; Destatis Sept, platform data 2025; Statistik Austria summer 85.68m; ÖW/WKÖ winter outlook"
+  },
+  {
+   "name": "Stack",
+   "batch": "PMS/pricing",
+   "articles": 3,
+   "result": "Hosthub acquires Primehost (primary blog + Greek PR relays), Flex buys Selfbook (Skift only); hospitalitynet 403"
+  },
+  {
+   "name": "Echo",
+   "batch": "AI guest service",
+   "articles": 2,
+   "result": "htr VSTM survey teaser only; hospitalitynet 403; no story candidate"
+  }
  ],
- "editor_reads": ["BOE consolidated text RDL 29/2026 (Art. 72.4 ter TRLRHL) to confirm IBI surcharge", "Hosthub blog, Startupper, news-24 teaser", "Moneycab/SDA and 20 Minuten Zürich texts"],
+ "editor_reads": [
+  "BOE consolidated text RDL 29/2026 (Art. 72.4 ter TRLRHL) to confirm IBI surcharge",
+  "Hosthub blog, Startupper, news-24 teaser",
+  "Moneycab/SDA and 20 Minuten Zürich texts"
+ ],
  "web_searches": [],
  "candidates": [
-  {"name": "Zürich business apartments enforcement (691, 5670, taskforce)", "impact": 3, "novelty": 2, "origins": 1, "depth": 3, "total": 9, "corroboration": "City release via Keystone-SDA (Moneycab, SRF); 20 Minuten/Tages-Anzeiger cite same city figure; Tamedia model independent but different claim. City = primary (counts 2)", "result": "story 1"},
-  {"name": "Spain IBI surcharge up to 150% on tourist lets", "impact": 2, "novelty": 2, "origins": 2, "depth": 2, "total": 8, "corroboration": "BOE consolidated text read by editor (primary, 2) + Idealista", "result": "story 2"},
-  {"name": "Hosthub acquires Primehost", "impact": 2, "novelty": 3, "origins": 1, "depth": 2, "total": 8, "corroboration": "Hosthub blog (primary); Startupper/Traveldailynews/news-24 relay the release; no STRz/PhocusWire", "result": "story 3"},
-  {"name": "Davos Wohnungskompromiss", "impact": 1, "novelty": 2, "origins": 2, "depth": 1, "total": 6, "result": "in brief"},
-  {"name": "Winterberg Genehmigungspflicht", "impact": 2, "novelty": 3, "origins": 0, "depth": 1, "total": 6, "result": "in brief (single outlet for in-force date)"},
-  {"name": "Booking Nancy taxe de séjour", "impact": 2, "novelty": 1, "origins": 1, "depth": 1, "total": 5, "result": "in brief (ruling 20 Oct)"},
-  {"name": "Ireland deadline variants / Dublin 2500", "impact": 1, "novelty": 1, "origins": 1, "depth": 2, "total": 5, "result": "in brief (follow-up)"},
-  {"name": "Italy tourist tax 1.17bn", "impact": 1, "novelty": 2, "origins": 0, "depth": 0, "total": 3, "result": "in brief"},
-  {"name": "Bali arrivals Jan-Oct", "impact": 2, "novelty": 2, "origins": 1, "depth": 1, "total": 6, "result": "in brief"},
-  {"name": "Flex buys Selfbook", "impact": 1, "novelty": 3, "origins": 0, "depth": 0, "total": 4, "result": "in brief"},
-  {"name": "htr VSTM AI survey", "impact": 1, "novelty": 2, "origins": 0, "depth": 0, "total": 3, "result": "in brief"},
-  {"name": "Spain election (Skift)", "impact": 2, "novelty": 2, "origins": 0, "depth": 1, "total": 5, "result": "folded into story 2"},
-  {"name": "AHA Council 2 Dec outcome", "result": "no reporting found; radar"}
+  {
+   "name": "Zürich business apartments enforcement (691, 5670, taskforce)",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 1,
+   "depth": 3,
+   "total": 9,
+   "corroboration": "City release via Keystone-SDA (Moneycab, SRF); 20 Minuten/Tages-Anzeiger cite same city figure; Tamedia model independent but different claim. City = primary (counts 2)",
+   "result": "story 1"
+  },
+  {
+   "name": "Spain IBI surcharge up to 150% on tourist lets",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 2,
+   "total": 8,
+   "corroboration": "BOE consolidated text read by editor (primary, 2) + Idealista",
+   "result": "story 2"
+  },
+  {
+   "name": "Hosthub acquires Primehost",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 1,
+   "depth": 2,
+   "total": 8,
+   "corroboration": "Hosthub blog (primary); Startupper/Traveldailynews/news-24 relay the release; no STRz/PhocusWire",
+   "result": "story 3"
+  },
+  {
+   "name": "Davos Wohnungskompromiss",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 1,
+   "total": 6,
+   "result": "in brief"
+  },
+  {
+   "name": "Winterberg Genehmigungspflicht",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 1,
+   "total": 6,
+   "result": "in brief (single outlet for in-force date)"
+  },
+  {
+   "name": "Booking Nancy taxe de séjour",
+   "impact": 2,
+   "novelty": 1,
+   "origins": 1,
+   "depth": 1,
+   "total": 5,
+   "result": "in brief (ruling 20 Oct)"
+  },
+  {
+   "name": "Ireland deadline variants / Dublin 2500",
+   "impact": 1,
+   "novelty": 1,
+   "origins": 1,
+   "depth": 2,
+   "total": 5,
+   "result": "in brief (follow-up)"
+  },
+  {
+   "name": "Italy tourist tax 1.17bn",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 0,
+   "total": 3,
+   "result": "in brief"
+  },
+  {
+   "name": "Bali arrivals Jan-Oct",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 1,
+   "depth": 1,
+   "total": 6,
+   "result": "in brief"
+  },
+  {
+   "name": "Flex buys Selfbook",
+   "impact": 1,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 0,
+   "total": 4,
+   "result": "in brief"
+  },
+  {
+   "name": "htr VSTM AI survey",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 0,
+   "total": 3,
+   "result": "in brief"
+  },
+  {
+   "name": "Spain election (Skift)",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 1,
+   "total": 5,
+   "result": "folded into story 2"
+  },
+  {
+   "name": "AHA Council 2 Dec outcome",
+   "result": "no reporting found; radar"
+  }
  ],
- "dossiers": {"story1": ["policy:zuerich-mechanismus-kurzzeitvermietung", "topic:zuerich-business-apartments-bestand"], "story2": ["policy:rdl-29-2026"], "story3": ["company:hosthub", "thesis:pms-konsolidierung"]},
+ "dossiers": {
+  "story1": [
+   "policy:zuerich-mechanismus-kurzzeitvermietung",
+   "topic:zuerich-business-apartments-bestand"
+  ],
+  "story2": [
+   "policy:rdl-29-2026"
+  ],
+  "story3": [
+   "company:hosthub",
+   "thesis:pms-konsolidierung"
+  ]
+ },
  "desk_check": "Proof: 25 fixes applied: p1 origins honestly stated as one primary origin (city) not two; initiative by Grüne/AL (SP per 20min), Stadtrat 'will' not 'muss'; headline 'nicht genau', 'zu Kurzzeitvermietungen'; rule = regelmässig gewerblich, occasional exempt; 338 memory attribution; Spain VAT only <=30 nights, surcharge from first unit, untraced 'grosse Städte' removed, consolidated BOE text caveat; Mallorca Zeitung wording; Guesty memory source; Hosthub 'since early 2024', signed not closed; Nancy six weeks; Italy JFC simulation, Assohotel; Selfbook 'bisher'; htr 85%; Dublin 2500; Winterberg organiser; Vienna VIETOUR; ÖW 'Österreich-Gäste'; Glasgow wording",
  "rival_read": "Contra: My read read 691 as slow enforcement though reports doubled and taskforce grows; ignored building-permit declaration; 90 nights speculative. My read rewritten: two enforcement routes, acceleration, counter-proposal content unknown",
  "grounding_refusals": [],
  "corrections": [],
  "theses": "no moves (70/60/60); Hosthub-Primehost edges FOR/AGAINST pms-konsolidierung, judged not qualifying",
  "signals": [],
- "rules_counted": ["all eight rules +1 helpful"],
+ "rules_counted": [
+  "all eight rules +1 helpful"
+ ],
  "artifact_publish": "version 15, ok first try (artifact read in full before publish)",
  "translation": "Lingua twice (after desk check); two missing </div> after My read in EN fixed by editor; check_issue ok",
- "website": "pending",
- "problems": ["hospitalitynet 403 again (3 items unreadable)", "Google News links: Merkur, Alpha Bank, STAA, Dealroom yielded no text", "Lingua's second pass dropped two closing </div> (caught by check_issue)", "Zürich news was 6-8 days old but unprinted"],
+ "website": "auto-deploy did not fire within 3 min of push (04:16); triggered Railway connect-service-source at 04:19; version.json latest 2026-12-02 (built 04:20:02Z)",
+ "problems": [
+  "hospitalitynet 403 again (3 items unreadable)",
+  "Google News links: Merkur, Alpha Bank, STAA, Dealroom yielded no text",
+  "Lingua's second pass dropped two closing </div> (caught by check_issue)",
+  "Zürich news was 6-8 days old but unprinted",
+  "sync --prune failed for claude/eager-volta-4dy02y (remote hung up); not retried"
+ ],
  "engine_issues": [],
  "conflicts": [],
- "differently": "Translate only after the desk check to avoid a second Lingua pass. Consider a source for Swiss municipal votes (Gemeinde Davos) and the BOE."
+ "differently": "Translate only after the desk check to avoid a second Lingua pass. Consider a source for Swiss municipal votes (Gemeinde Davos) and the BOE. Website auto-deploy failed two days running; the reader may want to check the Railway GitHub trigger."
 }
