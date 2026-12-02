@@ -1,0 +1,598 @@
+{
+ "number": 13,
+ "date": "2026-12-02",
+ "stories": [
+  {
+   "kicker": "Regulierung · Zürich",
+   "headline": "Zürich: 691 Anzeigen zu Kurzzeitvermietungen, die Stadt kennt die Wohnungen nicht genau",
+   "deck": "Drei Monate nach Inkrafttreten der neuen Regeln hat Zürichs Amt für Baubewilligungen 691 Anzeigen zu Kurzzeitvermietungen registriert. Die Zahl der Business-Apartments ist in fünf Jahren um 52 Prozent auf 5670 gestiegen. Eine Taskforce von drei Personen prüft; sie ist auf Meldungen aus der Bevölkerung angewiesen.",
+   "stat": {
+    "num": "5670",
+    "text": "Apartmentwohnungen in der Stadt Zürich Ende Oktober 2026, 2,4 Prozent aller Wohnungen; 2021 waren es 3720 (Stadt Zürich, via Keystone-SDA und SRF)"
+   },
+   "paragraphs": [
+    "Die Stadt veröffentlichte die Zahlen am 26. November. Ende Oktober waren 5670 der 239 200 Wohnungen Apartments, rund 52 Prozent mehr als 2021. Über ein Fünftel liegt im Kreis 4, wo der Anteil von 4,9 auf 7,1 Prozent stieg, im Langstrasse-Quartier auf 8,2 Prozent. Der Kreis 1 kommt auf 6,6 Prozent. Auch ausserhalb der Innenstadt wuchs die Zahl: in Oerlikon von 100 auf 390, in Altstetten von 190 auf 450.",
+    "Seit dem 1. September zählt in Zürich regelmässig gewerblich vermietetes Wohnen für weniger als ein Jahr nicht mehr zum vorgeschriebenen Wohnanteil eines Hauses; gelegentliche Vermietung ist ausgenommen. Wer eine Wohnung zum Business-Apartment umnutzt, braucht ein Baugesuch, auch ohne bauliche Änderung. Beim Amt für Baubewilligungen sind 691 Anzeigen erfasst, sagte Markus Pfanner, Sprecher des Hochbaudepartements, der Agentur Keystone-SDA. Die Anzeigen werden nach Adresse gezählt; eine kann mehrere Wohnungen umfassen. Erste Kontrollen laufen, abgeschlossen ist keine. Die Taskforce zählt drei Personen, eine vierte kommt Anfang Dezember, die fünfte Stelle wird Mitte Februar besetzt.",
+    "Wie viele Wohnungen betroffen sind, weiss die Stadt nicht. Laut 20 Minuten kennt das Amt die befristet vermieteten Wohnungen nicht genau und ist deshalb auf Meldungen angewiesen. Eine Auswertung von Statistik Stadt Zürich für die Tamedia-Zeitungen zählt für 2025 rund 2650 von 5300 kurzzeitig vermieteten Wohnungen in Häusern mit mindestens 70 Prozent Wohnanteil; im Kreis 4 könnten bis zu 700 von knapp 1100 Apartments betroffen sein. Der Tages-Anzeiger schreibt von «fast 3000» (nur der Anriss war lesbar). Beides sind Modellrechnungen, keine Behördenzahlen; die Stadt zählt 5670 Apartments, Tamedia 5300 Kurzzeitvermietungen, mit anderer Abgrenzung.",
+    "Die Zahlen 691 und 5670 stammen von der Stadt selbst, aus ihrer Mitteilung und von Sprecher Pfanner, verbreitet von Keystone-SDA (Moneycab, SRF); 20 Minuten und Tages-Anzeiger zitieren dieselbe Stadtzahl. Die Stadt ist damit Primärquelle, ein zweiter unabhängiger Ursprung für diese Zahlen fehlt. Unabhängig ist nur die Tamedia-Auswertung, und sie betrifft eine andere Aussage: wie viele Wohnungen betroffen sein könnten. Die SP spricht von einer «unaufhaltsamen, besorgniserregenden Zunahme». Die Volksinitiative «Wohnraum schützen» der Grünen und der AL (20 Minuten nennt auch die SP) will Kurzzeitvermietung auf 90 Tage im Jahr begrenzen; der Stadtrat will bis 4. Januar 2027 einen Gegenvorschlag vorlegen."
+   ],
+   "from_memory": "Nach dem ersten Monat waren es 338 Anzeigen (Auskunft Pfanners an Keystone-SDA, von nau.ch am 7. November wiedergegeben, hier am 25. November gemeldet). Seither hat sich die Zahl verdoppelt. Das Bundesgericht hatte die Zürcher Regel im April 2026 bestätigt (htr, 17. November).",
+   "my_read": "Zürich setzt die Regel bisher nicht über Plattformdaten durch, sondern über zwei Wege: die Deklaration im Baugesuch, wo Mietdauer und Nutzungsänderung angegeben werden müssen, und Anzeigen aus der Bevölkerung, Adresse für Adresse. Der zweite Weg wird schneller: 338 Anzeigen nach einem Monat, 691 nach knapp drei, und die Taskforce wächst bis Februar von drei auf fünf Personen. Abgeschlossen ist aber noch keine Kontrolle. Für Vermieter in Wohnzonen heisst das nach Einschätzung der Redaktion: Das Risiko kommt nicht an einem Stichtag, sondern mit einer Meldung oder dem nächsten Baugesuch. Für Verwalter wie Elev8-Kunden zählt damit pro Objekt, was sie bei einer Meldung belegen müssten: den vorgeschriebenen Wohnanteil des Hauses, die Mietdauer und ob eine Bewilligung vorliegt. Offen ist der 4. Januar. Was der Gegenvorschlag des Stadtrats enthält, ist nicht bekannt; die Initiative selbst will 90 Nächte im Jahr. Käme eine solche Grenze, träfe sie auch Airbnb-Vermietung in Häusern ohne Wohnanteilspflicht, nicht nur Business-Apartments. Ob Elev8 in Zürich Kunden hat, sagen die öffentlichen Quellen nicht.",
+   "sources": [
+    "Stadt Zürich (via Keystone-SDA/Moneycab)",
+    "SRF",
+    "20 Minuten",
+    "Tages-Anzeiger"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 1,
+    "depth": 3,
+    "total": 9
+   },
+   "body": "Die Stadt veröffentlichte die Zahlen am 26. November. Ende Oktober waren 5670 der 239 200 Wohnungen Apartments, rund 52 Prozent mehr als 2021. Über ein Fünftel liegt im Kreis 4, wo der Anteil von 4,9 auf 7,1 Prozent stieg, im Langstrasse-Quartier auf 8,2 Prozent. Der Kreis 1 kommt auf 6,6 Prozent. Auch ausserhalb der Innenstadt wuchs die Zahl: in Oerlikon von 100 auf 390, in Altstetten von 190 auf 450.\n\nSeit dem 1. September zählt in Zürich regelmässig gewerblich vermietetes Wohnen für weniger als ein Jahr nicht mehr zum vorgeschriebenen Wohnanteil eines Hauses; gelegentliche Vermietung ist ausgenommen. Wer eine Wohnung zum Business-Apartment umnutzt, braucht ein Baugesuch, auch ohne bauliche Änderung. Beim Amt für Baubewilligungen sind 691 Anzeigen erfasst, sagte Markus Pfanner, Sprecher des Hochbaudepartements, der Agentur Keystone-SDA. Die Anzeigen werden nach Adresse gezählt; eine kann mehrere Wohnungen umfassen. Erste Kontrollen laufen, abgeschlossen ist keine. Die Taskforce zählt drei Personen, eine vierte kommt Anfang Dezember, die fünfte Stelle wird Mitte Februar besetzt.\n\nWie viele Wohnungen betroffen sind, weiss die Stadt nicht. Laut 20 Minuten kennt das Amt die befristet vermieteten Wohnungen nicht genau und ist deshalb auf Meldungen angewiesen. Eine Auswertung von Statistik Stadt Zürich für die Tamedia-Zeitungen zählt für 2025 rund 2650 von 5300 kurzzeitig vermieteten Wohnungen in Häusern mit mindestens 70 Prozent Wohnanteil; im Kreis 4 könnten bis zu 700 von knapp 1100 Apartments betroffen sein. Der Tages-Anzeiger schreibt von «fast 3000» (nur der Anriss war lesbar). Beides sind Modellrechnungen, keine Behördenzahlen; die Stadt zählt 5670 Apartments, Tamedia 5300 Kurzzeitvermietungen, mit anderer Abgrenzung.\n\nDie Zahlen 691 und 5670 stammen von der Stadt selbst, aus ihrer Mitteilung und von Sprecher Pfanner, verbreitet von Keystone-SDA (Moneycab, SRF); 20 Minuten und Tages-Anzeiger zitieren dieselbe Stadtzahl. Die Stadt ist damit Primärquelle, ein zweiter unabhängiger Ursprung für diese Zahlen fehlt. Unabhängig ist nur die Tamedia-Auswertung, und sie betrifft eine andere Aussage: wie viele Wohnungen betroffen sein könnten. Die SP spricht von einer «unaufhaltsamen, besorgniserregenden Zunahme». Die Volksinitiative «Wohnraum schützen» der Grünen und der AL (20 Minuten nennt auch die SP) will Kurzzeitvermietung auf 90 Tage im Jahr begrenzen; der Stadtrat will bis 4. Januar 2027 einen Gegenvorschlag vorlegen.",
+   "stat_text": "5670 Apartmentwohnungen in der Stadt Zürich Ende Oktober 2026, 2,4 Prozent aller Wohnungen; 2021 waren es 3720 (Stadt Zürich, via Keystone-SDA und SRF)",
+   "desk": [
+    "Lex"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Spanien",
+   "headline": "Spanien: Gemeinden dürfen die Grundsteuer auf Ferienwohnungen um bis zu 150 Prozent erhöhen",
+   "deck": "Das Wohnungsdekret, das seit gestern 10 Prozent Mehrwertsteuer auf kurze Vermietungen bringt, enthält einen zweiten Hebel: Städte in angespannten Wohnungsmärkten dürfen einen Zuschlag auf die Grundsteuer IBI erheben, auf Wohnungen, die nach regionalem Recht als touristische Unterkunft registriert sind. Je mehr solche Wohnungen ein Eigentümer hat, desto höher.",
+   "stat": {
+    "num": "50 / 100 / 150 %",
+    "text": "Höchstzuschlag auf die IBI-Steuerschuld: eine Wohnung, zwei oder mehr, vier oder mehr (Real Decreto-ley 29/2026, Art. 8, BOE)"
+   },
+   "paragraphs": [
+    "Die Regel steht im Real Decreto-ley 29/2026 vom 6. Oktober. Artikel 8 fügt in Artikel 72 des Gesetzes über die Gemeindefinanzen (Haciendas Locales) einen neuen Absatz 4 ter ein: Liegen Wohnimmobilien, die nach regionalem Recht als touristische Unterkünfte erfasst sind, in einer Zone mit angespanntem Wohnungsmarkt nach dem Wohnungsgesetz von 2023, «los ayuntamientos podrán exigir un recargo de hasta el 50 por ciento de la cuota líquida del impuesto». Bei Eigentümern von zwei oder mehr solcher Wohnungen sind es bis 100 Prozent, ab vier bis 150 Prozent. Der Zuschlag fällt am 31. Dezember an und wird jährlich veranlagt.",
+    "Automatisch gilt er nicht. Jede Gemeinde muss ihn mit einer eigenen Steuerverordnung einführen, und nur dort, wo eine angespannte Zone ausgewiesen ist. Ein juristischer Gastbeitrag auf Idealista vom 1. Dezember nennt 2027 als erstes Steuerjahr; das Dekret selbst nennt kein Startjahr. Welche Gemeinden den Zuschlag planen, hat die Redaktion nicht gefunden. Laut Idealista bestätigte der Kongress das Dekret am 12. November. Das Dekret ändert auch die Besteuerung von Nichtansässigen, die eine Ferienwohnung selbst nutzen; Idealista nennt dafür den 1. Januar 2027.",
+    "Die Geschichte stützt sich auf den konsolidierten Dekrettext des Amtsblatts BOE als Primärquelle (die konsolidierte Fassung hat keine amtliche Geltung, massgeblich ist die Originalveröffentlichung) und auf Idealista. Seit Sonntag ist die politische Lage offen: Die konservative PP gewann die Wahl, mit Vox hätte sie eine Mehrheit. Skift schreibt, eine konservative Regierung «could rethink» die Politik zur Kurzzeitvermietung; konkrete Vorhaben nennt der Artikel nicht, und mehr als der Anfang war nicht frei lesbar."
+   ],
+   "from_memory": "Am 29. November, vor der Wahl, schrieb die Mallorca Zeitung (nur Anriss lesbar), nur die PP halte sich bei der Ferienvermietung zurück; die PSOE wolle eine progressive Steuer auf Wohnungen von Grossbesitzern und Fonds, auch touristisch vermietete (hier am 30. November gemeldet).",
+   "my_read": "Die Mehrwertsteuer trifft jede Buchung bis 30 Nächte (ausser auf den Kanaren, in Ceuta und Melilla), der IBI-Zuschlag trifft den Eigentümer. Er trifft schon den Eigentümer einer einzigen Wohnung (bis 50 Prozent), am stärksten den mit mehreren, aber nur in Gemeinden mit ausgewiesener angespannter Zone, die ihn auch einführen. Nach Einschätzung der Redaktion ist der Zuschlag für Elev8-Kunden in Spanien vorerst eine Kostenfrage im Eigentümerreporting, keine Frage der Software, denn die Gemeinde veranlagt ihn, nicht der Gastgeber. Offen ist, ob eine PP-Regierung das Dekret zurücknimmt. Weil der Zuschlag aber in den Händen der Gemeinden liegt, dürfte er einen Regierungswechsel eher überstehen als nationale Regeln, sofern das Dekret nicht als Ganzes fällt. Das ist eine Annahme der Redaktion.",
+   "sources": [
+    "BOE (RDL 29/2026)",
+    "Idealista",
+    "Skift",
+    "Mallorca Zeitung"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 2,
+    "total": 8
+   },
+   "body": "Die Regel steht im Real Decreto-ley 29/2026 vom 6. Oktober. Artikel 8 fügt in Artikel 72 des Gesetzes über die Gemeindefinanzen (Haciendas Locales) einen neuen Absatz 4 ter ein: Liegen Wohnimmobilien, die nach regionalem Recht als touristische Unterkünfte erfasst sind, in einer Zone mit angespanntem Wohnungsmarkt nach dem Wohnungsgesetz von 2023, «los ayuntamientos podrán exigir un recargo de hasta el 50 por ciento de la cuota líquida del impuesto». Bei Eigentümern von zwei oder mehr solcher Wohnungen sind es bis 100 Prozent, ab vier bis 150 Prozent. Der Zuschlag fällt am 31. Dezember an und wird jährlich veranlagt.\n\nAutomatisch gilt er nicht. Jede Gemeinde muss ihn mit einer eigenen Steuerverordnung einführen, und nur dort, wo eine angespannte Zone ausgewiesen ist. Ein juristischer Gastbeitrag auf Idealista vom 1. Dezember nennt 2027 als erstes Steuerjahr; das Dekret selbst nennt kein Startjahr. Welche Gemeinden den Zuschlag planen, hat die Redaktion nicht gefunden. Laut Idealista bestätigte der Kongress das Dekret am 12. November. Das Dekret ändert auch die Besteuerung von Nichtansässigen, die eine Ferienwohnung selbst nutzen; Idealista nennt dafür den 1. Januar 2027.\n\nDie Geschichte stützt sich auf den konsolidierten Dekrettext des Amtsblatts BOE als Primärquelle (die konsolidierte Fassung hat keine amtliche Geltung, massgeblich ist die Originalveröffentlichung) und auf Idealista. Seit Sonntag ist die politische Lage offen: Die konservative PP gewann die Wahl, mit Vox hätte sie eine Mehrheit. Skift schreibt, eine konservative Regierung «could rethink» die Politik zur Kurzzeitvermietung; konkrete Vorhaben nennt der Artikel nicht, und mehr als der Anfang war nicht frei lesbar.",
+   "stat_text": "50 / 100 / 150 % Höchstzuschlag auf die IBI-Steuerschuld: eine Wohnung, zwei oder mehr, vier oder mehr (Real Decreto-ley 29/2026, Art. 8, BOE)",
+   "desk": [
+    "Compass"
+   ]
+  },
+  {
+   "kicker": "PMS · KI im Gästeservice",
+   "headline": "Hosthub kauft den Entwickler seines KI-Co-Hosts",
+   "deck": "Der griechische Channel Manager Hosthub übernimmt Primehost, das KI-Startup, mit dem er seit Anfang 2024 seinen KI-Assistenten für Gästefragen gebaut hat. Das Ziel ist der nächste Schritt nach der Antwort: die Arbeit, die eine Gästenachricht auslöst.",
+   "stat": {
+    "num": "fast 90%",
+    "text": "der Gästefragen beantwortet Hosthubs AI Co-host laut Hosthub selbst (Hosthub-Blog, 30. November)"
+   },
+   "paragraphs": [
+    "Hosthub-Mitgründer Alexander Caravitis gab den Vertrag am 30. November im Firmenblog bekannt. Unterzeichnet ist der Vertrag; Preis und Abschlussdatum nennt er nicht. Die Primehost-Gründer wechseln zu Hosthub: Andreas Meladianos, bisher CEO von Primehost, der seit 2019 eine Firma für Kurzzeitvermietung in Griechenland führt, sowie die KI-Forscher Polykarpos Meladianos (Doktorat an der Wirtschaftsuniversität Athen) und Konstantinos Skianis (Doktorat an der École Polytechnique). Die griechische Startup-Seite Startupper und Traveldailynews geben die Pressemitteilung wieder; einen unabhängigen Bericht fand die Redaktion nicht.",
+    "Hosthub wurde 2018 gegründet und wird nach eigenen Angaben von Verwaltern in 112 Ländern genutzt. Den AI Co-host nutzen laut Blog «hundreds of hospitality businesses across thousands of properties». Er beantwortet Standardfragen rund um die Uhr und ruft das Team, wenn ein Mensch nötig ist. Caravitis nennt das nächste Ziel an einem Beispiel: Meldet ein Gast eine kaputte Klimaanlage, muss jemand die Reparatur organisieren und den Gast informieren. Das passiere heute meist per Telefon und Nachrichten ausserhalb des Systems; künftig soll die KI den grössten Teil dieser Koordination übernehmen, von der Zuweisung bis zur Erledigung. Ein Datum dafür nennt er nicht.",
+    "Alle Zahlen stammen vom Unternehmen. Die 90 Prozent sind nicht unabhängig geprüft, und Hosthub sagt nicht, wie es eine beantwortete Frage zählt."
+   ],
+   "from_memory": "Am 17. September 2026 übernahm Guesty den französischen PMS-Anbieter Smily, früher BookingSync (Guesty-Pressemitteilung, im Gedächtnis seit dem 23. November).",
+   "my_read": "Der Deal ist klein, aber er zeigt, wohin die PMS-Anbieter mit KI wollen: von der Antwort auf die Gästefrage zur Aufgabe, die daraus folgt, also Reparatur, Reinigung, Handwerker, Rückmeldung an den Gast. Das ist genau die Strecke zwischen Gästekommunikation und Aufgabenplanung, die ein PMS mit eigenem Betriebsmodul abdeckt. Für Elev8 ist Hosthub vor allem als Muster interessant: Ein Channel Manager holt sich die KI-Entwickler ins Haus, mit denen er seit Anfang 2024 zusammenarbeitet, statt die KI weiter über einen Partner zu beziehen. Für die These «PMS-Konsolidierung» zählt der Deal nach Einschätzung der Redaktion nicht: Primehost ist kein PMS, und Hosthub ist kein grosser Anbieter. Die These bleibt bei 60 Prozent.",
+   "sources": [
+    "Hosthub-Blog",
+    "Startupper",
+    "Traveldailynews"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 1,
+    "depth": 2,
+    "total": 8
+   },
+   "body": "Hosthub-Mitgründer Alexander Caravitis gab den Vertrag am 30. November im Firmenblog bekannt. Unterzeichnet ist der Vertrag; Preis und Abschlussdatum nennt er nicht. Die Primehost-Gründer wechseln zu Hosthub: Andreas Meladianos, bisher CEO von Primehost, der seit 2019 eine Firma für Kurzzeitvermietung in Griechenland führt, sowie die KI-Forscher Polykarpos Meladianos (Doktorat an der Wirtschaftsuniversität Athen) und Konstantinos Skianis (Doktorat an der École Polytechnique). Die griechische Startup-Seite Startupper und Traveldailynews geben die Pressemitteilung wieder; einen unabhängigen Bericht fand die Redaktion nicht.\n\nHosthub wurde 2018 gegründet und wird nach eigenen Angaben von Verwaltern in 112 Ländern genutzt. Den AI Co-host nutzen laut Blog «hundreds of hospitality businesses across thousands of properties». Er beantwortet Standardfragen rund um die Uhr und ruft das Team, wenn ein Mensch nötig ist. Caravitis nennt das nächste Ziel an einem Beispiel: Meldet ein Gast eine kaputte Klimaanlage, muss jemand die Reparatur organisieren und den Gast informieren. Das passiere heute meist per Telefon und Nachrichten ausserhalb des Systems; künftig soll die KI den grössten Teil dieser Koordination übernehmen, von der Zuweisung bis zur Erledigung. Ein Datum dafür nennt er nicht.\n\nAlle Zahlen stammen vom Unternehmen. Die 90 Prozent sind nicht unabhängig geprüft, und Hosthub sagt nicht, wie es eine beantwortete Frage zählt.",
+   "stat_text": "fast 90% der Gästefragen beantwortet Hosthubs AI Co-host laut Hosthub selbst (Hosthub-Blog, 30. November)",
+   "desk": [
+    "Stack"
+   ]
+  }
+ ],
+ "heard": [],
+ "in_brief": [
+  {
+   "kicker": "Regulierung · Graubünden",
+   "headline": "Davos sagt knapp Ja zu Hürden bei der Umwandlung in Ferienwohnungen",
+   "text": "Am 29. November nahm Davos die Teilrevision seines Zweitwohnungsgesetzes mit 52,51 Prozent Ja an. In Häusern mit mindestens vier altrechtlichen Wohnungen, also vor dem 11. März 2012 gebaut, muss bei Umbau, Abbruch oder Aufteilung in Stockwerkeigentum mindestens die Hälfte der Fläche Erstwohnraum bleiben. Die Hälfte davon lässt sich mit 4500 Franken pro Quadratmeter ablösen, mit 3200 Franken, wenn die Wohnungen dauerhaft touristisch vermietet werden, auch privat (Abstimmungsbotschaft der Gemeinde). In Kraft tritt die Regel erst nach Genehmigung durch die Bündner Regierung; eine Beschwerde beim Obergericht ist hängig.",
+   "sources": [
+    "SRF",
+    "swissinfo (Keystone-SDA)",
+    "Gemeinde Davos"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Deutschland",
+   "headline": "Winterberg verlangt eine Genehmigung für neue Ferienwohnungen",
+   "text": "Laut Radio Sauerland braucht seit dem 1. Dezember eine Genehmigung, wer in Winterberg Dauerwohnraum in eine Ferienwohnung umwandelt, vor allem bei mehr als 90 Tagen Kurzzeitvermietung im Jahr. Die Satzungen nach dem nordrhein-westfälischen Wohnraumstärkungsgesetz gelten in der Kernstadt und acht Dörfern; vorher genehmigte, durchgehend genutzte Ferienwohnungen haben Bestandsschutz. Am 8. Dezember lädt die Winterberg Touristik und Wirtschaft GmbH Vermieter zu einer Informationsveranstaltung. Ab 1. Mai 2027 muss laut Radio Sauerland in jedem Inserat eine Wohnraum-ID stehen. Das Inkrafttreten stützt sich auf diesen einen Bericht; die Satzung selbst fand die Redaktion nicht, die Pläne bestätigt eine Mitteilung der Stadt vom September.",
+   "sources": [
+    "Radio Sauerland",
+    "Stadt Winterberg (dein-hsk)"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Booking.com · Frankreich",
+   "headline": "Gericht in Nancy verurteilt Booking.com zu 863 000 Euro Kurtaxe-Busse",
+   "text": "Das Tribunal judiciaire de Nancy entschied am 20. Oktober in zwei Verfahren der Métropole du Grand Nancy: 75 000 Euro für Fehler in sechs Halbjahresmeldungen 2023 bis 2025, 780 000 Euro für 390 Fälle, in denen Booking.com die Taxe de séjour bei privaten Gastgebern nicht einzog, je 2000 Euro, dazu 8000 Euro Kosten. Booking.com muss zudem alle Buchungen in der Metropole von Juli 2021 bis Juni 2025 offenlegen und will Berufung einlegen. Das Urteil vom 20. Oktober ist sechs Wochen alt, die Berichte sind vom 30. Oktober; diese Zeitung meldet es zum ersten Mal.",
+   "sources": [
+    "L'Echo Touristique (AFP)",
+    "La Gazette France"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Irland",
+   "headline": "Irlands Registerfrist: 31. Januar oder 2. Februar",
+   "text": "Folge zur Geschichte von gestern: Das Register sollte heute öffnen; eine Bestätigung der Behörden fand die Redaktion bis Redaktionsschluss nicht. Für die Frist der Gastgeber nennt das Ministerium «zwei Monate», Clare FM den 2. Februar, die Irish Times den 31. Januar. Diese Zeitung nennt kein festes Datum, bis Fáilte Ireland eines bestätigt. Dublin City Council sagt, seit 2019 habe es die Nutzung von über 2500 illegalen Ferienwohnungen gestoppt; rund 3500 weitere könnten die Regeln verletzen. Die 2500 sind laut Irish Times eine Gesamtzahl seit Einführung der Planungsregeln 2019, keine neue Razzia.",
+   "sources": [
+    "Irish Times",
+    "Clare FM",
+    "DETE"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Italien",
+   "headline": "Italiens Kurtaxe bringt über eine Milliarde Euro, Verbände wollen Reform",
+   "text": "Die Imposta di soggiorno brachte 2025 1,172 Milliarden Euro, 2026 möglicherweise über 1,3 Milliarden. 1411 von rund 8000 Gemeinden erheben sie, 37 davon neu in diesem Jahr. Weil viele Städte feste Beträge verlangen, trifft sie günstige Zimmer stärker: In Florenz macht sie laut einer Simulation des Instituts JFC (Dreisternehotel, 6 Euro pro Person und Nacht) 5,3 Prozent eines Zimmerpreises von 114 Euro aus, 1,5 Prozent bei 413 Euro. Federalberghi und der Gemeindeverband ANCI fordern eine Reform, Assohotel kritisiert das Ungleichgewicht; ein Entscheid oder Datum fehlt. Bei Ferienwohnungen zieht der Vermieter die Abgabe ein.",
+   "sources": [
+    "Berliner Morgenpost"
+   ]
+  },
+  {
+   "kicker": "Märkte · Bali",
+   "headline": "Bali: 0,8 Prozent weniger Auslandsgäste bis Oktober, Inlandreisen wachsen",
+   "text": "Laut Statistikamt BPS Bali kamen von Januar bis Oktober 5 845 504 ausländische Gäste, 0,8 Prozent weniger als im Vorjahr. Australien wuchs um 7,77 Prozent auf 1,47 Millionen, China um 7,33 Prozent; Indien, Grossbritannien und Frankreich verloren je rund 7 Prozent. Im Oktober kamen 608 376 Gäste, 2,27 Prozent mehr als im Oktober 2025. BPS hofft, dass das Jahr mit November und Dezember das Vorjahresniveau von 6,9 Millionen mindestens erreicht; als Bremse nennt es den Nahost-Krieg und Flugstreichungen. Die Inlandreisen nach und in Bali stiegen bis Oktober um 2,86 Prozent auf 22,7 Millionen; im Oktober kamen nur 448 593 von 2,29 Millionen von ausserhalb Balis.",
+   "sources": [
+    "Antara",
+    "NusaBali"
+   ]
+  },
+  {
+   "kicker": "Vertrieb · Zahlungen",
+   "headline": "Fintech Flex kauft das Hotel-Buchungs-Startup Selfbook",
+   "text": "Flex übernimmt Selfbook, das Hotels Buchung und Zahlung auf der eigenen Website anbietet; einen Preis nennt Skift nicht. Laut Flex wickelte Selfbook bisher rund 4,2 Milliarden Dollar Hotelbuchungen ab. 2022 war Selfbook nach einer Serie-A-Runde von 40 Millionen Dollar 300 Millionen wert. Ferienwohnungen betrifft der Deal nicht direkt. Einziger Bericht ist Skift.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "KI · Schweiz",
+   "headline": "Schweizer Tourismusorganisationen nutzen KI, aber ohne Strategie",
+   "text": "Eine Umfrage des Verbands Schweizer Tourismusmanager VSTM unter 59 Teilnehmenden, meist Geschäftsführer von Tourismusorganisationen, zeigt laut htr: 85 Prozent setzen KI mindestens regelmässig ein, strategisch ist sie aber kaum verankert. Mehr als den frei lesbaren Anfang des Artikels konnte die Redaktion nicht lesen; Zahlen zu den gefragten Kompetenzen fehlen deshalb hier.",
+   "sources": [
+    "htr.ch"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Deutschland und Österreich: Österreich mit Rekordsommer, Deutschland tritt an Ort",
+  "deck": "Mittwoch ist Deutschland- und Österreich-Tag. Österreich meldet für den Sommer 2,7 Prozent mehr Nächtigungen und einen neuen Rekord. Deutschland wächst bis September um 0,6 Prozent. Für den Winter melden 44 Prozent der österreichischen Betriebe eine schwächere Buchungslage.",
+  "stat": {
+   "num": "85,7 Mio.",
+   "text": "Nächtigungen in Österreich im Sommer Mai bis Oktober 2026, +2,7 Prozent zum Rekord 2025 (Statistik Austria, vorläufig, 25. November)"
+  },
+  "paragraphs": [
+   "Österreich. Von Mai bis Oktober zählte Statistik Austria 85,68 Millionen Nächtigungen und 28,18 Millionen Ankünfte (+4,0 Prozent). Ausländische Gäste legten um 3,2 Prozent zu, inländische um 1,5 Prozent; Gäste aus Deutschland kamen auf 32,52 Millionen Nächte (+1,5 Prozent). Tirol erreichte 23,66 Millionen (+2,3 Prozent), Wien 11,22 Millionen (+3,8 Prozent), wobei Wiens Oktoberwerte wegen eines technischen Problems im Meldesystem mit Vorjahreswerten geschätzt sind. Die endgültigen Zahlen folgen Anfang Dezember.",
+   "Deutschland. Destatis meldet für September 48,9 Millionen Übernachtungen, 0,8 Prozent mehr als im Vorjahr; ausländische Gäste wuchsen um 4,8 Prozent, inländische blieben gleich. Von Januar bis September waren es 389,8 Millionen, 0,6 Prozent über dem Rekord des Vorjahres. Diese Monatszahlen erfassen nur Betriebe ab zehn Betten und damit die meisten Ferienwohnungen nicht. Für 2025 zählte Destatis über Airbnb, Booking.com und Expedia 68,3 Millionen Übernachtungen in deutschen Ferienwohnungen und -häusern, 13 Prozent mehr als 2024; 94 Prozent davon in Unterkünften unter zehn Betten. Laut AirDNA war Deutschland im Sommer 2026 ein Schwachpunkt Europas: 30,5 Prozent des europäischen Rückgangs an Übernachtungen in Ferienwohnungen entfielen auf Deutschland, 68,8 Prozent auf Spanien (To Vima, September).",
+   "Der Winter. Österreich Werbung erwartet 21,7 Millionen Ankünfte, 1,5 Prozent mehr als im Vorjahr. In einer Blitzumfrage der Wirtschaftskammer meldeten im Oktober 44 Prozent der Betriebe eine schwächere Buchungslage, 42 Prozent eine stabile, 14 Prozent eine bessere. Laut der Studie von Österreich Werbung beginnen 36 Prozent der Österreich-Gäste die Planung erst zwei bis vier Wochen vor der Abreise, 13 Prozent in der letzten Woche. Aktuelle Buchungsstände für Weihnachten und Silvester fand die Redaktion weder für Deutschland noch für Österreich."
+  ],
+  "outlook": "Einschätzung der Redaktion. Wenn fast die Hälfte der Österreich-Gäste erst in den letzten vier Wochen vor der Abreise plant, zählen im Dezember und Januar Preis und Verfügbarkeit von Woche zu Woche mehr als ein früher Buchungsstand; ein schwacher Stand im Oktober ist noch kein schwacher Winter. Bei den Regeln kommt in den nächsten drei Monaten viel zusammen: Wien verlangt ab 1. Jänner die Registrierung (Übergang bis 31. März), Niederösterreich erhöht die Nächtigungstaxe, Tirol plant die Registrierung im ersten Quartal, und in Deutschland zeigt Winterberg, wie Gemeinden mit Landesgesetzen Ferienwohnungen bewilligungspflichtig machen (Kurz notiert). Laut Radio Sauerland könnte ein geplantes NRW-Gesetz die genehmigungsfreie Grenze von 90 auf 56 Nächte senken; ein Entwurf liegt der Redaktion nicht vor. Für Verwalter in beiden Ländern heisst das: mehr Pflichtfelder pro Einheit, nicht weniger Gäste.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "2. Dezember · Irland · beschlossen · Öffnung unbestätigt",
+    "headline": "Register öffnet, Frist rund zwei Monate",
+    "text": "Frist 31. Januar oder 2. Februar, je nach Quelle. Siehe Kurz notiert.",
+    "sources": [
+     "DETE",
+     "Irish Times",
+     "Clare FM"
+    ]
+   },
+   {
+    "kicker": "2. Dezember · EU · Beratung · Ergebnis offen",
+    "headline": "Affordable Housing Act: Richtlinie statt Verordnung?",
+    "text": "Die irische Präsidentschaft wollte die Mitgliedstaaten heute fragen. Ein Bericht über das Ergebnis lag bis Redaktionsschluss nicht vor.",
+    "sources": [
+     "Agence Europe"
+    ]
+   },
+   {
+    "kicker": "3. Dezember · EU · vorgeschlagen · neu",
+    "headline": "Ausschuss der Regionen soll zum Affordable Housing Act Stellung nehmen",
+    "text": "Frist laut Vermerk des Ratssekretariats vom September; ob der Ausschuss der Ständigen Vertreter das beschlossen hat, ist offen.",
+    "sources": [
+     "Rat der EU (ST 13556/26)"
+    ]
+   },
+   {
+    "kicker": "seit 1. Dezember · Winterberg · in Kraft (ein Bericht) · neu",
+    "headline": "Genehmigungspflicht für Ferienwohnungen, Infoabend am 8. Dezember",
+    "text": "Siehe Kurz notiert.",
+    "sources": [
+     "Radio Sauerland"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "HDCN, HSN, HDI und Hausregeln (hier am 1. Dezember).",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Wien · beschlossen",
+    "headline": "Registrierungspflicht (WKVRG), Übergangsfrist bis 31. März",
+    "text": "Ohne Nummer kein Inserat; Plattformen müssen sperren.",
+    "sources": [
+     "Stadt Wien"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Niederösterreich · beschlossen",
+    "headline": "Nächtigungstaxe steigt auf 3,10 und 2,70 Euro",
+    "text": "In Kurortgemeinden 3,10 statt 3,00 Euro, sonst 2,70 statt 2,60 Euro pro Nacht.",
+    "sources": [
+     "Land Niederösterreich"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Norwegen, Amsterdam, Polen · beschlossen, Polen geplant",
+    "headline": "Neue und höhere Touristenabgaben",
+    "text": "Amsterdam 16 statt 12 Prozent; 3 Prozent in Tromsø, Vågan und Stranda; Polen voraussichtlich höchstens 5 Złoty.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Bali · festgelegt",
+    "headline": "Mindestlohn steigt um 42,15 Prozent",
+    "text": "Provinz 4 559 287 Rupiah. Die Notenbank BI hält den Anstieg für tragbar für den Tourismus; berechnet hat sie die Wirkung noch nicht.",
+    "sources": [
+     "CNBC Indonesia",
+     "Antara"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Spanien · in Kraft · neu",
+    "headline": "Neue Besteuerung der Eigennutzung von Ferienwohnungen durch Nichtansässige",
+    "text": "Neue Skala für das unterstellte Einkommen; Datum laut Idealista. Siehe Seite 2.",
+    "sources": [
+     "Idealista"
+    ]
+   },
+   {
+    "kicker": "2027 · Spanien · beschlossen, je Gemeinde · neu",
+    "headline": "IBI-Zuschlag bis 150 Prozent auf Ferienwohnungen",
+    "text": "Nur in angespannten Zonen und nur mit Gemeindeverordnung. Siehe Seite 2.",
+    "sources": [
+     "BOE",
+     "Idealista"
+    ]
+   },
+   {
+    "kicker": "frühestens Anfang 2027 · Bern · beschlossen, Datum offen",
+    "headline": "Lex Airbnb für die Altstadt",
+    "text": "Höchstens 90 Logiernächte pro Jahr für Zweitwohnungen in bestimmten Geschossen.",
+    "sources": [
+     "Baublatt"
+    ]
+   },
+   {
+    "kicker": "Datum offen · Davos · beschlossen · neu",
+    "headline": "Wohnungskompromiss im Zweitwohnungsgesetz",
+    "text": "Gilt nach Genehmigung durch die Bündner Regierung. Siehe Kurz notiert.",
+    "sources": [
+     "Gemeinde Davos",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "4. Jänner · Zürich · Frist",
+    "headline": "Gegenvorschlag zur Airbnb-Initiative",
+    "text": "Die Initiative zielt auf 90 Nächte im Jahr. Siehe Seite 1.",
+    "sources": [
+     "Stadt Zürich",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "Jänner · Bilbao · beschlossen",
+    "headline": "Touristenabgabe bis 6,50 Euro pro Nacht",
+    "text": "Für Ferienwohnungen.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "19. Jänner · Griechenland · Verfahren",
+    "headline": "Wettbewerbskommission berät über Booking.com",
+    "text": "Teil der Klagen von Hotels gegen Booking.com.",
+    "sources": [
+     "Hellenic Competition Commission (via Protothema)"
+    ]
+   },
+   {
+    "kicker": "25. Jänner · Glasgow · beschlossen",
+    "headline": "5 Prozent Besucherabgabe",
+    "text": "Abgabe auf den Übernachtungspreis.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "31. Jänner · EU · jährliche Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Datum aus der jährlichen Frist abgeleitet.",
+    "sources": [
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1. Quartal 2027 · Tirol · geplant",
+    "headline": "Registrierungspflicht nach EU-Verordnung",
+    "text": "Gesetzestext, Datum und Strafen sind nicht veröffentlicht.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "Februar · Irland · beschlossen",
+    "headline": "Registrierungsnummer in jedem Inserat",
+    "text": "Laut Ministerium ab Februar 2027.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "Mitte Februar · Zürich · Vollzug · neu",
+    "headline": "Taskforce gegen Kurzzeitvermietung komplett",
+    "text": "Die fünfte Stelle wird besetzt. Siehe Seite 1.",
+    "sources": [
+     "Stadt Zürich (via Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "15. Februar · Booking.com · beschlossen",
+    "headline": "Bewertungs-iFrame wird abgeschaltet",
+    "text": "Ersatz ist die Guest Review API.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "2027, Datum offen · Kroatien · vorgeschlagen",
+    "headline": "Registrierungsnummern nach EU-Verordnung",
+    "text": "Laut Tourismusministerium nicht vor Anfang 2027.",
+    "sources": [
+     "Croatia Week"
+    ]
+   }
+  ],
+  "sources": [
+   "Statistik Austria",
+   "Destatis",
+   "Österreich Werbung",
+   "WKÖ",
+   "AirDNA (To Vima)"
+  ]
+ },
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.7,
+   "move": "→",
+   "why": "Keine neue Massnahme zur Registrierung; die Zahlen von BPS betreffen Ankünfte, nicht Lizenzen."
+  },
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Hosthub sagt, sein KI-Co-Host beantworte fast 90 Prozent der Gästefragen; Hosthub gehört nicht zu den fünf Anbietern, an denen die These gemessen wird."
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.6,
+   "move": "→",
+   "why": "Hosthub kauft Primehost, aber ein KI-Startup ist kein PMS, und Hosthub ist kein grosser Anbieter. Zählt nicht."
+  }
+ ],
+ "letter": "Zürich und Spanien stehen heute vorn, weil beide Regeln den Eigentümer treffen und nicht die Buchung. Hat Elev8 Kunden mit Wohnungen in Zürcher Wohnzonen oder in spanischen Städten? Und soll die Zeitung kleine Deals wie Hosthub weiter als Geschichte bringen, oder nur noch Übernahmen grosser Anbieter?",
+ "links": [
+  {
+   "url": "https://www.moneycab.com/dossiers/stadt-zuerich-zaehlt-immer-mehr-business-apartments/",
+   "title": "Moneycab (Keystone-SDA): Stadt Zürich zählt immer mehr Business-Apartments"
+  },
+  {
+   "url": "https://www.srf.ch/news/schweiz/kurzer-aufenthalt-hohe-preise-stadt-zuerich-zaehlt-immer-mehr-business-wohnungen",
+   "title": "SRF: Stadt Zürich zählt immer mehr Business-Wohnungen"
+  },
+  {
+   "url": "https://www.20min.ch/story/stadt-zuerich-691-anzeigen-aus-der-bevoelkerung-aus-fuer-tausende-airbnbs-103672850",
+   "title": "20 Minuten: 691 Anzeigen aus der Bevölkerung"
+  },
+  {
+   "url": "https://www.tagesanzeiger.ch/airbnb-in-zuerich-tausende-apartments-geraten-unter-druck1-382420134343",
+   "title": "Tages-Anzeiger: Tausende Businessapartments geraten unter Druck"
+  },
+  {
+   "url": "https://www.nau.ch/politik/regional/in-bern-soll-airbnb-nicht-mehr-als-wohnung-gelten-67198587",
+   "title": "nau.ch: In Bern soll Airbnb nicht mehr als «Wohnung» gelten"
+  },
+  {
+   "url": "https://www.htr.ch/story/hotellerie/bern-kann-lex-airbnb-ab-2027-in-kraft-setzen-47091",
+   "title": "htr: Bern kann Lex Airbnb ab 2027 in Kraft setzen"
+  },
+  {
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823",
+   "title": "BOE: Real Decreto-ley 29/2026 (konsolidierter Text)"
+  },
+  {
+   "url": "https://www.idealista.com/en/news/legal-advice-in-spain/2026/12/01/927164-spain-s-housing-decree-brings-new-rules-for-landlords-and-holiday-let-owners",
+   "title": "Idealista: Spain’s housing decree brings new rules for landlords and holiday-let owners"
+  },
+  {
+   "url": "https://skift.com/2026/12/01/spain-election-impact-tourism/",
+   "title": "Skift: Spain’s Right-Wing Win"
+  },
+  {
+   "url": "https://www.hosthub.com/blog/hosthub-acquires-primehost/",
+   "title": "Hosthub: Primehost is joining Hosthub"
+  },
+  {
+   "url": "https://startupper.gr/deals/288088/hosthub-exagorazei-tin-elliniki-primehost-ai-kai-enischyei-me-techniti-noimosyni-ti-diacheirisi-katalymaton/",
+   "title": "Startupper: Hosthub übernimmt Primehost AI"
+  },
+  {
+   "url": "https://www.srf.ch/news/abstimmung-gemeinde-davos-mehr-huerden-bei-der-umwandlung-in-eine-ferienwohnung",
+   "title": "SRF: Davos sagt Ja zu mehr Hürden"
+  },
+  {
+   "url": "https://www.swissinfo.ch/ger/davos-schr%C3%A4nkt-zweitwohnungs-umwandlung-st%C3%A4rker-ein/92456195",
+   "title": "swissinfo (Keystone-SDA): Davos schränkt Zweitwohnungs-Umwandlung ein"
+  },
+  {
+   "url": "https://www.gr.ch/DE/publikationen/abstimmungenwahlen/abstimmungen/Lists/GemeindeVorlagenUpload/Attachments/89/Abstimmungsbotschaft_Gemeinde_Davos_zur_Volksabstimmung_vom_29112026.pdf",
+   "title": "Gemeinde Davos: Abstimmungsbotschaft 29. November 2026"
+  },
+  {
+   "url": "https://www.radiosauerland.de/artikel/massnahmen-gegen-zu-viele-ferienwohnungen-in-winterberg-2820441",
+   "title": "Radio Sauerland: Massnahmen gegen zu viele Ferienwohnungen in Winterberg"
+  },
+  {
+   "url": "https://www.dein-hsk.de/news/im-hsk-entdeckt/stadt-winterberg-plant-zweckentfremdungssatzungen-fuer-wohnraum",
+   "title": "Stadt Winterberg (dein-hsk): Zweckentfremdungssatzungen"
+  },
+  {
+   "url": "https://www.lechotouristique.com/france/taxe-de-sejour-booking-com-condamnee-a-verser-plus-de-800-000-euros-a-la-metropole-de-nancy",
+   "title": "L'Echo Touristique: Booking.com condamnée à Nancy"
+  },
+  {
+   "url": "https://www.lagazettefrance.fr/article/la-metropole-du-grand-nancy-fait-condamner-la-plateforme-booking-com",
+   "title": "La Gazette France: Grand Nancy fait condamner Booking.com"
+  },
+  {
+   "url": "https://www.irishtimes.com/ireland/dublin/2026/12/01/more-than-2500-illegal-holiday-lets-closed-down-in-dublin/",
+   "title": "Irish Times: More than 2,500 illegal holiday homes closed down in Dublin"
+  },
+  {
+   "url": "https://www.clare.fm/news/claims-hundreds-of-clare-airbnb-hosts-will-be-shut-down-tomorrow/",
+   "title": "Clare FM: Clare Airbnb hosts"
+  },
+  {
+   "url": "https://enterprise.gov.ie/en/news-and-events/department-news/2026/november/20261127.html",
+   "title": "DETE: National Short-Term Letting Register to open on Wednesday"
+  },
+  {
+   "url": "https://www.morgenpost.de/wirtschaft/article413766709/guenstigeres-hotel-teurerer-urlaub-italien-kurtaxe-sorgt-fuer-frust.html",
+   "title": "Berliner Morgenpost: Italien-Kurtaxe sorgt für Frust"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/420487/bps-bali-prakirakan-kedatangan-wisman-2026-tak-beda-jauh-dari-2025",
+   "title": "Antara: BPS Bali zu den Auslandsankünften 2026"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/237901/pasar-domestik-topang-pariwisata-bali",
+   "title": "NusaBali: Pasar domestik topang pariwisata Bali"
+  },
+  {
+   "url": "https://bali.antaranews.com/amp/berita/420507/bi-kenaikan-signifikan-ump-bali-4215-persen-berpotensi-dongkrak-konsumsi",
+   "title": "Antara: BI zur UMP Bali +42,15 Prozent"
+  },
+  {
+   "url": "https://skift.com/2026/12/01/hotel-tech-startup-selfbook-acquired-by-flex-as-fintech-pushes-deeper-into-travel/",
+   "title": "Skift: Selfbook acquired by Flex"
+  },
+  {
+   "url": "https://www.htr.ch/story/tourismus/ki-erfordert-neue-kompetenzen-47254",
+   "title": "htr: KI erfordert neue Kompetenzen"
+  },
+  {
+   "url": "https://www.statistik.at/fileadmin/announcement/2026/11/20261125AnkuenfteNaechtigungenOktober2026.pdf",
+   "title": "Statistik Austria: Sommersaison 2026"
+  },
+  {
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_394_45412.html",
+   "title": "Destatis: Tourismus im September 2026"
+  },
+  {
+   "url": "https://www.tageskarte.io/tourismus/detail/online-buchungen-fuer-ferienunterkuenfte-legten-2025-um-13-prozent-zu.html",
+   "title": "Tageskarte (Destatis): Online-Buchungen für Ferienunterkünfte 2025"
+  },
+  {
+   "url": "https://www.leadersnet.at/news/104843,fast-16-millionen-menschen-planen-fix-einen-winterurlaub-in.html",
+   "title": "Leadersnet: Österreich Werbung, Winterpotenziale"
+  },
+  {
+   "url": "https://exxpress.at/economy/ski-winter-2026-27-fast-jeder-zweite-hotelier-meldet-weniger-buchungen/",
+   "title": "eXXpress: WKÖ-Blitzumfrage Winter 2026/27"
+  },
+  {
+   "url": "https://www.tovima.com/finance/greece-airbnb-prices-rise-without-denting-summer-demand/",
+   "title": "To Vima (AirDNA): Greece Airbnb prices rise"
+  },
+  {
+   "url": "https://agenceurope.eu/en/bulletin/article/13992/9/affordable-housing-regulation-irish-eu-council-presidency-to-ask-member-states-whether-directive-would-be-better-instrument",
+   "title": "Agence Europe: Council Presidency to ask about a directive"
+  },
+  {
+   "url": "https://data.consilium.europa.eu/doc/document/ST-13556-2026-INIT/en/pdf",
+   "title": "Rat der EU: ST 13556/26, Konsultation des Ausschusses der Regionen"
+  },
+  {
+   "url": "https://www.wien.gv.at/pdf/ma06/ortstaxe-faq.pdf",
+   "title": "Stadt Wien: FAQ Ortstaxe"
+  },
+  {
+   "url": "https://noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Naechtigungstaxensaetze_2027.pdf",
+   "title": "Land Niederösterreich: Nächtigungstaxensätze 2027"
+  },
+  {
+   "url": "https://de.euronews.com/2026/11/30/urlaub-in-europa-2027-neue-einreiseregeln-und-hohere-touristensteuern",
+   "title": "Euronews: Urlaub in Europa 2027"
+  },
+  {
+   "url": "https://www.cnbcindonesia.com/news/20261127110454-4-788982/sah-bali-ketok-umk-2027-tertinggi-rp49-juta-bukan-di-denpasar",
+   "title": "CNBC Indonesia: UMK Bali 2027"
+  },
+  {
+   "url": "https://www.ots.at/presseaussendung/OTS_20261117_OTS0076/oehv-begruesst-registrierungspflicht-fuer-kurzzeitvermieter-wien-ist-vorreiter",
+   "title": "ÖHV: Registrierungspflicht, Wien ist Vorreiter"
+  },
+  {
+   "url": "https://www.croatiaweek.com/croatia-short-term-rental-registration-numbers-2027/",
+   "title": "Croatia Week: Registration numbers 2027"
+  },
+  {
+   "url": "https://www.bdo.nl/en-gb/insights/dac7-deadline-31-january-2026-key-actions-for-eu-and-noneu-platform-operators-tale-intsco-itls",
+   "title": "BDO: DAC7 deadline 31 January"
+  },
+  {
+   "url": "https://www.baublatt.ch/baubranche/stadt-bern-kann-lex-airbnb-nach-langem-rechtsstreit-in-kraft-setzen-39900",
+   "title": "Baublatt: Stadt Bern kann Lex Airbnb in Kraft setzen"
+  },
+  {
+   "url": "https://developers.booking.com/connectivity/docs/deprecation-policy/deprecation-and-sunsetting",
+   "title": "Booking.com Developers: Deprecation and sunsetting"
+  }
+ ],
+ "cover_date": "Mittwoch, 2. Dezember 2026",
+ "lang": "de"
+}
