@@ -1,0 +1,641 @@
+{
+ "number": 14,
+ "date": "2026-12-03",
+ "cover_date": "Donnerstag, 3. Dezember 2026",
+ "lang": "de",
+ "stories": [
+  {
+   "kicker": "Regulierung · Deutschland",
+   "headline": "Nürnberg verlangt eine Registrierungsnummer für jede Ferienwohnung",
+   "deck": "Nach eigenen Angaben als erste Kommune in Bayern setzt Nürnberg die EU-Verordnung zu Kurzzeitvermietungsdaten um. Wer über Airbnb, Booking.com oder andere Plattformen bis zu sechs Monate am Stück vermietet, braucht vor dem Inserat eine Nummer, und die Plattformen melden der Stadt Buchungen und Übernachtungen. München will bis Anfang Januar folgen.",
+   "stat": {
+    "num": "50 000 €",
+    "text": "Höchstbusse, wenn eine Unterkunft nicht registriert ist oder die Nummer im Inserat fehlt (Stadt Nürnberg)"
+   },
+   "paragraphs": [
+    "Der Stadtrat beschloss die Änderung der Zweckentfremdungsverbotssatzung am 22. Juli; Rechtsgrundlage sind das bayerische Zweckentfremdungsgesetz und die EU-Verordnung 2024/1028. Geplant war der Start am 1. Oktober. Am 12. Oktober teilte die Stadt mit, das Verfahren verschiebe sich wegen bayernweiter Verzögerungen bei der IT-Software; Vermieter müssten vorerst nichts tun. Die Zweckentfremdungsseite der Stadt nennt jetzt den 1. Dezember, die Agentur dpa meldete am 2. Dezember mit Berufung auf die Stadt, die Pflicht gelte «ab sofort». Nach Angaben der Stadt ist Nürnberg damit die erste Kommune in Bayern mit einer solchen Pflicht.",
+    "Die Pflicht gilt für jede Unterkunft im Stadtgebiet, die über Online-Plattformen gegen Entgelt für bis zu sechs Monate am Stück vermietet wird, privat oder gewerblich. Die Registrierung ist kostenlos und muss vor der Veröffentlichung des Inserats online erfolgen. Jede Wohneinheit bekommt eine eigene Nummer, die im Inserat stehen muss. Auch wer die selbst bewohnte Wohnung höchstens acht Wochen im Jahr vermietet, was genehmigungsfrei bleibt, braucht die Nummer. Sie ersetzt keine Genehmigung nach der Zweckentfremdungssatzung. Die Plattformen liefern der Stadt regelmässig Daten zu Unterkunft, Gastgebern, Buchungen und Übernachtungen. Wer ohne Nummer vermietet, riskiert bis 50 000 Euro; die Stadt kann die Nummer widerrufen und die Löschung oder Sperrung des Inserats anordnen. Zweckentfremdung ohne Genehmigung kostet bis 500 000 Euro.",
+    "Wie viele Wohnungen betroffen sind, sagt die Stadt nicht. Seit 2019 hat sie nach eigenen Angaben 484 Zweckentfremdungen verhindert oder beendet; rund 47 Prozent der betroffenen Wohneinheiten und Anträge betrafen Ferienwohnungen, Monteurunterkünfte und Ähnliches. Der Vollzug wurde um zwei Vollzeitstellen verstärkt. Bürgermeister Nasser Ahmed (SPD) sagte laut dpa, legale Vermietungen sollten nicht verhindert werden. München hat im Sommer eine ähnliche Pflicht beschlossen; laut dem Sozialreferat soll sie bis spätestens Anfang Januar umgesetzt sein (dpa).",
+    "Die Geschichte stützt sich auf die Stadt Nürnberg als Primärquelle (Mitteilungen vom 23. Juli und 12. Oktober, Verfahrensseite, Zweckentfremdungsseite) und auf dpa (via Onetz); MarktSpiegel gibt die Mitteilung der Stadt wieder. Offen ist das genaue Startdatum: Die Stadt nannte zuerst den 1. Oktober, dann keinen Termin, jetzt den 1. Dezember."
+   ],
+   "from_memory": "Wien verlangt ab 1. Jänner 2027 eine Registrierung, für bestehende Inserate mit Übergangsfrist bis 31. März; Plattformen müssen Angebote ohne Nummer unterbinden, die Busse beträgt bis 50 000 Euro pro Verstoss (Stadt Wien und Protokoll des Wiener Landtags, im Gedächtnis seit 18. und 20. November).",
+   "my_read": "Die Nummer ist in Nürnberg nicht nur ein Pflichtfeld im Inserat. Sie verknüpft das Inserat mit den Buchungsdaten, die die Plattformen der Stadt liefern. Die Stadt nennt als Ziel Transparenz über die Zahl der Angebote, nicht die Kontrolle einzelner Vermieter. Nach Einschätzung der Redaktion könnte die Stadt mit diesen Daten aber erstmals ohne Anzeige aus der Nachbarschaft sehen, wie viele Nächte eine Einheit vermietet ist; ob sie das tut und ob die Daten die selbst bewohnte Wohnung erkennen lassen, sagen die Quellen nicht. Dass die Verschiebung an einer bayernweiten IT-Software lag, zeigt nur, dass andere Städte vor demselben Problem stehen; München nennt Anfang Januar. Für Elev8 und dessen Kunden heisst das: In den nächsten Monaten kommen die Pflichtnummern pro Einheit in kurzer Folge, Nürnberg jetzt, Wien und laut Sozialreferat München im Januar, Irland im Februar (Ministerium), Winterberg mit der Wohnraum-ID im Mai (Radio Sauerland, hier am 2. Dezember), jede mit eigener Behörde. Wer Inseratsinhalte an Airbnb und Booking.com ausspielt, trägt dann pro Einheit eine Nummer mit, die je nach Ort von einer anderen Behörde stammt und widerrufen werden kann. Ob Elev8 Kunden in Nürnberg hat, sagen die öffentlichen Quellen nicht.",
+   "sources": [
+    "Stadt Nürnberg",
+    "dpa (Onetz)",
+    "MarktSpiegel"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 1,
+    "depth": 2,
+    "total": 9
+   },
+   "body": "Der Stadtrat beschloss die Änderung der Zweckentfremdungsverbotssatzung am 22. Juli; Rechtsgrundlage sind das bayerische Zweckentfremdungsgesetz und die EU-Verordnung 2024/1028. Geplant war der Start am 1. Oktober. Am 12. Oktober teilte die Stadt mit, das Verfahren verschiebe sich wegen bayernweiter Verzögerungen bei der IT-Software; Vermieter müssten vorerst nichts tun. Die Zweckentfremdungsseite der Stadt nennt jetzt den 1. Dezember, die Agentur dpa meldete am 2. Dezember mit Berufung auf die Stadt, die Pflicht gelte «ab sofort». Nach Angaben der Stadt ist Nürnberg damit die erste Kommune in Bayern mit einer solchen Pflicht.\n\nDie Pflicht gilt für jede Unterkunft im Stadtgebiet, die über Online-Plattformen gegen Entgelt für bis zu sechs Monate am Stück vermietet wird, privat oder gewerblich. Die Registrierung ist kostenlos und muss vor der Veröffentlichung des Inserats online erfolgen. Jede Wohneinheit bekommt eine eigene Nummer, die im Inserat stehen muss. Auch wer die selbst bewohnte Wohnung höchstens acht Wochen im Jahr vermietet, was genehmigungsfrei bleibt, braucht die Nummer. Sie ersetzt keine Genehmigung nach der Zweckentfremdungssatzung. Die Plattformen liefern der Stadt regelmässig Daten zu Unterkunft, Gastgebern, Buchungen und Übernachtungen. Wer ohne Nummer vermietet, riskiert bis 50 000 Euro; die Stadt kann die Nummer widerrufen und die Löschung oder Sperrung des Inserats anordnen. Zweckentfremdung ohne Genehmigung kostet bis 500 000 Euro.\n\nWie viele Wohnungen betroffen sind, sagt die Stadt nicht. Seit 2019 hat sie nach eigenen Angaben 484 Zweckentfremdungen verhindert oder beendet; rund 47 Prozent der betroffenen Wohneinheiten und Anträge betrafen Ferienwohnungen, Monteurunterkünfte und Ähnliches. Der Vollzug wurde um zwei Vollzeitstellen verstärkt. Bürgermeister Nasser Ahmed (SPD) sagte laut dpa, legale Vermietungen sollten nicht verhindert werden. München hat im Sommer eine ähnliche Pflicht beschlossen; laut dem Sozialreferat soll sie bis spätestens Anfang Januar umgesetzt sein (dpa).\n\nDie Geschichte stützt sich auf die Stadt Nürnberg als Primärquelle (Mitteilungen vom 23. Juli und 12. Oktober, Verfahrensseite, Zweckentfremdungsseite) und auf dpa (via Onetz); MarktSpiegel gibt die Mitteilung der Stadt wieder. Offen ist das genaue Startdatum: Die Stadt nannte zuerst den 1. Oktober, dann keinen Termin, jetzt den 1. Dezember.",
+   "stat_text": "50 000 € Höchstbusse, wenn eine Unterkunft nicht registriert ist oder die Nummer im Inserat fehlt (Stadt Nürnberg)",
+   "desk": [
+    "Lex"
+   ]
+  },
+  {
+   "kicker": "PMS · Sicherheit",
+   "headline": "Datenlecks bei Buchungssoftware: Betrüger schreiben Gästen mit echten Reservationsdaten",
+   "deck": "Seit September haben laut einer Zusammenstellung des Beraters Simon Lehmann, über die Short Term Rentalz berichtet, mindestens 13 Anbieter von Buchungs- und Hotelsoftware Vorfälle mit Gästedaten gemeldet. Das Muster gleicht sich: Gäste erhalten per WhatsApp eine Nachricht mit Namen, Aufenthalt und Buchungsnummer und einen Link, der die Reservation «bestätigen» soll.",
+   "stat": {
+    "num": "4,45 Mio.",
+    "text": "Personen, deren Buchungsdaten beim japanischen Anbieter Temairazu höchstens betroffen sein könnten, ein Abfluss ist damit nicht bestätigt (Firmenangabe vom 9. Oktober, via cybersecurity-jp.com)"
+   },
+   "paragraphs": [
+    "Short Term Rentalz veröffentlichte die Liste am 2. Dezember. Lehmann, ein Berater für Kurzzeitvermietung, nennt acht der 13 Anbieter: SuperControl, Guestline, Avantio, SECRA Bookings, Medialog, OwnerRez, RMS Cloud und Temairazu. Die übrigen fünf nennt der Artikel nicht. Betroffen sind Gäste in Grossbritannien, Spanien, Österreich, den USA, Australien, Neuseeland und Japan. Es ist nicht ein einzelnes Leck: Die Angreifer kamen über kompromittierte Mitarbeiterkonten, offen zugängliche Gästeseiten und Software-Schwachstellen. Booking.com und Airbnb werden in dem Artikel nicht genannt, Guesty, Hostaway, Smoobu und Lodgify stehen nicht auf der Liste.",
+    "Zwei Fälle sind unabhängig belegt, beide seit Oktober bekannt; neu ist die Zusammenstellung. Beim französischen Hotelsoftware-Anbieter Medialog kopierten Angreifer laut Clubic rund 135 Gigabyte Gästedaten von etwa 1500 Betrieben. Die Lücke bestand seit dem 29. Juni; die Angreifer drangen am 27. September ein, zogen die Daten am 4. und 5. Oktober ab, und Medialog schloss den Zugang am 5. Oktober. Die Datensätze enthalten Geburtsdatum, Nationalität, Adresse, Telefon und Aufenthalt bis zur Zimmernummer und zur Höhe der Anzahlung, keine Kartendaten. Gäste erhielten danach WhatsApp-Nachrichten mit ihrer echten Reservation und einem Link auf eine gefälschte Zahlungsseite. Der japanische Anbieter Temairazu bemerkte den Angriff am 21. September, als Unterkünfte verdächtige Nachrichten an ihre Gäste meldeten. Betroffen sein können Namen, Kontaktdaten, Unterkunft, Daten und Preise von bis zu rund 4,45 Millionen Personen; die Nachrichten kamen per WhatsApp, E-Mail und SMS und verlangten Kartendaten für einen «Vorab-Check-in».",
+    "Weitere Fälle kommen dazu. Der neuseeländische Anbieter Seekom bestätigte einen unbefugten Zugriff, den er am 20. November entdeckt hatte (Stuff), das südafrikanische Unternehmen Cimso informierte am 25. November das Naturreservat Grootbos über einen Einbruch (IOL). Beide gehören nicht zu den acht genannten Anbietern; ob sie unter den 13 sind, ist offen. Lehmann sagt, die Verantwortung bleibe bei den Betreibern, und empfiehlt Passkeys, eine Prüfung der API-Schlüssel, Warnungen an Gäste, einen Austauschkanal der Branche und Mindeststandards. Die Liste der 13 beruht auf einer einzigen Zusammenstellung; einen eigenen Bericht Lehmanns fand die Redaktion nicht. Medialog und Temairazu sind durch Clubic und die japanische Fachpresse unabhängig belegt, beide auf Grundlage von Firmenangaben."
+   ],
+   "from_memory": "Am 21. Oktober 2026 eröffnete die EU-Kommission ein Verfahren nach dem Digital Services Act gegen Booking.com, unter anderem wegen Phishing mit Reservations- und Gästedaten der Plattform (EU-Kommission, im Gedächtnis seit 18. November).",
+   "my_read": "Für den Gast sieht die Betrugsnachricht gleich aus, ob die Daten von Booking.com oder von der Software des Gastgebers stammen. Die Angreifer sind in der Kette nach unten gerückt, von der Plattform zu den Anbietern, die die Buchungen verwalten, und dort zu Mitarbeiterkonten und Gästeseiten. Haftbar bleibt der Betreiber: Bei Medialog muss laut Clubic das Hotel die Datenschutzbehörde informieren, nicht der Softwareanbieter. Nach Einschätzung der Redaktion werden Kunden deshalb ihre PMS-Anbieter fragen, wie Mitarbeiterkonten geschützt sind, wer API-Schlüssel hält, welche Gästeseiten Buchungsdaten zeigen und wie schnell der Anbieter einen Vorfall meldet. Das betrifft Elev8 als PMS mit eigener Gästekommunikation direkt. Ein zweiter Punkt betrifft den Kanal: WhatsApp ist zugleich der Weg der echten Gästenachrichten und der Betrüger. Je mehr Gästekommunikation automatisiert über WhatsApp läuft, desto wichtiger wird, woran ein Gast die echte Nachricht erkennt.",
+   "sources": [
+    "Short Term Rentalz",
+    "Clubic",
+    "cybersecurity-jp.com",
+    "Stuff",
+    "IOL"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 1,
+    "total": 9
+   },
+   "body": "Short Term Rentalz veröffentlichte die Liste am 2. Dezember. Lehmann, ein Berater für Kurzzeitvermietung, nennt acht der 13 Anbieter: SuperControl, Guestline, Avantio, SECRA Bookings, Medialog, OwnerRez, RMS Cloud und Temairazu. Die übrigen fünf nennt der Artikel nicht. Betroffen sind Gäste in Grossbritannien, Spanien, Österreich, den USA, Australien, Neuseeland und Japan. Es ist nicht ein einzelnes Leck: Die Angreifer kamen über kompromittierte Mitarbeiterkonten, offen zugängliche Gästeseiten und Software-Schwachstellen. Booking.com und Airbnb werden in dem Artikel nicht genannt, Guesty, Hostaway, Smoobu und Lodgify stehen nicht auf der Liste.\n\nZwei Fälle sind unabhängig belegt, beide seit Oktober bekannt; neu ist die Zusammenstellung. Beim französischen Hotelsoftware-Anbieter Medialog kopierten Angreifer laut Clubic rund 135 Gigabyte Gästedaten von etwa 1500 Betrieben. Die Lücke bestand seit dem 29. Juni; die Angreifer drangen am 27. September ein, zogen die Daten am 4. und 5. Oktober ab, und Medialog schloss den Zugang am 5. Oktober. Die Datensätze enthalten Geburtsdatum, Nationalität, Adresse, Telefon und Aufenthalt bis zur Zimmernummer und zur Höhe der Anzahlung, keine Kartendaten. Gäste erhielten danach WhatsApp-Nachrichten mit ihrer echten Reservation und einem Link auf eine gefälschte Zahlungsseite. Der japanische Anbieter Temairazu bemerkte den Angriff am 21. September, als Unterkünfte verdächtige Nachrichten an ihre Gäste meldeten. Betroffen sein können Namen, Kontaktdaten, Unterkunft, Daten und Preise von bis zu rund 4,45 Millionen Personen; die Nachrichten kamen per WhatsApp, E-Mail und SMS und verlangten Kartendaten für einen «Vorab-Check-in».\n\nWeitere Fälle kommen dazu. Der neuseeländische Anbieter Seekom bestätigte einen unbefugten Zugriff, den er am 20. November entdeckt hatte (Stuff), das südafrikanische Unternehmen Cimso informierte am 25. November das Naturreservat Grootbos über einen Einbruch (IOL). Beide gehören nicht zu den acht genannten Anbietern; ob sie unter den 13 sind, ist offen. Lehmann sagt, die Verantwortung bleibe bei den Betreibern, und empfiehlt Passkeys, eine Prüfung der API-Schlüssel, Warnungen an Gäste, einen Austauschkanal der Branche und Mindeststandards. Die Liste der 13 beruht auf einer einzigen Zusammenstellung; einen eigenen Bericht Lehmanns fand die Redaktion nicht. Medialog und Temairazu sind durch Clubic und die japanische Fachpresse unabhängig belegt, beide auf Grundlage von Firmenangaben.",
+   "stat_text": "4,45 Mio. Personen, deren Buchungsdaten beim japanischen Anbieter Temairazu höchstens betroffen sein könnten, ein Abfluss ist damit nicht bestätigt (Firmenangabe vom 9. Oktober, via cybersecurity-jp.com)",
+   "desk": [
+    "Stack"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Bali",
+   "headline": "Bali: Provinzparlament droht Villen und Hotels ohne Bewilligung mit Schliessung, laut atnews in 14 Tagen",
+   "deck": "Die Bewilligungskommission des Provinzparlaments DPRD Bali hat 17 Betreiber vorgeladen, zehn kamen. Mehreren fehlen Betriebs- oder Baubewilligungen, einige stehen nahe an Klippen, an der Küste oder an Tempeln. Laut atnews droht nach zwei Wochen die Empfehlung zur vorläufigen Schliessung.",
+   "stat": {
+    "num": "17 / 10",
+    "text": "Betreiber vorgeladen / erschienen zur Anhörung der Kommission I des DPRD Bali am 2. Dezember (NusaBali, atnews)"
+   },
+   "paragraphs": [
+    "Die Kommission I ist im Provinzparlament für Bewilligungen und Vermögen der Region zuständig; Vorsitzender ist I Nyoman Budiutama. Die Anhörung vom 2. Dezember setzt die Kontrollen eines Sonderausschusses zu Raumordnung, Vermögen und Bewilligungen fort. Mehrere Vertreter räumten fehlende Bewilligungen ein. Besprochen wurden die Unternehmensnummer NIB, das Online-Bewilligungssystem OSS, die Raumordnungsbewilligung PKKPR, die Regierungsverordnung 28/2025 und der Raumplan der Provinz (Perda 2/2023).",
+    "Die Fälle laut den Berichten: Villa Mandala mit sechs Zimmern hat keine vollständige Bewilligung und keinen Nachweis eines Gesuchs. Villa Wangen, eine Firma mit französischem Investor auf Tempelland, hat NIB und PKKPR, steht aber nahe an Klippe und Küste, mutmasslich im Schutzstreifen. Das Sternehotel Oceanic Geger hat ebenfalls beide Bewilligungen, soll aber den religiösen Mindestabstand zu einem Tempel verletzen. Der Betrieb Elkabron erschien nach drei Vorladungen nicht. Dr. Somvir nannte laut NusaBali in der Anhörung einen Mindestabstand von 3 Kilometern zu Tempeln nach dem Bhisama der Hindu-Dachorganisation, der auch mit Bewilligung gelte. atnews schreibt von einem Hotel rund 5 Meter neben einem Tempel. Uneinig sind die Berichte bei der Bezeichnung des Tempels (Sad Kahyangan bei atnews, Dang Kahyangan bei den anderen).",
+    "Die Frist von 14 Tagen nennt nur atnews: Vizevorsitzender I Dewa Nyoman Rai gebe den Betreibern zwei Wochen, danach empfehle die Kommission die vorläufige Schliessung durch die Ordnungspolizei Satpol PP. NusaBali berichtet, Rai habe mit Schliessung und Abriss gedroht, zuerst mit Selbstabriss, nennt aber keine Frist. Laut atnews würde die Kommission die Schliessung durch die Satpol PP empfehlen; vollziehen müsste sie nach Einschätzung der Redaktion die Regierung. Ein Kalenderdatum nennt niemand; zwei Wochen ab der Anhörung wären der 16. Dezember. NusaBali und atnews sind unabhängige Texte; Warta Bali und Bali Post bringen fast denselben Wortlaut."
+   ],
+   "from_memory": "Am 21. September 2026 meldete IDN Times Bali, nach Gouverneur Kosters Druck auf die Buchungsplattformen hätten rund 5000 Villen Bewilligungen beantragt; acht Plattformen hatten zugesagt, nur noch bewilligte Unterkünfte zu listen (im Gedächtnis seit 19. November).",
+   "my_read": "Bisher lief die Kontrolle in Bali über die Inserate: Plattformen sollten nur bewilligte Unterkünfte zeigen. Die Anhörung zeigt die zweite Ebene. Villa Wangen und Oceanic Geger haben NIB und PKKPR, also das, was eine Plattform prüfen würde, und stehen trotzdem in der Kritik, wegen Küste, Klippe und Tempelabstand. Ein bewilligtes Inserat schützt nicht vor dem Raumplan. Für Elev8-Kunden in Bali hängt das Risiko damit nach Einschätzung der Redaktion stärker am Standort als am Inserat. Die Frist liefe kurz vor der Nataru-Spitze zwischen Weihnachten und Neujahr ab. Ob die Regierung eine Empfehlung des Parlaments vollzieht, ist offen. Die These «Bali-Registrierung greift» steigt von 70 auf 75 Prozent: Eine Provinzinstanz setzt Betreibern eine Frist mit Schliessungsdrohung, aber nur ein Bericht nennt die Frist, und es ist eine angedrohte Empfehlung, kein Vollzug.",
+   "sources": [
+    "atnews",
+    "NusaBali",
+    "Warta Bali",
+    "Bali Post"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 9
+   },
+   "body": "Die Kommission I ist im Provinzparlament für Bewilligungen und Vermögen der Region zuständig; Vorsitzender ist I Nyoman Budiutama. Die Anhörung vom 2. Dezember setzt die Kontrollen eines Sonderausschusses zu Raumordnung, Vermögen und Bewilligungen fort. Mehrere Vertreter räumten fehlende Bewilligungen ein. Besprochen wurden die Unternehmensnummer NIB, das Online-Bewilligungssystem OSS, die Raumordnungsbewilligung PKKPR, die Regierungsverordnung 28/2025 und der Raumplan der Provinz (Perda 2/2023).\n\nDie Fälle laut den Berichten: Villa Mandala mit sechs Zimmern hat keine vollständige Bewilligung und keinen Nachweis eines Gesuchs. Villa Wangen, eine Firma mit französischem Investor auf Tempelland, hat NIB und PKKPR, steht aber nahe an Klippe und Küste, mutmasslich im Schutzstreifen. Das Sternehotel Oceanic Geger hat ebenfalls beide Bewilligungen, soll aber den religiösen Mindestabstand zu einem Tempel verletzen. Der Betrieb Elkabron erschien nach drei Vorladungen nicht. Dr. Somvir nannte laut NusaBali in der Anhörung einen Mindestabstand von 3 Kilometern zu Tempeln nach dem Bhisama der Hindu-Dachorganisation, der auch mit Bewilligung gelte. atnews schreibt von einem Hotel rund 5 Meter neben einem Tempel. Uneinig sind die Berichte bei der Bezeichnung des Tempels (Sad Kahyangan bei atnews, Dang Kahyangan bei den anderen).\n\nDie Frist von 14 Tagen nennt nur atnews: Vizevorsitzender I Dewa Nyoman Rai gebe den Betreibern zwei Wochen, danach empfehle die Kommission die vorläufige Schliessung durch die Ordnungspolizei Satpol PP. NusaBali berichtet, Rai habe mit Schliessung und Abriss gedroht, zuerst mit Selbstabriss, nennt aber keine Frist. Laut atnews würde die Kommission die Schliessung durch die Satpol PP empfehlen; vollziehen müsste sie nach Einschätzung der Redaktion die Regierung. Ein Kalenderdatum nennt niemand; zwei Wochen ab der Anhörung wären der 16. Dezember. NusaBali und atnews sind unabhängige Texte; Warta Bali und Bali Post bringen fast denselben Wortlaut.",
+   "stat_text": "17 / 10 Betreiber vorgeladen / erschienen zur Anhörung der Kommission I des DPRD Bali am 2. Dezember (NusaBali, atnews)",
+   "desk": [
+    "Lex",
+    "Compass"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Plattformen · Booking.com · Griechenland",
+   "headline": "Booking.com verrechnet griechischen Privatgastgebern 24 Prozent MwSt auf die Kommission",
+   "text": "Seit dem 1. Dezember schlägt Booking.com in Griechenland laut seiner Partnermitteilung vom September 24 Prozent Mehrwertsteuer auf seine Kommissionsrechnungen, wenn der Gastgeber keine im EU-System VIES prüfbare Steuernummer hinterlegt hat; die Frist dafür lief am 31. Oktober ab. Die Steuer fällt auf die Kommission, nicht auf die Buchung. Bei 16,6 Prozent Kommission steigt die Belastung damit auf 20,58 Prozent des Buchungswerts; wer netto gleich viel behalten will, müsste den Preis um rund 5 Prozent erhöhen (Rechenbeispiel BnBNews). Die Berichte stammen von September und Oktober und stützen sich auf diese Mitteilung, die die Redaktion nicht selbst gesehen hat; eine Bestätigung, dass die Regel wie angekündigt läuft, fand sie nicht. Diese Zeitung meldet sie zum ersten Mal.",
+   "sources": [
+    "BnBNews",
+    "Link Consulting"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Kroatien",
+   "headline": "Kroatien: Registrierungsnummern erst ab 1. Mai 2027",
+   "text": "Laut dem Schlussentwurf des neuen Gastgewerbegesetzes, den das Parlament am 12. November beriet, gelten die Pflicht zur Registrierungsnummer und der Datenaustausch mit den Plattformen ab 1. Mai 2027; der Rest des Gesetzes war für den 1. Januar geplant. Die Nummer ist kostenlos und wird digital über e-Građani vergeben. Verabschiedet ist das Gesetz noch nicht; einen Bericht über die Schlussabstimmung fand die Redaktion nicht. Den Bericht von KarloBag.eu vom 2. Dezember konnte die Redaktion nicht lesen.",
+   "sources": [
+    "Total Croatia News (Poslovni)"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Portugal",
+   "headline": "Albufeira will die Kurtaxe auf 4 Euro verdoppeln",
+   "text": "Der Gemeinderat von Albufeira hat vorgeschlagen, die Abgabe von 2 auf 4 Euro pro Person und Nacht zu erhöhen, gleich viel wie in Lissabon und Cascais; sie gilt von April bis Oktober, höchstens sieben Nächte, ab 13 Jahren. Die Gemeindeversammlung muss noch zustimmen, ein Startdatum fehlt. Der Hotelverband AHETA kritisiert, er sei nicht angehört worden, und warnt vor einer Verlagerung in nicht registrierte Unterkünfte.",
+   "sources": [
+    "The Portugal News"
+   ]
+  },
+  {
+   "kicker": "Regulierung · EU",
+   "headline": "Sozialdemokraten wollen Städten mehr Macht über Kurzzeitvermietung geben",
+   "text": "Die S&D-Fraktion stellte am 2. Dezember im Europaparlament drei Forderungen zum Affordable Housing Act: lockerere Kriterien für Gebiete mit Wohnungsnot, keine Ausnahme mehr für die Vermietung der Hauptwohnung, und Schutz bestehender lokaler Regeln. «Housing is a fundamental human right», sagte Andreas Schieder. Athens Bürgermeister Haris Doukas will Kurzzeitvermietung selbst regeln dürfen. Ein Termin für die Abstimmung im Plenum ist nicht bekannt; ob der Rat eine Richtlinie statt einer Verordnung will, ist weiter offen.",
+   "sources": [
+    "S&D (Pressemitteilung)"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Bali",
+   "headline": "Vizepräsident des Provinzparlaments will die Touristenabgabe auf 1 Million Rupiah erhöhen",
+   "text": "Ida Gede Komang Kresna Budi (Golkar), Vizevorsitzender des DPRD Bali, schlägt vor, die Abgabe für ausländische Gäste von 150 000 auf 1 Million Rupiah (rund 10 Dollar) zu erhöhen und von einem eigenen Provinzbetrieb einziehen zu lassen. Er nennt bis zu 7 Billionen Rupiah im Jahr, unter der Annahme von 7 Millionen Gästen; der Gouverneur habe positiv reagiert, sagt er. Es ist ein Vorschlag, kein Gesetzesentwurf. Gouverneur Koster rechnet für 2026 mit rund 7,4 Billionen Rupiah aus der Hotel- und Restaurantsteuer PHR, mehr als 70 Prozent aus Badung, und will mindestens 10 Prozent der Einnahmen Badungs über die Provinz an andere Regierungsbezirke verteilen.",
+   "sources": [
+    "NusaBali",
+    "Warta Bali",
+    "PancarPOS"
+   ]
+  },
+  {
+   "kicker": "Märkte · Bali",
+   "headline": "Bali hat im Oktober die höchste Sternehotel-Auslastung Indonesiens",
+   "text": "Laut Statistikamt BPS waren Balis Sternehotels im Oktober zu 64,68 Prozent belegt, vor Bengkulu (62,68) und Jakarta (60,32); landesweit 53,84 Prozent. Bei Unterkünften ohne Stern lag Bali mit 37,67 Prozent hinter Jakarta. Indonesien zählte von Januar bis Oktober 13,33 Millionen Auslandsgäste, 4,31 Prozent mehr als im Vorjahr; für Bali allein waren es bis Oktober 0,8 Prozent weniger (hier am 2. Dezember). Der Dollar stieg am 3. Dezember laut Gebrak auf 18 424 Rupiah, den höchsten Stand seit einem Jahr. Die Schlagzeile von RRI, Villen seien nur zu 20 bis 30 Prozent belegt, konnte die Redaktion nicht prüfen.",
+   "sources": [
+    "VOI (BPS)",
+    "CNBC Indonesia",
+    "Antara",
+    "Gebrak"
+   ]
+  },
+  {
+   "kicker": "Politik · Schweiz",
+   "headline": "Nationalrat kürzt das Budget von Schweiz Tourismus",
+   "text": "Der Nationalrat setzte am 2. Dezember für Schweiz Tourismus rund 45 Millionen Franken ein, der Bundesrat hatte rund 50,6 Millionen vorgesehen. Eine Minderheit aus FDP und Mitte war dagegen; Reto Nause (Mitte) sagte, kleine Betriebe könnten im Ausland kaum selbst werben. Die Finanzkommission des Ständerats unterstützt den Bundesrat; der Ständerat berät am 8. Dezember.",
+   "sources": [
+    "htr.ch (Keystone-SDA)"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Graubünden",
+   "headline": "Davos: vier Strafanzeigen wegen Umgehung der Zweitwohnungsregeln",
+   "text": "Folge zur Meldung von gestern: Laut Blick hat die Gemeinde Davos nach Kontrollen vier Strafanzeigen wegen mutmasslicher Umgehung der Zweitwohnungsregeln eingereicht, ein Ehepaar wurde verurteilt. Landammann Philipp Wilhelm sagt, pro Jahr gingen rund 50 Erstwohnungen verloren; rund 500 weitere, meist genossenschaftliche Wohnungen seien geplant oder gebaut.",
+   "sources": [
+    "Blick"
+   ]
+  },
+  {
+   "kicker": "Regulierung · USA",
+   "headline": "New York lehnt Airbnbs Wunsch nach lockereren Regeln ab",
+   "text": "Die Verwaltung von Bürgermeister Zohran Mamdani lehnte laut einem Bericht, der auf der New York Post beruht, ein Treffen mit Airbnb-Chef Brian Chesky und eine Lockerung von Local Law 18 ab. Chesky hatte vorgeschlagen, die Vermietung in selbst bewohnten Häusern zu erlauben, mit Hotelsteuer über Airbnb. Seit September 2023 dürfen Plattformen dort nur registrierte Inserate buchen; laut Airbnb verschwanden 92 Prozent der Inserate. Die Quelle ist eine Zweitverwertung mit erkennbarer Haltung.",
+   "sources": [
+    "Express Gazette (nach New York Post)"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Vrbo · Zahlungen",
+   "headline": "Vrbo ist in der Klarna-App buchbar",
+   "text": "Vrbo-Ferienwohnungen lassen sich in den USA jetzt in der Klarna-App suchen und buchen, mit Zahlung auf einmal, in vier zinslosen Raten oder mit Finanzierung. Andere Märkte nennt Short Term Rentalz nicht. Vrbo bietet in den USA schon Ratenzahlung über Affirm an.",
+   "sources": [
+    "Short Term Rentalz"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Airbnb",
+   "headline": "Airbnb verkauft Hotel-Tagespässe jetzt in über 100 Märkten",
+   "text": "Airbnb weitet die Partnerschaft mit ResortPass von 20 Pilotorten auf über 100 Märkte in den USA, Mexiko, Kanada und der Karibik aus. Seit Ende November ist für einen Tagespass in Pools, Spas oder Cabanas von Hotels keine Airbnb-Buchung mehr nötig. Im Pilot buchten Gäste Pässe in über 680 Hotels. Was das für Gastgeber bedeutet, steht im lesbaren Teil des Skift-Artikels nicht.",
+   "sources": [
+    "Skift (nur Anfang lesbar)"
+   ]
+  },
+  {
+   "kicker": "KI · Buchung",
+   "headline": "Mindtrip startet einen KI-Agenten, der wie ein Reisender bucht",
+   "text": "Der Agent von Mindtrip läuft auf dem iPhone des Reisenden, mit eingebautem Browser und Apple Wallet, und bucht über Partner oder direkt auf der Seite des Anbieters. Für den Anbieter ist er damit schwer von einem Menschen zu unterscheiden. Chef Andy Moss sagt, der Agent sei bei Captchas «pretty good». Welche Unterkünfte er bucht, steht im lesbaren Teil nicht.",
+   "sources": [
+    "Skift (nur Anfang lesbar)"
+   ]
+  }
+ ],
+ "heard": [],
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.75,
+   "move": "↑",
+   "why": "Die Kommission I des Provinzparlaments setzt Betreibern laut atnews 14 Tage mit Schliessungsdrohung; nur ein Bericht nennt die Frist, und es ist eine Empfehlung, kein Vollzug."
+  },
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Keine neue Zahl bei den fünf gemessenen Anbietern; Mindtrip baut einen Buchungsagenten für Reisende, nicht für Gastgeber."
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.6,
+   "move": "→",
+   "why": "Kein Deal unter grossen Anbietern. Die Datenlecks betreffen kleinere Anbieter und sind kein Übernahmesignal."
+  }
+ ],
+ "letter": "Heute stehen zwei Pflichten nebeneinander, die beide pro Einheit gelten: die Registrierungsnummer in Nürnberg und die Frage, wie gut die Buchungssoftware Gästedaten schützt. Soll die Zeitung Sicherheitsvorfälle bei PMS- und Channel-Manager-Anbietern künftig regelmässig verfolgen, auch wenn sie Konkurrenten von Elev8 betreffen? Und ist der Donnerstag als EU-Tag nützlich, oder soll er auf die Länder beschränkt werden, in denen Elev8 Kunden hat?",
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "EU-Märkte: Spaniens Ferienwohnungen etwas voller, die Auslandsgäste wachsen kaum",
+  "deck": "Donnerstag ist EU-Tag. Spanien und Portugal melden für Oktober mehr Übernachtungen, getragen von Gästen aus dem eigenen Land. Griechenland zählt weniger registrierte Ferienwohnungen, Kroatiens Privatunterkünfte verlieren im Oktober leicht.",
+  "stat": {
+   "num": "38,4 %",
+   "text": "Bettenauslastung spanischer Ferienwohnungen im Oktober 2026, 1,2 Punkte mehr als im Vorjahr (INE, provisorisch, 1. Dezember)"
+  },
+  "paragraphs": [
+   "Spanien. Laut Statistikamt INE stiegen die Übernachtungen in touristischen Apartments im Oktober um 3,6 Prozent, bei Einheimischen um 10,1 Prozent, bei Gästen aus dem Ausland nur um 1,9 Prozent. Die Aufenthalte wurden kürzer: 4,3 Nächte im Schnitt, 11,2 Prozent weniger. Madrid kam auf 85,6 Prozent Auslastung, die Kanaren auf 2,2 Millionen Nächte (−7,4 Prozent). Alle Unterkünfte ausserhalb der Hotellerie zusammen zählten 10,9 Millionen Nächte (+4,4 Prozent). Seit dem 1. Dezember gilt auf kurze Vermietungen 10 Prozent Mehrwertsteuer (hier am 30. November).",
+   "Portugal. INE zählte im Oktober 8,0 Millionen Übernachtungen in Beherbergungsbetrieben, 3,3 Prozent mehr, der stärkste Anstieg seit Juli 2025; Einheimische +9,1 Prozent, Ausländer +1,3 Prozent, Gäste aus Spanien +17,8 Prozent, aus Deutschland −1,2 Prozent. Kleine Ferienwohnungen mit weniger als zehn Betten erfasst diese Reihe nicht.",
+   "Italien und Griechenland. Über Airbnb, Booking.com und Expedia gebuchte Nächte wuchsen laut Eurostat im zweiten Quartal in Italien um 8,1 Prozent, in Griechenland um 8,3 Prozent, in Spanien um 1,9 Prozent, in Portugal um 2,6 Prozent; EU-weit waren es 258,8 Millionen Nächte, +5,3 Prozent. Neuere Zahlen für Italien fand die Redaktion nicht. In Griechenland waren laut Bank of Greece (Bericht vom Oktober) im März 2026 203 122 Kurzzeitvermietungen registriert, 2,1 Prozent weniger als 2024.",
+   "Kroatien. Von Januar bis Oktober zählte das eVisitor-System laut Tourismusverband HTZ (via Croatia Week) 21,3 Millionen Ankünfte (+1,6 Prozent) und fast 109 Millionen Nächte (+1 Prozent). Im Oktober fielen die Nächte in Privatunterkünften um 2,6 Prozent auf 875 200, ausländische Nächte um 1,4 Prozent, deutsche um 8,7 Prozent. Neuere Zahlen zu Auslastung und Preisen von Ferienwohnungen (AirDNA, Key Data) für Oktober oder November fand die Redaktion für keines der Länder."
+  ],
+  "outlook": "Einschätzung der Redaktion. In Spanien und Portugal wächst der Herbst mit einheimischen Gästen, nicht mit internationalen. Hält das an, zählen im Winter kürzere Aufenthalte und Inlandnachfrage mehr als Fernmärkte; in Spanien kommt die Mehrwertsteuer auf Aufenthalte bis 30 Nächte dazu, die auf jede Buchung fällt. Bei den Regeln liegt das meiste in den Gemeinden: der IBI-Zuschlag in Spanien (hier am 2. Dezember), die höhere Kurtaxe in Albufeira, in Griechenland laut Regierung der Stopp neuer Registrierungen in den Athener Bezirken 1 bis 3 bis Ende 2027 (angekündigt, nicht beschlossen), dazu die von Booking.com für den 1. Dezember angekündigte Mehrwertsteuer auf die Kommission griechischer Privatgastgeber (Kurz notiert). Kroatiens Registrierungsnummern kommen frühestens im Mai, wenn das Gesetz verabschiedet wird. Für Verwalter in diesen Ländern heisst das: Kosten und Pflichten ändern sich pro Gemeinde, nicht pro Land.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "seit 1. Dezember · Nürnberg · in Kraft · neu",
+    "headline": "Registrierungspflicht für Kurzzeitvermietung",
+    "text": "Nummer vor dem Inserat, Busse bis 50 000 Euro. Siehe Seite 1.",
+    "sources": [
+     "Stadt Nürnberg",
+     "dpa"
+    ]
+   },
+   {
+    "kicker": "seit 1. Dezember · Griechenland · Plattformregel · neu",
+    "headline": "Booking.com: 24 Prozent MwSt auf die Kommission ohne VIES-Nummer (angekündigt)",
+    "text": "Siehe Kurz notiert.",
+    "sources": [
+     "BnBNews"
+    ]
+   },
+   {
+    "kicker": "2. Dezember · Irland · beschlossen",
+    "headline": "Register geöffnet laut Ministeriumsankündigung, Frist rund zwei Monate",
+    "text": "Frist 31. Januar oder 2. Februar, je nach Quelle.",
+    "sources": [
+     "DETE",
+     "Irish Times"
+    ]
+   },
+   {
+    "kicker": "um 16. Dezember · Bali · angedroht · neu",
+    "headline": "Frist der Kommission I für fehlende Bewilligungen",
+    "text": "Datum aus «14 Tagen» ab 2. Dezember abgeleitet. Siehe Seite 3.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "HDCN, HSN, HDI und Hausregeln.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Wien · beschlossen",
+    "headline": "Registrierungspflicht (WKVRG), Übergangsfrist bis 31. März",
+    "text": "Ohne Nummer kein Inserat; Plattformen müssen sperren.",
+    "sources": [
+     "Stadt Wien"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Niederösterreich · beschlossen",
+    "headline": "Nächtigungstaxe steigt auf 3,10 und 2,70 Euro",
+    "text": "Kurortgemeinden 3,10 Euro, sonst 2,70 Euro pro Nacht.",
+    "sources": [
+     "Land Niederösterreich"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Spanien · in Kraft",
+    "headline": "Neue Besteuerung der Eigennutzung durch Nichtansässige; IBI-Zuschlag je Gemeinde ab 2027",
+    "text": "Der Zuschlag gilt nur mit Gemeindeverordnung in angespannten Zonen.",
+    "sources": [
+     "BOE",
+     "Idealista"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Kroatien · geplant · neu",
+    "headline": "Neues Gastgewerbegesetz, ursprünglich für 1. Jänner geplant",
+    "text": "Noch nicht verabschiedet, Termin offen; Registrierungsnummern laut Schlussentwurf ab 1. Mai.",
+    "sources": [
+     "Croatia Week",
+     "Total Croatia News"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Amsterdam, Norwegen, Polen · beschlossen, Polen geplant",
+    "headline": "Neue und höhere Touristenabgaben",
+    "text": "Amsterdam 16 statt 12 Prozent; 3 Prozent in Tromsø, Vågan und Stranda.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Bali · festgelegt",
+    "headline": "Mindestlohn steigt um 42,15 Prozent",
+    "text": "Provinz 4 559 287 Rupiah.",
+    "sources": [
+     "CNBC Indonesia",
+     "Antara"
+    ]
+   },
+   {
+    "kicker": "spätestens Anfang Jänner · München · beschlossen · neu",
+    "headline": "Registrierungspflicht für online vermietete Ferienwohnungen",
+    "text": "Laut Sozialreferat. Siehe Seite 1.",
+    "sources": [
+     "dpa (Onetz)"
+    ]
+   },
+   {
+    "kicker": "frühestens Anfang 2027 · Bern · beschlossen, Datum offen",
+    "headline": "Lex Airbnb für die Altstadt",
+    "text": "Höchstens 90 Logiernächte pro Jahr für Zweitwohnungen in bestimmten Geschossen.",
+    "sources": [
+     "Baublatt"
+    ]
+   },
+   {
+    "kicker": "Datum offen · Davos · beschlossen",
+    "headline": "Wohnungskompromiss im Zweitwohnungsgesetz",
+    "text": "Gilt nach Genehmigung durch die Bündner Regierung.",
+    "sources": [
+     "Gemeinde Davos",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "Datum offen · Albufeira · vorgeschlagen · neu",
+    "headline": "Kurtaxe 4 statt 2 Euro",
+    "text": "Gemeindeversammlung muss zustimmen.",
+    "sources": [
+     "The Portugal News"
+    ]
+   },
+   {
+    "kicker": "4. Jänner · Zürich · Frist",
+    "headline": "Gegenvorschlag zur Airbnb-Initiative",
+    "text": "Die Initiative zielt auf 90 Nächte im Jahr.",
+    "sources": [
+     "Stadt Zürich",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "Jänner · Bilbao · beschlossen",
+    "headline": "Touristenabgabe bis 6,50 Euro pro Nacht",
+    "text": "Für Ferienwohnungen.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "19. Jänner · Griechenland · Verfahren",
+    "headline": "Wettbewerbskommission berät über Booking.com",
+    "text": "Teil der Klagen von Hotels gegen Booking.com.",
+    "sources": [
+     "Hellenic Competition Commission (via Protothema)"
+    ]
+   },
+   {
+    "kicker": "25. Jänner · Glasgow · beschlossen",
+    "headline": "5 Prozent Besucherabgabe",
+    "text": "Abgabe auf den Übernachtungspreis.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "31. Jänner · EU · jährliche Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Datum aus der jährlichen Frist abgeleitet.",
+    "sources": [
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1. Quartal 2027 · Tirol · geplant",
+    "headline": "Registrierungspflicht nach EU-Verordnung",
+    "text": "Gesetzestext, Datum und Strafen sind nicht veröffentlicht.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "Februar · Irland · beschlossen",
+    "headline": "Registrierungsnummer in jedem Inserat",
+    "text": "Laut Ministerium ab Februar 2027.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "Mitte Februar · Zürich · Vollzug",
+    "headline": "Taskforce gegen Kurzzeitvermietung komplett",
+    "text": "Die fünfte Stelle wird besetzt.",
+    "sources": [
+     "Stadt Zürich (via Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "15. Februar · Booking.com · beschlossen",
+    "headline": "Bewertungs-iFrame wird abgeschaltet",
+    "text": "Ersatz ist die Guest Review API.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   }
+  ],
+  "sources": [
+   "INE Spanien (El Debate)",
+   "INE Portugal (ECO)",
+   "Eurostat",
+   "Bank of Greece (RES Greece)",
+   "HTZ (Croatia Week)"
+  ]
+ },
+ "links": [
+  {
+   "url": "https://www.nuernberg.de/presse/mitteilungen/pm_27884.html",
+   "title": "Stadt Nürnberg: Registrierungspflicht für Kurzzeitvermietungen (Mitteilung 822)"
+  },
+  {
+   "url": "https://www.nuernberg.de/presse/mitteilungen/pm_28295.html",
+   "title": "Stadt Nürnberg: Registrierung noch nicht möglich (Mitteilung 1123)"
+  },
+  {
+   "url": "https://www.nuernberg.de/internet/wohnen/registrierungsverfahren.html",
+   "title": "Stadt Nürnberg: Registrierungsverfahren"
+  },
+  {
+   "url": "https://www.nuernberg.de/internet/wohnen/zweckentfremdung.html",
+   "title": "Stadt Nürnberg: Zweckentfremdung (FAQ)"
+  },
+  {
+   "url": "https://www.onetz.de/deutschland-welt/nuernberg/registrierungspflicht-fuer-airbnb-wohnungen-nuernberg-id5581679.html",
+   "title": "Onetz (dpa): Registrierungspflicht für Airbnb-Wohnungen in Nürnberg"
+  },
+  {
+   "url": "https://www.marktspiegel.de/nuernberg/c-lokales/nuernberg-fuehrt-registrierung-ein_a139535",
+   "title": "MarktSpiegel: Nürnberg führt Registrierung ein"
+  },
+  {
+   "url": "https://www.wien.gv.at/kontakt/wohnungen-kurzzeitvermietung-registrierungspflicht",
+   "title": "Stadt Wien: Registrierungspflicht ab 1. Jänner"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/booking-software-data-breaches-guest-phishing/",
+   "title": "Short Term Rentalz: Thirteen booking software providers report guest data breaches"
+  },
+  {
+   "url": "https://www.clubic.com/actualite-632941-un-logiciel-utilise-par-les-hotels-pirate-135-go-de-donnees-clients-voles.html",
+   "title": "Clubic: Medialog, 135 Go de données clients volés"
+  },
+  {
+   "url": "https://cybersecurity-jp.com/news/117185",
+   "title": "cybersecurity-jp.com: Temairazu, bis 4,45 Mio. Betroffene"
+  },
+  {
+   "url": "https://www.stuff.co.nz/nz-news/361062578/alarms-raised-over-cybersecurity-incident-involving-accommodation-booking-system",
+   "title": "Stuff: Seekom cybersecurity incident"
+  },
+  {
+   "url": "https://iol.co.za/news/2026-11-28-grootbos-guests-targeted-in-phishing-scam-after-third-party-software-breach",
+   "title": "IOL: Grootbos guests targeted after software breach"
+  },
+  {
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-investigate-how-bookingcom-combats-scams-and-fraud-under-digital-services-act",
+   "title": "EU-Kommission: DSA-Verfahren gegen Booking.com"
+  },
+  {
+   "url": "https://atnews.id/portal/news/36122/",
+   "title": "atnews: Komisi I DPRD Bali gibt 14 Tage"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/237975/dprd-bali-temukan-sejumlah-akomodasi-pariwisata-belum-lengkapi-izin-soroti-dugaan-pelanggaran-kawasan-suci-hingga-tebing",
+   "title": "NusaBali: DPRD Bali findet Unterkünfte ohne Bewilligung"
+  },
+  {
+   "url": "https://wartabalionline.com/2026/12/02/sejumlah-manajemen-vila-akui-belum-kantongi-izin-ada-yang-langgar-bisama-kawasan-suci/",
+   "title": "Warta Bali: Villen ohne Bewilligung"
+  },
+  {
+   "url": "https://www.balipost.com/news/2026/12/02/601694/Terungkap-Belasan-Vila-Bermasalah-dalam...html",
+   "title": "Bali Post: Problemvillen in der Anhörung"
+  },
+  {
+   "url": "https://bali.idntimes.com/news/bali/5-ribu-vila-di-bali-ajukan-izin-usai-penertiban-online-travel-agent-00-pfsg1-ck7vhz",
+   "title": "IDN Times Bali: 5000 Villen beantragen Bewilligung"
+  },
+  {
+   "url": "https://bnbnews.gr/en/otas/42812/booking-com-vat-private-hosts-greece/",
+   "title": "BnBNews: Booking.com, 24% VAT on commission"
+  },
+  {
+   "url": "https://www.link.com.gr/en/airbnb-booking-fees-2026/",
+   "title": "Link Consulting: Airbnb and Booking.com fees 2026"
+  },
+  {
+   "url": "https://total-croatia-news.com/news/croatian-tourism-law-landlords/",
+   "title": "Total Croatia News: New Croatian tourism law"
+  },
+  {
+   "url": "https://www.croatiaweek.com/croatia-new-law-short-term-rentals-2027/",
+   "title": "Croatia Week: New law for short-term rentals from 2027"
+  },
+  {
+   "url": "https://www.theportugalnews.com/de/nachrichten/2026-12-02/algarve-plant-die-kurtaxe-in-albufeira-zu-verdoppeln/1125561",
+   "title": "The Portugal News: Albufeira will Kurtaxe verdoppeln"
+  },
+  {
+   "url": "https://www.socialistsanddemocrats.eu/newsroom/affordable-housing-eu-law-must-give-cities-and-regions-power-act",
+   "title": "S&D: Affordable housing, cities and regions"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/237877/kresna-budi-usul-pwa-naik-jadi-rp1-juta-dorong-pembentukan-bumd-khusus-untuk-kelola-pelayanan-wisatawan",
+   "title": "NusaBali: Kresna Budi will PWA von 1 Mio. Rupiah"
+  },
+  {
+   "url": "https://wartabalionline.com/2026/12/02/perlu-bumd-khusus-kelola-pwa-dinilai-bisa-buka-lapangan-pekerjaan/",
+   "title": "Warta Bali: BUMD für die PWA"
+  },
+  {
+   "url": "https://pancarpos.com/01/12/2026/phr-bali-diproyeksi-rp74-triliun-gubernur-koster-dorong-10-persen-pendapatan-badung-bantu-daerah-lain/",
+   "title": "PancarPOS: PHR Bali 7,4 Billionen Rupiah"
+  },
+  {
+   "url": "https://voi.id/ekonomi/604610/bali-jadi-provinsi-dengan-okupansi-hotel-tertinggi-wisatawan-domestik-tembus-1-miliar",
+   "title": "VOI: Bali mit höchster Hotelauslastung"
+  },
+  {
+   "url": "https://www.cnbcindonesia.com/news/20261201135209-4-790112/banyak-event-hotel-di-bali-jakarta-padat-selama-oktober-2026/amp",
+   "title": "CNBC Indonesia: Hotels in Bali und Jakarta im Oktober voll"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/420447/kunjungan-turis-asing-januari-oktober-2026-meningkat-431-persen",
+   "title": "Antara: Auslandsgäste Indonesien +4,31 Prozent"
+  },
+  {
+   "url": "https://www.gebrak.id/2026/12/rupiah-tertekan-pada-kamis-3-desember-2026-dolar-as-tembus-rp18-424-dan-catat-level-tertinggi-setahun.html",
+   "title": "Gebrak: Dollar bei 18 424 Rupiah"
+  },
+  {
+   "url": "https://www.htr.ch/story/tourismus/nationalrat-will-budget-fuer-schweiz-tourismus-kuerzen-47272",
+   "title": "htr: Nationalrat will Budget für Schweiz Tourismus kürzen"
+  },
+  {
+   "url": "https://www.blick.ch/politik/zweitwohnungen-in-davos-das-aendert-sich-mit-dem-neuen-gesetz/k25j6md",
+   "title": "Blick: Jetzt zieht Davos die Schraube an"
+  },
+  {
+   "url": "https://www.express-gazette.com/business-markets/nyc-mayor-rejects-airbnb-s-bid-to-loosen-short-term-rental-rules-amidst-sky-high-hotel-prices-258495",
+   "title": "Express Gazette: NYC Mayor rejects Airbnb's bid"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/vrbo-launches-klarna-payment-options/",
+   "title": "Short Term Rentalz: Vrbo launches in Klarna app"
+  },
+  {
+   "url": "https://skift.com/2026/12/02/airbnb-expands-resortpass-deal-to-100-markets-no-stay-needed-exclusive/",
+   "title": "Skift: Airbnb expands ResortPass deal"
+  },
+  {
+   "url": "https://skift.com/2026/12/02/mindtrips-new-ai-agent-books-like-a-traveler-not-a-bot/",
+   "title": "Skift: Mindtrip's new AI agent"
+  },
+  {
+   "url": "https://www.eldebate.com/economia/20261201/pernoctaciones-alojamientos-turisticos-crecen-44-octubre-rozan-11-millones_487118.html",
+   "title": "El Debate (INE): Übernachtungen in Ferienunterkünften Oktober"
+  },
+  {
+   "url": "https://eco.sapo.pt/2026/11/30/dormidas-registam-maior-subida-desde-julho-de-2025/",
+   "title": "ECO (INE Portugal): Dormidas Oktober"
+  },
+  {
+   "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261002-1",
+   "title": "Eurostat: Tourism nights booked online up 5.3% in Q2 2026"
+  },
+  {
+   "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Short-stay_accommodation_offered_via_online_platforms_-_monthly_data",
+   "title": "Eurostat: Short-stay accommodation via online platforms"
+  },
+  {
+   "url": "https://www.res-greece.com/news/2026/11/05/bank-of-greece-points-to-a-decline-in-short-term-rental-registrations",
+   "title": "RES Greece: Bank of Greece, Rückgang der Registrierungen"
+  },
+  {
+   "url": "https://greekcitytimes.com/2026/12/02/athens-property-investment-2026-latest-figures/",
+   "title": "Greek City Times: Athens property 2026"
+  },
+  {
+   "url": "https://www.croatiaweek.com/croatia-tourism-results-first-ten-months-2026/",
+   "title": "Croatia Week: 21,3 Mio. Ankünfte bis Oktober"
+  }
+ ]
+}
