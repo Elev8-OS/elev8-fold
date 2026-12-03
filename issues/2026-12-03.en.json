@@ -1,0 +1,425 @@
+{
+ "stories": [
+  {
+   "kicker": "Regulation · Germany",
+   "headline": "Nuremberg requires a registration number for every holiday apartment",
+   "deck": "By its own account the first municipality in Bavaria to do so, Nuremberg is implementing the EU regulation on short-term rental data. Anyone who rents out through Airbnb, Booking.com or other platforms for up to six months at a stretch needs a number before listing, and the platforms report bookings and overnight stays to the city. Munich aims to follow by early January.",
+   "stat": {
+    "num": "€50,000",
+    "text": "Maximum fine if an accommodation is not registered or the number is missing from the listing (City of Nuremberg)"
+   },
+   "paragraphs": [
+    "The city council passed the amendment to the misuse-of-housing prohibition bylaw on 22 July; the legal basis is the Bavarian Misuse of Housing Act and EU Regulation 2024/1028. The start was planned for 1 October. On 12 October the city announced that the procedure was being postponed because of Bavaria-wide delays in the IT software; landlords did not have to do anything for the time being. The city's misuse-of-housing page now gives 1 December, and the dpa agency reported on 2 December, citing the city, that the obligation applies «ab sofort» (\"with immediate effect\"). According to the city, Nuremberg is thus the first municipality in Bavaria with such an obligation.",
+    "The obligation applies to every accommodation in the city area that is rented out for payment through online platforms for up to six months at a stretch, privately or commercially. Registration is free and must be done online before the listing is published. Each housing unit gets its own number, which must appear in the listing. Even someone who rents out their own home for at most eight weeks a year, which remains exempt from permits, needs the number. It does not replace a permit under the misuse-of-housing bylaw. The platforms regularly supply the city with data on accommodation, hosts, bookings and overnight stays. Anyone who rents out without a number risks up to 50,000 euros; the city can revoke the number and order the listing to be deleted or blocked. Misuse of housing without a permit costs up to 500,000 euros.",
+    "The city does not say how many apartments are affected. Since 2019 it has, by its own account, prevented or ended 484 cases of misuse; around 47 percent of the housing units and applications concerned involved holiday apartments, workers' accommodation and the like. Enforcement was strengthened by two full-time positions. Mayor Nasser Ahmed (SPD) said, according to dpa, that legal rentals should not be prevented. Munich decided on a similar obligation in the summer; according to the social affairs department it is to be implemented by early January at the latest (dpa).",
+    "The story rests on the City of Nuremberg as the primary source (announcements of 23 July and 12 October, procedure page, misuse-of-housing page) and on dpa (via Onetz); MarktSpiegel reproduces the city's announcement. The exact start date remains open: the city first gave 1 October, then no date, now 1 December."
+   ],
+   "from_memory": "Vienna requires registration from 1 January 2027, with a transition period until 31 March for existing listings; platforms must block offers without a number, and the fine is up to 50,000 euros per violation (City of Vienna and minutes of the Vienna state parliament, in the memory since 18 and 20 November).",
+   "my_read": "In Nuremberg the number is not just a mandatory field in the listing. It links the listing to the booking data that the platforms supply to the city. The city names transparency about the number of offers as its goal, not control of individual landlords. In the editors' assessment, however, the city could with this data see for the first time, without a tip-off from the neighbourhood, how many nights a unit is rented; whether it does so, and whether the data can identify the owner-occupied home, the sources do not say. That the postponement was due to Bavaria-wide IT software shows only that other cities face the same problem; Munich names early January. For Elev8 and its customers this means: in the coming months the mandatory per-unit numbers arrive in quick succession, Nuremberg now, Vienna and, according to the social affairs department, Munich in January, Ireland in February (ministry), Winterberg with the housing ID in May (Radio Sauerland, here on 2 December), each with its own authority. Anyone who pushes listing content out to Airbnb and Booking.com then carries one number per unit that, depending on the location, comes from a different authority and can be revoked. Whether Elev8 has customers in Nuremberg, the public sources do not say.",
+   "sources": [
+    "City of Nuremberg",
+    "dpa (Onetz)",
+    "MarktSpiegel"
+   ]
+  },
+  {
+   "kicker": "PMS · Security",
+   "headline": "Data leaks at booking software providers: fraudsters write to guests with real reservation data",
+   "deck": "Since September, at least 13 providers of booking and hotel software have reported incidents involving guest data, according to a compilation by the consultant Simon Lehmann, reported on by Short Term Rentalz. The pattern is similar: guests receive a WhatsApp message with their name, stay and booking number and a link that is supposed to \"confirm\" the reservation.",
+   "stat": {
+    "num": "4.45 million",
+    "text": "People whose booking data at the Japanese provider Temairazu could at most be affected, so an outflow is not confirmed (company statement of 9 October, via cybersecurity-jp.com)"
+   },
+   "paragraphs": [
+    "Short Term Rentalz published the list on 2 December. Lehmann, a short-term rental consultant, names eight of the 13 providers: SuperControl, Guestline, Avantio, SECRA Bookings, Medialog, OwnerRez, RMS Cloud and Temairazu. The article does not name the other five. Guests in the UK, Spain, Austria, the USA, Australia, New Zealand and Japan are affected. It is not a single leak: the attackers got in through compromised employee accounts, openly accessible guest pages and software vulnerabilities. Booking.com and Airbnb are not named in the article, and Guesty, Hostaway, Smoobu and Lodgify are not on the list.",
+    "Two cases are independently documented, both known since October; what is new is the compilation. At the French hotel software provider Medialog, attackers copied around 135 gigabytes of guest data from about 1,500 properties, according to Clubic. The gap existed since 29 June; the attackers broke in on 27 September, pulled the data on 4 and 5 October, and Medialog closed the access on 5 October. The records contain date of birth, nationality, address, telephone and stay down to the room number and the amount of the deposit, no card data. Guests subsequently received WhatsApp messages with their real reservation and a link to a fake payment page. The Japanese provider Temairazu noticed the attack on 21 September, when accommodations reported suspicious messages to their guests. Names, contact details, accommodation, dates and prices of up to around 4.45 million people may be affected; the messages came by WhatsApp, email and SMS and demanded card details for a \"pre-check-in\".",
+    "Further cases are being added. The New Zealand provider Seekom confirmed unauthorised access that it had discovered on 20 November (Stuff), and the South African company Cimso informed the Grootbos nature reserve of a break-in on 25 November (IOL). Neither belongs to the eight named providers; whether they are among the 13 is open. Lehmann says responsibility stays with the operators, and recommends passkeys, a review of API keys, warnings to guests, an exchange channel for the industry and minimum standards. The list of 13 rests on a single compilation; the editors did not find a report of Lehmann's own. Medialog and Temairazu are independently documented by Clubic and the Japanese trade press, both on the basis of company statements."
+   ],
+   "from_memory": "On 21 October 2026 the EU Commission opened proceedings under the Digital Services Act against Booking.com, among other things over phishing with the platform's reservation and guest data (EU Commission, in the memory since 18 November).",
+   "my_read": "For the guest the fraud message looks the same whether the data comes from Booking.com or from the host's software. The attackers have moved down the chain, from the platform to the providers that manage the bookings, and there to employee accounts and guest pages. Liability stays with the operator: at Medialog, according to Clubic, the hotel must inform the data protection authority, not the software provider. In the editors' assessment, customers will therefore ask their PMS providers how employee accounts are protected, who holds API keys, which guest pages show booking data and how quickly the provider reports an incident. This affects Elev8 directly as a PMS with its own guest communication. A second point concerns the channel: WhatsApp is at once the route of the genuine guest messages and of the fraudsters. The more guest communication runs automated via WhatsApp, the more important it becomes how a guest recognises the genuine message.",
+   "sources": [
+    "Short Term Rentalz",
+    "Clubic",
+    "cybersecurity-jp.com",
+    "Stuff",
+    "IOL"
+   ]
+  },
+  {
+   "kicker": "Regulation · Bali",
+   "headline": "Bali: provincial parliament threatens villas and hotels without permits with closure, in 14 days according to atnews",
+   "deck": "The permits commission of the Bali provincial parliament DPRD summoned 17 operators, ten came. Several lack operating or building permits, some stand close to cliffs, the coast or temples. According to atnews, a recommendation for provisional closure is threatened after two weeks.",
+   "stat": {
+    "num": "17 / 10",
+    "text": "Operators summoned / appeared at the hearing of Commission I of the Bali DPRD on 2 December (NusaBali, atnews)"
+   },
+   "paragraphs": [
+    "Commission I in the provincial parliament is responsible for permits and the region's assets; its chair is I Nyoman Budiutama. The hearing of 2 December continues the inspections of a special committee on spatial planning, assets and permits. Several representatives admitted missing permits. The topics discussed were the business number NIB, the online permit system OSS, the spatial-planning permit PKKPR, Government Regulation 28/2025 and the province's spatial plan (Perda 2/2023).",
+    "The cases according to the reports: Villa Mandala, with six rooms, has no complete permit and no proof of an application. Villa Wangen, a company with a French investor on temple land, has NIB and PKKPR, but stands close to a cliff and the coast, allegedly in the protected strip. The star hotel Oceanic Geger likewise has both permits, but is said to violate the religious minimum distance to a temple. The operation Elkabron did not appear after three summonses. Dr. Somvir named, according to NusaBali, in the hearing a minimum distance of 3 kilometres to temples under the Bhisama of the Hindu umbrella organisation, which applies even with a permit. atnews writes of a hotel about 5 metres next to a temple. The reports disagree on the designation of the temple (Sad Kahyangan at atnews, Dang Kahyangan in the others).",
+    "The 14-day deadline is given only by atnews: deputy chair I Dewa Nyoman Rai gives the operators two weeks, after which the commission would recommend provisional closure by the public-order police Satpol PP. NusaBali reports that Rai threatened closure and demolition, first with self-demolition, but names no deadline. According to atnews the commission would recommend closure by the Satpol PP; in the editors' assessment it would be up to the government to carry it out. Nobody gives a calendar date; two weeks from the hearing would be 16 December. NusaBali and atnews are independent texts; Warta Bali and Bali Post carry almost the same wording."
+   ],
+   "from_memory": "On 21 September 2026 IDN Times Bali reported that, after Governor Koster's pressure on the booking platforms, around 5,000 villas had applied for permits; eight platforms had promised to list only permitted accommodations (in the memory since 19 November).",
+   "my_read": "So far, control in Bali ran through the listings: platforms were to show only permitted accommodations. The hearing shows the second level. Villa Wangen and Oceanic Geger have NIB and PKKPR, that is, what a platform would check, and are criticised all the same, because of coast, cliff and temple distance. A permitted listing does not protect against the spatial plan. For Elev8 customers in Bali, the risk therefore depends, in the editors' assessment, more on the location than on the listing. The deadline would expire shortly before the Nataru peak between Christmas and New Year. Whether the government will carry out a recommendation of the parliament is open. The thesis \"Bali registration takes hold\" rises from 70 to 75 percent: a provincial body sets operators a deadline with a threat of closure, but only one report names the deadline, and it is a threatened recommendation, not enforcement.",
+   "sources": [
+    "atnews",
+    "NusaBali",
+    "Warta Bali",
+    "Bali Post"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Platforms · Booking.com · Greece",
+   "headline": "Booking.com charges Greek private hosts 24 percent VAT on the commission",
+   "text": "Since 1 December, according to its partner notice of September, Booking.com in Greece adds 24 percent value-added tax to its commission invoices if the host has not provided a tax number verifiable in the EU system VIES; the deadline for this expired on 31 October. The tax falls on the commission, not on the booking. With a 16.6 percent commission, the burden thus rises to 20.58 percent of the booking value; anyone who wants to keep the same amount net would have to raise the price by around 5 percent (BnBNews worked example). The reports date from September and October and rest on this notice, which the editors have not seen themselves; they found no confirmation that the rule is running as announced. This newspaper reports it for the first time.",
+   "sources": [
+    "BnBNews",
+    "Link Consulting"
+   ]
+  },
+  {
+   "kicker": "Regulation · Croatia",
+   "headline": "Croatia: registration numbers only from 1 May 2027",
+   "text": "According to the final draft of the new hospitality act, which parliament debated on 12 November, the obligation to hold a registration number and the data exchange with the platforms apply from 1 May 2027; the rest of the act was planned for 1 January. The number is free and is issued digitally via e-Građani. The act has not yet been passed; the editors found no report on the final vote. The editors could not read the KarloBag.eu report of 2 December.",
+   "sources": [
+    "Total Croatia News (Poslovni)"
+   ]
+  },
+  {
+   "kicker": "Regulation · Portugal",
+   "headline": "Albufeira wants to double the tourist tax to 4 euros",
+   "text": "The municipal council of Albufeira has proposed raising the levy from 2 to 4 euros per person and night, the same as in Lisbon and Cascais; it applies from April to October, for at most seven nights, from age 13. The municipal assembly still has to agree, and a start date is missing. The hotel association AHETA criticises that it was not consulted, and warns of a shift to unregistered accommodation.",
+   "sources": [
+    "The Portugal News"
+   ]
+  },
+  {
+   "kicker": "Regulation · EU",
+   "headline": "Social Democrats want to give cities more power over short-term rentals",
+   "text": "The S&D group set out three demands on the Affordable Housing Act in the European Parliament on 2 December: looser criteria for areas with housing shortages, no more exemption for renting out the main residence, and protection of existing local rules. «Housing is a fundamental human right», said Andreas Schieder. Athens mayor Haris Doukas wants to be allowed to regulate short-term rentals himself. A date for the plenary vote is not known; whether the Council wants a directive rather than a regulation remains open.",
+   "sources": [
+    "S&D (press release)"
+   ]
+  },
+  {
+   "kicker": "Regulation · Bali",
+   "headline": "Deputy chair of the provincial parliament wants to raise the tourist levy to 1 million rupiah",
+   "text": "Ida Gede Komang Kresna Budi (Golkar), deputy chair of the Bali DPRD, proposes raising the levy for foreign guests from 150,000 to 1 million rupiah (about 10 dollars) and having it collected by a provincial enterprise of its own. He cites up to 7 trillion rupiah a year, assuming 7 million guests; the governor reacted positively, he says. It is a proposal, not a draft law. Governor Koster expects around 7.4 trillion rupiah for 2026 from the hotel and restaurant tax PHR, more than 70 percent from Badung, and wants to distribute at least 10 percent of Badung's revenue via the province to other regencies.",
+   "sources": [
+    "NusaBali",
+    "Warta Bali",
+    "PancarPOS"
+   ]
+  },
+  {
+   "kicker": "Markets · Bali",
+   "headline": "Bali had the highest star-hotel occupancy in Indonesia in October",
+   "text": "According to the statistics office BPS, Bali's star hotels were 64.68 percent occupied in October, ahead of Bengkulu (62.68) and Jakarta (60.32); nationwide 53.84 percent. For non-star accommodations Bali stood at 37.67 percent, behind Jakarta. From January to October Indonesia counted 13.33 million foreign guests, 4.31 percent more than the previous year; for Bali alone it was 0.8 percent fewer to October (here on 2 December). The dollar rose on 3 December, according to Gebrak, to 18,424 rupiah, the highest level in a year. The RRI headline that villas are only 20 to 30 percent occupied could not be checked by the editors.",
+   "sources": [
+    "VOI (BPS)",
+    "CNBC Indonesia",
+    "Antara",
+    "Gebrak"
+   ]
+  },
+  {
+   "kicker": "Politics · Switzerland",
+   "headline": "National Council cuts the budget of Switzerland Tourism",
+   "text": "On 2 December the National Council set around CHF 45 million for Switzerland Tourism; the Federal Council had provided around CHF 50.6 million. A minority from the FDP and Die Mitte opposed it; Reto Nause (Die Mitte) said small businesses could hardly advertise abroad themselves. The Council of States' finance committee supports the Federal Council; the Council of States deliberates on 8 December.",
+   "sources": [
+    "htr.ch (Keystone-SDA)"
+   ]
+  },
+  {
+   "kicker": "Regulation · Graubünden",
+   "headline": "Davos: four criminal complaints over circumventing the second-home rules",
+   "text": "Follow-up to yesterday's item: according to Blick, the municipality of Davos has filed four criminal complaints after inspections over suspected circumvention of the second-home rules, and one couple was convicted. Landammann Philipp Wilhelm says around 50 primary homes are lost each year; around 500 more, mostly cooperative apartments, are planned or built.",
+   "sources": [
+    "Blick"
+   ]
+  },
+  {
+   "kicker": "Regulation · USA",
+   "headline": "New York rejects Airbnb's call for looser rules",
+   "text": "The administration of Mayor Zohran Mamdani rejected, according to a report based on the New York Post, a meeting with Airbnb chief Brian Chesky and a loosening of Local Law 18. Chesky had proposed allowing rentals in owner-occupied homes, with hotel tax via Airbnb. Since September 2023, platforms there may only book registered listings; according to Airbnb, 92 percent of listings disappeared. The source is a secondary reuse with a discernible stance.",
+   "sources": [
+    "Express Gazette (after New York Post)"
+   ]
+  },
+  {
+   "kicker": "Platforms · Vrbo · Payments",
+   "headline": "Vrbo can be booked in the Klarna app",
+   "text": "Vrbo holiday homes can now be searched and booked in the Klarna app in the USA, paying at once, in four interest-free instalments or with financing. Short Term Rentalz names no other markets. Vrbo already offers instalment payment through Affirm in the USA.",
+   "sources": [
+    "Short Term Rentalz"
+   ]
+  },
+  {
+   "kicker": "Platforms · Airbnb",
+   "headline": "Airbnb now sells hotel day passes in over 100 markets",
+   "text": "Airbnb is expanding the partnership with ResortPass from 20 pilot locations to over 100 markets in the USA, Mexico, Canada and the Caribbean. Since the end of November, a day pass for pools, spas or cabanas at hotels no longer requires an Airbnb booking. In the pilot, guests booked passes at over 680 hotels. What this means for hosts is not stated in the readable part of the Skift article.",
+   "sources": [
+    "Skift (only beginning readable)"
+   ]
+  },
+  {
+   "kicker": "AI · Booking",
+   "headline": "Mindtrip launches an AI agent that books like a traveller",
+   "text": "Mindtrip's agent runs on the traveller's iPhone, with a built-in browser and Apple Wallet, and books via partners or directly on the provider's site. For the provider it is thus hard to tell apart from a human. Chief executive Andy Moss says the agent is «pretty good» at captchas. Which accommodations it books is not stated in the readable part.",
+   "sources": [
+    "Skift (only beginning readable)"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "EU markets: Spain's holiday apartments somewhat fuller, foreign guests barely growing",
+  "deck": "Thursday is EU day. Spain and Portugal report more overnight stays for October, carried by domestic guests. Greece counts fewer registered holiday apartments, and Croatia's private accommodations lose slightly in October.",
+  "stat": {
+   "num": "38.4%",
+   "text": "Bed occupancy of Spanish holiday apartments in October 2026, 1.2 points more than the previous year (INE, provisional, 1 December)"
+  },
+  "paragraphs": [
+   "Spain. According to the statistics office INE, overnight stays in tourist apartments rose by 3.6 percent in October, by 10.1 percent for residents and by only 1.9 percent for guests from abroad. Stays became shorter: 4.3 nights on average, 11.2 percent fewer. Madrid reached 85.6 percent occupancy, the Canaries 2.2 million nights (−7.4 percent). All non-hotel accommodations together counted 10.9 million nights (+4.4 percent). Since 1 December, 10 percent value-added tax applies to short rentals (here on 30 November).",
+   "Portugal. INE counted 8.0 million overnight stays in accommodation establishments in October, 3.3 percent more, the strongest rise since July 2025; residents +9.1 percent, foreigners +1.3 percent, guests from Spain +17.8 percent, from Germany −1.2 percent. Small holiday apartments with fewer than ten beds are not captured by this series.",
+   "Italy and Greece. Nights booked through Airbnb, Booking.com and Expedia grew in the second quarter, according to Eurostat, by 8.1 percent in Italy, 8.3 percent in Greece, 1.9 percent in Spain and 2.6 percent in Portugal; EU-wide it was 258.8 million nights, +5.3 percent. The editors found no newer figures for Italy. In Greece, according to the Bank of Greece (report of October), 203,122 short-term rentals were registered in March 2026, 2.1 percent fewer than in 2024.",
+   "Croatia. From January to October the eVisitor system counted, according to the tourist board HTZ (via Croatia Week), 21.3 million arrivals (+1.6 percent) and almost 109 million nights (+1 percent). In October, nights in private accommodations fell by 2.6 percent to 875,200, foreign nights by 1.4 percent, German ones by 8.7 percent. Newer figures on occupancy and prices of holiday apartments (AirDNA, Key Data) for October or November were found by the editors for none of the countries."
+  ],
+  "outlook": "The editors' assessment. In Spain and Portugal the autumn is growing with domestic guests, not with international ones. If that continues, in winter shorter stays and domestic demand count for more than long-haul markets; in Spain there is also the value-added tax on stays of up to 30 nights, which falls on every booking. On the rules, most lies with the municipalities: the IBI surcharge in Spain (here on 2 December), the higher tourist tax in Albufeira, in Greece, according to the government, the halt on new registrations in Athens districts 1 to 3 until the end of 2027 (announced, not decided), plus the value-added tax on the commission of Greek private hosts announced by Booking.com for 1 December (In brief). Croatia's registration numbers come in May at the earliest, if the act is passed. For managers in these countries this means: costs and obligations change per municipality, not per country.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "since 1 December · Nuremberg · in force · new",
+    "headline": "Registration obligation for short-term rentals",
+    "text": "Number before the listing, fine up to 50,000 euros. See page 1.",
+    "sources": [
+     "City of Nuremberg",
+     "dpa"
+    ]
+   },
+   {
+    "kicker": "since 1 December · Greece · platform rule · new",
+    "headline": "Booking.com: 24 percent VAT on the commission without a VIES number (announced)",
+    "text": "See In brief.",
+    "sources": [
+     "BnBNews"
+    ]
+   },
+   {
+    "kicker": "2 December · Ireland · adopted",
+    "headline": "Register opened according to ministry announcement, deadline about two months",
+    "text": "Deadline 31 January or 2 February, depending on the source.",
+    "sources": [
+     "DETE",
+     "Irish Times"
+    ]
+   },
+   {
+    "kicker": "around 16 December · Bali · threatened · new",
+    "headline": "Commission I's deadline for missing permits",
+    "text": "Date derived from \"14 days\" from 2 December. See page 3.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · adopted",
+    "headline": "Old Content API endpoints are switched off",
+    "text": "HDCN, HSN, HDI and house rules.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna · adopted",
+    "headline": "Registration obligation (WKVRG), transition period until 31 March",
+    "text": "No number, no listing; platforms must block.",
+    "sources": [
+     "City of Vienna"
+    ]
+   },
+   {
+    "kicker": "1 January · Lower Austria · adopted",
+    "headline": "Overnight tax rises to 3.10 and 2.70 euros",
+    "text": "Spa municipalities 3.10 euros, otherwise 2.70 euros per night.",
+    "sources": [
+     "Land Niederösterreich"
+    ]
+   },
+   {
+    "kicker": "1 January · Spain · in force",
+    "headline": "New taxation of own use by non-residents; IBI surcharge per municipality from 2027",
+    "text": "The surcharge applies only with a municipal ordinance in stressed zones.",
+    "sources": [
+     "BOE",
+     "Idealista"
+    ]
+   },
+   {
+    "kicker": "1 January · Croatia · planned · new",
+    "headline": "New hospitality act, originally planned for 1 January",
+    "text": "Not yet passed, date open; registration numbers from 1 May according to the final draft.",
+    "sources": [
+     "Croatia Week",
+     "Total Croatia News"
+    ]
+   },
+   {
+    "kicker": "1 January · Amsterdam, Norway, Poland · adopted, Poland planned",
+    "headline": "New and higher tourist levies",
+    "text": "Amsterdam 16 instead of 12 percent; 3 percent in Tromsø, Vågan and Stranda.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · set",
+    "headline": "Minimum wage rises by 42.15 percent",
+    "text": "Province 4,559,287 rupiah.",
+    "sources": [
+     "CNBC Indonesia",
+     "Antara"
+    ]
+   },
+   {
+    "kicker": "early January at the latest · Munich · adopted · new",
+    "headline": "Registration obligation for holiday apartments rented online",
+    "text": "According to the social affairs department. See page 1.",
+    "sources": [
+     "dpa (Onetz)"
+    ]
+   },
+   {
+    "kicker": "early 2027 at the earliest · Bern · adopted, date open",
+    "headline": "Lex Airbnb for the old town",
+    "text": "At most 90 overnight stays per year for second homes on certain floors.",
+    "sources": [
+     "Baublatt"
+    ]
+   },
+   {
+    "kicker": "Date open · Davos · adopted",
+    "headline": "Housing compromise in the second-home law",
+    "text": "Applies after approval by the Graubünden government.",
+    "sources": [
+     "Gemeinde Davos",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "Date open · Albufeira · proposed · new",
+    "headline": "Tourist tax 4 instead of 2 euros",
+    "text": "Municipal assembly must agree.",
+    "sources": [
+     "The Portugal News"
+    ]
+   },
+   {
+    "kicker": "4 January · Zurich · deadline",
+    "headline": "Counter-proposal to the Airbnb initiative",
+    "text": "The initiative aims at 90 nights a year.",
+    "sources": [
+     "City of Zurich",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "January · Bilbao · adopted",
+    "headline": "Tourist levy up to 6.50 euros per night",
+    "text": "For holiday apartments.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · proceedings",
+    "headline": "Competition commission deliberates on Booking.com",
+    "text": "Part of the hotels' lawsuits against Booking.com.",
+    "sources": [
+     "Hellenic Competition Commission (via Protothema)"
+    ]
+   },
+   {
+    "kicker": "25 January · Glasgow · adopted",
+    "headline": "5 percent visitor levy",
+    "text": "Levy on the overnight price.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · annual deadline",
+    "headline": "Platforms' DAC7 reporting for 2026",
+    "text": "Date derived from the annual deadline.",
+    "sources": [
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "Q1 2027 · Tyrol · planned",
+    "headline": "Registration obligation under the EU regulation",
+    "text": "Legal text, date and penalties are not published.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "February · Ireland · adopted",
+    "headline": "Registration number in every listing",
+    "text": "According to the ministry from February 2027.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "mid-February · Zurich · enforcement",
+    "headline": "Task force against short-term rentals complete",
+    "text": "The fifth position is being filled.",
+    "sources": [
+     "City of Zurich (via Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "15 February · Booking.com · adopted",
+    "headline": "Review iFrame is switched off",
+    "text": "The replacement is the Guest Review API.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   }
+  ],
+  "sources": [
+   "INE Spain (El Debate)",
+   "INE Portugal (ECO)",
+   "Eurostat",
+   "Bank of Greece (RES Greece)",
+   "HTZ (Croatia Week)"
+  ]
+ },
+ "theses": [
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.75,
+   "move": "↑",
+   "why": "Commission I of the provincial parliament sets operators 14 days with a threat of closure, according to atnews; only one report names the deadline, and it is a recommendation, not enforcement."
+  },
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "No new figure for the five providers measured; Mindtrip is building a booking agent for travellers, not for hosts."
+  },
+  {
+   "name": "PMS consolidation",
+   "p": 0.6,
+   "move": "→",
+   "why": "No deal among large providers. The data leaks affect smaller providers and are not a takeover signal."
+  }
+ ],
+ "letter": "Today two obligations stand side by side, both applying per unit: the registration number in Nuremberg and the question of how well booking software protects guest data. Should the newspaper in future follow security incidents at PMS and channel-manager providers regularly, even if they concern competitors of Elev8? And is Thursday as EU day useful, or should it be limited to the countries where Elev8 has customers?",
+ "links": [],
+ "cover_date": "Thursday, 3 December 2026",
+ "date": "2026-12-03",
+ "lang": "en"
+}
