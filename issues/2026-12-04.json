@@ -1,0 +1,604 @@
+{
+ "stories": [
+  {
+   "kicker": "Plattformen · Vrbo",
+   "headline": "Vrbo senkt Gastgeberpreise ab 16. Dezember automatisch, wer nicht will, muss bis 15. Dezember widersprechen",
+   "deck": "Vrbo will Preise auf seiner Plattform selbst senken, sobald es dieselbe Unterkunft anderswo günstiger findet. Gastgeber sind automatisch dabei. Öffentlich angekündigt hat Vrbo das Programm «Rate Match» nicht; bekannt ist es aus einer E-Mail an Gastgeber und einem Abmeldeformular.",
+   "stat": {
+    "num": "15. Dez.",
+    "text": "letzter Tag, um Rate Match vor dem Start abzuwählen, für alle oder einzelne Inserate (Abmeldeseite von Vrbo, Skift)"
+   },
+   "paragraphs": [
+    "Laut Skift vom 3. Dezember schrieb Vrbo Gastgebern, es werde ab dem 16. Dezember ihre Preise automatisch senken, wenn es ihre Unterkunft auf konkurrierenden Seiten günstiger findet. Die Abmeldeseite von Expedia Group bestätigt den Mechanismus: Vrbo könne «on your behalf» die Preise auf seinen Websites senken, um sie anzugleichen. Die Verantwortung für korrekte Preise bleibt beim Gastgeber. Vrbo garantiert weder Buchungen noch Ergebnisse und kann Dienst und Bedingungen jederzeit ändern. Ein Expedia-Sprecher sagte Skift, der Preis für Reisende ändere sich nur, wenn für dieselbe Unterkunft auf einer anderen Plattform ein qualifizierender tieferer Preis verfügbar sei.",
+    "Abmelden geht bis zum 15. Dezember über das Formular, pauschal oder pro Inserat. Nach dem Start lässt sich Rate Match jederzeit im Kalender des Vrbo-Dashboards ausschalten, aber nur für künftige Buchungen. Welche Seiten Vrbo vergleicht und wie es Steuern, Gebühren und Rabatte behandelt, sagen die Bedingungen nicht. Laut Zusammenfassungen des Skift-Artikels, die die Redaktion nicht im Volltext prüfen konnte, beginnt Vrbo bei einzelnen Gastgebern, nicht bei Property Managern, und behält seine Kommission auf dem tieferen Preis. Die Adresse des Formulars trägt den Vermerk «Global»; ob auch Inserate in Europa betroffen sind, die über Fewo-direkt oder Abritel laufen, sagt Vrbo nicht.",
+    "Die Quellen sind Vrbos eigene Abmeldeseite und Skift. Einen zweiten, unabhängigen Bericht fand die Redaktion nicht; andere Seiten übernehmen den Skift-Text. Skift liest Rate Match als Ersatz: Vrbo erreiche damit vieles von dem, was die zurückgezogene Paritätsklausel liefern sollte, nur als Voreinstellung statt als Vertragsbedingung. Das ist die Sicht der Fachpresse; Vrbo selbst erklärt das Programm nicht."
+   ],
+   "from_memory": "Am 29. September meldete Skift, Vrbo stelle Gastgeber und Verwalter ab dem 29. Oktober auf eine einheitliche Gebühr von 12 Prozent um; bisher zahlten über ein PMS angebundene Verwalter 5 Prozent, andere Gastgeber 8 Prozent. Laut Skift vom 7. Oktober (via hospitality.today, 23. November) plante Vrbo nach Protesten von Gastgebern, tiefere Preise auf deren eigenen Websites zu erlauben (im Gedächtnis seit 19. November und 1. Dezember).",
+   "my_read": "Vrbo hat im Herbst erst die Gebühr erhöht, für angebundene Verwalter von 5 auf 12 Prozent, und dann angekündigt, die Pflicht zu lockern, auf der eigenen Website nicht billiger zu sein. Liest man Rate Match wie Skift, holt sich Vrbo die Parität über den Preis statt über den Vertrag zurück: Findet Vrbo dieselbe Unterkunft auf einer anderen Seite günstiger, zieht es nach, und die Differenz geht zulasten des Gastgebers. Ob die eigene Website des Gastgebers als «andere Seite» zählt, sagen die Bedingungen nicht; dass Vrbo seine 12 Prozent auf den tieferen Preis rechnet, steht nur in Zusammenfassungen des Skift-Artikels. Für Software wie Elev8 entsteht damit eine Lücke: Der Preis, den der Channel Manager an Vrbo schickt, ist nicht mehr zwingend der Preis, den der Gast sieht und zahlt. Abrechnung, Auszahlung und Umsatzberichte für Eigentümer brauchen den Vrbo-Preis nach der Anpassung. Ob das Programm Elev8-Kunden trifft, ist offen: Laut den Skift-Zusammenfassungen beginnt Vrbo bei einzelnen Gastgebern, nicht bei Verwaltern, und wo es ausrollt, sagt Vrbo nicht.",
+   "sources": [
+    "Vrbo (Expedia Group)",
+    "Skift"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 10
+   },
+   "body": "Laut Skift vom 3. Dezember schrieb Vrbo Gastgebern, es werde ab dem 16. Dezember ihre Preise automatisch senken, wenn es ihre Unterkunft auf konkurrierenden Seiten günstiger findet. Die Abmeldeseite von Expedia Group bestätigt den Mechanismus: Vrbo könne «on your behalf» die Preise auf seinen Websites senken, um sie anzugleichen. Die Verantwortung für korrekte Preise bleibt beim Gastgeber. Vrbo garantiert weder Buchungen noch Ergebnisse und kann Dienst und Bedingungen jederzeit ändern. Ein Expedia-Sprecher sagte Skift, der Preis für Reisende ändere sich nur, wenn für dieselbe Unterkunft auf einer anderen Plattform ein qualifizierender tieferer Preis verfügbar sei.\n\nAbmelden geht bis zum 15. Dezember über das Formular, pauschal oder pro Inserat. Nach dem Start lässt sich Rate Match jederzeit im Kalender des Vrbo-Dashboards ausschalten, aber nur für künftige Buchungen. Welche Seiten Vrbo vergleicht und wie es Steuern, Gebühren und Rabatte behandelt, sagen die Bedingungen nicht. Laut Zusammenfassungen des Skift-Artikels, die die Redaktion nicht im Volltext prüfen konnte, beginnt Vrbo bei einzelnen Gastgebern, nicht bei Property Managern, und behält seine Kommission auf dem tieferen Preis. Die Adresse des Formulars trägt den Vermerk «Global»; ob auch Inserate in Europa betroffen sind, die über Fewo-direkt oder Abritel laufen, sagt Vrbo nicht.\n\nDie Quellen sind Vrbos eigene Abmeldeseite und Skift. Einen zweiten, unabhängigen Bericht fand die Redaktion nicht; andere Seiten übernehmen den Skift-Text. Skift liest Rate Match als Ersatz: Vrbo erreiche damit vieles von dem, was die zurückgezogene Paritätsklausel liefern sollte, nur als Voreinstellung statt als Vertragsbedingung. Das ist die Sicht der Fachpresse; Vrbo selbst erklärt das Programm nicht.",
+   "stat_text": "15. Dez. letzter Tag, um Rate Match vor dem Start abzuwählen, für alle oder einzelne Inserate (Abmeldeseite von Vrbo, Skift)",
+   "desk": [
+    "Atlas"
+   ]
+  },
+  {
+   "kicker": "Regulierung · EU",
+   "headline": "Hotelverband will die Ausnahme für Hauptwohnsitze im EU-Wohnungsgesetz eng fassen",
+   "deck": "Der europäische Hotelverband HOTREC legt zum Affordable Housing Act ein Positionspapier und eine Übersicht über die Regeln in 21 Destinationen vor. Kernforderung: Wer im eigenen Hauptwohnsitz vermietet, soll nur beim gelegentlichen Teilen von Beschränkungen ausgenommen sein.",
+   "stat": {
+    "num": "19 von 21",
+    "text": "untersuchten europäischen Destinationen haben eine Registrierungspflicht für Kurzzeitvermietung, Stand 25. August 2026 (Toposophy für HOTREC)"
+   },
+   "paragraphs": [
+    "Am 3. Dezember veröffentlichte HOTREC «Short-Term Rentals: A Regulatory Toolbox», erstellt von der Beratungsfirma Toposophy: 16 Massnahmen in 21 europäischen Destinationen. Die Registrierung ist in 19 davon Pflicht, aber Prüfung, Datenaustausch und Zusammenarbeit mit den Plattformen sind laut HOTREC uneinheitlich. Schwellen, ab denen ein Gastgeber als gewerblich gilt, gibt es in 18 Destinationen, Mengenbegrenzungen oder Hauptwohnsitz-Regeln in 15.",
+    "Das Positionspapier verlangt Änderungen am Kommissionsvorschlag. Artikel 5(2) soll umgeschrieben werden: Die Ausnahme für Vermietung im Hauptwohnsitz soll nur für gelegentliches Teilen gelten und oberhalb objektiver Schwellen der Behörden entfallen. Für Hauptwohnsitz (Artikel 4(4)) und für die Grenze zwischen gewerblichen und privaten Gastgebern will HOTREC gemeinsame, überprüfbare Kriterien; die Schwellen selbst sollen die Mitgliedstaaten setzen, eine EU-weite Zahl lehnt der Verband wegen der Subsidiarität ab. Der Wohnungs-Stresstest (Artikel 6, Verhältnis Preis zu Einkommen von mindestens 8) soll den Wohnbedarf saisonaler Tourismusbeschäftigter berücksichtigen. Die Datenverordnung 2024/1028 müsse voll funktionieren, ihre Daten sollen volle Beweiskraft haben. Artikel 14 soll bestehende nationale Regeln auch dann schützen, wenn sie geändert werden; als Beispiel nennt HOTREC die deutschen Zweckentfremdungsregeln. Dazu kommen Mindestpflichten zu Sicherheit, Hygiene und Versicherung für alle Gastgeber, mit zusätzlichen Pflichten für grosse Betreiber.",
+    "HOTREC spricht für Hotels, die mit Ferienwohnungen konkurrieren. Die Sozialdemokraten im Parlament wollen Städten mehr Befugnisse geben (hier am 3. Dezember). Nach Einwänden mehrerer nationaler Parlamente wollte die irische Ratspräsidentschaft die Mitgliedstaaten am 2. Dezember fragen, ob sie eine Richtlinie statt einer Verordnung vorziehen (hier am 30. November). Ein Ergebnis fand die Redaktion nicht. Die Forderungen stammen aus dem Papier selbst; einen Bericht anderer Medien darüber fand die Redaktion nicht."
+   ],
+   "from_memory": "Die Kommission legte den Vorschlag am 9. September vor. Laut dem Briefing des Forschungsdienstes des EU-Parlaments vom 11. November verlangte Airbnb in der Konsultation vor dem Vorschlag, pauschale Beschränkungen zu vermeiden und gezielt einzelne Quartiere zu erfassen (im Gedächtnis seit 26. November).",
+   "my_read": "Der Streit verlagert sich von der Frage, ob Städte beschränken dürfen, zur Frage, wer als privat gilt. Setzt sich HOTREC durch, fällt die Ausnahme für den Hauptwohnsitz ab einer Schwelle weg, und geprüft würde sie nach Einschätzung der Redaktion mit Daten aus der Verordnung 2024/1028, etwa Nächten pro Einheit, wie sie Plattformen melden und jedes PMS ohnehin führt. HOTREC nennt keine Messgrösse. Für Elev8-Kunden, die als Verwalter mehrere Einheiten betreuen, ändert sich nach Einschätzung der Redaktion wenig, weil sie meist schon heute als gewerblich gelten dürften. Mehr betrifft es Eigentümer, die den Hauptwohnsitz zeitweise über einen Verwalter vermieten. Die Schweiz ist vom Gesetz nicht direkt betroffen; Deutschland und Österreich schon. Entscheidend wird, ob der Rat beim Instrument bleibt oder auf eine Richtlinie wechselt, die den Staaten mehr Spielraum liesse.",
+   "sources": [
+    "HOTREC",
+    "Toposophy",
+    "EPRS",
+    "Agence Europe"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 1,
+    "depth": 3,
+    "total": 9
+   },
+   "body": "Am 3. Dezember veröffentlichte HOTREC «Short-Term Rentals: A Regulatory Toolbox», erstellt von der Beratungsfirma Toposophy: 16 Massnahmen in 21 europäischen Destinationen. Die Registrierung ist in 19 davon Pflicht, aber Prüfung, Datenaustausch und Zusammenarbeit mit den Plattformen sind laut HOTREC uneinheitlich. Schwellen, ab denen ein Gastgeber als gewerblich gilt, gibt es in 18 Destinationen, Mengenbegrenzungen oder Hauptwohnsitz-Regeln in 15.\n\nDas Positionspapier verlangt Änderungen am Kommissionsvorschlag. Artikel 5(2) soll umgeschrieben werden: Die Ausnahme für Vermietung im Hauptwohnsitz soll nur für gelegentliches Teilen gelten und oberhalb objektiver Schwellen der Behörden entfallen. Für Hauptwohnsitz (Artikel 4(4)) und für die Grenze zwischen gewerblichen und privaten Gastgebern will HOTREC gemeinsame, überprüfbare Kriterien; die Schwellen selbst sollen die Mitgliedstaaten setzen, eine EU-weite Zahl lehnt der Verband wegen der Subsidiarität ab. Der Wohnungs-Stresstest (Artikel 6, Verhältnis Preis zu Einkommen von mindestens 8) soll den Wohnbedarf saisonaler Tourismusbeschäftigter berücksichtigen. Die Datenverordnung 2024/1028 müsse voll funktionieren, ihre Daten sollen volle Beweiskraft haben. Artikel 14 soll bestehende nationale Regeln auch dann schützen, wenn sie geändert werden; als Beispiel nennt HOTREC die deutschen Zweckentfremdungsregeln. Dazu kommen Mindestpflichten zu Sicherheit, Hygiene und Versicherung für alle Gastgeber, mit zusätzlichen Pflichten für grosse Betreiber.\n\nHOTREC spricht für Hotels, die mit Ferienwohnungen konkurrieren. Die Sozialdemokraten im Parlament wollen Städten mehr Befugnisse geben (hier am 3. Dezember). Nach Einwänden mehrerer nationaler Parlamente wollte die irische Ratspräsidentschaft die Mitgliedstaaten am 2. Dezember fragen, ob sie eine Richtlinie statt einer Verordnung vorziehen (hier am 30. November). Ein Ergebnis fand die Redaktion nicht. Die Forderungen stammen aus dem Papier selbst; einen Bericht anderer Medien darüber fand die Redaktion nicht.",
+   "stat_text": "19 von 21 untersuchten europäischen Destinationen haben eine Registrierungspflicht für Kurzzeitvermietung, Stand 25. August 2026 (Toposophy für HOTREC)",
+   "desk": [
+    "Lex"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Dänemark · Steuern",
+   "headline": "Dänemark will ganze Wohnungen in der Kurzzeitvermietung ab Mitte 2028 der Mehrwertsteuer unterstellen",
+   "deck": "Mit dem Finanzgesetz für 2027 dehnt die Regierung die Mehrwertsteuer von einzelnen Zimmern auf ganze Wohnungen aus, ab 50 000 Kronen Mieteinnahmen im Jahr. Ferienhäuser bleiben ausgenommen. Im Grundsatz zieht die Plattform die Steuer ein. Das Gesetz fehlt noch; geplant ist der 1. Juli 2028.",
+   "stat": {
+    "num": "50 Mio. DKK",
+    "text": "erwartete Nettoeinnahmen pro Jahr ab 2029, rund 25 Millionen im Jahr 2028 (Faktenblatt der Regierung, Zahlen des Steuerministeriums)"
+   },
+   "paragraphs": [
+    "Die Regierung einigte sich im November mit Enhedslisten und Alternativet auf das Finanzgesetz; die Agentur Ritzau meldete die Massnahme am 23. November über DR. Heute ist in Dänemark nur die hotelähnliche Vermietung einzelner Zimmer mehrwertsteuerpflichtig. Künftig sollen auch ganze Wohnungen dazugehören, sobald die Schwelle für die Steuerregistrierung von 50 000 Kronen im Jahr erreicht ist. Die Vermietung von Ferienhäusern («sommerhuse») bleibt befreit. Laut Ritzau zieht im Grundsatz die Plattform, etwa Airbnb, die Steuer ein; wer selbst vermietet, rechnet sie selbst ab. Finanzminister Peter Hummelgaard nennt die Massnahme laut DR ein Mittel gegen «skyggehoteller», Schattenhotels.",
+    "Das Faktenblatt der Regierung nennt keinen Steuersatz. Der dänische Normalsatz beträgt 25 Prozent; diese Zahl nennt das Steuerportal vatcalc, das die Redaktion nicht selbst lesen konnte. Ein Gesetzentwurf liegt nicht vor, das Inkrafttreten am 1. Juli 2028 ist erwartet, nicht beschlossen. Die Vermietung ganzer Wohnungen ist in Dänemark schon heute begrenzt: 70 Tage im Jahr über Plattformen, in rund 20 Gemeinden 100 Tage, bei direkter Vermietung 30 Tage.",
+    "Die Quellen sind das Faktenblatt der Regierung und der Ritzau-Bericht. Das Faktenblatt ist undatiert und stammt aus dem November. Die Nachricht ist elf Tage alt; diese Zeitung meldet sie zum ersten Mal."
+   ],
+   "from_memory": "Spanien erhebt seit dem 1. Dezember 10 Prozent Mehrwertsteuer auf möblierte Wohnungen, die an denselben Gast für höchstens 30 Nächte vermietet werden, auch ohne Hoteldienstleistungen (Short Term Rentalz, 23. November; hier am 30. November).",
+   "my_read": "Zwei Länder, ein Muster: Die Mehrwertsteuer auf Kurzzeitvermietung kommt, und in Dänemark soll die Plattform sie einziehen. Damit hängt die Steuer am Kanal. Bei einer Buchung über Airbnb rechnet die Plattform ab, bei einer Direktbuchung der Gastgeber oder sein Verwalter. Für ein PMS heisst das nach Einschätzung der Redaktion: gleiche Wohnung, gleiche Nacht, aber je nach Kanal ein anderer Steuerweg auf Rechnung und Eigentümerabrechnung. Dänemark gehört nicht zu den Kernmärkten des Lesers, und bis 2028 kann sich viel ändern. Als Hinweis auf die Richtung taugt es: Nach Spanien ist Dänemark ein weiteres Land mit neuer Mehrwertsteuer auf Kurzzeitvermietung, hier mit der Plattform als Einzieher.",
+   "sources": [
+    "Regierung Dänemark",
+    "Ritzau/DR",
+    "vatcalc"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 1,
+    "total": 7
+   },
+   "body": "Die Regierung einigte sich im November mit Enhedslisten und Alternativet auf das Finanzgesetz; die Agentur Ritzau meldete die Massnahme am 23. November über DR. Heute ist in Dänemark nur die hotelähnliche Vermietung einzelner Zimmer mehrwertsteuerpflichtig. Künftig sollen auch ganze Wohnungen dazugehören, sobald die Schwelle für die Steuerregistrierung von 50 000 Kronen im Jahr erreicht ist. Die Vermietung von Ferienhäusern («sommerhuse») bleibt befreit. Laut Ritzau zieht im Grundsatz die Plattform, etwa Airbnb, die Steuer ein; wer selbst vermietet, rechnet sie selbst ab. Finanzminister Peter Hummelgaard nennt die Massnahme laut DR ein Mittel gegen «skyggehoteller», Schattenhotels.\n\nDas Faktenblatt der Regierung nennt keinen Steuersatz. Der dänische Normalsatz beträgt 25 Prozent; diese Zahl nennt das Steuerportal vatcalc, das die Redaktion nicht selbst lesen konnte. Ein Gesetzentwurf liegt nicht vor, das Inkrafttreten am 1. Juli 2028 ist erwartet, nicht beschlossen. Die Vermietung ganzer Wohnungen ist in Dänemark schon heute begrenzt: 70 Tage im Jahr über Plattformen, in rund 20 Gemeinden 100 Tage, bei direkter Vermietung 30 Tage.\n\nDie Quellen sind das Faktenblatt der Regierung und der Ritzau-Bericht. Das Faktenblatt ist undatiert und stammt aus dem November. Die Nachricht ist elf Tage alt; diese Zeitung meldet sie zum ersten Mal.",
+   "stat_text": "50 Mio. DKK erwartete Nettoeinnahmen pro Jahr ab 2029, rund 25 Millionen im Jahr 2028 (Faktenblatt der Regierung, Zahlen des Steuerministeriums)",
+   "desk": [
+    "Lex"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulierung · Finnland · Norwegen",
+   "headline": "Finnland begrenzt Kurzzeitvermietung ab 2027 auf 90 Tage, Norwegen will Gemeinden Verbote erlauben",
+   "text": "Finnland hat laut Yle (via Daily Northern, 1. Dezember) eine landesweite Grenze von 90 Vermietungstagen im Jahr beschlossen, gültig ab 2027; Gemeinden können sie auf 180 Tage anheben. Ferienhäuser, dauerhaft bewohnte Wohnungen und Gebiete mit Uferplan sind ausgenommen. In Norwegen schickte das Kommunalministerium im November einen Vorschlag in die Vernehmlassung: Auf Antrag einer Gemeinde soll es Kurzzeitvermietung ganz, in Gebieten oder saisonal verbieten oder stark beschränken können. Ein Zimmer in der eigenen Wohnung und die ganze Wohnung bis 90 Tage bei Abwesenheit bleiben erlaubt. Beide Meldungen stützen sich auf eine Quelle.",
+   "sources": [
+    "Daily Northern (Yle)"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Schweiz",
+   "headline": "Hotelcard verkauft jetzt über 100 000 Hotels weltweit",
+   "text": "Seit dem 1. Dezember bietet das Schweizer Halbpreis-Hotelabo Übernachtungen in über 100 000 Hotels weltweit an, eingekauft bei internationalen Grosshändlern. Die Preise liegen laut Hotelcard meist 10 bis 25 Prozent unter öffentlichen Buchungsportalen; die Mitgliedschaft kostet 99 Franken im Jahr. Schweizer Partnerhotels zahlen weiter keine Kommission. Hotelcard positioniert sich damit gegen Booking.com, bleibt aber ein Mitgliedermodell.",
+   "sources": [
+    "htr.ch"
+   ]
+  },
+  {
+   "kicker": "PMS · Finanzierung",
+   "headline": "Dänischer Channel Manager Your.Rentals erhält 2,8 Millionen Euro",
+   "text": "Your.Rentals, gegründet 2016, holt sich 2,8 Millionen Euro Wachstumsfinanzierung ohne Verwässerung der Eigentümer vom schwedischen Finanzierer Gilion. Die Software verbindet laut eigenen Angaben über 23 500 Einheiten mit mehr als 50 Kanälen und verrechnet pro Buchung statt per Abo. Ein kleiner Anbieter, aber ein Fall von Finanzierung ohne Verkauf, kein Übernahmesignal.",
+   "sources": [
+    "ArcticStartup"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Bali · Nachgetragen",
+   "headline": "Anhörung im Provinzparlament: Nominee-Verdacht bei einer Villa, Vorladung für Beamte",
+   "text": "Zur Anhörung der Kommission I vom 2. Dezember (hier am 3. Dezember) bringen Warta Bali und Bali Post Einzelheiten: Bei der Villa Imposible vermutet Vizevorsitzender I Dewa Nyoman Rai eine Nominee-Struktur mit ausländischem Kontrolleur; sie habe nur eine regionale Steuernummer. Beim Hotel Oceanic Geger, das NIB und PKKPR hat, aber im Tempelabstand liegt, will Rai die Beamten vorladen, die die Bewilligung erteilten. Bali Post nennt alle 17 Vorgeladenen. Die beiden Texte sind fast wortgleich und zählen als ein Ursprung. Die Frist von 14 Tagen bestätigt keiner der neuen Berichte; sie bleibt eine Angabe von atnews.",
+   "sources": [
+    "Warta Bali",
+    "Bali Post"
+   ]
+  },
+  {
+   "kicker": "Indonesien · Wildcard",
+   "headline": "Prabowo will die meisten Staatshotels verkaufen",
+   "text": "Präsident Prabowo Subianto kündigte am 3. Dezember am New Asia Forum in Nusa Dua an, den Grossteil der Hotels in Staatsbesitz an Private zu verkaufen; auch Häfen, Flughäfen und Autobahnen sollen privaten Investoren offenstehen. Die Zahl der Staatsbetriebe soll von 1074 bis August 2027 auf rund 70 sinken. Namen und Zeitplan für die Hotels nannte er nicht.",
+   "sources": [
+    "NusaBali"
+   ]
+  },
+  {
+   "kicker": "Bali · Flüge",
+   "headline": "TransNusa fliegt ab März 2027 direkt von Darwin nach Bali",
+   "text": "Die Fluggesellschaft hat den Verkauf am 3. Dezember eröffnet; ein genaues Startdatum nennt der Bericht nicht. Die Route folgt auf Verbindungen von Perth und Melbourne. Australien ist mit 1,47 Millionen Gästen von Januar bis Oktober Balis grösster Auslandsmarkt (Seite 5).",
+   "sources": [
+    "Tek.ID"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Griechenland",
+   "headline": "Griechenland: Über Airbnb im Mehrfamilienhaus soll die Mehrheit der Eigentümer entscheiden",
+   "text": "Das Justizministerium arbeitet an einem Ersatz für das Stockwerkeigentumsgesetz von 1929. Schweigt die Hausordnung, soll eine Mehrheit der Eigentümer über Kurzzeitvermietung entscheiden; Gerichte könnten leerstehende Wohnungen mit unbezahlten Nebenkosten zur Vermietung anordnen. Der Entwurf ist nicht veröffentlicht, ein Datum gibt es nicht.",
+   "sources": [
+    "GRland"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Deutschland",
+   "headline": "Cochem verschärft seine Quote für Ferienwohnungen, Vermieter fragen nach Bestandsschutz",
+   "text": "Die Stadt an der Mosel hat laut Rhein-Zeitung beschlossen, ihre fünf Jahre alte Regel für Ferienwohnungen in Wohngebieten zu verschärfen. Vermieter wissen nicht, ob bestehende Wohnungen geschützt sind. Die neue Quote und das Datum des Beschlusses stehen hinter der Bezahlschranke; die Redaktion las nur den Vorspann.",
+   "sources": [
+    "Rhein-Zeitung"
+   ]
+  },
+  {
+   "kicker": "Märkte · DACH",
+   "headline": "Silvester: Die meisten Gastgeber halten die Preise, in Deutschland wird 87 Tage im Voraus gebucht",
+   "text": "In einer Umfrage von Holidu unter 3040 Gastgebern in Deutschland, Frankreich, Spanien und Italien (September) halten 57 Prozent ihre Silvesterpreise stabil, 30 Prozent erhöhen, in Spanien 46, in Italien 45 Prozent. Der mittlere Buchungsvorlauf für Silvester liegt in Deutschland bei 87 Tagen, in Frankreich bei 49, in Spanien bei 44. 19 Prozent der Silvesterbuchungen 2025 kamen erst im Dezember. Eine Umfrage des Portals, keine Marktstatistik.",
+   "sources": [
+    "Tageskarte (Holidu)"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Schottland",
+   "headline": "Edinburgh lehnt neun Gesuche für Ferienwohnungen ab",
+   "text": "Der Planungsausschuss der Stadt verweigerte allen neun Kurzzeitvermietungen die Umnutzung, mehrere davon nachträglich beantragt, mit Verweis auf Wohnqualität und Wohnungsverlust. Eine Lizenz zur Kurzzeitvermietung ersetzt in Schottland die Baubewilligung nicht.",
+   "sources": [
+    "Planning Geek (Edinburgh Reporter)"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Bali: Die Hotels sind voller als im Rest Indonesiens, die Auslandsgäste treten an Ort",
+  "deck": "Freitag gilt dem Markt mit der meisten Bewegung der Woche. Das war Bali: neue Zahlen der Statistikbehörde, ein Quartalsbericht von Colliers und ein Ausblick der Hotellerie auf die Feiertage. Die Hotelketten zielen auf 70 bis 80 Prozent Auslastung zur Spitze, warnen aber vor ungleicher Nachfrage.",
+  "stat": {
+   "num": "70–80 %",
+   "text": "Ziel-Auslastung einiger Hotelketten zur Spitze um Weihnachten und Neujahr; ein Ziel, keine Prognose (Bali Tourism Board, 3. Dezember, NusaBali)"
+  },
+  "paragraphs": [
+   "Auslastung. Balis Sternehotels waren im Oktober zu 64,68 Prozent belegt, mehr als jede andere Provinz; landesweit waren es 53,84 Prozent, 1 Punkt mehr als im Vorjahr (Statistikamt BPS via Bisnis, 3. Dezember; hier am 3. Dezember). Der Immobilienberater Colliers sieht Bali im dritten Quartal in einer «more challenging phase»: Das Wachstum der Gäste flacht ab, die Hotelleistung ist mässig, und neu gebaut wird vor allem im Luxussegment.",
+   "Gäste. Im Oktober kamen 608 376 Auslandsgäste direkt nach Bali, 6,43 Prozent weniger als im September und 2,27 Prozent mehr als vor einem Jahr; von Januar bis Oktober waren es 5 845 504, 0,8 Prozent weniger (BPS Bali via Antara; hier am 2. Dezember). Australien führt mit 1 469 497 Gästen (+7,77 Prozent), China folgt mit 500 322 (+7,33 Prozent), Indien (−7,16 Prozent), Grossbritannien (−7,06 Prozent) und Frankreich (−7,09 Prozent) verlieren. Im Oktober allein fiel China um 18,44 Prozent. Ganz Indonesien zählte im Oktober 1 326 997 Auslandsgäste (−1,63 Prozent), von Januar bis Oktober 13,3 Millionen (+4,31 Prozent; BPS via Bisnis).",
+   "Kosten. Die Teuerung in Bali lag im November bei 3,41 Prozent zum Vorjahr, im Oktober bei 3,87 Prozent; Flugpreise sanken mit der Nebensaison, Wohnungsmieten stiegen (Bank Indonesia Bali via Bisnis Bali). Zahlen zu Auslastung und Preisen von Villen und Ferienwohnungen fand die Redaktion auch diese Woche nicht."
+  ],
+  "outlook": "Einschätzung der Redaktion. Die Spitze fällt auf die Tage zwischen Weihnachten und Neujahr; am 31. Dezember steigt das Countdown-Fest im GWK-Park. Danach folgt laut Wetterdienst BMKG die Regenzeit mit ihrem Höhepunkt im Januar und Februar, also Nebensaison. Wenn sich Australien weiter hält und China schwach bleibt, hängt der Winter stärker an australischen und inländischen Gästen; die neue Route ab Darwin ab März passt dazu. Bei den Regeln zählt der Standort: Die Kommission I des Provinzparlaments droht Betrieben ohne Bewilligung mit Schliessung, laut atnews nach 14 Tagen, also um den 16. Dezember, mitten in der Vorbereitung auf die Spitze. Ab dem 1. Januar steigt der Mindestlohn in der Provinz um 42,15 Prozent; der Vorschlag, die Touristenabgabe auf 1 Million Rupiah zu erhöhen, ist ein Vorschlag, kein Beschluss. Wenn die Regierung Empfehlungen des Parlaments vollzieht, dürften Villen in Schutzzonen eher betroffen sein als solche mit fehlenden Papieren, die sich nachreichen lassen.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "seit 1. Dezember · Nürnberg · in Kraft",
+    "headline": "Registrierungspflicht für Kurzzeitvermietung",
+    "text": "Nummer vor dem Inserat, Busse bis 50 000 Euro.",
+    "sources": [
+     "Stadt Nürnberg",
+     "dpa"
+    ]
+   },
+   {
+    "kicker": "seit 1. Dezember · Griechenland · Plattformregel",
+    "headline": "Booking.com: 24 Prozent MwSt auf die Kommission ohne VIES-Nummer (angekündigt)",
+    "text": "Betrifft private Gastgeber ohne prüfbare Steuernummer.",
+    "sources": [
+     "BnBNews"
+    ]
+   },
+   {
+    "kicker": "seit 2. Dezember · Irland · beschlossen",
+    "headline": "Register geöffnet, Frist rund zwei Monate",
+    "text": "Frist 31. Januar oder 2. Februar, je nach Quelle.",
+    "sources": [
+     "DETE",
+     "Irish Times"
+    ]
+   },
+   {
+    "kicker": "15. Dezember · Vrbo · Plattformregel · neu",
+    "headline": "Letzter Tag, um Rate Match abzuwählen",
+    "text": "Danach nur noch für künftige Buchungen abschaltbar. Siehe Seite 1.",
+    "sources": [
+     "Vrbo",
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "16. Dezember · Vrbo · Plattformregel · neu",
+    "headline": "Rate Match startet: Vrbo senkt Preise automatisch auf das günstigste Angebot anderswo",
+    "text": "Siehe Seite 1.",
+    "sources": [
+     "Vrbo",
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "um 16. Dezember · Bali · angedroht",
+    "headline": "Frist der Kommission I für fehlende Bewilligungen",
+    "text": "Datum aus «14 Tagen» ab 2. Dezember abgeleitet; nur atnews nennt die Frist.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "HDCN, HSN, HDI und Hausregeln.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Hürth · beschlossen · neu",
+    "headline": "Registrierungsfrist für die Beherbergungssteuer, ab 1. Januar 2,50 Euro pro Gast und Nacht",
+    "text": "Betriebe müssen sich bis Jahresende bei der Stadt melden.",
+    "sources": [
+     "Rheinische Anzeigenblätter"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Finnland · beschlossen · neu",
+    "headline": "Landesweite Grenze von 90 Vermietungstagen",
+    "text": "Gemeinden können bis 180 Tage erlauben. Siehe Kurz notiert.",
+    "sources": [
+     "Daily Northern (Yle)"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Neuss · beschlossen · neu",
+    "headline": "Beherbergungssteuer von 3 Euro pro Gast und Nacht, auch für Ferienwohnungen",
+    "text": "Vor dem 1. Jänner gebuchte Aufenthalte bis 30. Juni sind befreit.",
+    "sources": [
+     "Neusser Blatt"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Brüssel · beschlossen · neu",
+    "headline": "Lockerung: kein Städtebauzertifikat mehr für Vermietung im Hauptwohnsitz",
+    "text": "Registrierung und Tourismussteuer bleiben. Nur Pressebericht, kein Gesetzestext gesehen.",
+    "sources": [
+     "Brussels Morning"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Wien · beschlossen",
+    "headline": "Registrierungspflicht (WKVRG), Übergangsfrist bis 31. März",
+    "text": "Ohne Nummer kein Inserat; Plattformen müssen sperren.",
+    "sources": [
+     "Stadt Wien"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Niederösterreich · beschlossen",
+    "headline": "Nächtigungstaxe steigt auf 3,10 und 2,70 Euro",
+    "text": "Kurortgemeinden 3,10 Euro, sonst 2,70 Euro pro Nacht.",
+    "sources": [
+     "Land Niederösterreich"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Spanien · in Kraft",
+    "headline": "Neue Besteuerung der Eigennutzung durch Nichtansässige; IBI-Zuschlag je Gemeinde ab 2027",
+    "text": "Der Zuschlag gilt nur mit Gemeindeverordnung in angespannten Zonen.",
+    "sources": [
+     "BOE",
+     "Idealista"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Kroatien · geplant",
+    "headline": "Neues Gastgewerbegesetz, ursprünglich für 1. Jänner geplant",
+    "text": "Noch nicht verabschiedet; Registrierungsnummern laut Schlussentwurf ab 1. Mai.",
+    "sources": [
+     "Croatia Week",
+     "Total Croatia News"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Amsterdam, Norwegen, Polen · beschlossen, Polen geplant",
+    "headline": "Neue und höhere Touristenabgaben",
+    "text": "Amsterdam 16 statt 12 Prozent; 3 Prozent in Tromsø, Vågan und Stranda.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "1. Jänner · Bali · festgelegt",
+    "headline": "Mindestlohn steigt um 42,15 Prozent",
+    "text": "Provinz 4 559 287 Rupiah.",
+    "sources": [
+     "CNBC Indonesia",
+     "Antara"
+    ]
+   },
+   {
+    "kicker": "spätestens Anfang Jänner · München · beschlossen",
+    "headline": "Registrierungspflicht für online vermietete Ferienwohnungen",
+    "text": "Laut Sozialreferat.",
+    "sources": [
+     "dpa (Onetz)"
+    ]
+   },
+   {
+    "kicker": "frühestens Anfang 2027 · Bern · beschlossen, Datum offen",
+    "headline": "Lex Airbnb für die Altstadt",
+    "text": "Höchstens 90 Logiernächte pro Jahr für Zweitwohnungen in bestimmten Geschossen.",
+    "sources": [
+     "Baublatt"
+    ]
+   },
+   {
+    "kicker": "Datum offen · Davos · beschlossen",
+    "headline": "Wohnungskompromiss im Zweitwohnungsgesetz",
+    "text": "Gilt nach Genehmigung durch die Bündner Regierung.",
+    "sources": [
+     "Gemeinde Davos",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "Datum offen · Albufeira · vorgeschlagen",
+    "headline": "Kurtaxe 4 statt 2 Euro",
+    "text": "Gemeindeversammlung muss zustimmen.",
+    "sources": [
+     "The Portugal News"
+    ]
+   },
+   {
+    "kicker": "4. Jänner · Zürich · Frist",
+    "headline": "Gegenvorschlag zur Airbnb-Initiative",
+    "text": "Die Initiative zielt auf 90 Nächte im Jahr.",
+    "sources": [
+     "Stadt Zürich",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "Jänner · Bilbao · beschlossen",
+    "headline": "Touristenabgabe bis 6,50 Euro pro Nacht",
+    "text": "Für Ferienwohnungen.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "19. Jänner · Griechenland · Verfahren",
+    "headline": "Wettbewerbskommission berät über Booking.com",
+    "text": "Teil der Klagen von Hotels gegen Booking.com.",
+    "sources": [
+     "Hellenic Competition Commission (via Protothema)"
+    ]
+   },
+   {
+    "kicker": "25. Jänner · Glasgow · beschlossen",
+    "headline": "5 Prozent Besucherabgabe",
+    "text": "Abgabe auf den Übernachtungspreis.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "31. Jänner · EU · jährliche Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Datum aus der jährlichen Frist abgeleitet.",
+    "sources": [
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1. Quartal 2027 · Tirol · geplant",
+    "headline": "Registrierungspflicht nach EU-Verordnung",
+    "text": "Gesetzestext, Datum und Strafen sind nicht veröffentlicht.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "Februar · Irland · beschlossen",
+    "headline": "Registrierungsnummer in jedem Inserat",
+    "text": "Laut Ministerium ab Februar 2027.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "Mitte Februar · Zürich · Vollzug",
+    "headline": "Taskforce gegen Kurzzeitvermietung komplett",
+    "text": "Die fünfte Stelle wird besetzt.",
+    "sources": [
+     "Stadt Zürich (via Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "15. Februar · Booking.com · beschlossen",
+    "headline": "Bewertungs-iFrame wird abgeschaltet",
+    "text": "Ersatz ist die Guest Review API.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   }
+  ],
+  "sources": [
+   "BPS (Bisnis)",
+   "BPS Bali (Antara)",
+   "Colliers",
+   "Bali Tourism Board (NusaBali)",
+   "BI Bali (Bisnis Bali)"
+  ],
+  "desk": [
+   "Tide",
+   "Compass"
+  ]
+ },
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.75,
+   "move": "→",
+   "why": "Neue Berichte zur Anhörung bestätigen die Schliessungsdrohung, aber nicht die Frist von 14 Tagen; keine neue Massnahme einer Behörde."
+  },
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Keine neue Zahl bei den fünf gemessenen PMS-Anbietern; die gefundenen KI-Finanzierungen betreffen Hotels und US-Verwalter."
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.6,
+   "move": "→",
+   "why": "Your.Rentals holt sich nicht verwässernde Finanzierung statt eines Verkaufs; kein Deal unter grossen Anbietern."
+  }
+ ],
+ "letter": "Die Hauptgeschichte betrifft Vrbo. Wie wichtig sind Vrbo und seine europäischen Marken Fewo-direkt und Abritel für Elev8 und seine Kunden: Soll die Zeitung Vrbo so eng verfolgen wie Airbnb und Booking.com, oder nur bei Änderungen, die Channel Manager direkt treffen? Und Dänemark liegt ausserhalb der Kernmärkte: Sind solche Fälle als Hinweis auf eine Richtung nützlich, oder gehören sie nach Kurz notiert?",
+ "links": [
+  {
+   "url": "https://skift.com/2026/12/03/vrbo-will-auto-enroll-hosts-in-new-rate-match-program/",
+   "title": "Skift: Vrbo Will Auto-Enroll Hosts in New Rate Match Program"
+  },
+  {
+   "url": "https://go2.expediagroup.com/EM-AdvE-Global-2026-11-VR_AutoRateMatch_Optout_Dec2026-20199_Submission-Page.html",
+   "title": "Vrbo (Expedia Group): Rate Match, Abmeldeseite und Bedingungen"
+  },
+  {
+   "url": "https://skift.com/2026/09/29/vrbo-to-double-commissions-as-it-plays-catch-up-to-airbnb/",
+   "title": "Skift: Vrbo to Double Commissions"
+  },
+  {
+   "url": "https://www.hospitality.today/article/ai-agents-can-find-your-cheaper-direct-rate-airbnb-already-promised-to-match-it",
+   "title": "hospitality.today: AI agents can find your cheaper direct rate"
+  },
+  {
+   "url": "https://www.hotrec.eu/en/hotrec-launches-short-term-rental-toolbox-and-affordable-housing-act-position-paper.html",
+   "title": "HOTREC: Short-Term Rental toolbox und Positionspapier"
+  },
+  {
+   "url": "https://www.hotrec.eu/media/static/files/hotrec-position-paper-affordable-housing-act.pdf",
+   "title": "HOTREC: Positionspapier Affordable Housing Act (PDF)"
+  },
+  {
+   "url": "https://agenceurope.eu/en/bulletin/article/13992/9/affordable-housing-regulation-irish-eu-council-presidency-to-ask-member-states-whether-directive-would-be-better-instrument",
+   "title": "Agence Europe: Ratspräsidentschaft fragt nach Richtlinie"
+  },
+  {
+   "url": "https://svmn.dk/media/v34cfaci/faktaark_-moms-paa-korttidsudlejning-af-boliger.pdf",
+   "title": "Regierung Dänemark: Faktaark Moms på korttidsudlejning (PDF)"
+  },
+  {
+   "url": "https://www.dr.dk/nyheder/politik/moms-paa-korttidsudlejning-af-boliger-skal-daemme-op-skyggehoteller",
+   "title": "DR (Ritzau): Moms på korttidsudlejning skal dæmme op for skyggehoteller"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/spain-10-per-cent-short-term-rentals/",
+   "title": "Short Term Rentalz: Spain introduces 10% VAT"
+  },
+  {
+   "url": "https://www.dailynorthern.com/41211/norway-proposes-letting-municipalities-ban-short-term-rentals/",
+   "title": "Daily Northern: Norway proposes letting municipalities ban short-term rentals"
+  },
+  {
+   "url": "https://www.htr.ch/story/hotellerie/hotelcard-weitet-buchungsangebot-weltweit-aus-47280",
+   "title": "htr.ch: Hotelcard weitet Buchungsangebot weltweit aus"
+  },
+  {
+   "url": "https://arcticstartup.com/your-rentals-raises-e2-8m-growth-financing/",
+   "title": "ArcticStartup: Your.Rentals raises €2.8m"
+  },
+  {
+   "url": "https://wartabalionline.com/2026/12/02/sejumlah-manajemen-vila-akui-belum-kantongi-izin-ada-yang-langgar-bisama-kawasan-suci/",
+   "title": "Warta Bali: Villen ohne Bewilligung"
+  },
+  {
+   "url": "https://www.balipost.com/news/2026/12/02/601690/Belasan-Manajemen-Usaha-Pariwisata-Dipanggil...html",
+   "title": "Bali Post: 17 Betriebe vorgeladen, 10 erschienen"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/238117/prabowo-siapkan-penjualan-hotel-bumn",
+   "title": "NusaBali: Prabowo Siapkan Penjualan Hotel BUMN"
+  },
+  {
+   "url": "https://www.tek.id/culture/transnusa-buka-rute-penerbangan-langsung-bali-darwin-b2qfS9ukJ",
+   "title": "Tek.ID: TransNusa Bali–Darwin ab März 2027"
+  },
+  {
+   "url": "https://www.grland.com/de/aktuelles/griechenland-wohnungseigentum-hausverwaltung-leerstand-kurzzeitvermietung/",
+   "title": "GRland: Wohnungseigentum in Griechenland"
+  },
+  {
+   "url": "https://www.rhein-zeitung.de/lokales/kreis-cochem-zell/ferienwohnungen-in-cochem-wer-hat-bestandsschutz_arid-4174923.html",
+   "title": "Rhein-Zeitung: Ferienwohnungen in Cochem"
+  },
+  {
+   "url": "https://www.tageskarte.io/tourismus/detail/umfrage-zeigt-silvesterpreise-und-kuriose-hausregeln-bei-ferienhaeusern.html",
+   "title": "Tageskarte: Holidu-Umfrage zu Silvesterpreisen"
+  },
+  {
+   "url": "https://www.planninggeek.co.uk/2026/edinburgh-holiday-lets/",
+   "title": "Planning Geek: Edinburgh holiday lets, nine refusals"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/238088/event-nataru-jadi-magnet-bali-tarik-wisatawan-okupansi-hotel-ditarget-70-80-persen",
+   "title": "NusaBali: Okupansi Hotel Ditarget 70–80 Persen"
+  },
+  {
+   "url": "https://ekonomi.bisnis.com/read/20261203/12/2026587/kinerja-hotel-jakarta-dan-bali-membaik-kuartal-iii2026",
+   "title": "Bisnis: Kinerja Hotel Jakarta dan Bali Kuartal III/2026 (Colliers, BPS)"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/420487/bps-bali-prakirakan-kedatangan-wisman-2026-tak-beda-jauh-dari-2025",
+   "title": "Antara Bali: BPS Bali, Auslandsgäste 2026"
+  },
+  {
+   "url": "https://www.bisnisbali.com/2026/12/03/30042/bi-bali-waspadai-tekanan-harga-di-pengujung-2026.html",
+   "title": "Bisnis Bali: BI Bali, Teuerung November"
+  },
+  {
+   "url": "https://www.neusserblatt.de/beherbergungssteuer-kommt-17997/",
+   "title": "Neusser Blatt: Beherbergungssteuer kommt"
+  },
+  {
+   "url": "https://www.rheinische-anzeigenblaetter.de/huerth/c-nachrichten/huerth-fuehrt-beherbergungssteuer-ein_a382049",
+   "title": "Rheinische Anzeigenblätter: Hürth führt Beherbergungssteuer ein"
+  },
+  {
+   "url": "https://brusselsmorning.com/brussels-short-term-rental-penalties-to-hit-e6m-in-2026/106658/",
+   "title": "Brussels Morning: Brussels short-term rental rules 2027"
+  }
+ ],
+ "cover_date": "Freitag, 4. Dezember 2026",
+ "date": "2026-12-04",
+ "lang": "de",
+ "number": 15,
+ "heard": []
+}
