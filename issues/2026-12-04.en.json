@@ -1,0 +1,449 @@
+{
+ "stories": [
+  {
+   "kicker": "Platforms · Vrbo",
+   "headline": "Vrbo will cut host prices automatically from 16 December; hosts who object must opt out by 15 December",
+   "deck": "Vrbo plans to lower prices on its platform itself whenever it finds the same property cheaper elsewhere. Hosts are enrolled automatically. Vrbo has not announced the programme, called «Rate Match», publicly. It is known from an email to hosts and an opt-out form.",
+   "stat": {
+    "num": "15 Dec.",
+    "text": "last day to opt out of Rate Match before it starts, for all listings or individual ones (Vrbo opt-out page, Skift)"
+   },
+   "paragraphs": [
+    "According to Skift on 3 December, Vrbo told hosts that from 16 December it will automatically lower their prices if it finds their property cheaper on competing sites. The Expedia Group opt-out page confirms the mechanism: Vrbo could lower prices on its websites «on your behalf» to match them. Responsibility for correct prices stays with the host. Vrbo guarantees neither bookings nor results and can change the service and terms at any time. An Expedia spokesperson told Skift that the traveller's price changes only if a qualifying lower price for the same property is available on another platform.",
+    "Opting out is possible until 15 December through the form, for all listings or one by one. After the start, Rate Match can be switched off at any time in the calendar of the Vrbo dashboard, but only for future bookings. The terms do not say which sites Vrbo compares or how it treats taxes, fees and discounts. According to summaries of the Skift article, which the editors could not check in full, Vrbo starts with individual hosts, not property managers, and keeps its commission on the lower price. The address of the form carries the tag «Global». Vrbo does not say whether listings in Europe that run through Fewo-direkt or Abritel are also affected.",
+    "The sources are Vrbo's own opt-out page and Skift. The editors found no second, independent report; other sites repeat the Skift text. Skift reads Rate Match as a substitute: Vrbo achieves much of what the withdrawn parity clause was meant to deliver, only as a default instead of a contract term. That is the view of the trade press; Vrbo itself does not explain the programme."
+   ],
+   "from_memory": "On 29 September Skift reported that Vrbo would move hosts and managers to a single 12 percent fee from 29 October; until then, managers connected through a PMS paid 5 percent and other hosts 8 percent. According to Skift on 7 October (via hospitality.today, 23 November), Vrbo planned, after protests from hosts, to allow lower prices on their own websites (in the memory since 19 November and 1 December).",
+   "my_read": "In autumn Vrbo first raised its fee, from 5 to 12 percent for connected managers, and then announced it would relax the duty not to be cheaper on the host's own website. Read the way Skift reads it, Rate Match wins parity back through price instead of contract: if Vrbo finds the same property cheaper on another site, it follows, and the difference comes out of the host's pocket. Whether the host's own website counts as an «other site» is not stated in the terms. That Vrbo applies its 12 percent to the lower price appears only in summaries of the Skift article. For software like Elev8 this opens a gap: the price the channel manager sends to Vrbo is no longer necessarily the price the guest sees and pays. Billing, payouts and revenue reports for owners need the Vrbo price after the adjustment. Whether the programme hits Elev8 customers is open: according to the Skift summaries, Vrbo starts with individual hosts, not managers, and Vrbo does not say where it will roll out.",
+   "sources": [
+    "Vrbo (Expedia Group)",
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Regulation · EU",
+   "headline": "Hotel association wants the primary-residence exemption in the EU housing act kept narrow",
+   "deck": "The European hotel association HOTREC has published a position paper on the Affordable Housing Act and an overview of the rules in 21 destinations. Its core demand: people who rent out their own primary residence should be exempt from restrictions only when they share occasionally.",
+   "stat": {
+    "num": "19 of 21",
+    "text": "European destinations studied have a registration requirement for short-term rental, as of 25 August 2026 (Toposophy for HOTREC)"
+   },
+   "paragraphs": [
+    "On 3 December HOTREC published «Short-Term Rentals: A Regulatory Toolbox», prepared by the consultancy Toposophy: 16 measures in 21 European destinations. Registration is mandatory in 19 of them, but checks, data sharing and cooperation with platforms are inconsistent, according to HOTREC. Thresholds above which a host counts as commercial exist in 18 destinations, caps or primary-residence rules in 15.",
+    "The position paper demands changes to the Commission's proposal. Article 5(2) should be rewritten: the exemption for renting out a primary residence should apply only to occasional sharing and lapse above objective thresholds set by the authorities. For primary residence (Article 4(4)) and for the line between commercial and private hosts, HOTREC wants common, verifiable criteria. The member states should set the thresholds themselves; the association rejects an EU-wide figure because of subsidiarity. The housing stress test (Article 6, price-to-income ratio of at least 8) should take account of the housing needs of seasonal tourism workers. The data regulation 2024/1028 must work fully, and its data should carry full evidential weight. Article 14 should protect existing national rules even when they are amended; HOTREC cites the German Zweckentfremdungsregeln as an example. In addition come minimum duties on safety, hygiene and insurance for all hosts, with extra duties for large operators.",
+    "HOTREC speaks for hotels that compete with holiday apartments. The Social Democrats in Parliament want to give cities more powers (here on 3 December). After objections from several national parliaments, the Irish Council presidency planned to ask member states on 2 December whether they prefer a directive to a regulation (here on 30 November). The editors found no result. The demands come from the paper itself; the editors found no report on it by other media."
+   ],
+   "from_memory": "The Commission presented the proposal on 9 September. According to the briefing of the European Parliament Research Service of 11 November, Airbnb asked in the consultation before the proposal to avoid blanket restrictions and to target individual neighbourhoods (in the memory since 26 November).",
+   "my_read": "The dispute is shifting from whether cities may restrict to who counts as private. If HOTREC prevails, the primary-residence exemption lapses above a threshold. In the editors' assessment it would be checked with data from regulation 2024/1028, such as nights per unit, as platforms report them and every PMS already keeps. HOTREC names no measure. For Elev8 customers who manage several units as managers, little changes in the editors' assessment, because they probably count as commercial already. It affects owners more, those who rent out their primary residence for a time through a manager. Switzerland is not directly affected by the act; Germany and Austria are. What matters is whether the Council stays with the instrument or moves to a directive, which would leave states more room.",
+   "sources": [
+    "HOTREC",
+    "Toposophy",
+    "EPRS",
+    "Agence Europe"
+   ]
+  },
+  {
+   "kicker": "Regulation · Denmark · Taxes",
+   "headline": "Denmark wants to put VAT on whole apartments in short-term rental from mid-2028",
+   "deck": "With the 2027 finance act, the government extends VAT from single rooms to whole apartments, from 50,000 kroner of rental income a year. Holiday homes stay exempt. As a rule, the platform collects the tax. The law is still missing; the planned date is 1 July 2028.",
+   "stat": {
+    "num": "DKK 50m",
+    "text": "expected net revenue per year from 2029, around 25 million in 2028 (government fact sheet, figures from the tax ministry)"
+   },
+   "paragraphs": [
+    "In November the government agreed the finance act with Enhedslisten and Alternativet; the agency Ritzau reported the measure on 23 November via DR. Today in Denmark only hotel-like rental of single rooms is subject to VAT. In future whole apartments should be included too, once the threshold for tax registration of 50,000 kroner a year is reached. The rental of holiday homes («sommerhuse») stays exempt. According to Ritzau, the platform, such as Airbnb, collects the tax as a rule; those who rent out themselves account for it themselves. Finance minister Peter Hummelgaard calls the measure, according to DR, a means against «skyggehoteller», shadow hotels.",
+    "The government fact sheet names no tax rate. The Danish standard rate is 25 percent; this figure comes from the tax portal vatcalc, which the editors could not read themselves. There is no draft law, and entry into force on 1 July 2028 is expected, not decided. The rental of whole apartments is already limited in Denmark today: 70 days a year through platforms, 100 days in around 20 municipalities, 30 days for direct rental.",
+    "The sources are the government fact sheet and the Ritzau report. The fact sheet is undated and comes from November. The news is eleven days old; this paper reports it for the first time."
+   ],
+   "from_memory": "Spain has charged 10 percent VAT since 1 December on furnished apartments rented to the same guest for no more than 30 nights, even without hotel services (Short Term Rentalz, 23 November; here on 30 November).",
+   "my_read": "Two countries, one pattern: VAT on short-term rental is coming, and in Denmark the platform is to collect it. That ties the tax to the channel. For a booking through Airbnb, the platform accounts for it; for a direct booking, the host or their manager does. For a PMS this means, in the editors' assessment: same apartment, same night, but a different tax route on the invoice and the owner statement depending on the channel. Denmark is not one of the reader's core markets, and much can change by 2028. It works as a pointer to the direction: after Spain, Denmark is another country with new VAT on short-term rental, here with the platform as collector.",
+   "sources": [
+    "Danish government (fact sheet)",
+    "Ritzau/DR",
+    "vatcalc"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulation · Finland · Norway",
+   "headline": "Finland caps short-term rental at 90 days from 2027, Norway wants to let municipalities ban it",
+   "text": "According to Yle (via Daily Northern, 1 December), Finland has adopted a nationwide limit of 90 rental days a year, valid from 2027; municipalities can raise it to 180 days. Holiday homes, permanently occupied apartments and areas with a shore plan are exempt. In Norway the municipal ministry sent a proposal out for consultation in November: at a municipality's request, it should be able to ban or sharply restrict short-term rental entirely, in certain areas or seasonally. A room in one's own home and the whole home for up to 90 days while away stay allowed. Both reports rest on one source.",
+   "sources": [
+    "Daily Northern (Yle)"
+   ]
+  },
+  {
+   "kicker": "Platforms · Switzerland",
+   "headline": "Hotelcard now sells over 100,000 hotels worldwide",
+   "text": "Since 1 December the Swiss half-price hotel subscription has offered stays in over 100,000 hotels worldwide, bought from international wholesalers. According to Hotelcard, prices are mostly 10 to 25 percent below public booking portals; membership costs 99 francs a year. Swiss partner hotels still pay no commission. Hotelcard thus positions itself against Booking.com but remains a membership model.",
+   "sources": [
+    "htr.ch"
+   ]
+  },
+  {
+   "kicker": "PMS · Funding",
+   "headline": "Danish channel manager Your.Rentals receives 2.8 million euros",
+   "text": "Your.Rentals, founded in 2016, raises 2.8 million euros in growth financing, without diluting its owners, from the Swedish financier Gilion. By its own account, the software connects over 23,500 units with more than 50 channels and charges per booking instead of by subscription. A small provider, but a case of funding without a sale, not a takeover signal.",
+   "sources": [
+    "ArcticStartup"
+   ]
+  },
+  {
+   "kicker": "Regulation · Bali · Added later",
+   "headline": "Provincial parliament hearing: nominee suspicion at one villa, summons for officials",
+   "text": "On the hearing of Commission I on 2 December (here on 3 December), Warta Bali and Bali Post add details: at Villa Imposible, deputy chair I Dewa Nyoman Rai suspects a nominee structure with a foreign controller; it has only a regional tax number. At Hotel Oceanic Geger, which has NIB and PKKPR but lies within the temple distance, Rai wants to summon the officials who granted the permit. Bali Post names all 17 summoned. The two texts are almost word for word and count as one origin. None of the new reports confirms the 14-day deadline; it remains a claim by atnews.",
+   "sources": [
+    "Warta Bali",
+    "Bali Post"
+   ]
+  },
+  {
+   "kicker": "Indonesia · Wildcard",
+   "headline": "Prabowo wants to sell most state-owned hotels",
+   "text": "President Prabowo Subianto announced on 3 December at the New Asia Forum in Nusa Dua that he will sell most state-owned hotels to private buyers; ports, airports and motorways are also to be opened to private investors. The number of state companies is to fall from 1,074 to around 70 by August 2027. He gave no names or timetable for the hotels.",
+   "sources": [
+    "NusaBali"
+   ]
+  },
+  {
+   "kicker": "Bali · Flights",
+   "headline": "TransNusa to fly direct from Darwin to Bali from March 2027",
+   "text": "The airline opened sales on 3 December; the report gives no exact start date. The route follows connections from Perth and Melbourne. Australia, with 1.47 million guests from January to October, is Bali's largest foreign market (page 5).",
+   "sources": [
+    "Tek.ID"
+   ]
+  },
+  {
+   "kicker": "Regulation · Greece",
+   "headline": "Greece: majority of owners to decide on Airbnb in apartment buildings",
+   "text": "The justice ministry is working on a replacement for the condominium law of 1929. Where the house rules are silent, a majority of owners should decide on short-term rental; courts could order vacant apartments with unpaid service charges to be let. The draft is not published, and there is no date.",
+   "sources": [
+    "GRland"
+   ]
+  },
+  {
+   "kicker": "Regulation · Germany",
+   "headline": "Cochem tightens its quota for holiday apartments, landlords ask about grandfathering",
+   "text": "According to the Rhein-Zeitung, the town on the Moselle has decided to tighten its five-year-old rule for holiday apartments in residential areas. Landlords do not know whether existing apartments are protected. The new quota and the date of the decision are behind the paywall; the editors read only the teaser.",
+   "sources": [
+    "Rhein-Zeitung"
+   ]
+  },
+  {
+   "kicker": "Markets · DACH",
+   "headline": "New Year's Eve: most hosts hold prices, in Germany bookings come 87 days ahead",
+   "text": "In a Holidu survey of 3,040 hosts in Germany, France, Spain and Italy (September), 57 percent keep their New Year's Eve prices stable and 30 percent raise them, in Spain 46 and in Italy 45 percent. The median booking lead time for New Year's Eve is 87 days in Germany, 49 in France and 44 in Spain. 19 percent of New Year's Eve bookings in 2025 came only in December. A survey by the portal, not a market statistic.",
+   "sources": [
+    "Tageskarte (Holidu)"
+   ]
+  },
+  {
+   "kicker": "Regulation · Scotland",
+   "headline": "Edinburgh rejects nine applications for holiday lets",
+   "text": "The city's planning committee refused change of use for all nine short-term lets, several of them applied for retroactively, citing residential amenity and loss of housing. In Scotland, a short-term let licence does not replace planning permission.",
+   "sources": [
+    "Planning Geek (Edinburgh Reporter)"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Bali: Hotels are fuller than in the rest of Indonesia, foreign arrivals are treading water",
+  "deck": "Friday goes to the market with the most movement this week. That was Bali: new figures from the statistics office, a quarterly report from Colliers and an outlook from the hotel industry for the holidays. The hotel chains aim for 70 to 80 percent occupancy at the peak but warn of uneven demand.",
+  "stat": {
+   "num": "70–80 %",
+   "text": "target occupancy of some hotel chains at the peak around Christmas and New Year; a target, not a forecast (Bali Tourism Board, 3 December, NusaBali)"
+  },
+  "paragraphs": [
+   "Occupancy. Bali's star-rated hotels were 64.68 percent occupied in October, more than any other province; nationwide it was 53.84 percent, 1 point more than a year earlier (statistics office BPS via Bisnis, 3 December; here on 3 December). The property adviser Colliers sees Bali in a «more challenging phase» in the third quarter: guest growth is flattening, hotel performance is moderate, and new building is mostly in the luxury segment.",
+   "Guests. In October 608,376 foreign guests came directly to Bali, 6.43 percent fewer than in September and 2.27 percent more than a year ago; from January to October it was 5,845,504, 0.8 percent fewer (BPS Bali via Antara; here on 2 December). Australia leads with 1,469,497 guests (+7.77 percent), China follows with 500,322 (+7.33 percent), while India (−7.16 percent), the United Kingdom (−7.06 percent) and France (−7.09 percent) lose. In October alone China fell by 18.44 percent. All of Indonesia counted 1,326,997 foreign guests in October (−1.63 percent), and 13.3 million from January to October (+4.31 percent; BPS via Bisnis).",
+   "Costs. Inflation in Bali was 3.41 percent year on year in November and 3.87 percent in October; airfares fell with the low season, apartment rents rose (Bank Indonesia Bali via Bisnis Bali). The editors again found no figures this week on occupancy and prices of villas and holiday apartments."
+  ],
+  "outlook": "The editors' assessment. The peak falls on the days between Christmas and New Year; on 31 December the countdown festival takes place in GWK Park. After that, according to the weather service BMKG, comes the rainy season, peaking in January and February, so low season. If Australia keeps holding up and China stays weak, the winter depends more on Australian and domestic guests; the new route from Darwin from March fits that. On the rules, location matters: Commission I of the provincial parliament threatens businesses without a permit with closure, according to atnews after 14 days, so around 16 December, in the middle of preparing for the peak. From 1 January the minimum wage in the province rises by 42.15 percent; the proposal to raise the tourist levy to 1 million rupiah is a proposal, not a decision. If the government carries out the parliament's recommendations, villas in protected zones are likelier to be hit than those with missing papers that can be filed later.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "since 1 December · Nuremberg · in force",
+    "headline": "Registration requirement for short-term rental",
+    "text": "Number before the listing, fine up to 50,000 euros.",
+    "sources": [
+     "City of Nuremberg",
+     "dpa"
+    ]
+   },
+   {
+    "kicker": "since 1 December · Greece · platform rule",
+    "headline": "Booking.com: 24 percent VAT on the commission without a VIES number (announced)",
+    "text": "Affects private hosts without a verifiable tax number.",
+    "sources": [
+     "BnBNews"
+    ]
+   },
+   {
+    "kicker": "since 2 December · Ireland · adopted",
+    "headline": "Register opened, deadline about two months",
+    "text": "Deadline 31 January or 2 February, depending on the source.",
+    "sources": [
+     "DETE",
+     "Irish Times"
+    ]
+   },
+   {
+    "kicker": "15 December · Vrbo · platform rule · new",
+    "headline": "Last day to opt out of Rate Match",
+    "text": "After that it can only be switched off for future bookings. See page 1.",
+    "sources": [
+     "Vrbo",
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "16 December · Vrbo · platform rule · new",
+    "headline": "Rate Match starts: Vrbo automatically lowers prices to the cheapest offer elsewhere",
+    "text": "See page 1.",
+    "sources": [
+     "Vrbo",
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "around 16 December · Bali · threatened",
+    "headline": "Commission I deadline for missing permits",
+    "text": "Date derived from «14 days» from 2 December; only atnews names the deadline.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · adopted",
+    "headline": "Old Content API endpoints will be switched off",
+    "text": "HDCN, HSN, HDI and house rules.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "31 December · Hürth · adopted · new",
+    "headline": "Registration deadline for the accommodation tax, from 1 January 2.50 euros per guest and night",
+    "text": "Businesses must register with the city by the end of the year.",
+    "sources": [
+     "Rheinische Anzeigenblätter"
+    ]
+   },
+   {
+    "kicker": "1 January · Finland · adopted · new",
+    "headline": "Nationwide limit of 90 rental days",
+    "text": "Municipalities can allow up to 180 days. See In brief.",
+    "sources": [
+     "Daily Northern (Yle)"
+    ]
+   },
+   {
+    "kicker": "1 January · Neuss · adopted · new",
+    "headline": "Accommodation tax of 3 euros per guest and night, also for holiday apartments",
+    "text": "Stays booked before 1 January are exempt until 30 June.",
+    "sources": [
+     "Neusser Blatt"
+    ]
+   },
+   {
+    "kicker": "1 January · Brussels · adopted · new",
+    "headline": "Easing: no more urban planning certificate for renting out a primary residence",
+    "text": "Registration and tourist tax remain. Press report only, no legal text seen.",
+    "sources": [
+     "Brussels Morning"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna · adopted",
+    "headline": "Registration requirement (WKVRG), transition period until 31 March",
+    "text": "No number, no listing; platforms must block.",
+    "sources": [
+     "City of Vienna"
+    ]
+   },
+   {
+    "kicker": "1 January · Lower Austria · adopted",
+    "headline": "Overnight tax rises to 3.10 and 2.70 euros",
+    "text": "Spa municipalities 3.10 euros, elsewhere 2.70 euros per night.",
+    "sources": [
+     "State of Lower Austria"
+    ]
+   },
+   {
+    "kicker": "1 January · Spain · in force",
+    "headline": "New taxation of own use by non-residents; IBI surcharge per municipality from 2027",
+    "text": "The surcharge applies only with a municipal ordinance in stressed zones.",
+    "sources": [
+     "BOE",
+     "Idealista"
+    ]
+   },
+   {
+    "kicker": "1 January · Croatia · planned",
+    "headline": "New hospitality act, originally planned for 1 January",
+    "text": "Not yet passed; registration numbers from 1 May according to the final draft.",
+    "sources": [
+     "Croatia Week",
+     "Total Croatia News"
+    ]
+   },
+   {
+    "kicker": "1 January · Amsterdam, Norway, Poland · adopted, Poland planned",
+    "headline": "New and higher tourist levies",
+    "text": "Amsterdam 16 instead of 12 percent; 3 percent in Tromsø, Vågan and Stranda.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · set",
+    "headline": "Minimum wage rises by 42.15 percent",
+    "text": "Province 4,559,287 rupiah.",
+    "sources": [
+     "CNBC Indonesia",
+     "Antara"
+    ]
+   },
+   {
+    "kicker": "early January at the latest · Munich · adopted",
+    "headline": "Registration requirement for holiday apartments rented online",
+    "text": "According to the social affairs department.",
+    "sources": [
+     "dpa (Onetz)"
+    ]
+   },
+   {
+    "kicker": "early 2027 at the earliest · Bern · adopted, date open",
+    "headline": "Lex Airbnb for the old town",
+    "text": "At most 90 overnight stays a year for second homes on certain floors.",
+    "sources": [
+     "Baublatt"
+    ]
+   },
+   {
+    "kicker": "date open · Davos · adopted",
+    "headline": "Housing compromise in the second-homes law",
+    "text": "Applies after approval by the Graubünden government.",
+    "sources": [
+     "Gemeinde Davos",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "date open · Albufeira · proposed",
+    "headline": "Tourist tax 4 instead of 2 euros",
+    "text": "The municipal assembly must agree.",
+    "sources": [
+     "The Portugal News"
+    ]
+   },
+   {
+    "kicker": "4 January · Zurich · deadline",
+    "headline": "Counter-proposal to the Airbnb initiative",
+    "text": "The initiative aims at 90 nights a year.",
+    "sources": [
+     "City of Zurich",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "January · Bilbao · adopted",
+    "headline": "Tourist levy up to 6.50 euros per night",
+    "text": "For holiday apartments.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · proceedings",
+    "headline": "Competition commission deliberates on Booking.com",
+    "text": "Part of the hotels' complaints against Booking.com.",
+    "sources": [
+     "Hellenic Competition Commission (via Protothema)"
+    ]
+   },
+   {
+    "kicker": "25 January · Glasgow · adopted",
+    "headline": "5 percent visitor levy",
+    "text": "Levy on the overnight price.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · annual deadline",
+    "headline": "DAC7 reporting by platforms for 2026",
+    "text": "Date derived from the annual deadline.",
+    "sources": [
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "Q1 2027 · Tyrol · planned",
+    "headline": "Registration requirement under the EU regulation",
+    "text": "Legal text, date and penalties are not published.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "February · Ireland · adopted",
+    "headline": "Registration number in every listing",
+    "text": "According to the ministry from February 2027.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "mid-February · Zurich · enforcement",
+    "headline": "Task force against short-term rental complete",
+    "text": "The fifth position is being filled.",
+    "sources": [
+     "City of Zurich (via Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "15 February · Booking.com · adopted",
+    "headline": "Review iFrame will be switched off",
+    "text": "The replacement is the Guest Review API.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   }
+  ],
+  "sources": [
+   "BPS (Bisnis)",
+   "BPS Bali (Antara)",
+   "Colliers",
+   "Bali Tourism Board (NusaBali)",
+   "BI Bali (Bisnis Bali)"
+  ]
+ },
+ "theses": [
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.75,
+   "move": "→",
+   "why": "New reports on the hearing confirm the threat of closure, but not the 14-day deadline; no new measure by an authority."
+  },
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "No new figure for the five PMS providers measured; the AI funding rounds found concern hotels and US managers."
+  },
+  {
+   "name": "PMS consolidation",
+   "p": 0.6,
+   "move": "→",
+   "why": "Your.Rentals raises non-dilutive financing instead of selling; no deal among large providers."
+  }
+ ],
+ "letter": "The lead story concerns Vrbo. How important are Vrbo and its European brands Fewo-direkt and Abritel to Elev8 and its customers? Should the paper follow Vrbo as closely as Airbnb and Booking.com, or only on changes that hit channel managers directly? And Denmark lies outside the core markets: are such cases useful as a pointer to a direction, or do they belong in In brief?",
+ "links": [],
+ "cover_date": "Friday, 4 December 2026",
+ "date": "2026-12-04",
+ "lang": "en"
+}
