@@ -34,7 +34,7 @@
       "url": "https://skift.com",
       "lang": "en",
       "cadence": "daily",
-      "status": "candidate",
+      "status": "active",
       "feed": "https://skift.com/feed/"
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://www.hospitality.today",
       "lang": "en",
       "cadence": "daily",
-      "status": "candidate",
+      "status": "active",
       "feed": "https://www.hospitality.today/feed.rss"
     },
     {
@@ -99,7 +99,7 @@
       "url": "https://www.htr.ch",
       "lang": "de",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "active"
     },
     {
       "id": "source:hotrec",
@@ -108,7 +108,7 @@
       "url": "https://www.hotrec.eu",
       "lang": "en",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "active"
     },
     {
       "id": "source:bfs",
@@ -127,7 +127,7 @@
       "feed": "https://shorttermrentalz.com/feed/",
       "lang": "en",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "active"
     },
     {
       "id": "source:vrmintel",
@@ -147,7 +147,7 @@
       "feed": "https://news.google.com/rss/search?q=Kurzzeitvermietung%20OR%20Airbnb%20OR%20Ferienwohnungen%20Regel%20OR%20Gesetz%20OR%20Steuer%20when%3A2d&hl=de&gl=CH&ceid=CH:de",
       "lang": "de",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "active"
     },
     {
       "id": "source:gnews-kurzzeit-staedte",
@@ -177,7 +177,7 @@
       "feed": "https://news.google.com/rss/search?q=%22short-term%20rental%22%20OR%20%22short-term%20rentals%22%20OR%20%22holiday%20lets%22%20EU%20OR%20Spain%20OR%20Italy%20OR%20Portugal%20OR%20Greece%20OR%20France%20OR%20Ireland%20when%3A2d&hl=en&gl=GB&ceid=GB:en",
       "lang": "en",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "active"
     },
     {
       "id": "source:gnews-bali",
@@ -187,7 +187,7 @@
       "feed": "https://news.google.com/rss/search?q=Bali%20vila%20OR%20akomodasi%20OR%20Airbnb%20OR%20wisatawan%20OR%20PHR%20OR%20pungutan%20when%3A2d&hl=id&gl=ID&ceid=ID:id",
       "lang": "id",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "active"
     },
     {
       "id": "source:ehha",
@@ -217,7 +217,7 @@
       "feed": "https://bali.antaranews.com/rss/terkini.xml",
       "lang": "id",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "active"
     },
     {
       "id": "source:nusabali",
@@ -227,7 +227,7 @@
       "feed": "https://www.nusabali.com/rss",
       "lang": "id",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "active"
     },
     {
       "id": "source:skift-airbnb",
