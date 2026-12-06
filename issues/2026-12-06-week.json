@@ -1,0 +1,56 @@
+{"title": "Elev8 Fold", "place": "Zürich", "kind": "Wochenvorschau", "issued": "Sonntag, 6. Dezember 2026",
+ "week_label": "7. – 13. Dezember",
+ "lede": "Eine Woche der Zahlen und Zwischentöne: Das BFS legt die Oktober-Logiernächte vor, Booking-Finanzchef Steenbergen spricht in London, der Ständerat berät das Budget für Schweiz Tourismus, und in Bali läuft die 14-Tage-Frist des Provinzparlaments.",
+ "days": [
+  {"date": "2026-12-07", "items": [
+    {"title": "BFS: Hotel-Logiernächte Oktober und Bilanz der Sommersaison 2026", "kind": "results", "why": "Die Schätzungen zeigten ein Plus im Oktober. Die definitiven Zahlen nach Region sind die beste Basis für die Preisplanung der Kunden in Städten und Berggebieten vor der Wintersaison."},
+    {"title": "VR DARM in Atlanta beginnt (bis 9. Dezember)", "kind": "conference", "why": "Konferenz zu Daten und Revenue Management für Ferienvermieter, gelistet im Branchenkalender von PriceLabs. Hier zeigen Pricing-Anbieter ihre Neuerungen für die Saison 2027."}
+  ]},
+  {"date": "2026-12-08", "items": [
+    {"title": "Booking-Holdings-Finanzchef Ewout Steenbergen an der Nasdaq Investor Conference in London (11:30 GMT)", "kind": "conference", "why": "Auftritt kurz vor dem Start der Partner Division im Januar. Was er zu alternativen Unterkünften und zu Partnern sagt, betrifft Channel Manager direkt."},
+    {"title": "Ständerat berät das Budget 2027, inklusive Schweiz Tourismus", "kind": "regulatory", "why": "Der Nationalrat will die Landeswerbung kürzen. Folgt der Ständerat, fehlt Geld für die Fernmarkt-Werbung, die Nachfrage aus Übersee in die Schweiz bringt."},
+    {"title": "Winterberg (Sauerland): Infoabend für Vermieter zu den neuen Zweckentfremdungsregeln", "kind": "regulatory", "why": "Ein Beispiel dafür, wie deutsche Ferienorte die Zahl der Ferienwohnungen begrenzen. Was Vermieter dort hören, zeigt, wie streng die Satzung umgesetzt wird."}
+  ]},
+  {"date": "2026-12-09", "items": []},
+  {"date": "2026-12-10", "items": [
+    {"title": "Webinar von Hostfully mit PriceLabs zu Revenue-Kennzahlen", "kind": "other", "why": "Klein, aber typisch: PMS-Anbieter und PriceLabs bauen ihre Partnerschaft vor der Budgetsaison 2027 aus."}
+  ]},
+  {"date": "2026-12-11", "items": []},
+  {"date": "2026-12-12", "items": []},
+  {"date": "2026-12-13", "items": []}
+ ],
+ "later": [
+  {"date": "15. Dez.", "title": "Vrbo Rate Match: letzter Tag für das Opt-out der Gastgeber"},
+  {"date": "16. Dez.", "title": "Vrbo Rate Match startet; Bali: 14-Tage-Frist des Provinzparlaments für fehlende Bewilligungen läuft ab (aus dem 2. Dezember errechnet, kein offizielles Datum)"},
+  {"date": "18. Dez.", "title": "Schlussabstimmungen der Wintersession, Budget 2027 inkl. Schweiz Tourismus"},
+  {"date": "31. Dez.", "title": "Booking.com schaltet alte Content-API-Endpunkte (HDCN, HSN, HDI, Hausregeln) ab; Hürth: Frist zur Anmeldung für die Beherbergungssteuer"},
+  {"date": "1. Jan.", "title": "Wien: Registrierungspflicht (WKVRG) gilt; Amsterdam: Touristensteuer von 12 auf 16 Prozent; Bali: neue Mindestlöhne"},
+  {"date": "4. Jan.", "title": "Zürich: Frist für den Gegenvorschlag des Stadtrats zur Airbnb-Initiative an den Gemeinderat"}
+ ],
+ "watch": [
+  {"what": "Bali, um den 16. Dezember", "signal": "Satpol PP schliesst Villen ohne Bewilligung vorläufig, oder Provinz oder Regentschaft verkünden eine eigene Frist. Eine blosse Empfehlung des Parlaments reicht nicht.", "theses": ["Bali-Registrierung greift"]},
+  {"what": "Steenbergen in London am 8. Dezember", "signal": "Aussagen zur Partner Division, zu Gebühren für Partner oder dazu, ob Booking fremden KI-Agenten Zugang gibt.", "theses": []},
+  {"what": "PMS-Anbieter zum Jahresende", "signal": "Eine Preis- oder Produktseite von Hostaway, Guesty, Hospitable, Lodgify oder Smoobu, die KI-Antworten im Standardplan ausweist, oder eine angekündigte Übernahme unter PMS-Anbietern.", "theses": ["KI-Gästeservice wird Standard", "PMS-Konsolidierung"]}
+ ],
+ "theses": [
+  {"name": "Bali-Registrierung greift", "claim": "Zwischen dem 18.11.2026 und dem 30.06.2027 verkündet eine indonesische Behörde (national oder Provinz Bali) eine neue Frist oder Durchsetzungsmassnahme für Registrierung, Lizenz oder Steuer bei Villa- und Kurzzeitvermietungen in Bali, die ausdrücklich Online-Plattformen oder Betreiber betrifft.", "p": 0.75, "history": [0.4, 0.7, 0.75], "resolves": "2027-06-30", "why": "Von 70 auf 75 Prozent: Die Kommission I des Provinzparlaments gibt Betreibern laut atnews (3.12.) 14 Tage für fehlende Bewilligungen. Es ist eine Empfehlung an Satpol PP, noch keine Massnahme einer Behörde."},
+  {"name": "KI-Gästeservice wird Standard", "claim": "Bis zum 31.03.2027 bieten mindestens drei der grossen PMS-Anbieter (Hostaway, Guesty, Hospitable, Lodgify, Smoobu) eine allgemein verfügbare KI-Funktion für Gästenachrichten in ihren Standardplänen an, offiziell angekündigt auf der Produktseite oder im Newsroom.", "p": 0.6, "history": [0.7, 0.6], "resolves": "2027-03-31", "why": "Unverändert. Diese Woche kein neuer Beleg, dass ein Anbieter KI-Antworten in den Standardplan nimmt."},
+  {"name": "PMS-Konsolidierung", "claim": "Bis zum 30.06.2027 gibt mindestens ein grosser PMS- oder Channel-Manager-Anbieter für Kurzzeitvermietung eine Übernahme eines anderen PMS-Anbieters oder eine Übernahme durch einen grösseren Käufer öffentlich bekannt.", "p": 0.6, "history": [0.45, 0.6], "resolves": "2027-06-30", "why": "Unverändert. Hosthub übernimmt das KI-Startup Primehost (30.11.): Bewegung im Segment, aber kein PMS-Deal im Sinn der These."}
+ ],
+ "record": {"theses_resolved": 0, "signals_published": 1, "signals_confirmed": 0},
+ "sources": [
+  {"title": "cash.ch: Schweizer Hotels zählen im Oktober mehr Logiernächte", "url": "https://www.cash.ch/news/schweizer-hotels-zahlen-im-oktober-mehr-logiernachte-987427"},
+  {"title": "PriceLabs: Vacation Rental Events & Conferences", "url": "https://hello.pricelabs.co/vacation-rental-industry-events/"},
+  {"title": "Booking Holdings: Nasdaq 55th Investor Conference (PR Newswire)", "url": "https://www.morningstar.com/news/pr-newswire/20261124ny01476/booking-holdings-inc-to-present-at-the-nasdaq-55th-investor-conference"},
+  {"title": "htr.ch: Nationalrat will Budget für Schweiz Tourismus kürzen", "url": "https://www.htr.ch/story/tourismus/nationalrat-will-budget-fuer-schweiz-tourismus-kuerzen-47272"},
+  {"title": "STV: Fokus Bundeshaus, Vorschau Wintersession 2026", "url": "https://www.stv-fst.ch/verband/news/fokus-bundeshaus-vorschau-wintersession-2026"},
+  {"title": "Radio Sauerland: Massnahmen gegen zu viele Ferienwohnungen in Winterberg", "url": "https://www.radiosauerland.de/artikel/massnahmen-gegen-zu-viele-ferienwohnungen-in-winterberg-2820441"},
+  {"title": "Hostfully: Webinars", "url": "https://www.hostfully.com/resources/webinars/"},
+  {"title": "Skift: Vrbo Will Auto-Enroll Hosts in New Rate Match Program", "url": "https://skift.com/2026/12/03/vrbo-will-auto-enroll-hosts-in-new-rate-match-program/"},
+  {"title": "atnews: Komisi I DPRD Bali gibt 14 Tage für Bewilligungen", "url": "https://atnews.id/portal/news/36122/"},
+  {"title": "Booking.com Connectivity: Deprecation and sunsetting", "url": "https://developers.booking.com/connectivity/docs/deprecation-policy/deprecation-and-sunsetting"},
+  {"title": "Stadt Wien: Registrierungspflicht ab 1. Januar 2027", "url": "https://www.wien.gv.at/kontakt/wohnungen-kurzzeitvermietung-registrierungspflicht"},
+  {"title": "Euronews: Urlaub in Europa 2027, höhere Touristensteuern", "url": "https://de.euronews.com/2026/11/30/urlaub-in-europa-2027-neue-einreiseregeln-und-hohere-touristensteuern"},
+  {"title": "Stadt Zürich: Airbnb-Initiative gültig, Gegenvorschlag bis 4. Januar 2027", "url": "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/03/volksinitiative-wohnraum-schuetzen-airbnb-und-business-apartments-regulieren-ist-gueltig.html"},
+  {"title": "BPS: Wisman Oktober 2026 (Pressemitteilung 1.12.)", "url": "https://www.bps.go.id/id/pressrelease/2026/12/01/169651/in-october-2026--international-visitor-arrivals-reached-1-33-million--domestic-trips-98-95-million--outbound-trips-713-58-thousand--and-room-occupancy-rate--ror--in-star-hotels-53-84-percent-.html"}
+ ]}
