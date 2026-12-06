@@ -7,11 +7,23 @@
  "engine_version": "v0.3.2",
  "environment_cached": false,
  "environment": "pymupdf/playwright/faster_whisper missing; ran engine/tools/env_setup.sh (ok, incl. headless browser download). Every run pays for this.",
- "sync": {"switched": "claude/eager-volta-t5x3mi -> main", "merged": [], "conflicts": []},
+ "sync": {
+  "switched": "claude/eager-volta-t5x3mi -> main",
+  "merged": [],
+  "conflicts": []
+ },
  "replies": "none new (ArtifactData query status==new: 0)",
  "podcasts": "no podcast sources; nothing transcribed",
  "calendar_sources": "none (no Source with kind calendar)",
- "graph_events_window": ["event:bfs-hotellerie-oktober-absolut-2026-12-07", "event:vr-darm-2026", "event:booking-nasdaq-conference-2026-12-08", "event:staenderat-budget-schweiz-tourismus-2026-12-08", "event:winterberg-infoabend-vermieter-2026-12-08", "event:hostfully-pricelabs-webinar-2026-12-10", "later: vrbo-rate-match-optout-2026-12-15, vrbo-rate-match-live-2026-12-16, dprd-bali-frist-perizinan-2026-12-16 (derived), booking-content-api-legacy-sunset-2026-12-31, huerth registration 31.12, wkvrg-inkrafttreten, amsterdam-tourist-tax-16pct-2027-01-01, bali-ump-2027-in-force, zh-gegenvorschlag-airbnb-initiative-2027-01-04"],
+ "graph_events_window": [
+  "event:bfs-hotellerie-oktober-absolut-2026-12-07",
+  "event:vr-darm-2026",
+  "event:booking-nasdaq-conference-2026-12-08",
+  "event:staenderat-budget-schweiz-tourismus-2026-12-08",
+  "event:winterberg-infoabend-vermieter-2026-12-08",
+  "event:hostfully-pricelabs-webinar-2026-12-10",
+  "later: vrbo-rate-match-optout-2026-12-15, vrbo-rate-match-live-2026-12-16, dprd-bali-frist-perizinan-2026-12-16 (derived), booking-content-api-legacy-sunset-2026-12-31, huerth registration 31.12, wkvrg-inkrafttreten, amsterdam-tourist-tax-16pct-2027-01-01, bali-ump-2027-in-force, zh-gegenvorschlag-airbnb-initiative-2027-01-04"
+ ],
  "searches": [
   "Swiss/DACH STR votes in December -> nothing new; Zurich counter-proposal deadline 4.1. already in graph; Geneva initiative no date",
   "Airbnb events week of 7.12 -> none scheduled; news: ResortPass expansion 2.12, Chesky 10b5-1 sale (not used)",
@@ -26,13 +38,38 @@
   "PMS vendor webinars December -> Hostfully 10.12 only"
  ],
  "events_stored": [],
- "corrections": ["Draft listed 'Irland: Frist 31.12.' (from the 29.11. week-ahead); Friday's issue (4.12.) gives register opened 2.12., deadline 31.1./2.2. -> removed from 'later' before publishing", "Removed unverified claims from draft: 'Guesty zeigte an der SCALE Italy KI-Agenten', 'PriceLabs ist dabei' (DARM), 'erster Auftritt seit Start der Partner Division'"],
+ "corrections": [
+  "Draft listed 'Irland: Frist 31.12.' (from the 29.11. week-ahead); Friday's issue (4.12.) gives register opened 2.12., deadline 31.1./2.2. -> removed from 'later' before publishing",
+  "Removed unverified claims from draft: 'Guesty zeigte an der SCALE Italy KI-Agenten', 'PriceLabs ist dabei' (DARM), 'erster Auftritt seit Start der Partner Division'"
+ ],
  "writes_refused": [],
- "theses_week": {"Bali-Registrierung greift": "0.7 -> 0.75 (DPRD Komisi I 14-Tage-Frist, atnews 3.12.)", "KI-Gästeservice wird Standard": "0.6 -> 0.6", "PMS-Konsolidierung": "0.6 -> 0.6 (Hosthub/Primehost 30.11. counted as weak, not a PMS deal)"},
- "rules": {"Seitenbeschriftungen gleich deutsch schreiben": "helpful: week template labels translated in .work/week.html after build", "Seite Märkte und Ausblick: Termine als Event-Knoten sammeln": "helpful: agenda built mainly from Event nodes"},
+ "theses_week": {
+  "Bali-Registrierung greift": "0.7 -> 0.75 (DPRD Komisi I 14-Tage-Frist, atnews 3.12.)",
+  "KI-Gästeservice wird Standard": "0.6 -> 0.6",
+  "PMS-Konsolidierung": "0.6 -> 0.6 (Hosthub/Primehost 30.11. counted as weak, not a PMS deal)"
+ },
+ "rules": {
+  "Seitenbeschriftungen gleich deutsch schreiben": "helpful: week template labels translated in .work/week.html after build",
+  "Seite Märkte und Ausblick: Termine als Event-Knoten sammeln": "helpful: agenda built mainly from Event nodes"
+ },
  "publish": "Artifact read (all 828 lines) then publish ok, version 18; check_issue --week ok",
  "issue_json": "issues/2026-12-06-week.json",
- "problems": ["Week template still hardcodes English labels (weekday names, kind chips, headings, track record line, reply box); patched the built HTML by string replacement (same as 29.11.)"],
- "engine_issues": [{"issue": "site.py template week does not localise labels from reader.md language (weekday names, kind chips, headings, record line, reply box)", "seen_on": "v0.3.2"}],
- "do_differently": "Add calendar Sources (parlament.ch session programme, BFS release calendar, BPS Bali release calendar, Booking/Airbnb IR events) so the week-ahead does not rest on search; carry corrections from the latest issue into the week-ahead (Ireland deadline)."
+ "problems": [
+  "Week template still hardcodes English labels (weekday names, kind chips, headings, track record line, reply box); patched the built HTML by string replacement (same as 29.11.)"
+ ],
+ "engine_issues": [
+  {
+   "issue": "site.py template week does not localise labels from reader.md language (weekday names, kind chips, headings, record line, reply box)",
+   "seen_on": "v0.3.2"
+  }
+ ],
+ "do_differently": "Add calendar Sources (parlament.ch session programme, BFS release calendar, BPS Bali release calendar, Booking/Airbnb IR events) so the week-ahead does not rest on search; carry corrections from the latest issue into the week-ahead (Ireland deadline).",
+ "website": "node web/build.js ok locally; after sync --push version.json still built 2026-12-04 (Saturday's push did not trigger either); triggered Railway connect-service-source; rebuilt 2026-12-06T03:50:30Z (latest daily stays 2026-12-04, week file included via issues/2026-12-06-week.json)",
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y: remote end hung up"
+ }
 }
