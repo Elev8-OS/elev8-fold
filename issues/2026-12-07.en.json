@@ -1,0 +1,416 @@
+{
+ "stories": [
+  {
+   "kicker": "Platforms · Booking.com",
+   "headline": "Booking.com terms from 10 December: listings requiring ID checks may be missing from last-minute searches, price match pays in credit",
+   "deck": "New customer terms apply from 10 December, and «How we work» carries the note «Updated 10 December 2026». Two points concern hosts: how the price guarantee pays out, and when listings with an ID requirement can be missing from search.",
+   "stat": {
+    "num": "3 days",
+    "text": "For an arrival within three days, Booking.com can filter properties with a mandatory ID check out of search results, likewise for guests without a login or with an unverified account («How we work», version of 10 December 2026)"
+   },
+   "paragraphs": [
+    "The price guarantee. Anyone who finds the same property cheaper elsewhere after booking gets the difference refunded today. In the new version of section B7, Booking.com promises «Wallet Credits for the difference», claimed after the stay. This is reported by Hospitality.today (3 December); the newsroom has not seen the section itself verbatim, and «How we work» only confirms the date of the new version. The conditions remain tight: same property, same room, same dates and cancellation terms, bookable online at the time of checking.",
+    "For hosts in Europe, little changes about their own price. According to Hospitality.today, the obligation to bear the difference applies only where Booking.com may still enforce best-price clauses, such as in the United Kingdom and Japan. In the EEA, Booking.com dropped its parity clauses in 2024; in Switzerland they have been banned since December 2022. It remains open which of the two credit types (withdrawable Cash Credits or Travel Credits) the price guarantee credits, and whether the host's own website counts as «another website».",
+    "The ID check. According to «How we work», some properties require a mandatory identity check before booking, «[t]o ensure platform security and support Partner preferences». If the guest is not logged in, their account is not verified, or the arrival is at most three days away, these properties can be «automatically filtered and omitted», because the check cannot be completed in the remaining time. Whether this rule is new cannot be said: the newsroom did not have an earlier version of the document. The passage appears only in this Booking.com document; the newsroom found no second source for it.",
+    "The same document confirms that Preferred, Preferred Plus and Visibility Booster cost a higher commission and influence the standard ranking, alongside Genius and Deals. In the EEA, Switzerland and the United Kingdom, a listing carries the label «managed by a private host» if the host classifies themselves as private."
+   ],
+   "from_memory": "On 21 October 2026, the European Commission opened proceedings against Booking.com under the Digital Services Act. The first focus is fraudulent and non-compliant listings. On 3 December, this paper reported on fraudsters who wrote to guests using real reservation data from booking software. Booking.com justifies the ID check with platform security; the document draws no link to the EU proceedings.",
+   "my_read": "For hosts who require an ID check on Booking.com, the risk lies in short-notice bookings and in guests without a login: there, Booking.com may hide the listing. Whether the rule is new and how often it applies is not documented by any source. Only the mechanism is certain: the requirement on Booking.com can cost visibility, because the check must be completed before the booking; a check only after the booking, for example through the host's own guest processes, is not mentioned in the document; in the newsroom's reading it would not be caught by this filter. The newsroom's assessment: the EU proceedings over fraud make it more likely that Booking.com will expand checks than loosen them. On the price guarantee, according to Hospitality.today nothing changes about their own price for hosts in Europe; in the United Kingdom and Japan the hotel continues to lower the price; it is open whether the credit is withdrawable and whether the host's direct price counts as «another website». If the direct price counts and the credit is not withdrawable, the cheaper direct price becomes credit at Booking.com for the guest instead of money.",
+   "sources": [
+    "Booking.com",
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "Regulation · Bali",
+   "headline": "Bali: A ban on below-cost pricing for villas is on the table in the provincial parliament, a minimum rate is under review",
+   "deck": "The special committee of the Bali DPRD is deliberating with the provincial government a regulation on the «Tata Kelola Usaha Pariwisata Bali Berkualitas». Nothing has been decided. Under discussion are service standards, prices below cost, a minimum rate and a count of villas in the villages. The aim is a decision before 25 December.",
+   "stat": {
+    "num": "25 Dec.",
+    "text": "The special committee's target date for a decision, a goal, not a fixed date (committee chair I Kade Darma Susila, according to Radar Bali after the session of 27 November, almost verbatim at ANTARA on 5 December)"
+   },
+   "paragraphs": [
+    "According to ANTARA (5 December), service standards and «tarif jual rugi», prices below cost, are among the points that the DPRD and the provincial government are discussing. The chair of Commission II, Agung Bagus Pratiksa Linggih, proposed setting minimum service standards and a ban on below-cost pricing instead of price regulation or «dynamic pricing», so that the regulation does not founder on long debates. He wants to avoid rules that nobody can enforce. He also proposed that village and neighbourhood heads count villas and rooms within three months, with incentives or cuts to annual contributions, so that the data does not depend on the associations.",
+    "The province's tourism director, I Wayan Sumarajaya, says a minimum rate is still being discussed with the competition authority KPPU, to prevent price wars and unfair competition. He wants a tourism database updated every three or six months down to village level. According to ANTARA, the provincial government, as the applicant, asked for more time for clarifications; 25 December is therefore uncertain.",
+    "The sourcing is thin. Radar Bali reported on the session of 27 November; Darma Susila said there that guest houses and villas should not sell «jual rugi», and mentioned the idea that foreign guests show how much money they bring. ANTARA quotes him almost verbatim on 5 December. Whether there was a second session or ANTARA is reporting on the same one is open. Linggih's proposals appear only at ANTARA."
+   ],
+   "from_memory": "On 21 September 2026, Governor Wayan Koster said that in 2025 and 2026 around 5,000 villa businesses applied for a permit. After a meeting with him, the booking platforms promised to market only permitted properties (IDN Times). So far, then, the province has targeted the platforms; the proposed count would target the villages.",
+   "my_read": "For pricing in Bali, the direction matters more than the date. The proposal from parliament expressly does not want to regulate dynamic prices, only to ban prices below cost. For most villas that changes little, as long as their lowest rates are above cost. A minimum rate would be something else: it would set an official floor under any pricing logic in Bali, much like owners' minimum prices today. Whether the KPPU will back such a rate is open (the newsroom's assessment). The greatest effect on registration would come from the count by the villages, because it would capture unpermitted villas independently of the platforms.",
+   "sources": [
+    "ANTARA",
+    "Radar Bali",
+    "IDN Times"
+   ]
+  },
+  {
+   "kicker": "Regulation · Germany, Switzerland",
+   "headline": "At the turn of the year: New bed taxes in Germany, Hamburg scraps the exemption for partial rentals, Willisau raises its levy",
+   "deck": "On 1 January, several German cities introduce a tax per overnight stay, in Bielefeld and Weingarten expressly including holiday apartments. Hamburg scraps the exemption for partial rentals, and in the Lucerne region of Willisau the levy per night rises.",
+   "stat": {
+    "num": "3 €",
+    "text": "per person and night in Bielefeld from 1 January, including holiday apartments and private rooms (City of Bielefeld, 13 November)"
+   },
+   "paragraphs": [
+    "Germany. From 1 January, Bielefeld charges a flat 3 euros per person and paid overnight stay, private or business; businesses must register and file tax returns (City of Bielefeld). Weingarten charges 2 euros, also for holiday apartments and private rooms, with registration by 15 January (rv-news). Stendal charges 1.50 euros on paid overnight stays, with no exemption for business travel (Hansestadt Stendal); Kevelaer decided on 2 euros (Niederrhein Nachrichten). Whether holiday apartments are covered there, these sources do not say expressly.",
+    "Hamburg. According to the Authority for Urban Development and Housing, the amended Housing Protection Act has applied since 20 May 2026. The exemption for hosts who rent out up to 50 percent of their living space short-term ends on 1 January 2027, with a transitional rule. After that, the limit of eight weeks a year applies to everyone, including individual rooms. Registration and the housing protection number remain; platforms supply data under EU Regulation 2024/1028.",
+    "Switzerland. With the revised Lucerne Tourism Act, the local accommodation levy in the Willisau region rises from CHF 0.50 to CHF 0.90; in total, guests pay CHF 3.00 instead of CHF 2.60 per person and night from 1 January. The annual flat rate for second homes is now based on the number of rooms (Willisau Tourismus). For bookings via Airbnb, Airbnb collects the levies directly and remits them.",
+    "Each of these rules is in a separate announcement from the city or the region, Kevelaer and Weingarten only in the local press. The newsroom does not count them as confirming one another."
+   ],
+   "from_memory": "Already in the autumn, Neuss (3 euros, according to Neusser Tagblatt on 29 September) and Hürth (2.50 euros, Rheinische Anzeigenblätter, 27 October) decided on their own taxes from 1 January; both were on the radar here on 4 December. With Bielefeld, Stendal, Kevelaer and Weingarten, that makes six German cities starting on the same date.",
+   "my_read": "Each new city tax brings its own rate, its own registration and its own return, mostly per guest and night rather than as a percentage. Where Airbnb collects the levy itself (as in Willisau) and Booking.com or the direct channel does not, the host settles in two ways. For a platform like Elev8, tax logic per municipality and channel thus becomes the core of the product, not an add-on. Hamburg also shows that exemptions for rooms and partial rentals are disappearing; that hits small hosts in particular.",
+   "sources": [
+    "Stadt Bielefeld",
+    "Hansestadt Stendal",
+    "Niederrhein Nachrichten",
+    "rv-news",
+    "Stadt Hamburg",
+    "Willisau Tourismus",
+    "Neusser Tagblatt",
+    "Rheinische Anzeigenblätter"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulation · Austria",
+   "headline": "Styria: Overnight levy to rise to 4.90 euros from June 2027, the industry is collecting signatures",
+   "text": "The state of Styria announced an agreement on 26 November: from June 2027, a night costs 4.90 euros per person in accommodation businesses (today 2.80 euros), 3.90 euros on campsites and 2.90 euros in huts; 80 percent of the revenue stays in tourism. The state parliament must still pass the amendment. The Chamber of Commerce, the hoteliers' association and all eleven experience regions demand a smaller increase and a start no earlier than 1 November 2027; their petition runs until 31 January.",
+   "sources": [
+    "Land Steiermark",
+    "steiermark.biz"
+   ]
+  },
+  {
+   "kicker": "Regulation · Vienna",
+   "headline": "Vienna counts 874 reports and 190 penalty applications under the new short-term rental rules",
+   "text": "In a summary on 31 «problem buildings», the City of Vienna cites 874 reports and 190 penalty applications for short-term rentals (as of October 2026). The registration requirement from 1 January is meant to make enforcement easier. Only the city itself is the source; vienna.at reproduces the announcement.",
+   "sources": [
+    "Stadt Wien"
+   ]
+  },
+  {
+   "kicker": "Regulation · Germany",
+   "headline": "Warendorf: FDP wants 1.50 euros per night, the Left 5 percent",
+   "text": "In Warendorf, in Westphalia, two parliamentary groups demand a municipal overnight tax, with different models. Nothing has been decided. Only the newspaper's teaser was readable.",
+   "sources": [
+    "Die Glocke"
+   ]
+  },
+  {
+   "kicker": "Markets · Europe",
+   "headline": "Christmas markets: 65.5 percent occupancy on the weekend of 5 and 6 December",
+   "text": "According to PriceLabs data for 15 Christmas-market cities, occupancy last weekend was 65.5 percent and the daily rate 158 euros; for next weekend, 53.2 percent and 146 euros are on the books. Colmar leads with 91 percent and 270 euros, Salzburg follows with 83, Innsbruck with 80 percent. On weekdays, occupancy is at last year's level, on weekends 7 points below.",
+   "sources": [
+    "ShortTermRentalz (PriceLabs)"
+   ]
+  },
+  {
+   "kicker": "AI · PMS",
+   "headline": "Two vendor surveys: Many managers use AI, few through their PMS",
+   "text": "From its benchmark report, Hostaway cites 88 percent of more than 700 operators in 62 countries using AI in some form; only one in five deploys agents or automations. Guesty writes that of 534 operators surveyed, over 80 percent use AI in their business, but only 25 percent of them the AI of their PMS. Both are surveys by the vendors themselves, with no published methodology.",
+   "sources": [
+    "Hostaway",
+    "Guesty"
+   ]
+  },
+  {
+   "kicker": "AI · Distribution",
+   "headline": "Minor Hotels shows twelve brands in ChatGPT, built on HyperGuest's MCP server",
+   "text": "The app shows availability and prices live; a version for Claude is planned with no date. Whether the booking is completed in the chat, the announcement does not say. Booking Holdings put visits from language models on 3 November at «far less than 1%» of Booking.com's room nights.",
+   "sources": [
+    "Hospitality ON",
+    "Hospitality Tribune"
+   ]
+  },
+  {
+   "kicker": "AI · Google",
+   "headline": "Google's Gemini calls businesses, but not in Europe and Switzerland",
+   "text": "Since 17 November, Gemini in the USA can call verified businesses, ask questions and book appointments; it cannot pay over the phone. In the EEA, the United Kingdom and Switzerland the feature is not available; businesses can object in their business profile.",
+   "sources": [
+    "unite.ai",
+    "eWEEK",
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "Channel Manager · Asia",
+   "headline": "RateHawk owner gets one in ten Thailand bookings directly from the hotel",
+   "text": "According to Skift, the Emerging Travel Group sources around 10 percent of its bookings in Thailand directly from hotels, up from under 2 percent 18 months ago, via the channel manager Hoteliers.Guru. Short-term rentals are also admitted. The hotels bear the rate risk.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Platforms · USA",
+   "headline": "New York: Travel industry lobbies against the ban on surveillance pricing",
+   "text": "According to disclosures analysed by Skift, the New York hotel association spent 90,000, the industry association AHLA 120,000 and Expedia 24,000 dollars on lobbying. The city council passed the ban on 12 November; Governor Hochul will decide on the state law in the coming weeks.",
+   "sources": [
+    "Skift"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Bali: Prices are falling in Canggu, New Year's week is only a quarter booked",
+  "deck": "Monday belongs to Bali. New are the countries behind the decline in foreign guests and data from AirROI for Canggu and Ubud in November. Plus a new flight route from Malaysia.",
+  "stat": {
+   "num": "24 %",
+   "text": "Occupancy in Canggu for the week from 27 December to 2 January, booked nights at an average of $313, still-open ones at $209 (AirROI, as of 7 December)"
+  },
+  "paragraphs": [
+   "Guests. From January to October, 5,845,504 foreign guests came directly to Bali, 0.8 percent fewer than the previous year (BPS Bali via Kompas, 5 December). Australia rose 7.77 percent to 1,469,497, China 7.33 percent. India (−7.16), the United Kingdom (−7.06) and France (−7.09 percent) declined. Kompas writes that the statistics agency projects 6.9 million for the year, but quotes only a hope of its head that November and December reach at least the previous year (2025: 6,948,754).",
+   "Holiday apartments. In Canggu, average occupancy in November was 45 percent and the daily rate $207; a year earlier it was 43 percent and $225. The number of active listings fell from 4,534 to 3,619, a fifth fewer. In Ubud, occupancy rose from 37 to 43 percent, the daily rate fell from $122 to $110, listings grew by around a quarter (all values AirROI, queried on 7 December; AirROI lists Bali only by locality, not as a whole). For the week of 20 to 26 December, occupancy in Canggu is 16 percent. AirROI does not provide a prior-year curve for bookings.",
+   "Hotels and flights. Bali's star hotels were 64.68 percent occupied in October (BPS; here on 3 December). Since 4 December, Batik Air Malaysia has flown three times a week from Subang (Selangor) to Bali; Ngurah Rai now counts 42 direct international routes to 16 countries (airport operator via Bisnis Bali). On 5 and 6 December, two cruise ships brought 2,816 passengers to Celukan Bawang in the north; further calls are scheduled for 11 and 13 December (Pelindo via Baliportalnews)."
+  ],
+  "outlook": "The newsroom's assessment. Booked nights in New Year's week cost around 50 percent more in Canggu than the still-open ones; that mainly reflects that peak nights are booked first. A prior-year curve is missing, so whether the week is running weaker than in 2025 cannot be said. The cost side is certain: on 1 January the province's minimum wage rises by 42.15 percent, while average daily rates in Canggu and Ubud in November were lower than a year ago. If the province were to ban prices below cost (page 2), these costs would matter; such a ban is so far only a proposal.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "10 December · Booking.com · takes effect · new",
+    "headline": "New customer terms: price guarantee in Wallet Credits, ID filter for short-notice searches",
+    "text": "See page 1.",
+    "sources": [
+     "Booking.com",
+     "Hospitality.today"
+    ]
+   },
+   {
+    "kicker": "15 December · Vrbo · platform rule",
+    "headline": "Last day to opt out of Rate Match",
+    "text": "After that, it can only be switched off for future bookings.",
+    "sources": [
+     "Vrbo",
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "16 December · Vrbo · platform rule",
+    "headline": "Rate Match starts",
+    "text": "Vrbo automatically lowers prices to the cheapest offer elsewhere.",
+    "sources": [
+     "Vrbo",
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "around 16 December · Bali · threatened",
+    "headline": "Commission I deadline for missing permits",
+    "text": "Date derived from «14 days» from 2 December; no official date found.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "before 25 December · Bali · draft · new",
+    "headline": "Target date for the tourism industry regulation",
+    "text": "Ban on below-cost pricing and a count of villas proposed, minimum rate under review. See page 2.",
+    "sources": [
+     "ANTARA",
+     "Radar Bali"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · decided",
+    "headline": "Old Content API endpoints will be switched off",
+    "text": "HDCN, HSN, HDI and house rules.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "31 December · Hürth · decided",
+    "headline": "Registration deadline for the accommodation tax, 2.50 euros from 1 January",
+    "text": "Businesses register with the city by the end of the year.",
+    "sources": [
+     "Rheinische Anzeigenblätter"
+    ]
+   },
+   {
+    "kicker": "1 January · Bielefeld, Stendal, Kevelaer, Weingarten · decided · new",
+    "headline": "New taxes per overnight stay: 3, 1.50, 2 and 2 euros",
+    "text": "Bielefeld and Weingarten expressly name holiday apartments; Weingarten requires registration by 15 January. See page 3.",
+    "sources": [
+     "Stadt Bielefeld",
+     "Hansestadt Stendal",
+     "Niederrhein Nachrichten",
+     "rv-news"
+    ]
+   },
+   {
+    "kicker": "1 January · Hamburg · decided · new",
+    "headline": "Eight-week limit applies to everyone, including individual rooms",
+    "text": "The exemption for renting up to 50 percent of living space ends. See page 3.",
+    "sources": [
+     "Stadt Hamburg"
+    ]
+   },
+   {
+    "kicker": "1 January · Willisau region (LU) · decided · new",
+    "headline": "Levy rises from CHF 2.60 to CHF 3.00 per night",
+    "text": "Revised Lucerne Tourism Act; annual flat rate for second homes now by number of rooms.",
+    "sources": [
+     "Willisau Tourismus"
+    ]
+   },
+   {
+    "kicker": "1 January · Neuss · decided",
+    "headline": "Accommodation tax of 3 euros, also for holiday apartments",
+    "text": "Stays booked before 1 January up to 30 June are exempt.",
+    "sources": [
+     "Neusser Tagblatt"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna · decided",
+    "headline": "Registration requirement (WKVRG), transitional period until 31 March",
+    "text": "No number, no listing; platforms must block.",
+    "sources": [
+     "Stadt Wien"
+    ]
+   },
+   {
+    "kicker": "1 January · Finland · decided",
+    "headline": "Nationwide limit of 90 rental days",
+    "text": "Municipalities can allow up to 180 days.",
+    "sources": [
+     "Daily Northern (Yle)"
+    ]
+   },
+   {
+    "kicker": "1 January · Lower Austria · decided",
+    "headline": "Overnight levy rises to 3.10 and 2.70 euros",
+    "text": "Spa municipalities 3.10 euros, otherwise 2.70 euros.",
+    "sources": [
+     "Land Niederösterreich"
+    ]
+   },
+   {
+    "kicker": "1 January · Amsterdam, Norway, Poland · decided, Poland planned",
+    "headline": "New and higher tourist taxes",
+    "text": "Amsterdam 16 instead of 12 percent.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · set",
+    "headline": "Minimum wage rises by 42.15 percent to 4,559,287 rupiah",
+    "text": "The hotel association PHRI Bali protests.",
+    "sources": [
+     "CNBC Indonesia",
+     "Antara",
+     "Bali Express"
+    ]
+   },
+   {
+    "kicker": "early January at the latest · Munich · decided",
+    "headline": "Registration requirement for holiday apartments rented online",
+    "text": "According to the Social Affairs Department; details in the sources are not consistent.",
+    "sources": [
+     "dpa (Onetz)"
+    ]
+   },
+   {
+    "kicker": "4 January · Zurich · deadline",
+    "headline": "Counter-proposal to the Airbnb initiative",
+    "text": "The initiative targets 90 nights a year.",
+    "sources": [
+     "Stadt Zürich",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · proceedings",
+    "headline": "Competition commission deliberates on Booking.com",
+    "text": "Part of the hotels' lawsuits against Booking.com.",
+    "sources": [
+     "Protothema"
+    ]
+   },
+   {
+    "kicker": "31 January · Styria · petition · new",
+    "headline": "Signature collection against the higher overnight levy ends",
+    "text": "Increase to 4.90 euros planned from June 2027, state parliament decides.",
+    "sources": [
+     "steiermark.biz",
+     "Land Steiermark"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · annual deadline",
+    "headline": "Platforms' DAC7 reporting for 2026",
+    "text": "Date derived from the annual deadline.",
+    "sources": [
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "Q1 2027 · Tyrol · planned",
+    "headline": "Registration requirement under EU regulation",
+    "text": "Legal text, date and penalties not published.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "February · Ireland · decided",
+    "headline": "Registration number in every listing",
+    "text": "Register deadline 31 January or 2 February, depending on the source.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "15 February · Booking.com · decided",
+    "headline": "Review iFrame will be switched off",
+    "text": "Replacement is the Guest Review API.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "Date open · Bern, Davos, Albufeira, Warendorf · decided or proposed",
+    "headline": "Lex Airbnb Bern old town, housing compromise Davos, tourist tax Albufeira, overnight tax Warendorf",
+    "text": "Bern and Davos decided, Albufeira and Warendorf proposed.",
+    "sources": [
+     "Baublatt",
+     "Gemeinde Davos",
+     "The Portugal News",
+     "Die Glocke"
+    ]
+   }
+  ],
+  "sources": [
+   "BPS Bali",
+   "Kompas",
+   "AirROI",
+   "Bisnis Bali",
+   "Baliportalnews"
+  ]
+ },
+ "theses": [
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.75,
+   "move": "→",
+   "why": "The tourism industry regulation would have villages count villas, but is still a draft; no new measure by an authority."
+  },
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Two vendor surveys show broad AI use, but little through the PMS; no new standard plan with AI replies."
+  },
+  {
+   "name": "PMS consolidation",
+   "p": 0.6,
+   "move": "→",
+   "why": "No acquisition among PMS vendors since Friday."
+  }
+ ],
+ "letter": "On the ID check, the lead story rests on a single Booking.com document. Do Elev8 customers on Booking.com use the mandatory ID check, and should the paper follow up on whether the rule is new? And for the markets page: Is data per locality such as Canggu and Ubud more useful than figures for Bali as a whole, and which localities matter most to Elev8?",
+ "links": [],
+ "cover_date": "Monday, 7 December 2026",
+ "date": "2026-12-07",
+ "lang": "en"
+}

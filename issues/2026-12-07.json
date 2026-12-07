@@ -1,0 +1,576 @@
+{
+ "number": 17,
+ "date": "2026-12-07",
+ "lang": "de",
+ "stories": [
+  {
+   "kicker": "Plattformen · Booking.com",
+   "headline": "Booking.com-Bedingungen ab 10. Dezember: Inserate mit Ausweispflicht können bei kurzfristigen Suchen fehlen, die Preisgarantie zahlt in Guthaben",
+   "deck": "Am 10. Dezember gelten neue Kundenbedingungen, und «How we work» trägt den Vermerk «Updated 10 December 2026». Zwei Punkte betreffen Gastgeber: wie die Preisgarantie auszahlt, und wann Inserate mit Ausweispflicht in der Suche fehlen können.",
+   "stat": {
+    "num": "3 Tage",
+    "text": "Bei einer Anreise innert drei Tagen kann Booking.com Unterkünfte mit Pflicht-Ausweisprüfung aus den Suchergebnissen filtern, ebenso für Gäste ohne Login oder mit unverifiziertem Konto («How we work», Fassung 10. Dezember 2026)"
+   },
+   "paragraphs": [
+    "Die Preisgarantie. Wer nach der Buchung dieselbe Unterkunft anderswo günstiger findet, bekommt die Differenz heute zurückerstattet. In der neuen Fassung des Abschnitts B7 verspricht Booking.com «Wallet Credits for the difference», nach dem Aufenthalt beansprucht. Das berichtet Hospitality.today (3. Dezember); den Abschnitt selbst hat die Redaktion nicht im Wortlaut gesehen, «How we work» bestätigt nur das Datum der neuen Fassung. Die Bedingungen bleiben eng: gleiche Unterkunft, gleiches Zimmer, gleiche Daten und Stornobedingungen, online buchbar beim Prüfen.",
+    "Für Gastgeber in Europa ändert sich wenig am eigenen Preis. Laut Hospitality.today gilt die Pflicht, die Differenz selbst zu tragen, nur wo Booking.com noch Bestpreisklauseln durchsetzen darf, etwa in Grossbritannien und Japan. Im EWR hat Booking.com die Paritätsklauseln 2024 fallen gelassen, in der Schweiz sind sie seit Dezember 2022 verboten. Offen bleibt, welche der beiden Guthabenarten (auszahlbare Cash Credits oder Travel Credits) die Preisgarantie gutschreibt und ob die Website des Gastgebers als «another website» zählt.",
+    "Die Ausweisprüfung. Laut «How we work» verlangen manche Unterkünfte, «[t]o ensure platform security and support Partner preferences», eine Pflicht-Identitätsprüfung vor der Buchung. Ist der Gast nicht eingeloggt, sein Konto nicht verifiziert oder liegt die Anreise höchstens drei Tage entfernt, können diese Unterkünfte «automatically filtered and omitted» werden, weil die Prüfung in der verbleibenden Zeit nicht abgeschlossen werden kann. Ob diese Regel neu ist, lässt sich nicht sagen: Eine frühere Fassung des Dokuments lag der Redaktion nicht vor. Die Stelle steht nur in diesem Dokument von Booking.com; eine zweite Quelle dazu fand die Redaktion nicht.",
+    "Dasselbe Dokument bestätigt, dass Preferred, Preferred Plus und Visibility Booster eine höhere Provision kosten und das Standardranking beeinflussen, neben Genius und Deals. In EWR, Schweiz und Grossbritannien trägt ein Inserat das Label «managed by a private host», wenn der Gastgeber sich als privat einstuft."
+   ],
+   "from_memory": "Am 21. Oktober 2026 eröffnete die EU-Kommission ein Verfahren gegen Booking.com nach dem Digital Services Act. Erster Schwerpunkt sind betrügerische und regelwidrige Inserate. Am 3. Dezember berichtete diese Zeitung von Betrügern, die Gästen mit echten Reservationsdaten aus Buchungssoftware schrieben. Booking.com begründet die Ausweisprüfung mit Plattformsicherheit; einen Bezug zum EU-Verfahren stellt das Dokument nicht her.",
+   "my_read": "Für Gastgeber, die auf Booking.com eine Ausweisprüfung verlangen, liegt das Risiko bei kurzfristigen Buchungen und bei Gästen ohne Login: Dort darf Booking.com das Inserat ausblenden. Ob die Regel neu ist und wie oft sie greift, belegt keine Quelle. Sicher ist nur der Mechanismus: Die Pflicht auf Booking.com kann Sichtbarkeit kosten, weil die Prüfung vor der Buchung abgeschlossen sein muss; eine Prüfung erst nach der Buchung, etwa über eigene Gastprozesse, nennt das Dokument nicht; sie wäre nach Lesart der Redaktion von diesem Filter nicht erfasst. Einschätzung der Redaktion: Das EU-Verfahren wegen Betrugs macht eher wahrscheinlich, dass Booking.com Prüfungen ausbaut als lockert. Bei der Preisgarantie ändert sich laut Hospitality.today für Gastgeber in Europa nichts am eigenen Preis; in Grossbritannien und Japan senkt weiterhin das Hotel den Preis; offen ist, ob das Guthaben auszahlbar ist und ob der Direktpreis des Gastgebers als «another website» zählt. Zählt der Direktpreis und ist das Guthaben nicht auszahlbar, wird der günstigere Direktpreis für den Gast zu Guthaben bei Booking.com statt zu Geld.",
+   "sources": [
+    "Booking.com",
+    "Hospitality.today"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 1,
+    "total": 9
+   },
+   "body": "Die Preisgarantie. Wer nach der Buchung dieselbe Unterkunft anderswo günstiger findet, bekommt die Differenz heute zurückerstattet. In der neuen Fassung des Abschnitts B7 verspricht Booking.com «Wallet Credits for the difference», nach dem Aufenthalt beansprucht. Das berichtet Hospitality.today (3. Dezember); den Abschnitt selbst hat die Redaktion nicht im Wortlaut gesehen, «How we work» bestätigt nur das Datum der neuen Fassung. Die Bedingungen bleiben eng: gleiche Unterkunft, gleiches Zimmer, gleiche Daten und Stornobedingungen, online buchbar beim Prüfen.\n\nFür Gastgeber in Europa ändert sich wenig am eigenen Preis. Laut Hospitality.today gilt die Pflicht, die Differenz selbst zu tragen, nur wo Booking.com noch Bestpreisklauseln durchsetzen darf, etwa in Grossbritannien und Japan. Im EWR hat Booking.com die Paritätsklauseln 2024 fallen gelassen, in der Schweiz sind sie seit Dezember 2022 verboten. Offen bleibt, welche der beiden Guthabenarten (auszahlbare Cash Credits oder Travel Credits) die Preisgarantie gutschreibt und ob die Website des Gastgebers als «another website» zählt.\n\nDie Ausweisprüfung. Laut «How we work» verlangen manche Unterkünfte, «[t]o ensure platform security and support Partner preferences», eine Pflicht-Identitätsprüfung vor der Buchung. Ist der Gast nicht eingeloggt, sein Konto nicht verifiziert oder liegt die Anreise höchstens drei Tage entfernt, können diese Unterkünfte «automatically filtered and omitted» werden, weil die Prüfung in der verbleibenden Zeit nicht abgeschlossen werden kann. Ob diese Regel neu ist, lässt sich nicht sagen: Eine frühere Fassung des Dokuments lag der Redaktion nicht vor. Die Stelle steht nur in diesem Dokument von Booking.com; eine zweite Quelle dazu fand die Redaktion nicht.\n\nDasselbe Dokument bestätigt, dass Preferred, Preferred Plus und Visibility Booster eine höhere Provision kosten und das Standardranking beeinflussen, neben Genius und Deals. In EWR, Schweiz und Grossbritannien trägt ein Inserat das Label «managed by a private host», wenn der Gastgeber sich als privat einstuft.",
+   "stat_text": "3 Tage Bei einer Anreise innert drei Tagen kann Booking.com Unterkünfte mit Pflicht-Ausweisprüfung aus den Suchergebnissen filtern, ebenso für Gäste ohne Login oder mit unverifiziertem Konto («How we work», Fassung 10. Dezember 2026)",
+   "desk": [
+    "Atlas"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Bali",
+   "headline": "Bali: Im Provinzparlament liegt ein Verbot von Verlustpreisen für Villen auf dem Tisch, ein Mindesttarif wird geprüft",
+   "deck": "Die Sonderkommission des DPRD Bali berät mit der Provinzregierung eine Verordnung zur «Tata Kelola Usaha Pariwisata Bali Berkualitas». Beschlossen ist nichts. Diskutiert werden Servicestandards, Preise unter Kosten, ein Mindesttarif und eine Zählung der Villen in den Dörfern. Ziel ist ein Beschluss vor dem 25. Dezember.",
+   "stat": {
+    "num": "25. Dez.",
+    "text": "Zieltermin der Sonderkommission für den Beschluss, ein Ziel, kein festes Datum (Kommissionspräsident I Kade Darma Susila, laut Radar Bali nach der Sitzung vom 27. November, fast wortgleich bei ANTARA am 5. Dezember)"
+   },
+   "paragraphs": [
+    "Laut ANTARA (5. Dezember) gehören Servicestandards und «tarif jual rugi», Preise unter Kosten, zu den Punkten, die DPRD und Provinzregierung besprechen. Der Vorsitzende der Kommission II, Agung Bagus Pratiksa Linggih, schlug vor, statt einer Preisregulierung oder «dynamic pricing» Mindeststandards für den Service und ein Verbot von Verlustpreisen festzulegen, damit die Verordnung nicht an langen Debatten scheitert. Regeln, die niemand durchsetzen kann, will er vermeiden. Er schlug auch vor, dass Dorf- und Quartiervorsteher innert drei Monaten Villen und Zimmer zählen, mit Anreizen oder Kürzungen der Jahresbeiträge, damit die Daten nicht von den Verbänden abhängen.",
+    "Der Tourismusdirektor der Provinz, I Wayan Sumarajaya, sagt, ein Mindesttarif werde noch mit der Wettbewerbsbehörde KPPU besprochen, um Preiskriege und unlauteren Wettbewerb zu verhindern. Er will eine Tourismus-Datenbank, die alle drei oder sechs Monate bis auf Dorfebene aktualisiert wird. Laut ANTARA bat die Provinzregierung als Antragstellerin um mehr Zeit für Abklärungen; der 25. Dezember ist daher unsicher.",
+    "Die Quellenlage ist dünn. Radar Bali berichtete über die Sitzung vom 27. November; Darma Susila sagte dort, Guest Houses und Villen sollten nicht «jual rugi» verkaufen, und erwähnte die Idee, dass ausländische Gäste zeigen, wie viel Geld sie mitbringen. ANTARA zitiert ihn am 5. Dezember fast wortgleich. Ob es eine zweite Sitzung gab oder ANTARA über dieselbe berichtet, ist offen. Die Vorschläge von Linggih stehen nur bei ANTARA."
+   ],
+   "from_memory": "Am 21. September 2026 sagte Gouverneur Wayan Koster, 2025 und 2026 hätten rund 5000 Villa-Betriebe eine Bewilligung beantragt. Nach einem Treffen mit ihm hätten die Buchungsplattformen zugesagt, nur noch bewilligte Unterkünfte zu vermarkten (IDN Times). Bisher setzte die Provinz also bei den Plattformen an; die vorgeschlagene Zählung würde bei den Dörfern ansetzen.",
+   "my_read": "Für Pricing in Bali ist die Richtung wichtiger als der Termin. Der Vorschlag aus dem Parlament will dynamische Preise ausdrücklich nicht regulieren, sondern nur Preise unter Kosten verbieten. Für die meisten Villen ändert das wenig, solange ihre tiefsten Raten über den Kosten liegen. Ein Mindesttarif wäre etwas anderes: Er würde jeder Preislogik in Bali eine behördliche Untergrenze setzen, ähnlich wie heute die Mindestpreise der Eigentümer. Ob die KPPU einen solchen Tarif mitträgt, ist offen (Einschätzung der Redaktion). Die grösste Wirkung auf die Registrierung hätte die Zählung durch die Dörfer, weil sie unbewilligte Villen unabhängig von den Plattformen erfassen würde.",
+   "sources": [
+    "ANTARA",
+    "Radar Bali",
+    "IDN Times"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 1,
+    "depth": 2,
+    "total": 9
+   },
+   "body": "Laut ANTARA (5. Dezember) gehören Servicestandards und «tarif jual rugi», Preise unter Kosten, zu den Punkten, die DPRD und Provinzregierung besprechen. Der Vorsitzende der Kommission II, Agung Bagus Pratiksa Linggih, schlug vor, statt einer Preisregulierung oder «dynamic pricing» Mindeststandards für den Service und ein Verbot von Verlustpreisen festzulegen, damit die Verordnung nicht an langen Debatten scheitert. Regeln, die niemand durchsetzen kann, will er vermeiden. Er schlug auch vor, dass Dorf- und Quartiervorsteher innert drei Monaten Villen und Zimmer zählen, mit Anreizen oder Kürzungen der Jahresbeiträge, damit die Daten nicht von den Verbänden abhängen.\n\nDer Tourismusdirektor der Provinz, I Wayan Sumarajaya, sagt, ein Mindesttarif werde noch mit der Wettbewerbsbehörde KPPU besprochen, um Preiskriege und unlauteren Wettbewerb zu verhindern. Er will eine Tourismus-Datenbank, die alle drei oder sechs Monate bis auf Dorfebene aktualisiert wird. Laut ANTARA bat die Provinzregierung als Antragstellerin um mehr Zeit für Abklärungen; der 25. Dezember ist daher unsicher.\n\nDie Quellenlage ist dünn. Radar Bali berichtete über die Sitzung vom 27. November; Darma Susila sagte dort, Guest Houses und Villen sollten nicht «jual rugi» verkaufen, und erwähnte die Idee, dass ausländische Gäste zeigen, wie viel Geld sie mitbringen. ANTARA zitiert ihn am 5. Dezember fast wortgleich. Ob es eine zweite Sitzung gab oder ANTARA über dieselbe berichtet, ist offen. Die Vorschläge von Linggih stehen nur bei ANTARA.",
+   "stat_text": "25. Dez. Zieltermin der Sonderkommission für den Beschluss, ein Ziel, kein festes Datum (Kommissionspräsident I Kade Darma Susila, laut Radar Bali nach der Sitzung vom 27. November, fast wortgleich bei ANTARA am 5. Dezember)",
+   "desk": [
+    "Lex"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Deutschland, Schweiz",
+   "headline": "Zum Jahreswechsel: Neue Bettensteuern in Deutschland, Hamburg streicht die Ausnahme für Teilvermietung, Willisau erhöht",
+   "deck": "Am 1. Januar führen mehrere deutsche Städte eine Steuer pro Übernachtung ein, in Bielefeld und Weingarten ausdrücklich auch für Ferienwohnungen. Hamburg streicht die Ausnahme für Teilvermietung, und in der Luzerner Region Willisau steigt die Abgabe pro Nacht.",
+   "stat": {
+    "num": "3 €",
+    "text": "pro Person und Nacht in Bielefeld ab 1. Januar, auch für Ferienwohnungen und Privatzimmer (Stadt Bielefeld, 13. November)"
+   },
+   "paragraphs": [
+    "Deutschland. Bielefeld erhebt ab 1. Januar pauschal 3 Euro pro Person und bezahlter Übernachtung, privat wie beruflich; Betriebe müssen sich registrieren und Steuererklärungen abgeben (Stadt Bielefeld). Weingarten verlangt 2 Euro, auch für Ferienwohnungen und Privatzimmer, mit Anmeldung bis 15. Januar (rv-news). Stendal erhebt 1,50 Euro auf bezahlte Übernachtungen, ohne Ausnahme für Geschäftsreisen (Hansestadt Stendal); Kevelaer beschloss 2 Euro (Niederrhein Nachrichten). Ob Ferienwohnungen dort erfasst sind, sagen diese Quellen nicht ausdrücklich.",
+    "Hamburg. Laut Behörde für Stadtentwicklung und Wohnen gilt das geänderte Wohnraumschutzgesetz seit 20. Mai 2026. Die Ausnahme für Gastgeber, die bis zu 50 Prozent ihrer Wohnfläche kurzzeitvermieten, fällt mit einer Übergangsregel am 1. Januar 2027. Danach gilt die Grenze von acht Wochen im Jahr für alle, auch für einzelne Zimmer. Registrierung und Wohnraumschutznummer bleiben; Plattformen liefern Daten nach der EU-Verordnung 2024/1028.",
+    "Schweiz. Mit dem revidierten Luzerner Tourismusgesetz steigt in der Region Willisau die lokale Beherbergungsabgabe von 0.50 auf 0.90 Franken; insgesamt zahlen Gäste ab 1. Januar 3 statt 2.60 Franken pro Person und Nacht. Die Jahrespauschale für Zweitwohnungen richtet sich neu nach der Zahl der Zimmer (Willisau Tourismus). Bei Buchungen über Airbnb zieht Airbnb die Abgaben direkt ein und überweist sie.",
+    "Jede dieser Regeln steht in einer eigenen Mitteilung der Stadt oder der Region, Kevelaer und Weingarten nur in der Lokalpresse. Die Redaktion zählt sie nicht als Bestätigung füreinander."
+   ],
+   "from_memory": "Schon im Herbst beschlossen Neuss (3 Euro, laut Neusser Tagblatt am 29. September) und Hürth (2,50 Euro, Rheinische Anzeigenblätter, 27. Oktober) eigene Steuern ab 1. Januar; beide standen hier am 4. Dezember im Radar. Mit Bielefeld, Stendal, Kevelaer und Weingarten sind es nun sechs deutsche Städte, die zum selben Datum starten.",
+   "my_read": "Jede neue Stadtsteuer bringt einen eigenen Satz, eine eigene Registrierung und eine eigene Erklärung, meist pro Gast und Nacht statt in Prozent. Wo Airbnb die Abgabe selbst einzieht (wie in Willisau) und Booking.com oder der Direktkanal nicht, rechnet der Gastgeber auf zwei Wegen ab. Für eine Plattform wie Elev8 wird die Steuerlogik pro Gemeinde und Kanal damit zum Kern des Produkts, nicht zum Zusatz. Hamburg zeigt zudem, dass Ausnahmen für Zimmer und Teilvermietung verschwinden; das trifft gerade kleine Gastgeber.",
+   "sources": [
+    "Stadt Bielefeld",
+    "Hansestadt Stendal",
+    "Niederrhein Nachrichten",
+    "rv-news",
+    "Stadt Hamburg",
+    "Willisau Tourismus",
+    "Neusser Tagblatt",
+    "Rheinische Anzeigenblätter"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 2,
+    "total": 8
+   },
+   "body": "Deutschland. Bielefeld erhebt ab 1. Januar pauschal 3 Euro pro Person und bezahlter Übernachtung, privat wie beruflich; Betriebe müssen sich registrieren und Steuererklärungen abgeben (Stadt Bielefeld). Weingarten verlangt 2 Euro, auch für Ferienwohnungen und Privatzimmer, mit Anmeldung bis 15. Januar (rv-news). Stendal erhebt 1,50 Euro auf bezahlte Übernachtungen, ohne Ausnahme für Geschäftsreisen (Hansestadt Stendal); Kevelaer beschloss 2 Euro (Niederrhein Nachrichten). Ob Ferienwohnungen dort erfasst sind, sagen diese Quellen nicht ausdrücklich.\n\nHamburg. Laut Behörde für Stadtentwicklung und Wohnen gilt das geänderte Wohnraumschutzgesetz seit 20. Mai 2026. Die Ausnahme für Gastgeber, die bis zu 50 Prozent ihrer Wohnfläche kurzzeitvermieten, fällt mit einer Übergangsregel am 1. Januar 2027. Danach gilt die Grenze von acht Wochen im Jahr für alle, auch für einzelne Zimmer. Registrierung und Wohnraumschutznummer bleiben; Plattformen liefern Daten nach der EU-Verordnung 2024/1028.\n\nSchweiz. Mit dem revidierten Luzerner Tourismusgesetz steigt in der Region Willisau die lokale Beherbergungsabgabe von 0.50 auf 0.90 Franken; insgesamt zahlen Gäste ab 1. Januar 3 statt 2.60 Franken pro Person und Nacht. Die Jahrespauschale für Zweitwohnungen richtet sich neu nach der Zahl der Zimmer (Willisau Tourismus). Bei Buchungen über Airbnb zieht Airbnb die Abgaben direkt ein und überweist sie.\n\nJede dieser Regeln steht in einer eigenen Mitteilung der Stadt oder der Region, Kevelaer und Weingarten nur in der Lokalpresse. Die Redaktion zählt sie nicht als Bestätigung füreinander.",
+   "stat_text": "3 € pro Person und Nacht in Bielefeld ab 1. Januar, auch für Ferienwohnungen und Privatzimmer (Stadt Bielefeld, 13. November)",
+   "desk": [
+    "Compass",
+    "Lex"
+   ]
+  }
+ ],
+ "heard": [],
+ "in_brief": [
+  {
+   "kicker": "Regulierung · Österreich",
+   "headline": "Steiermark: Nächtigungsabgabe soll ab Juni 2027 auf 4,90 Euro steigen, die Branche sammelt Unterschriften",
+   "text": "Das Land Steiermark meldete am 26. November eine Einigung: Ab Juni 2027 kostet die Nacht pro Person 4,90 Euro in Beherbergungsbetrieben (heute 2,80 Euro), auf Campingplätzen 3,90 und in Hütten 2,90 Euro; 80 Prozent der Einnahmen bleiben im Tourismus. Der Landtag muss die Novelle noch beschliessen. Wirtschaftskammer, Hoteliervereinigung und alle elf Erlebnisregionen fordern eine kleinere Erhöhung und einen Start frühestens am 1. November 2027; ihre Petition läuft bis 31. Januar.",
+   "sources": [
+    "Land Steiermark",
+    "steiermark.biz"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Wien",
+   "headline": "Wien zählt 874 Anzeigen und 190 Strafanträge nach den neuen Regeln für Kurzzeitvermietung",
+   "text": "In einer Bilanz zu 31 «Problemhäusern» nennt die Stadt Wien für Kurzzeitvermietungen 874 Anzeigen und 190 Strafanträge (Stand Oktober 2026). Die Registrierungspflicht ab 1. Januar soll die Kontrolle erleichtern. Nur die Stadt selbst ist Quelle; vienna.at gibt die Mitteilung wieder.",
+   "sources": [
+    "Stadt Wien"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Deutschland",
+   "headline": "Warendorf: FDP will 1,50 Euro pro Nacht, die Linke 5 Prozent",
+   "text": "Im westfälischen Warendorf fordern zwei Fraktionen eine kommunale Übernachtungssteuer, mit unterschiedlichen Modellen. Beschlossen ist nichts. Lesbar war nur der Anriss der Zeitung.",
+   "sources": [
+    "Die Glocke"
+   ]
+  },
+  {
+   "kicker": "Märkte · Europa",
+   "headline": "Weihnachtsmärkte: 65,5 Prozent Auslastung am Wochenende des 5. und 6. Dezember",
+   "text": "Laut PriceLabs-Daten für 15 Weihnachtsmarkt-Städte lag die Auslastung am vergangenen Wochenende bei 65,5 Prozent, der Tagespreis bei 158 Euro; für das nächste Wochenende stehen 53,2 Prozent und 146 Euro in den Büchern. Colmar führt mit 91 Prozent und 270 Euro, Salzburg folgt mit 83, Innsbruck mit 80 Prozent. Unter der Woche liegt die Auslastung auf Vorjahreshöhe, am Wochenende 7 Punkte darunter.",
+   "sources": [
+    "ShortTermRentalz (PriceLabs)"
+   ]
+  },
+  {
+   "kicker": "KI · PMS",
+   "headline": "Zwei Anbieter-Umfragen: Viele Verwalter nutzen KI, wenige über ihr PMS",
+   "text": "Hostaway nennt aus seinem Benchmark-Bericht 88 Prozent von über 700 Betreibern in 62 Ländern, die KI in irgendeiner Form nutzen; nur jeder fünfte setze Agenten oder Automationen ein. Guesty schreibt, von 534 befragten Betreibern nutzten über 80 Prozent KI im Geschäft, aber nur 25 Prozent davon die KI ihres PMS. Beides sind Umfragen der Anbieter selbst, ohne veröffentlichte Methode.",
+   "sources": [
+    "Hostaway",
+    "Guesty"
+   ]
+  },
+  {
+   "kicker": "KI · Vertrieb",
+   "headline": "Minor Hotels zeigt zwölf Marken in ChatGPT, gebaut auf dem MCP-Server von HyperGuest",
+   "text": "Die App zeigt Verfügbarkeit und Preise live; eine Version für Claude ist ohne Datum geplant. Ob die Buchung im Chat abgeschlossen wird, sagt die Mitteilung nicht. Booking Holdings bezifferte Besuche aus Sprachmodellen am 3. November auf «far less than 1%» der Übernachtungen von Booking.com.",
+   "sources": [
+    "Hospitality ON",
+    "Hospitality Tribune"
+   ]
+  },
+  {
+   "kicker": "KI · Google",
+   "headline": "Googles Gemini ruft Betriebe an, aber nicht in Europa und der Schweiz",
+   "text": "Seit 17. November kann Gemini in den USA verifizierte Betriebe anrufen, Fragen stellen und Termine buchen, zahlen kann es am Telefon nicht. In EWR, Grossbritannien und der Schweiz ist die Funktion nicht verfügbar; Betriebe können im Unternehmensprofil widersprechen.",
+   "sources": [
+    "unite.ai",
+    "eWEEK",
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "Channel Manager · Asien",
+   "headline": "RateHawk-Besitzer holt jede zehnte Thailand-Buchung direkt vom Hotel",
+   "text": "Die Emerging Travel Group bezieht laut Skift rund 10 Prozent ihrer Buchungen in Thailand direkt von Hotels, vor 18 Monaten waren es unter 2 Prozent, über den Channel Manager Hoteliers.Guru. Auch Kurzzeitvermietungen sind zugelassen. Das Ratenrisiko tragen die Hotels.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Plattformen · USA",
+   "headline": "New York: Reisebranche lobbyiert gegen das Verbot von Überwachungspreisen",
+   "text": "Nach Offenlegungen, die Skift auswertete, gaben der Hotelverband von New York 90 000, der Branchenverband AHLA 120 000 und Expedia 24 000 Dollar für Lobbying aus. Der Stadtrat beschloss das Verbot am 12. November; über das Landesgesetz entscheidet Gouverneurin Hochul in den kommenden Wochen.",
+   "sources": [
+    "Skift"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Bali: In Canggu sinken die Preise, die Silvesterwoche ist erst zu einem Viertel gebucht",
+  "deck": "Montag gilt Bali. Neu sind die Länder hinter dem Rückgang der Auslandsgäste und Daten von AirROI für Canggu und Ubud im November. Dazu eine neue Flugroute aus Malaysia.",
+  "stat": {
+   "num": "24 %",
+   "text": "Belegung in Canggu für die Woche vom 27. Dezember bis 2. Januar, gebuchte Nächte zu durchschnittlich 313 Dollar, noch freie zu 209 Dollar (AirROI, Stand 7. Dezember)"
+  },
+  "paragraphs": [
+   "Gäste. Von Januar bis Oktober kamen 5 845 504 Auslandsgäste direkt nach Bali, 0,8 Prozent weniger als im Vorjahr (BPS Bali via Kompas, 5. Dezember). Australien legte um 7,77 Prozent auf 1 469 497 zu, China um 7,33 Prozent. Indien (−7,16), Grossbritannien (−7,06) und Frankreich (−7,09 Prozent) gingen zurück. Kompas schreibt, die Statistikbehörde projiziere 6,9 Millionen für das Jahr, zitiert aber nur eine Hoffnung ihres Leiters, November und Dezember erreichten mindestens das Vorjahr (2025: 6 948 754).",
+   "Ferienwohnungen. In Canggu lag die durchschnittliche Auslastung im November bei 45 Prozent und der Tagespreis bei 207 Dollar; ein Jahr zuvor waren es 43 Prozent und 225 Dollar. Die Zahl aktiver Inserate fiel von 4534 auf 3619, ein Fünftel weniger. In Ubud stieg die Auslastung von 37 auf 43 Prozent, der Tagespreis fiel von 122 auf 110 Dollar, die Inserate nahmen um rund ein Viertel zu (alle Werte AirROI, abgefragt am 7. Dezember; AirROI führt Bali nur nach Orten, nicht als Ganzes). Für die Woche vom 20. bis 26. Dezember liegt die Belegung in Canggu bei 16 Prozent. Eine Vorjahreskurve für die Buchungen liefert AirROI nicht.",
+   "Hotels und Flüge. Balis Sternehotels waren im Oktober zu 64,68 Prozent belegt (BPS; hier am 3. Dezember). Seit 4. Dezember fliegt Batik Air Malaysia dreimal pro Woche von Subang (Selangor) nach Bali; Ngurah Rai zählt nun 42 direkte internationale Routen in 16 Länder (Flughafenbetreiber via Bisnis Bali). Am 5. und 6. Dezember brachten zwei Kreuzfahrtschiffe 2816 Passagiere nach Celukan Bawang im Norden; weitere Anläufe sind am 11. und 13. Dezember angesetzt (Pelindo via Baliportalnews)."
+  ],
+  "outlook": "Einschätzung der Redaktion. Gebuchte Nächte in der Silvesterwoche kosten in Canggu rund 50 Prozent mehr als die noch offenen; das spiegelt vor allem, dass Spitzennächte zuerst gebucht werden. Eine Vorjahreskurve fehlt, ob die Woche schwächer läuft als 2025, lässt sich daher nicht sagen. Sicher ist die Kostenseite: Am 1. Januar steigt der Mindestlohn der Provinz um 42,15 Prozent, während die durchschnittlichen Tagespreise in Canggu und Ubud im November tiefer lagen als vor einem Jahr. Wenn die Provinz Preise unter Kosten verbieten sollte (Seite 2), käme es auf diese Kosten an; ein solches Verbot ist bisher nur ein Vorschlag.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "10. Dezember · Booking.com · in Kraft ab · neu",
+    "headline": "Neue Kundenbedingungen: Preisgarantie in Wallet Credits, Ausweis-Filter für kurzfristige Suchen",
+    "text": "Siehe Seite 1.",
+    "sources": [
+     "Booking.com",
+     "Hospitality.today"
+    ]
+   },
+   {
+    "kicker": "15. Dezember · Vrbo · Plattformregel",
+    "headline": "Letzter Tag, um Rate Match abzuwählen",
+    "text": "Danach nur noch für künftige Buchungen abschaltbar.",
+    "sources": [
+     "Vrbo",
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "16. Dezember · Vrbo · Plattformregel",
+    "headline": "Rate Match startet",
+    "text": "Vrbo senkt Preise automatisch auf das günstigste Angebot anderswo.",
+    "sources": [
+     "Vrbo",
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "um 16. Dezember · Bali · angedroht",
+    "headline": "Frist der Kommission I für fehlende Bewilligungen",
+    "text": "Datum aus «14 Tagen» ab 2. Dezember abgeleitet; kein offizielles Datum gefunden.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "vor 25. Dezember · Bali · Entwurf · neu",
+    "headline": "Zieltermin für die Verordnung zur Tourismusbranche",
+    "text": "Verbot von Verlustpreisen und Zählung der Villen vorgeschlagen, Mindesttarif in Prüfung. Siehe Seite 2.",
+    "sources": [
+     "ANTARA",
+     "Radar Bali"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "HDCN, HSN, HDI und Hausregeln.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Hürth · beschlossen",
+    "headline": "Registrierungsfrist für die Beherbergungssteuer, ab 1. Januar 2,50 Euro",
+    "text": "Betriebe melden sich bis Jahresende bei der Stadt.",
+    "sources": [
+     "Rheinische Anzeigenblätter"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bielefeld, Stendal, Kevelaer, Weingarten · beschlossen · neu",
+    "headline": "Neue Steuern pro Übernachtung: 3, 1,50, 2 und 2 Euro",
+    "text": "Bielefeld und Weingarten nennen Ferienwohnungen ausdrücklich; Weingarten verlangt die Anmeldung bis 15. Januar. Siehe Seite 3.",
+    "sources": [
+     "Stadt Bielefeld",
+     "Hansestadt Stendal",
+     "Niederrhein Nachrichten",
+     "rv-news"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Hamburg · beschlossen · neu",
+    "headline": "Acht-Wochen-Grenze gilt für alle, auch für einzelne Zimmer",
+    "text": "Die Ausnahme für Vermietung von bis zu 50 Prozent der Wohnfläche fällt. Siehe Seite 3.",
+    "sources": [
+     "Stadt Hamburg"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Region Willisau (LU) · beschlossen · neu",
+    "headline": "Abgabe steigt von 2.60 auf 3 Franken pro Nacht",
+    "text": "Revidiertes Luzerner Tourismusgesetz; Jahrespauschale für Zweitwohnungen neu nach Zimmerzahl.",
+    "sources": [
+     "Willisau Tourismus"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Neuss · beschlossen",
+    "headline": "Beherbergungssteuer von 3 Euro, auch für Ferienwohnungen",
+    "text": "Vor dem 1. Januar gebuchte Aufenthalte bis 30. Juni sind befreit.",
+    "sources": [
+     "Neusser Tagblatt"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Wien · beschlossen",
+    "headline": "Registrierungspflicht (WKVRG), Übergangsfrist bis 31. März",
+    "text": "Ohne Nummer kein Inserat; Plattformen müssen sperren.",
+    "sources": [
+     "Stadt Wien"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Finnland · beschlossen",
+    "headline": "Landesweite Grenze von 90 Vermietungstagen",
+    "text": "Gemeinden können bis 180 Tage erlauben.",
+    "sources": [
+     "Daily Northern (Yle)"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Niederösterreich · beschlossen",
+    "headline": "Nächtigungstaxe steigt auf 3,10 und 2,70 Euro",
+    "text": "Kurortgemeinden 3,10 Euro, sonst 2,70 Euro.",
+    "sources": [
+     "Land Niederösterreich"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Amsterdam, Norwegen, Polen · beschlossen, Polen geplant",
+    "headline": "Neue und höhere Touristenabgaben",
+    "text": "Amsterdam 16 statt 12 Prozent.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bali · festgelegt",
+    "headline": "Mindestlohn steigt um 42,15 Prozent auf 4 559 287 Rupiah",
+    "text": "Der Hotelverband PHRI Bali protestiert.",
+    "sources": [
+     "CNBC Indonesia",
+     "Antara",
+     "Bali Express"
+    ]
+   },
+   {
+    "kicker": "spätestens Anfang Januar · München · beschlossen",
+    "headline": "Registrierungspflicht für online vermietete Ferienwohnungen",
+    "text": "Laut Sozialreferat; Angaben in den Quellen nicht einheitlich.",
+    "sources": [
+     "dpa (Onetz)"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Zürich · Frist",
+    "headline": "Gegenvorschlag zur Airbnb-Initiative",
+    "text": "Die Initiative zielt auf 90 Nächte im Jahr.",
+    "sources": [
+     "Stadt Zürich",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Verfahren",
+    "headline": "Wettbewerbskommission berät über Booking.com",
+    "text": "Teil der Klagen von Hotels gegen Booking.com.",
+    "sources": [
+     "Protothema"
+    ]
+   },
+   {
+    "kicker": "31. Januar · Steiermark · Petition · neu",
+    "headline": "Unterschriftensammlung gegen die höhere Nächtigungsabgabe endet",
+    "text": "Erhöhung auf 4,90 Euro ab Juni 2027 geplant, Landtag entscheidet.",
+    "sources": [
+     "steiermark.biz",
+     "Land Steiermark"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU · jährliche Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Datum aus der jährlichen Frist abgeleitet.",
+    "sources": [
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1. Quartal 2027 · Tirol · geplant",
+    "headline": "Registrierungspflicht nach EU-Verordnung",
+    "text": "Gesetzestext, Datum und Strafen nicht veröffentlicht.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "Februar · Irland · beschlossen",
+    "headline": "Registrierungsnummer in jedem Inserat",
+    "text": "Registerfrist 31. Januar oder 2. Februar, je nach Quelle.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "15. Februar · Booking.com · beschlossen",
+    "headline": "Bewertungs-iFrame wird abgeschaltet",
+    "text": "Ersatz ist die Guest Review API.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "Datum offen · Bern, Davos, Albufeira, Warendorf · beschlossen oder vorgeschlagen",
+    "headline": "Lex Airbnb Altstadt Bern, Wohnungskompromiss Davos, Kurtaxe Albufeira, Übernachtungssteuer Warendorf",
+    "text": "Bern und Davos beschlossen, Albufeira und Warendorf vorgeschlagen.",
+    "sources": [
+     "Baublatt",
+     "Gemeinde Davos",
+     "The Portugal News",
+     "Die Glocke"
+    ]
+   }
+  ],
+  "sources": [
+   "BPS Bali",
+   "Kompas",
+   "AirROI",
+   "Bisnis Bali",
+   "Baliportalnews"
+  ],
+  "desk": [
+   "Tide",
+   "Compass"
+  ]
+ },
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.75,
+   "move": "→",
+   "why": "Die Verordnung zur Tourismusbranche würde Dörfer Villen zählen lassen, ist aber noch ein Entwurf; keine neue Massnahme einer Behörde."
+  },
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Zwei Anbieter-Umfragen zeigen breite KI-Nutzung, aber wenig über das PMS; kein neuer Standardplan mit KI-Antworten."
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.6,
+   "move": "→",
+   "why": "Keine Übernahme unter PMS-Anbietern seit Freitag."
+  }
+ ],
+ "letter": "Die Hauptgeschichte stützt sich bei der Ausweisprüfung auf ein einziges Dokument von Booking.com. Nutzen Elev8-Kunden auf Booking.com die Pflicht-Ausweisprüfung, und soll die Zeitung nachfassen, ob die Regel neu ist? Und für die Märkte-Seite: Sind Daten pro Ort wie Canggu und Ubud nützlicher als Zahlen für ganz Bali, und welche Orte zählen für Elev8 am meisten?",
+ "links": [
+  {
+   "url": "https://q-xx.bstatic.com/static/docs/tos-hww/How_We_Work_December_2026.pdf",
+   "title": "Booking.com: How we work (Fassung 10. Dezember 2026)"
+  },
+  {
+   "url": "https://www.hospitality.today/article/booking-coms-price-match-now-pays-in-store-credit",
+   "title": "Hospitality.today: Booking.com's price match now pays in store credit"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/420123/dprd-pemprov-bali-godok-muatan-rancangan-perda-pariwisata-berkualitas",
+   "title": "ANTARA Bali: DPRD-Pemprov Bali godok muatan rancangan perda pariwisata berkualitas"
+  },
+  {
+   "url": "https://www.bielefeld.de/node/37861",
+   "title": "Stadt Bielefeld: Beherbergungssteuer ab 1. Januar 2027"
+  },
+  {
+   "url": "https://serviceportal.stendal.de/de/artikel-detailansicht/beherbergungssteuer.html",
+   "title": "Hansestadt Stendal: Beherbergungssteuer"
+  },
+  {
+   "url": "https://www.niederrhein-nachrichten.de/nachrichten/kevelaerer-rat-beschliesst-beherbergungssteuer--21584.html",
+   "title": "Niederrhein Nachrichten: Kevelaerer Rat beschliesst Beherbergungssteuer"
+  },
+  {
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/aktuelles/pressemeldungen/neue-regeln-fuer-die-kurzzeit-und-ferienvermietung-1172596",
+   "title": "Stadt Hamburg: Neue Regeln für die Kurzzeit- und Ferienvermietung"
+  },
+  {
+   "url": "https://www.kommunikation.steiermark.at/cms/beitrag/13034353/374565",
+   "title": "Land Steiermark: Einigung zur Nächtigungsabgabe"
+  },
+  {
+   "url": "https://steiermark.biz/naechtigungsabgabe-steiermark-erlebnisregionen-petition-nachverhandlung/",
+   "title": "steiermark.biz: Erlebnisregionen fordern Nachverhandlung"
+  },
+  {
+   "url": "https://www.die-glocke.de/kreis-warendorf/warendorf/artikel/warendorfer-fdp-fraktion-fordert-einfuehrung-einer-kommunalen-uebernachtungssteuer-1796304608",
+   "title": "Die Glocke: Warendorfer FDP fordert Übernachtungssteuer"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/european-christmas-market-cities-december/",
+   "title": "ShortTermRentalz: European Christmas market cities (PriceLabs)"
+  },
+  {
+   "url": "https://www.hospitality.today/article/the-guest-didnt-call-her-google-agent-will",
+   "title": "Hospitality.today: The guest didn't call. Her Google agent will."
+  },
+  {
+   "url": "https://hospitality-on.com/en/hospitality/minor-hotels-opens-discovery-app-chatgpt-its-12-brands",
+   "title": "Hospitality ON: Minor Hotels opens discovery app in ChatGPT"
+  },
+  {
+   "url": "https://skift.com/2026/12/04/ratehawk-owner-sources-far-more-thai-rooms-direct-but-hotels-carry-the-rate-risk/",
+   "title": "Skift: RateHawk owner sources far more Thai rooms direct"
+  },
+  {
+   "url": "https://skift.com/2026/12/04/inside-push-to-soften-new-york-travel-surveillance-pricing-bans/",
+   "title": "Skift: Travel's lobbying push on New York's surveillance pricing rules"
+  },
+  {
+   "url": "https://baliheadline.com/2026/12/05/bandara-ngurah-rai-buka-rute-perdana-bali-subang-selangor-malaysia/",
+   "title": "Bali Headline: Ngurah Rai eröffnet Route Bali–Subang"
+  },
+  {
+   "url": "https://travel.kompas.com/read/2026/12/05/160400427/bps-proyeksikan-kunjungan-turis-asing-ke-bali-pada-2026-capai-6-9-juta",
+   "title": "Kompas: BPS zu den Auslandsgästen in Bali Januar bis Oktober"
+  },
+  {
+   "url": "https://www.bisnisbali.com/2026/12/05/30166/penerbangan-bali-subang-selangor-malaysia-kini-terkoneksi.html",
+   "title": "Bisnis Bali: Bali–Subang Selangor"
+  },
+  {
+   "url": "https://baliportalnews.com/2026/12/dua-kapal-pesiar-bawa-2-816-wisman-pariwisata-bali-utara-bergeliat/",
+   "title": "Baliportalnews: Zwei Kreuzfahrtschiffe in Celukan Bawang"
+  },
+  {
+   "url": "https://bali.idntimes.com/news/bali/5-ribu-vila-di-bali-ajukan-izin-usai-penertiban-online-travel-agent-00-pfsg1-ck7vhz",
+   "title": "IDN Times: 5000 Villen beantragen Bewilligung (21. September)"
+  },
+  {
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-investigate-how-bookingcom-combats-scams-and-fraud-under-digital-services-act",
+   "title": "EU-Kommission: DSA-Verfahren gegen Booking.com (21. Oktober)"
+  },
+  {
+   "url": "https://www.rv-news.de/uebernachtungssteuer-in-weingarten-startet-zum-1-januar-2027/",
+   "title": "rv-news: Übernachtungssteuer in Weingarten"
+  },
+  {
+   "url": "https://www.willisau-tourismus.ch/de/informieren/nuetzliche-infos-1/kurtaxen-und-beherbergungsabgaben",
+   "title": "Willisau Tourismus: Kurtaxen und Beherbergungsabgaben"
+  },
+  {
+   "url": "https://www.neusserblatt.de/beherbergungssteuer-kommt-17997/",
+   "title": "Neusser Tagblatt: Beherbergungssteuer kommt"
+  },
+  {
+   "url": "https://presse.wien.gv.at/presse/2026/12/01/ludwig-hanel-torsch-stadt-wien-geht-konsequent-gegen-spekulationshaeuser-vor",
+   "title": "Stadt Wien: Vorgehen gegen Spekulationshäuser"
+  },
+  {
+   "url": "https://www.hostaway.com/blog/ai-prompts-for-property-managers/",
+   "title": "Hostaway: AI prompts for property managers"
+  },
+  {
+   "url": "https://www.guesty.com/blog/how-to-use-ai-vacation-rental-assistants-agents/",
+   "title": "Guesty: AI assistants and agents"
+  },
+  {
+   "url": "https://www.unite.ai/google-makes-tasks-in-gemini-free-and-adds-calls-and-payments/",
+   "title": "unite.ai: Gemini Tasks mit Anrufen"
+  },
+  {
+   "url": "https://www.eweek.com/news/google-duplex-gemini-business-calls/",
+   "title": "eWEEK: Google Duplex und Gemini"
+  }
+ ],
+ "cover_date": "Montag, 7. Dezember 2026"
+}
