@@ -133,7 +133,7 @@
  ],
  "artifact_publish": "ok, version 20",
  "translation": "Lingua, after desk check and rival read",
- "website": "pending",
+ "website": "triggered Railway connect-service-source right after push; version.json latest 2026-12-08 (built 04:09:08Z)",
  "problems": [
   "Engine submodule missing in fresh clone (init needed)",
   "Environment not cached",
@@ -143,5 +143,12 @@
   "Feed thin for platform beat: almost all Airbnb/Booking news of last 72h already in graph",
   "Tide reporter took ~8 min (BFS search)"
  ],
- "engine_issues": []
+ "engine_issues": [],
+ "push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y (remote hung up)"
+ }
 }
