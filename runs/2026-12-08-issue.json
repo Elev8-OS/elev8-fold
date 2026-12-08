@@ -1,0 +1,147 @@
+{
+ "kind": "issue",
+ "date": "2026-12-08",
+ "start": "2026-12-08T03:45:00Z",
+ "end": "2026-12-08T04:08:37Z",
+ "engine": "submodule not checked out at start; git submodule update --init engine worked (commit 14e5db37)",
+ "engine_version": "v0.3.2",
+ "environment_cached": false,
+ "environment": "pymupdf/playwright/faster_whisper missing; ran engine/tools/env_setup.sh (ok, incl. headless browser). Every run pays for this.",
+ "headless_browser": "available after env_setup; no source rescue recorded",
+ "sync": {
+  "switched": "claude/eager-volta-hppawt -> main",
+  "merged": [],
+  "conflicts": []
+ },
+ "replies": "none new (ArtifactData query status==new: 0)",
+ "sources": {
+  "read": 28,
+  "ok": 27,
+  "failed": [
+   {
+    "id": "source:stadt-nuernberg",
+    "error": "HTTP 403"
+   }
+  ],
+  "new_items": 340,
+  "undated_backlog_dropped": 276,
+  "podcasts": "none"
+ },
+ "reporters": {
+  "Atlas": "platforms, search-driven; 2 articles (Hotel-Online convergence, Airbnb newsroom ResortPass); almost everything of last 72h already in graph; signal booking-connectivity-sunsets checked: not confirmed by trade press (last_checked set 8.12.)",
+  "Lex": "regulation EU/CH; 5 of 8 (zentralplus Luzern Reglement, zentralplus Lustat Luzern, Wisevoter EESC TEN/890, Essential Business PT 5 EUR cap, GTP Greece AI model); skipped Norway (in graph, HTTP 400), France copro and Thessaloniki (gnews links truncated, HTTP 400); same src/rel/dst edges overwrote each other",
+  "Stack": "PMS/pricing; Skift Amadeus/IDeaS (teaser only, no corroboration in 4 searches), Tripadvisor interim CEO, Prism IPO (teaser), ThirdHome, Edinburgh levy; no new vendor news 4-8 Dec",
+  "Echo": "AI; hospitalitynet 403 on 3 items, Bonn GA not findable; only Skift/GHA sponsored survey written",
+  "Tide": "CH market: BFS summer via Moneycab/AWP (Oct final +1.6%, old 2nd estimate edge invalidated), Parahotellerie/Interhome winter booking (HappyTimes), WEF and Lauberhorn events; Bali: DPRD approved two raperda (Bank Bali Dwipa, perangkat daerah), NOT the tourism raperda; NusaBali PHR Rp7.3tn; BI forex Q1; detik 60% not found",
+  "Compass": "radar: new events Esslingen (1.1., 31.1.), Slovakia register (1.1., 28.2.), Kärnten Tourismusgesetz (1.1.), Lahr (1.4.); unverified: Göttingen, Duisburg, Salzburg; signal lead: Airbnb Market Manager DACH (Hotels) job"
+ },
+ "editor_added": [
+  "nau.ch and Bote der Urschweiz on Luzern SP initiative (corroboration)",
+  "Edinburgh council press release (primary)",
+  "Airbnb careers page -> Signal signal:airbnb-hotels-dach-market-manager-2026-12 (published)"
+ ],
+ "web_searches": [
+  "EESC TEN/890 opinion -> only Wisevoter relay; EESC project page outdated; Euroscope substack is March 2026 opinion (different)",
+  "Amadeus IDeaS -> no second source",
+  "SP Stadt Luzern Initiative Business-Apartments -> nau, Bote, Luzerner Zeitung, zentralplus",
+  "Edinburgh visitor levy £14.3m -> council press release 4.12."
+ ],
+ "candidates": [
+  {
+   "name": "EESC section opinion TEN/890 on AHA (no STR powers, against fixed indicator), plenary 16-17 Dec",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 3,
+   "total": 11,
+   "corroboration": "primary (EESC statement) only via Wisevoter relay",
+   "result": "story 1"
+  },
+  {
+   "name": "Luzern: city gives no enforcement figures; SP initiative vs business apartments",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 10,
+   "corroboration": "initiative: nau.ch (SP release) + Bote (Kantonsblatt); enforcement answers zentralplus only",
+   "result": "story 2"
+  },
+  {
+   "name": "Edinburgh visitor levy £14.3m, 91% paid",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 1,
+   "total": 8,
+   "corroboration": "council press release (primary) + STRz",
+   "result": "story 3"
+  },
+  {
+   "name": "Amadeus in talks to buy IDeaS",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 1,
+   "total": 6,
+   "corroboration": "paywalled Skift teaser only",
+   "result": "brief"
+  },
+  {
+   "name": "Airbnb DACH hotels market manager job",
+   "total": 5,
+   "result": "brief + Signal"
+  },
+  {
+   "name": "Esslingen, Slovakia, Kärnten, Portugal cap, Greece AI, Tripadvisor, Prism, GHA survey, Bali PHR, ThirdHome",
+   "result": "briefs"
+  },
+  {
+   "name": "Bali DPRD two raperda",
+   "result": "radar note only (not tourism)"
+  },
+  {
+   "name": "Hotel-Online convergence, ResortPass, Allegiant/Expedia",
+   "result": "dropped: old or off-beat"
+  }
+ ],
+ "dossiers": [
+  "policy:eu-affordable-housing-act-com-2026-599 + regulator:eesc",
+  "policy:luzern-90-naechte + policy:luzern-sp-initiative-business-apartments",
+  "policy:edinburgh-visitor-levy + regulator:city-of-edinburgh-council"
+ ],
+ "patterns": "Airbnb and Bali Nataru top; nothing uncovered worth a story",
+ "desk_check": "Proof: p1 headline (law gives no powers, not section), Kolbe co-rapporteur, 'nicht bindend' unsourced -> 'beratend/Empfehlung', 11 parliaments attributed to BSZ, 8:1 link marked as inference, earlier printing noted; p2 'knapp zwei Jahre', 'in jedem Fall', Wohnheime für Auszubildende, 'Muster von Zürich' -> Einschätzung, Bern only Altstadt; p3 Meagher is Council Leader (not Ratspräsidentin), programmes agreed in February, 'meist' -> 'viele', Glasgow/Planning Geek attributed + earlier printing; p4 ThirdHome period; p5 headline/stat Interhome not whole sector, Verband overall picture added",
+ "rival_read": "Contra: source does not support 'more local freedom / less uniform rules'; could equally mean stronger EU rules -> My read p1 rewritten to leave direction open",
+ "grounding_refusals": "none reported",
+ "theses": "all unchanged: Bali-Registrierung 0.75 (tourism raperda not passed), KI-Gästeservice 0.6, PMS-Konsolidierung 0.6 (Amadeus/IDeaS is hotel RMS, does not count)",
+ "signals": {
+  "published": [
+   "signal:airbnb-hotels-dach-market-manager-2026-12"
+  ],
+  "checked": [
+   "signal:booking-connectivity-sunsets-2026-12: no trade-press report yet"
+  ]
+ },
+ "rules_counted": [
+  "Seitenbeschriftungen gleich deutsch schreiben",
+  "Agenturmeldungen zählen als ein Ursprung",
+  "Agenten mit festen Namen",
+  "Seite Märkte und Ausblick",
+  "Jede Ausgabe auch auf Englisch",
+  "Unlesbare Treffer: Originalmeldung suchen"
+ ],
+ "artifact_publish": "ok, version 20",
+ "translation": "Lingua, after desk check and rival read",
+ "website": "pending",
+ "problems": [
+  "Engine submodule missing in fresh clone (init needed)",
+  "Environment not cached",
+  "Stadt Nürnberg 403",
+  "hospitalitynet 403 (3 items)",
+  "gnews links truncated -> HTTP 400 (3 items)",
+  "Feed thin for platform beat: almost all Airbnb/Booking news of last 72h already in graph",
+  "Tide reporter took ~8 min (BFS search)"
+ ],
+ "engine_issues": []
+}
