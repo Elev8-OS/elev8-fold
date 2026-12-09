@@ -2,20 +2,44 @@
  "kind": "issue",
  "date": "2026-12-09",
  "start": "2026-12-09T03:46:00Z",
- "end": "2026-12-09T04:10:00Z",
+ "end": "2026-12-09T04:20:00Z",
  "engine": "submodule not checked out at start; git submodule update --init engine worked (commit 14e5db37)",
  "engine_version": "v0.3.2",
  "environment_cached": false,
  "environment": "pymupdf/playwright/faster_whisper missing; ran engine/tools/env_setup.sh (ok). Every run pays for this.",
  "headless_browser": "env_setup was still installing while fetch.py sources ran: iol failed with 'spawn ETXTBSY'; stadt-nuernberg, stuff-nz, vrmintel failed with 'Playwright Sync API inside the asyncio loop' (browser fallback inside sources). No source rescued.",
- "sync": {"switched": "claude/eager-volta-fqnk95 -> main", "merged": [], "conflicts": []},
+ "sync": {
+  "switched": "claude/eager-volta-fqnk95 -> main",
+  "merged": [],
+  "conflicts": []
+ },
  "replies": "none new (ArtifactData query status==new: 0)",
- "sources": {"read": 29, "ok": 25, "failed": [
-   {"id": "source:iol", "error": "BrowserType.launch: spawn ETXTBSY (browser being installed concurrently)"},
-   {"id": "source:stadt-nuernberg", "error": "Playwright Sync API inside the asyncio loop"},
-   {"id": "source:stuff-nz", "error": "Playwright Sync API inside the asyncio loop"},
-   {"id": "source:vrmintel", "error": "Playwright Sync API inside the asyncio loop"}],
-   "new_items": 243, "after_folding": 240, "undated_backlog_dropped": 265, "podcasts": "none"},
+ "sources": {
+  "read": 29,
+  "ok": 25,
+  "failed": [
+   {
+    "id": "source:iol",
+    "error": "BrowserType.launch: spawn ETXTBSY (browser being installed concurrently)"
+   },
+   {
+    "id": "source:stadt-nuernberg",
+    "error": "Playwright Sync API inside the asyncio loop"
+   },
+   {
+    "id": "source:stuff-nz",
+    "error": "Playwright Sync API inside the asyncio loop"
+   },
+   {
+    "id": "source:vrmintel",
+    "error": "Playwright Sync API inside the asyncio loop"
+   }
+  ],
+  "new_items": 243,
+  "after_folding": 240,
+  "undated_backlog_dropped": 265,
+  "podcasts": "none"
+ },
  "reporters": {
   "Atlas": "8 items: Skift Accor/Muse written; Vrbo Klarna merged (US only); hospitalitynet x3 403; rest skipped. 72h search: nothing new. Signal booking-connectivity-sunsets: no trade press, last_checked 9.12.",
   "Lex": "8 items: only SYLT1 Schleswig-Holstein registration draft written (26.11., new to graph); Norway/Mallorca/France/Birmingham skipped; ~14 searches, nothing dated 7-9 Dec",
@@ -36,28 +60,127 @@
   "Airbnb/Booking 72h, Swiss STR regulation, Bali villa enforcement -> nothing dated this week"
  ],
  "candidates": [
-  {"name": "Meta Muse EU launch + Accor first hotel group connection", "impact": 3, "novelty": 3, "origins": 2, "depth": 3, "total": 11, "corroboration": "Accor release (primary, via 3 relays, counted once) + Skift (teaser) + TNW for EU launch", "result": "story 1"},
-  {"name": "Bali pre-Nataru: PHRI 60%, Nusa Dua 74%, Tirta Empul -50%, Penglipuran -15%", "impact": 2, "novelty": 3, "origins": 2, "depth": 3, "total": 10, "corroboration": "Tirta Empul: Bisnis Bali with relays (one origin per desk check); separate operator sources for other figures", "result": "story 2"},
-  {"name": "Schleswig-Holstein registration draft (Drs. 20/5013)", "impact": 3, "novelty": 2, "origins": 1, "depth": 3, "total": 9, "corroboration": "SYLT1 + t-online (first reading, referral); Drucksache not readable", "result": "story 3"},
-  {"name": "Sabre 2030 AI volumes small", "impact": 1, "novelty": 2, "origins": 0, "depth": 1, "total": 4, "result": "in brief"},
-  {"name": "Duisburg/Meßstetten bed taxes 1.1.", "impact": 2, "novelty": 2, "origins": 0, "depth": 2, "total": 6, "result": "in brief + radar"},
-  {"name": "Colliers Bali pipeline 1821 rooms", "impact": 1, "novelty": 1, "origins": 0, "depth": 1, "total": 3, "result": "in brief"},
-  {"name": "Bali PWA Rp368bn (headline only)", "impact": 1, "novelty": 2, "origins": 0, "depth": 1, "total": 4, "result": "in brief"},
-  {"name": "Booking.com Genius / phone numbers (hospitalitynet opinion)", "result": "dropped: 403, unverifiable"},
-  {"name": "Airbnb house rules / professional hosts (PhocusWire 8.12.)", "result": "dropped: 403, no copy"}
+  {
+   "name": "Meta Muse EU launch + Accor first hotel group connection",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 3,
+   "total": 11,
+   "corroboration": "Accor release (primary, via 3 relays, counted once) + Skift (teaser) + TNW for EU launch",
+   "result": "story 1"
+  },
+  {
+   "name": "Bali pre-Nataru: PHRI 60%, Nusa Dua 74%, Tirta Empul -50%, Penglipuran -15%",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 3,
+   "total": 10,
+   "corroboration": "Tirta Empul: Bisnis Bali with relays (one origin per desk check); separate operator sources for other figures",
+   "result": "story 2"
+  },
+  {
+   "name": "Schleswig-Holstein registration draft (Drs. 20/5013)",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 1,
+   "depth": 3,
+   "total": 9,
+   "corroboration": "SYLT1 + t-online (first reading, referral); Drucksache not readable",
+   "result": "story 3"
+  },
+  {
+   "name": "Sabre 2030 AI volumes small",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 1,
+   "total": 4,
+   "result": "in brief"
+  },
+  {
+   "name": "Duisburg/Meßstetten bed taxes 1.1.",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 2,
+   "total": 6,
+   "result": "in brief + radar"
+  },
+  {
+   "name": "Colliers Bali pipeline 1821 rooms",
+   "impact": 1,
+   "novelty": 1,
+   "origins": 0,
+   "depth": 1,
+   "total": 3,
+   "result": "in brief"
+  },
+  {
+   "name": "Bali PWA Rp368bn (headline only)",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 1,
+   "total": 4,
+   "result": "in brief"
+  },
+  {
+   "name": "Booking.com Genius / phone numbers (hospitalitynet opinion)",
+   "result": "dropped: 403, unverifiable"
+  },
+  {
+   "name": "Airbnb house rules / professional hosts (PhocusWire 8.12.)",
+   "result": "dropped: 403, no copy"
+  }
  ],
- "dossiers": {"story 1": ["company:meta", "project:muse-cloudbeds-hotel-booking", "company:accor"], "story 2": ["topic:bali-attraction-visits-2026", "topic:bali-nataru-2026-27-outlook", "regulator:bps-bali", "topic:bali-hotel-occupancy-2026"], "story 3": ["policy:sh-wohnraumschutzgesetz-novelle-registrierung-2026"]},
+ "dossiers": {
+  "story 1": [
+   "company:meta",
+   "project:muse-cloudbeds-hotel-booking",
+   "company:accor"
+  ],
+  "story 2": [
+   "topic:bali-attraction-visits-2026",
+   "topic:bali-nataru-2026-27-outlook",
+   "regulator:bps-bali",
+   "topic:bali-hotel-occupancy-2026"
+  ],
+  "story 3": [
+   "policy:sh-wohnraumschutzgesetz-novelle-registrierung-2026"
+  ]
+ },
  "desk_check": "Proof: ~25 fixes applied (Skift attribution of 'first hotel group' in headline/deck, Boulnois title, Agoda source, 'named partners', 'in der EU' not 'Elev8 markets', Cloudbeds 'plant'; Bali: '60%' attributed, deck overstatement, Tirta Empul relays as one origin, BPS vs Dispar difference unexplained, My read de-advised; SH: fine range not registration fines, Bina Braun attribution, Sylt statement Feb, 'Städte' not 'Länder', no hearing; briefs: Sabre 80 companies = Wiseman, Duisburg 'geplant' (Satzung unread), Colliers 'geplant' + earlier print; markets: provisional summer figure, Vienna revision, Destatis 10+ beds). Re-check of p1 after headline change: ok.",
  "rival_read": "Contra: browser route via own direct-booking site exists, Swiss availability unconfirmed -> My read qualified (added browser fallback and Switzerland line); reading unchanged.",
  "grounding_refusals": [],
- "rules_counted": ["Seitenbeschriftungen gleich deutsch schreiben", "Agenturmeldungen zählen als ein Ursprung", "Agenten mit festen Namen ...", "Seite Märkte und Ausblick ...", "Jede Ausgabe auch auf Englisch ...", "Unlesbare Treffer: Originalmeldung suchen", "Umfangreichere Ausgabe ...", "Einmal zitierte Medien als citation anlegen"],
- "signals": {"checked": ["signal:booking-connectivity-sunsets-2026-12 (Atlas: no trade press; last_checked 2026-12-09)"], "new": []},
+ "rules_counted": [
+  "Seitenbeschriftungen gleich deutsch schreiben",
+  "Agenturmeldungen zählen als ein Ursprung",
+  "Agenten mit festen Namen ...",
+  "Seite Märkte und Ausblick ...",
+  "Jede Ausgabe auch auf Englisch ...",
+  "Unlesbare Treffer: Originalmeldung suchen",
+  "Umfangreichere Ausgabe ...",
+  "Einmal zitierte Medien als citation anlegen"
+ ],
+ "signals": {
+  "checked": [
+   "signal:booking-connectivity-sunsets-2026-12 (Atlas: no trade press; last_checked 2026-12-09)"
+  ],
+  "new": []
+ },
  "theses": "no moves (75/60/60)",
- "website": "pending at commit time; see below",
+ "website": "connect-service-source triggered build after push; version.json shows latest 2026-12-09",
  "problems": [
   "Thin news day: reporters found almost nothing dated 7-9 Dec; hospitalitynet 403 on 7 items again",
   "env_setup ran in background while fetch.py sources started: browser fallback failed (ETXTBSY, Sync API in asyncio loop) for 4 sources. Next time wait for env_setup to finish before sources."
  ],
- "engine_issues": [{"issue": "fetch.py sources: headless-browser fallback raises 'Playwright Sync API inside the asyncio loop' for sources needing the browser (stadt-nuernberg, stuff-nz, vrmintel)", "seen_on": "v0.3.2"}],
+ "engine_issues": [
+  {
+   "issue": "fetch.py sources: headless-browser fallback raises 'Playwright Sync API inside the asyncio loop' for sources needing the browser (stadt-nuernberg, stuff-nz, vrmintel)",
+   "seen_on": "v0.3.2"
+  }
+ ],
  "do_differently": "Wait for env_setup before fetch.py sources; search the Accor/press-release relays first when hospitalitynet 403s."
 }
