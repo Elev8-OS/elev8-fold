@@ -1,0 +1,525 @@
+{
+ "number": 19,
+ "date": "2026-12-09",
+ "lang": "de",
+ "stories": [
+  {
+   "kicker": "Plattformen und Vertrieb · KI",
+   "headline": "Metas KI-Agent Muse startet in der EU, Accor schliesst laut Skift als erste Hotelgruppe ihre eigene Buchungsplattform an",
+   "deck": "Seit Montag, 7. Dezember, können Erwachsene in der EU Metas persönlichen Agenten Muse nutzen, in der App, im Web und in WhatsApp. Am selben Tag verband Accor seine Plattform ALL Accor mit Muse. Bisher kam Muse an Hotels nur über Buchungsportale oder die Websites der Hotels.",
+   "stat": {
+    "num": "45+",
+    "text": "Hotelmarken von Accor sind über ALL Accor in Muse erreichbar (Mitteilung von Accor, 7. Dezember 2026)"
+   },
+   "paragraphs": [
+    "Der Start. Laut The Next Web ist Muse seit Montag für Personen ab 18 Jahren in der EU verfügbar. Der Agent kann E-Mails senden, Reisen buchen und Formulare ausfüllen; vor wichtigen Schritten wie einem Kauf fragt er um Freigabe. Anders als beim Start in Grossbritannien zwei Wochen zuvor nannte Meta keine europäischen Partner, nur «globale Konnektoren» und lokale Partner pro Markt. In den USA und Kanada hatte Muse bis Oktober mehr als 10 Millionen Nutzer (The Next Web). Ob Muse auch in der Schweiz verfügbar ist, geht aus den gelesenen Quellen nicht hervor.",
+    "Accor. In der Mitteilung von Accor beschreiben Reisende ihre Reise im Gespräch, erhalten Vorschläge und wechseln dann «seamlessly into ALL Accor to confirm their stay»; jeder Schritt muss bestätigt werden. Skift beschreibt es anders: Laut einer Accor-Sprecherin schliesst Muse die Buchung im Namen des Gastes ab, die Zahlung läuft über Accors Buchungssystem, und die Buchung gilt als Direktbuchung bei Accor. Wo genau der Gast den letzten Klick macht, lassen die beiden Quellen damit offen. Laut Skift ist es die erste solche Anbindung einer Hotelgruppe. Accors Handels-, Digital- und Technikchefin Alix Boulnois nennt als Strategie «be bold, be omnipresent».",
+    "Die Grundlage sind die Mitteilung von Accor (verbreitet von Journal des Palaces, Hotel News Resource und Hospitality Net) und der Bericht von Skift, von dem nur der Anfang lesbar war. Zum EU-Start liegt der Redaktion nur The Next Web vor, keine Mitteilung von Meta selbst."
+   ],
+   "from_memory": "Beim Start in Grossbritannien am 24. November war kein Hotel, kein Buchungsportal und kein Hotel-Softwareanbieter unter den von Meta genannten Partnern; in den USA bucht Muse Hotels über Expedia (Hospitality.today, 27. November). Agoda bucht seit 28. Oktober in Singapur und Japan Hotels innerhalb von Muse (Hospitality.today, 7. Dezember). Ab dem ersten Quartal 2027 sollen Hotels auf Cloudbeds in den USA mit Live-Preisen in Muse erscheinen; die Buchungen laufen über die Buchungsmaschine des Hotels und kommen als Direktreservierungen an (Hospitality.today, 7. Dezember).",
+   "my_read": "Muse ist damit in der EU angekommen, bevor es dort einen Weg für Ferienwohnungen gibt. Heute kommen nur grosse Ketten mit eigener Plattform (Accor) oder Buchungsportale (Expedia, Agoda) direkt an den Agenten. Cloudbeds plant den zweiten Weg, vorerst nur für US-Hotels ab dem ersten Quartal 2027: Die Software des Betriebs liefert Preise und Verfügbarkeit, die Buchung landet direkt beim Gastgeber. Für unabhängige Verwalter von Ferienwohnungen gibt es diesen Weg in Europa noch nicht. Ganz verschlossen sind sie nicht: Muse arbeitet sich laut Meta auch durch Websites, «opening a browser, filling out forms», und kann so eine eigene Direktbuchungsseite erreichen. Ob das zuverlässig klappt oder der Agent lieber über ein Portal mit Meta-Vertrag bucht, zeigt bisher keine Quelle (Einschätzung der Redaktion). Für die Schweiz ist der Start nicht bestätigt. Offen bleibt, ob ein PMS für Ferienwohnungen eine solche Schnittstelle bekommt und wer dafür bezahlt; Meta hat dazu nichts gesagt. Das nächste Signal ist, welche europäischen Partner Meta nachreicht.",
+   "sources": [
+    "Accor",
+    "Skift",
+    "The Next Web",
+    "Hospitality.today"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 3,
+    "total": 11
+   },
+   "body": "Der Start. Laut The Next Web ist Muse seit Montag für Personen ab 18 Jahren in der EU verfügbar. Der Agent kann E-Mails senden, Reisen buchen und Formulare ausfüllen; vor wichtigen Schritten wie einem Kauf fragt er um Freigabe. Anders als beim Start in Grossbritannien zwei Wochen zuvor nannte Meta keine europäischen Partner, nur «globale Konnektoren» und lokale Partner pro Markt. In den USA und Kanada hatte Muse bis Oktober mehr als 10 Millionen Nutzer (The Next Web). Ob Muse auch in der Schweiz verfügbar ist, geht aus den gelesenen Quellen nicht hervor.\n\nAccor. In der Mitteilung von Accor beschreiben Reisende ihre Reise im Gespräch, erhalten Vorschläge und wechseln dann «seamlessly into ALL Accor to confirm their stay»; jeder Schritt muss bestätigt werden. Skift beschreibt es anders: Laut einer Accor-Sprecherin schliesst Muse die Buchung im Namen des Gastes ab, die Zahlung läuft über Accors Buchungssystem, und die Buchung gilt als Direktbuchung bei Accor. Wo genau der Gast den letzten Klick macht, lassen die beiden Quellen damit offen. Laut Skift ist es die erste solche Anbindung einer Hotelgruppe. Accors Handels-, Digital- und Technikchefin Alix Boulnois nennt als Strategie «be bold, be omnipresent».\n\nDie Grundlage sind die Mitteilung von Accor (verbreitet von Journal des Palaces, Hotel News Resource und Hospitality Net) und der Bericht von Skift, von dem nur der Anfang lesbar war. Zum EU-Start liegt der Redaktion nur The Next Web vor, keine Mitteilung von Meta selbst.",
+   "stat_text": "45+ Hotelmarken von Accor sind über ALL Accor in Muse erreichbar (Mitteilung von Accor, 7. Dezember 2026)",
+   "desk": [
+    "Atlas"
+   ]
+  },
+  {
+   "kicker": "Märkte · Bali",
+   "headline": "Bali vor den Festtagen: Hotels laut Verband bei rund 60 Prozent, am Tempel Tirta Empul kam im November fast die Hälfte weniger Besucher",
+   "deck": "Der Hotelverband in Badung hofft für die Woche nach Weihnachten auf volle Häuser. Die Zahlen von Anfang Dezember zeigen einen ruhigen Monat davor; das Dorf Penglipuran in Bangli meldet ein schwaches Jahr. Die Provinz nennt 6,4 Millionen Auslandsgäste, die Statistikbehörde zählt anders.",
+   "stat": {
+    "num": "fast −50 %",
+    "text": "Besucher am Pura Tirta Empul im November 2026; Tageseinnahmen aus Tickets 75 bis 80 statt 150 bis 200 Millionen Rupiah (Bisnis Bali, 7. Dezember)"
+   },
+   "paragraphs": [
+    "Hotels. Laut I Gusti Agung Ngurah Rai Suryawijaya, Chef des Hotelverbands PHRI in Badung, liegt die Auslastung Anfang Dezember bei rund 60 Prozent. Vom 27. Dezember bis 5. Januar hofft er auf 95 bis 100 Prozent, getragen von Auslandsgästen, die Weihnachten zu Hause feiern und zum Jahreswechsel kommen. Bali habe mehr als 160 000 Zimmer, Tendenz steigend (detikBali). Der Betreiber von Nusa Dua, ITDC, meldet für die Festtage vom 20. Dezember bis 5. Januar eine Prognose von 74,16 Prozent aus 21 Hotels, mit Spitze vom 28. Dezember bis 1. Januar; im Schnitt Januar bis November waren es 75,47 Prozent (Bali Tribune).",
+    "Ausflugsziele. Am Wassertempel Tirta Empul in Tampaksiring kamen im November fast 50 Prozent weniger Besucher; die meisten Gäste seien Inder, sagt der Vorsteher des Dorfes Manukaya Let, I Made Mawi Arnata (Bisnis Bali; übernommen von Bali Tribune und Kilas Bali). Das Tourismusamt von Gianyar spricht von Nebensaison und erwartet ab 10. Dezember eine Erholung. Im Dorf Penglipuran in Bangli kommen 2026 bis zu 15 Prozent weniger Besucher als im Vorjahr, im Schnitt 2100 statt 2400 pro Tag; die Eintrittserlöse dürften 22 statt 25 Milliarden Rupiah erreichen, das Ziel von 29 Milliarden wird verfehlt. Als Gründe nennt I Wayan Sumiarsa, Leiter des Dorfbetriebs BUPDA, die unsichere Weltwirtschaft und hohe Reisekosten (Bali Tribune).",
+    "Zwei Zählungen. Das Tourismusamt der Provinz meldet bis Anfang Dezember rund 6,4 Millionen Auslandsgäste und will mit den Festtagen 600 000 dazugewinnen, um das Ziel von 7 Millionen zu erreichen (Balinetizen). Die Statistikbehörde BPS zählt bis Oktober 5,85 Millionen direkte Ankünfte (siehe unten); den Unterschied erklärt keine Quelle. Alle Zahlen stammen von Verbänden, Betreibern und Behörden, nicht aus einer unabhängigen Erhebung; für Villen und Ferienwohnungen gibt es keine."
+   ],
+   "from_memory": "Die Statistikbehörde BPS Bali zählte von Januar bis Oktober 5 845 504 direkte Auslandsankünfte, 0,8 Prozent weniger als im Vorjahr; im Oktober waren es 608 376, 2,27 Prozent mehr als im Oktober 2025 (ANTARA, 1. Dezember). Die Sternehotels kamen im Oktober auf 64,68 Prozent Auslastung (BPS laut NusaBali, 6. Dezember; beides hier am 4. und 8. Dezember). Mitte November hatte der Hotelverband PHRI Bali für die Festtage 80 Prozent als Ziel genannt (Global Business, 13. November).",
+   "my_read": "Bali steuert auf ein flaches Jahr zu: Die Auslandsankünfte liegen bis Oktober knapp unter dem Vorjahr, Penglipuran verliert übers ganze Jahr; der Einbruch in Tirta Empul gilt laut Tourismusamt als Nebensaison. Die Hoffnung auf 95 bis 100 Prozent zum Jahreswechsel ist eine Hoffnung, keine Buchungszahl; Nusa Dua meldet mit 74 Prozent eine Prognose unter dem eigenen Jahresschnitt. Wenn die Festtage so laufen, liegt die Spitze auf wenigen Nächten um Silvester, und die Wochen davor bleiben weich (Einschätzung der Redaktion). Das stützt eher eine Logik der Mindestaufenthalte um den Jahreswechsel als höhere Preise für den ganzen Dezember; Zahlen für Villen fehlen allerdings. Die nächsten harten Zahlen sind die BPS-Ankünfte für November Anfang Januar.",
+   "sources": [
+    "detikBali",
+    "Bali Tribune",
+    "Bisnis Bali",
+    "Balinetizen",
+    "ANTARA",
+    "NusaBali"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 3,
+    "total": 10
+   },
+   "body": "Hotels. Laut I Gusti Agung Ngurah Rai Suryawijaya, Chef des Hotelverbands PHRI in Badung, liegt die Auslastung Anfang Dezember bei rund 60 Prozent. Vom 27. Dezember bis 5. Januar hofft er auf 95 bis 100 Prozent, getragen von Auslandsgästen, die Weihnachten zu Hause feiern und zum Jahreswechsel kommen. Bali habe mehr als 160 000 Zimmer, Tendenz steigend (detikBali). Der Betreiber von Nusa Dua, ITDC, meldet für die Festtage vom 20. Dezember bis 5. Januar eine Prognose von 74,16 Prozent aus 21 Hotels, mit Spitze vom 28. Dezember bis 1. Januar; im Schnitt Januar bis November waren es 75,47 Prozent (Bali Tribune).\n\nAusflugsziele. Am Wassertempel Tirta Empul in Tampaksiring kamen im November fast 50 Prozent weniger Besucher; die meisten Gäste seien Inder, sagt der Vorsteher des Dorfes Manukaya Let, I Made Mawi Arnata (Bisnis Bali; übernommen von Bali Tribune und Kilas Bali). Das Tourismusamt von Gianyar spricht von Nebensaison und erwartet ab 10. Dezember eine Erholung. Im Dorf Penglipuran in Bangli kommen 2026 bis zu 15 Prozent weniger Besucher als im Vorjahr, im Schnitt 2100 statt 2400 pro Tag; die Eintrittserlöse dürften 22 statt 25 Milliarden Rupiah erreichen, das Ziel von 29 Milliarden wird verfehlt. Als Gründe nennt I Wayan Sumiarsa, Leiter des Dorfbetriebs BUPDA, die unsichere Weltwirtschaft und hohe Reisekosten (Bali Tribune).\n\nZwei Zählungen. Das Tourismusamt der Provinz meldet bis Anfang Dezember rund 6,4 Millionen Auslandsgäste und will mit den Festtagen 600 000 dazugewinnen, um das Ziel von 7 Millionen zu erreichen (Balinetizen). Die Statistikbehörde BPS zählt bis Oktober 5,85 Millionen direkte Ankünfte (siehe unten); den Unterschied erklärt keine Quelle. Alle Zahlen stammen von Verbänden, Betreibern und Behörden, nicht aus einer unabhängigen Erhebung; für Villen und Ferienwohnungen gibt es keine.",
+   "stat_text": "fast −50 % Besucher am Pura Tirta Empul im November 2026; Tageseinnahmen aus Tickets 75 bis 80 statt 150 bis 200 Millionen Rupiah (Bisnis Bali, 7. Dezember)",
+   "desk": [
+    "Tide"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Deutschland",
+   "headline": "Schleswig-Holstein: CDU und Grüne wollen Gemeinden eine Registrierungspflicht für Ferienwohnungen erlauben, der Bussgeldrahmen soll auf 200 000 Euro steigen",
+   "deck": "Der Entwurf zur Änderung des Wohnraumschutzgesetzes liegt seit 26. Oktober vor und ist seit der ersten Lesung im Innen- und Rechtsausschuss. Beschlossen ist nichts. Ob eine Gemeinde, etwa auf Sylt, die Pflicht einführt, soll sie selbst entscheiden.",
+   "stat": {
+    "num": "200 000 €",
+    "text": "Bussgeldrahmen für Verstösse gegen das Gesetz nach dem Entwurf, bisher 100 000 Euro (Drucksache 20/5013, laut SYLT1, 26. November)"
+   },
+   "paragraphs": [
+    "Der Entwurf. Gemeinden sollen per Zweckentfremdungssatzung verlangen können, dass möblierte Unterkünfte, die kurzfristig über Online-Plattformen vermietet werden, vorher registriert werden. Die Nummer soll automatisch und kostenlos vergeben werden, im Inserat stehen und in ein öffentliches Register kommen; Hotels und Pensionen sind ausgenommen. Die bisherige Hürde für eine solche Satzung, dass sich der Wohnungsmangel nicht anders beheben lässt, soll fallen. Über eine zentrale digitale Stelle sollen die Kommunen Buchungsdaten der Plattformen erhalten, auf Grundlage der EU-Verordnung, die seit 20. Mai gilt; so erklärt es die Grünen-Abgeordnete Bina Braun (SYLT1). Alle Details des Entwurfs stammen aus diesem einen Bericht.",
+    "Das Verfahren. Laut t-online beriet der Landtag den Entwurf zusammen mit einem SPD-Entwurf zum Landesplanungsgesetz; beide gingen einstimmig an den Innen- und Rechtsausschuss. Innenministerin Magdalena Finke (CDU) begründet die Registrierung damit, dass Kommunen «einen besseren Überblick» bekämen und ihre Satzungen besser durchsetzen könnten; das sei ein Wunsch der Kommunen. Laut Gemeinde Sylt (Stand Februar, zitiert von SYLT1) gilt dort bisher keine Zweckentfremdungssatzung und damit keine Registrierungspflicht. Einen Termin für die zweite Lesung nennt keine der Quellen; den Wortlaut der Drucksache hat die Redaktion nicht gesehen."
+   ],
+   "from_memory": "Andere Städte gehen denselben Weg. In Nürnberg muss sich seit Anfang Dezember registrieren, wer über Plattformen bis zu sechs Monate am Stück vermietet; München will bis spätestens Anfang Januar folgen (dpa via Onetz, 2. Dezember; hier am 3. Dezember). Hamburg hat die Wohnraumschutznummer schon und streicht am 1. Januar die Ausnahme für Teilvermietung, danach gilt die Acht-Wochen-Grenze für alle (Stadt Hamburg, 6. Mai; hier am 7. Dezember).",
+   "my_read": "Schleswig-Holstein wäre das nächste Land, in dem die Registrierungsnummer von der Gemeinde abhängt, nicht vom Land. Für Verwalter an Nord- und Ostsee heisst das: Die Pflicht kommt, wenn überhaupt, Gemeinde für Gemeinde, mit eigener Satzung und eigenem Datum. Das Muster gleicht Bayern, wo Nürnberg schon registriert und München nachzieht (Einschätzung der Redaktion). Die gemeinsame Basis ist die EU-Datenverordnung: Nummer im Inserat, Daten von den Plattformen. Entscheidend ist, ob die Feriengemeinden die neue Möglichkeit nutzen; Sylt hat es bisher nicht getan. Das nächste Signal ist die weitere Beratung im Innen- und Rechtsausschuss.",
+   "sources": [
+    "SYLT1",
+    "t-online",
+    "Onetz (dpa)",
+    "Stadt Hamburg"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 1,
+    "depth": 3,
+    "total": 9
+   },
+   "body": "Der Entwurf. Gemeinden sollen per Zweckentfremdungssatzung verlangen können, dass möblierte Unterkünfte, die kurzfristig über Online-Plattformen vermietet werden, vorher registriert werden. Die Nummer soll automatisch und kostenlos vergeben werden, im Inserat stehen und in ein öffentliches Register kommen; Hotels und Pensionen sind ausgenommen. Die bisherige Hürde für eine solche Satzung, dass sich der Wohnungsmangel nicht anders beheben lässt, soll fallen. Über eine zentrale digitale Stelle sollen die Kommunen Buchungsdaten der Plattformen erhalten, auf Grundlage der EU-Verordnung, die seit 20. Mai gilt; so erklärt es die Grünen-Abgeordnete Bina Braun (SYLT1). Alle Details des Entwurfs stammen aus diesem einen Bericht.\n\nDas Verfahren. Laut t-online beriet der Landtag den Entwurf zusammen mit einem SPD-Entwurf zum Landesplanungsgesetz; beide gingen einstimmig an den Innen- und Rechtsausschuss. Innenministerin Magdalena Finke (CDU) begründet die Registrierung damit, dass Kommunen «einen besseren Überblick» bekämen und ihre Satzungen besser durchsetzen könnten; das sei ein Wunsch der Kommunen. Laut Gemeinde Sylt (Stand Februar, zitiert von SYLT1) gilt dort bisher keine Zweckentfremdungssatzung und damit keine Registrierungspflicht. Einen Termin für die zweite Lesung nennt keine der Quellen; den Wortlaut der Drucksache hat die Redaktion nicht gesehen.",
+   "stat_text": "200 000 € Bussgeldrahmen für Verstösse gegen das Gesetz nach dem Entwurf, bisher 100 000 Euro (Drucksache 20/5013, laut SYLT1, 26. November)",
+   "desk": [
+    "Lex"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Vertrieb · KI",
+   "headline": "Sabre: KI-Buchungen sind noch klein, Hotels sollen 2027 das Wachstum bringen",
+   "text": "Rund 80 Unternehmen nutzen laut Sabres Produktchef Garry Wiseman die Anbindungen für KI-Buchungen; Finanzchef Mike Randolfi sagt «Volumes today are small», KI steckt nicht in der Prognose. Hotels allein sollen 2027 1 bis 1,5 Prozent zu den Buchungen beitragen. Sabre zeigte einen Konnektor für Grok und verspricht ChatGPT, Claude und Gemini im Lauf von 2027.",
+   "sources": [
+    "Hospitality.today (nach TDN)"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Deutschland",
+   "headline": "Duisburg und Meßstetten wollen ab 1. Januar Übernachtungssteuern erheben",
+   "text": "Duisburg verlangt 3 Euro pro Gast und Nacht, auch für Ferienwohnungen und Privatzimmer, unabhängig vom Reisezweck; der Dehoga Nordrhein fürchtet, dass Gäste nach Moers oder Oberhausen ausweichen. Laut einem Suchtreffer im Amtsblatt stammt die Duisburger Satzung vom 16. Juli; gelesen hat die Redaktion sie nicht. Meßstetten im Zollernalbkreis verlangt 2 Euro pro Erwachsenem und Nacht, ohne Ausnahme für Monteurswohnungen; der Gemeinderat beschloss das im Oktober 2025 (Schwäbische Zeitung).",
+   "sources": [
+    "Tageskarte",
+    "Schwäbische Zeitung"
+   ]
+  },
+  {
+   "kicker": "Märkte · Bali",
+   "headline": "Colliers: 1821 geplante Fünf-Sterne-Zimmer bis 2029, Auslandsgäste bis Juli 2,4 Prozent im Minus",
+   "text": "Laut Colliers Indonesia kamen von Januar bis Juli 2,4 Prozent weniger Auslandsgäste nach Bali, Inlandsgäste 2 Prozent mehr. Bis 2029 sind rund 1821 Zimmer im Fünf-Sterne-Segment geplant. Hotels müssten mehr ausserhalb des Zimmerverkaufs verdienen, mit Essen, Wellness und Events. Ergänzt den Colliers-Bericht, hier am 4. Dezember.",
+   "sources": [
+    "Property & Bank"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Bali",
+   "headline": "Einnahmen aus der Touristenabgabe für Ausländer erreichen 368 Milliarden Rupiah",
+   "text": "So meldet es Kilas Bali am 9. Dezember. Lesbar war nur die Überschrift; Stichtag, Ziel und Vergleich zum Vorjahr konnte die Redaktion im Text nicht prüfen.",
+   "sources": [
+    "Kilas Bali"
+   ]
+  }
+ ],
+ "heard": [],
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.75,
+   "move": "→",
+   "why": "Keine neue Massnahme gegen unbewilligte Villen seit gestern; die Frist der Kommission I läuft um den 16. Dezember ab."
+  },
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Keine neue KI-Funktion im Standardplan eines grossen PMS; Muse und Accor betreffen den Vertrieb, nicht den Gästeservice."
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.6,
+   "move": "→",
+   "why": "Keine neue Übernahme unter PMS-Anbietern; Hosthub–Primehost ist weiter nicht abgeschlossen gemeldet."
+  }
+ ],
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Deutschland und Österreich: Wien verdient im Oktober 15 Prozent mehr pro Zimmer, Österreich schliesst den Sommer mit einem Rekord",
+  "deck": "Mittwoch gilt Deutschland und Österreich. Neu sind die endgültigen Sommerzahlen der Statistik Austria vom 4. Dezember, mit nachgelieferten Oktoberwerten für Wien. Aus Deutschland gibt es noch keine Oktoberzahlen.",
+  "stat": {
+   "num": "126,66 €",
+   "text": "Erlös pro verfügbarem Zimmer (RevPAR) in Wien im Oktober 2026, plus 15,2 Prozent; Durchschnittspreis 154,03 Euro (WienTourismus laut LEADERSNET, 30. November)"
+  },
+  "paragraphs": [
+   "Österreich. Von Mai bis Oktober zählte Österreich 85,7 Millionen Nächtigungen, 2,8 Prozent mehr als im Rekordsommer 2025, und knapp 28,2 Millionen Ankünfte (plus 4,1 Prozent). Im Oktober allein waren es 9,3 Millionen Nächtigungen, plus 0,7 Prozent (Statistik Austria, endgültig, laut APA via tip-online, 4. Dezember). Die vorläufige Sommerzahl vom 25. November hatte plus 2,7 Prozent gelautet; Wien war damals wegen einer Störung im Meldesystem mit Vorjahreswerten hochgerechnet worden.",
+   "Wien. Im Sommer gut 11,3 Millionen Nächtigungen, plus 4,2 Prozent (vorläufig waren es 11,22 Millionen und plus 3,8 Prozent, hier am 2. Dezember); im Oktober gut 1,9 Millionen, plus 2,3 Prozent (tip-online). Nach neun Monaten knackten die Wiener Betriebe erstmals die Umsatzmilliarde; im September betrug der Netto-Nächtigungsumsatz 139,4 Millionen Euro. Im Oktober sorgten zwei Medizinkongresse für fast volle Hotels (WienTourismus laut LEADERSNET). Der Erlös pro Zimmer stammt von WienTourismus und betrifft die Hotellerie; für Ferienwohnungen liegen keine eigenen Zahlen vor.",
+   "Deutschland. Die neueste Zahl des Statistischen Bundesamts betrifft September: 48,9 Millionen Übernachtungen, plus 0,8 Prozent; Inlandsgäste unverändert, Auslandsgäste plus 4,8 Prozent; Januar bis September 389,8 Millionen, plus 0,6 Prozent (Destatis, 11. November; unverändert seit der Ausgabe vom 2. Dezember). Destatis erfasst nur Betriebe ab zehn Betten, also die meisten Ferienwohnungen nicht; neuere Daten zu ihnen fand die Redaktion nicht."
+  ],
+  "outlook": "Einschätzung der Redaktion. Wien geht mit Rückenwind in den Dezember: Laut Stadträtin Novak war die Vorweihnachtszeit schon im Oktober besser gebucht als Paris, Barcelona, Amsterdam, Berlin und München, eine Zahl dazu nennt sie nicht. Wenn der Oktober mit 15 Prozent mehr Erlös pro Zimmer typisch ist, steigt der Preis schneller als die Nachfrage; das gibt auch Ferienwohnungen Spielraum, aber nur, solange Kongresse und Märkte die Stadt füllen. In Deutschland kommen zum 1. Januar neue Übernachtungssteuern, unter anderem in Bielefeld, Neuss, Duisburg (geplant; je 3 Euro), Hürth (2,50), Kevelaer, Weingarten, Meßstetten (je 2) und Stendal (1,50 Euro); Hamburg weitet die Acht-Wochen-Grenze aus. Österreich: Wien verlangt ab 1. Januar die Registrierung, mit Übergangsfrist bis 31. März; Niederösterreich erhöht die Nächtigungstaxe, Kärnten setzt sein Tourismusgesetz in Kraft. Die Oktoberzahlen aus Deutschland dürften Mitte Dezember kommen, die Novemberzahlen aus Österreich vor Weihnachten (Datum aus dem Vorjahr abgeleitet).",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "10. Dezember · Booking.com · in Kraft ab",
+    "headline": "Neue Kundenbedingungen: Preisgarantie in Wallet Credits, Ausweis-Filter für kurzfristige Suchen",
+    "text": "Hier am 7. Dezember.",
+    "sources": [
+     "Booking.com",
+     "Hospitality.today"
+    ]
+   },
+   {
+    "kicker": "15. und 16. Dezember · Vrbo · Plattformregel",
+    "headline": "Letzter Tag für den Widerspruch gegen Rate Match, danach Start",
+    "text": "Vrbo senkt Preise automatisch auf das günstigste Angebot anderswo.",
+    "sources": [
+     "Vrbo",
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "um 16. Dezember · Bali · angedroht",
+    "headline": "Frist der Kommission I für fehlende Bewilligungen",
+    "text": "Datum aus «14 Tagen» ab 2. Dezember abgeleitet.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "16. und 17. Dezember · EU · Stellungnahme",
+    "headline": "EWSA-Plenum stimmt über TEN/890 zum Affordable Housing Act ab",
+    "text": "Hier am 8. Dezember.",
+    "sources": [
+     "EWSA via Wisevoter"
+    ]
+   },
+   {
+    "kicker": "vor 25. Dezember · Bali · Entwurf",
+    "headline": "Zieltermin für die Verordnung zur Tourismusbranche",
+    "text": "Verbot von Verlustpreisen vorgeschlagen.",
+    "sources": [
+     "ANTARA"
+    ]
+   },
+   {
+    "kicker": "Ende Dezember · Portugal · Entwurf",
+    "headline": "Arbeitsgruppe legt Empfehlungen zu Gemeindefinanzen vor",
+    "text": "Darin eine Obergrenze von 5 Euro für Touristensteuern.",
+    "sources": [
+     "Essential Business"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "Fachpresse hat bisher nicht berichtet (geprüft am 9. Dezember).",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Duisburg, Meßstetten · geplant bzw. beschlossen · neu",
+    "headline": "Übernachtungssteuer 3 Euro (Duisburg, auch Ferienwohnungen) und 2 Euro (Meßstetten)",
+    "text": "Duisburger Satzung nicht gelesen; siehe Kurz notiert.",
+    "sources": [
+     "Tageskarte",
+     "Schwäbische Zeitung"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Esslingen, Bielefeld, Neuss, Hürth, Kevelaer, Weingarten, Stendal · beschlossen",
+    "headline": "Neue Übernachtungssteuern von 1,50 bis 3 Euro",
+    "text": "Esslingen: Anzeige bestehender Betriebe bis 31. Januar.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Slowakei · beschlossen",
+    "headline": "Register für Kurzzeitvermietung, Eintrag bis 28. Februar",
+    "text": "Ohne Nummer keine Vermietung.",
+    "sources": [
+     "AKMV"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kärnten · beschlossen",
+    "headline": "Tourismusgesetz mit neun Verbänden in Kraft",
+    "text": "Aufenthaltsabgabe 4,50 Euro seit 1. November.",
+    "sources": [
+     "Land Kärnten"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Hamburg, Wien, Niederösterreich, Willisau, Finnland, Amsterdam · beschlossen",
+    "headline": "Acht-Wochen-Grenze für alle, Registrierungspflicht, höhere Abgaben, 90-Tage-Grenze, 16 Prozent Touristensteuer",
+    "text": "Wien mit Übergangsfrist bis 31. März.",
+    "sources": [
+     "Stadt Hamburg",
+     "Stadt Wien",
+     "Land Niederösterreich",
+     "Willisau Tourismus",
+     "Yle",
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bali · festgelegt",
+    "headline": "Mindestlohn steigt um 42,15 Prozent auf 4 559 287 Rupiah",
+    "text": "Gilt für die ganze Provinz.",
+    "sources": [
+     "NusaBali",
+     "ANTARA"
+    ]
+   },
+   {
+    "kicker": "Anfang Januar · München · angekündigt",
+    "headline": "Registrierungspflicht für Ferienwohnungen soll greifen",
+    "text": "Nürnberg registriert schon, siehe Seite 3.",
+    "sources": [
+     "Onetz (dpa)"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Zürich · Frist",
+    "headline": "Gegenvorschlag zur Airbnb-Initiative",
+    "text": "Die Initiative zielt auf 90 Nächte im Jahr.",
+    "sources": [
+     "Stadt Zürich",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "Januar · Edinburgh · Bericht",
+    "headline": "Neue Prognose zur Besucherabgabe an den Finanzausschuss",
+    "text": "Hier am 8. Dezember.",
+    "sources": [
+     "City of Edinburgh Council"
+    ]
+   },
+   {
+    "kicker": "Anfang 2027 · Luzern · Bilanz",
+    "headline": "Stadt wertet Plattformdaten zum Airbnb-Reglement aus",
+    "text": "Hier am 8. Dezember.",
+    "sources": [
+     "zentralplus"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Verfahren",
+    "headline": "Wettbewerbskommission berät über Booking.com",
+    "text": "Verschoben vom 28. Dezember.",
+    "sources": [
+     "Protothema"
+    ]
+   },
+   {
+    "kicker": "20. Januar · Luzern · Initiative",
+    "headline": "Sammelfrist der SP-Initiative gegen Business-Apartments",
+    "text": "800 Unterschriften nötig.",
+    "sources": [
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "25. Januar · Glasgow · beschlossen",
+    "headline": "Besucherabgabe von 5 Prozent",
+    "text": "Gleicher Satz wie in Edinburgh.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU, Steiermark · Fristen",
+    "headline": "DAC7-Meldung der Plattformen für 2026; Ende der Petition gegen die höhere Nächtigungsabgabe",
+    "text": "DAC7-Datum aus der jährlichen Frist abgeleitet.",
+    "sources": [
+     "BDO",
+     "steiermark.biz"
+    ]
+   },
+   {
+    "kicker": "1. Quartal 2027 · Tirol · geplant",
+    "headline": "Registrierungspflicht nach EU-Verordnung",
+    "text": "Gesetzestext und Datum nicht veröffentlicht.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "offen · Schleswig-Holstein · vorgeschlagen · neu",
+    "headline": "Gemeinden sollen Registrierungspflicht per Satzung einführen dürfen",
+    "text": "Im Ausschuss, kein Datum; siehe Seite 3.",
+    "sources": [
+     "SYLT1",
+     "t-online"
+    ]
+   },
+   {
+    "kicker": "Februar · Irland · beschlossen",
+    "headline": "Registrierungsnummer in jedem Inserat",
+    "text": "Registerfrist 31. Januar oder 2. Februar, je nach Quelle.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "15. Februar · Booking.com · beschlossen",
+    "headline": "Bewertungs-iFrame wird abgeschaltet",
+    "text": "Ersatz ist die Guest Review API.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "28. Februar · Slowakei · Frist",
+    "headline": "Bestehende Gastgeber müssen ins Register",
+    "text": "Bis dahin keine Busse.",
+    "sources": [
+     "AKMV"
+    ]
+   }
+  ],
+  "sources": [
+   "Statistik Austria (APA via tip-online)",
+   "WienTourismus (LEADERSNET)",
+   "Destatis"
+  ],
+  "desk": [
+   "Tide",
+   "Compass"
+  ]
+ },
+ "letter": "Metas Muse ist seit Montag in der EU, und Ketten wie Accor docken direkt an. Soll die Zeitung verfolgen, welche PMS und Channel Manager für Ferienwohnungen eine Schnittstelle zu solchen KI-Agenten bekommen, und gehört das für Elev8 zum Plattform-Ressort oder zum KI-Ressort? Und an Nord- und Ostsee: Verwalten Elev8-Kunden dort Wohnungen, sodass die Satzungen der Gemeinden in Schleswig-Holstein einzeln verfolgt werden sollen?",
+ "links": [
+  {
+   "url": "https://www.journaldespalaces.com/en/pressrelease-80367-accor-brings-all-accor-to-muse-from-meta-making-hotel-discovery-and-booking-as-natural-as-a-conversation.html",
+   "title": "Accor (via Journal des Palaces): Accor brings ALL Accor to Muse, from Meta"
+  },
+  {
+   "url": "https://www.hotelnewsresource.com/article144065.html",
+   "title": "Hotel News Resource: Accor brings ALL Accor to Muse"
+  },
+  {
+   "url": "https://skift.com/2026/12/08/accors-direct-booking-link-to-metas-muse-how-it-works/",
+   "title": "Skift: Accor’s Direct Booking Link to Meta’s Muse"
+  },
+  {
+   "url": "https://thenextweb.com/news/meta-muse-ai-agent-eu-launch",
+   "title": "The Next Web: Meta’s Muse AI agent launches across the EU"
+  },
+  {
+   "url": "https://www.hospitality.today/article/muse-launched-in-the-uk-with-easyjet-and-jet2-no-hotel-was-on-the-list",
+   "title": "Hospitality.today: Muse launched in the UK, no hotel on the list"
+  },
+  {
+   "url": "https://www.hospitality.today/article/the-personal-ai-agent-is-taking-the-travel-apps-job",
+   "title": "Hospitality.today: The personal AI agent wants the OTA's job"
+  },
+  {
+   "url": "https://www.detik.com/bali/wisata/d-8787821/okupansi-hotel-di-bali-masih-60-persen-diprediksi-naik-setelah-natal",
+   "title": "detikBali: Okupansi hotel di Bali masih 60 persen"
+  },
+  {
+   "url": "https://balitribune.co.id/content/periode-nataru-okupansi-hotel-di-nusa-dua-diproyeksikan-capai-74-persen",
+   "title": "Bali Tribune: Okupansi hotel di Nusa Dua diproyeksikan capai 74 persen"
+  },
+  {
+   "url": "https://www.bisnisbali.com/2026/12/07/30255/kunjungan-wisatawan-ke-pura-tirta-empul-turun-hampir-50-persen.html",
+   "title": "Bisnis Bali: Kunjungan wisatawan ke Pura Tirta Empul turun hampir 50 persen"
+  },
+  {
+   "url": "https://balitribune.co.id/content/jumlah-kunjungan-wisatawan-ke-penglipuran-turun-hingga-15-persen",
+   "title": "Bali Tribune: Kunjungan ke Penglipuran turun hingga 15 persen"
+  },
+  {
+   "url": "https://www.balinetizen.com/kunjungan-wisman-ke-bali-capai-64-juta-ini-strategi-dispar-hadapi-nataru-2026/",
+   "title": "Balinetizen: Kunjungan wisman ke Bali capai 6,4 juta"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/420487/bps-bali-prakirakan-kedatangan-wisman-2026-tak-beda-jauh-dari-2025",
+   "title": "ANTARA Bali: BPS Bali prakirakan kedatangan wisman 2026"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/238308/hunian-hotel-berizin-naik-phr-bali-tembus-rp73-triliun-koster-bantah-ump-picu-kebangkrutan",
+   "title": "NusaBali: PHR Bali tembus Rp7,3 triliun"
+  },
+  {
+   "url": "https://globalbusiness.id/hotel-bali-optimalkan-layanan-nataru-target-hunian-80-jadi-sinyal-positif-pariwisata/",
+   "title": "Global Business: Hotel Bali target hunian 80 persen"
+  },
+  {
+   "url": "https://sylt1.tv/nummer-fuers-inserat-was-kiels-plaene-zur-ferienwohnung-registrierung-fuer-sylt-bedeuten/",
+   "title": "SYLT1: Nummer fürs Inserat, was Kiels Pläne für Sylt bedeuten"
+  },
+  {
+   "url": "https://www.t-online.de/region/kiel/id_101526316/wohnraum-leichter-bauen-landtag-debattiert-neue-regeln.html",
+   "title": "t-online: Wohnraum leichter bauen, Landtag debattiert neue Regeln"
+  },
+  {
+   "url": "https://www.onetz.de/deutschland-welt/nuernberg/registrierungspflicht-fuer-airbnb-wohnungen-nuernberg-id5581679.html",
+   "title": "Onetz (dpa): Registrierungspflicht für Airbnb-Wohnungen in Nürnberg"
+  },
+  {
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/aktuelles/pressemeldungen/neue-regeln-fuer-die-kurzzeit-und-ferienvermietung-1172596",
+   "title": "Stadt Hamburg: Neue Regeln für die Kurzzeit- und Ferienvermietung"
+  },
+  {
+   "url": "https://www.hospitality.today/article/sabres-2030-plan-counts-on-your-hotel-not-on-ai",
+   "title": "Hospitality.today: Sabre's 2030 plan counts on your hotel, not on AI"
+  },
+  {
+   "url": "https://www.tageskarte.io/politik/detail/kritik-an-geplanter-bettensteuer-in-duisburg.html",
+   "title": "Tageskarte: Kritik an geplanter Bettensteuer in Duisburg"
+  },
+  {
+   "url": "https://www.schwaebische.de/regional/zollernalb/messstetten/ubernachtungssteuer-kommt-aber-spaeter-als-geplant-4043807",
+   "title": "Schwäbische Zeitung: Übernachtungssteuer in Meßstetten kommt später"
+  },
+  {
+   "url": "https://propertynbank.com/industri-perhotelan-berubah-jakarta-fokus-mice/",
+   "title": "Property & Bank: Industri perhotelan 2027 berubah (Colliers)"
+  },
+  {
+   "url": "https://kilasbali.com/2026/12/09/realisasi-pwa-bali-capai-rp368-miliar/",
+   "title": "Kilas Bali: Realisasi PWA Bali capai Rp368 miliar"
+  },
+  {
+   "url": "https://www.tip-online.at/news/61269/wien-steigert-naechtigungen-im-hitzesommer/",
+   "title": "tip-online (APA): Wien steigert Nächtigungen im Hitzesommer"
+  },
+  {
+   "url": "https://www.leadersnet.at/news/106222,wiens-beherbergungsbetriebe-knacken-die-umsatzmilliarde-so-frueh.html",
+   "title": "LEADERSNET: Wiens Beherbergungsbetriebe knacken die Umsatzmilliarde"
+  },
+  {
+   "url": "https://www.statistik.at/fileadmin/announcement/2026/11/20261125AnkuenfteNaechtigungenOktober2026.pdf",
+   "title": "Statistik Austria: Ankünfte und Nächtigungen, Oktober 2026 (vorläufig)"
+  },
+  {
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_394_45412.html",
+   "title": "Destatis: Übernachtungen im September 2026"
+  }
+ ],
+ "cover_date": "Mittwoch, 9. Dezember 2026"
+}

@@ -1,0 +1,374 @@
+{
+ "stories": [
+  {
+   "kicker": "Platforms and distribution · AI",
+   "headline": "Meta's AI agent Muse launches in the EU, Accor is the first hotel group to connect its own booking platform, according to Skift",
+   "deck": "Since Monday, 7 December, adults in the EU can use Meta's personal agent Muse, in the app, on the web and in WhatsApp. On the same day Accor connected its platform ALL Accor to Muse. Until now, Muse reached hotels only through booking portals or the hotels' own websites.",
+   "stat": {
+    "num": "45+",
+    "text": "Accor hotel brands are reachable in Muse through ALL Accor (Accor press release, 7 December 2026)"
+   },
+   "paragraphs": [
+    "The launch. According to The Next Web, Muse has been available since Monday to people aged 18 and over in the EU. The agent can send emails, book trips and fill out forms; before important steps such as a purchase, it asks for approval. Unlike at the launch in the United Kingdom two weeks earlier, Meta named no European partners, only global connectors and local partners per market. In the US and Canada, Muse had more than 10 million users by October (The Next Web). Whether Muse is also available in Switzerland is not clear from the sources read.",
+    "Accor. In Accor's press release, travellers describe their trip in conversation, receive suggestions and then move «seamlessly into ALL Accor to confirm their stay»; every step has to be confirmed. Skift describes it differently: according to an Accor spokesperson, Muse completes the booking on the guest's behalf, payment runs through Accor's booking system, and the booking counts as a direct booking with Accor. Where exactly the guest makes the final click is thus left open by the two sources. According to Skift, it is the first such connection by a hotel group. Accor's chief commercial, digital and technology officer Alix Boulnois names «be bold, be omnipresent» as the strategy.",
+    "The basis is Accor's press release (distributed by Journal des Palaces, Hotel News Resource and Hospitality Net) and the Skift report, of which only the beginning was readable. For the EU launch the newsroom has only The Next Web, no press release from Meta itself."
+   ],
+   "from_memory": "At the launch in the United Kingdom on 24 November, no hotel, no booking portal and no hotel software provider was among the partners named by Meta; in the US, Muse books hotels through Expedia (Hospitality.today, 27 November). Agoda has been booking hotels inside Muse in Singapore and Japan since 28 October (Hospitality.today, 7 December). From the first quarter of 2027, hotels on Cloudbeds in the US are to appear in Muse with live prices; bookings run through the hotel's booking engine and arrive as direct reservations (Hospitality.today, 7 December).",
+   "my_read": "Muse has thus arrived in the EU before there is a route for holiday apartments there. Today only large chains with their own platform (Accor) or booking portals (Expedia, Agoda) reach the agent directly. Cloudbeds plans the second route, for now only for US hotels from the first quarter of 2027: the property's software supplies prices and availability, and the booking lands directly with the host. For independent managers of holiday apartments, this route does not yet exist in Europe. They are not entirely shut out: according to Meta, Muse also works its way through websites, «opening a browser, filling out forms», and can thereby reach a property's own direct-booking site. Whether that works reliably or the agent prefers to book through a portal with a Meta contract, no source shows so far (editorial assessment). For Switzerland, the launch is not confirmed. It remains open whether a PMS for holiday apartments will get such an interface and who pays for it; Meta has said nothing on this. The next signal is which European partners Meta adds later.",
+   "sources": [
+    "Accor",
+    "Skift",
+    "The Next Web",
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "Markets · Bali",
+   "headline": "Bali ahead of the holidays: hotels at around 60 percent according to the association, almost half fewer visitors at Tirta Empul temple in November",
+   "deck": "The hotel association in Badung hopes for full houses in the week after Christmas. The figures from early December show a quiet month beforehand; the village of Penglipuran in Bangli reports a weak year. The province cites 6.4 million foreign guests, the statistics agency counts differently.",
+   "stat": {
+    "num": "nearly −50%",
+    "text": "Visitors at Pura Tirta Empul in November 2026; daily ticket revenue 75 to 80 instead of 150 to 200 million rupiah (Bisnis Bali, 7 December)"
+   },
+   "paragraphs": [
+    "Hotels. According to I Gusti Agung Ngurah Rai Suryawijaya, head of the PHRI hotel association in Badung, occupancy in early December is around 60 percent. From 27 December to 5 January he hopes for 95 to 100 percent, carried by foreign guests who celebrate Christmas at home and come for the turn of the year. Bali has more than 160,000 rooms, and rising (detikBali). The operator of Nusa Dua, ITDC, reports a forecast of 74.16 percent from 21 hotels for the holidays from 20 December to 5 January, peaking from 28 December to 1 January; the average from January to November was 75.47 percent (Bali Tribune).",
+    "Excursion destinations. At the water temple Tirta Empul in Tampaksiring, almost 50 percent fewer visitors came in November; most guests are Indian, says the head of the village of Manukaya Let, I Made Mawi Arnata (Bisnis Bali; picked up by Bali Tribune and Kilas Bali). The Gianyar tourism office speaks of low season and expects a recovery from 10 December. In the village of Penglipuran in Bangli, up to 15 percent fewer visitors are coming in 2026 than the year before, on average 2,100 instead of 2,400 per day; admission revenue is expected to reach 22 instead of 25 billion rupiah, and the target of 29 billion will be missed. As reasons, I Wayan Sumiarsa, head of the village enterprise BUPDA, cites the uncertain world economy and high travel costs (Bali Tribune).",
+    "Two counts. The provincial tourism office reports around 6.4 million foreign guests by early December and wants to add 600,000 with the holidays to reach the target of 7 million (Balinetizen). The statistics agency BPS counts 5.85 million direct arrivals through October (see below); no source explains the difference. All figures come from associations, operators and authorities, not from an independent survey; there is none for villas and holiday apartments."
+   ],
+   "from_memory": "The statistics agency BPS Bali counted 5,845,504 direct foreign arrivals from January to October, 0.8 percent fewer than the year before; in October there were 608,376, 2.27 percent more than in October 2025 (ANTARA, 1 December). Star hotels reached 64.68 percent occupancy in October (BPS according to NusaBali, 6 December; both here on 4 and 8 December). In mid-November the PHRI hotel association Bali had named 80 percent as the target for the holidays (Global Business, 13 November).",
+   "my_read": "Bali is heading for a flat year: foreign arrivals through October are just below the previous year, Penglipuran loses over the whole year; the slump at Tirta Empul is attributed to low season by the tourism office. The hope of 95 to 100 percent for the turn of the year is a hope, not a booking figure; at 74 percent, Nusa Dua reports a forecast below its own annual average. If the holidays go this way, the peak lies on a few nights around New Year's Eve, and the weeks before stay soft (editorial assessment). That supports a minimum-stay logic around the turn of the year rather than higher prices for the whole of December; figures for villas are missing, however. The next hard numbers are the BPS arrivals for November in early January.",
+   "sources": [
+    "detikBali",
+    "Bali Tribune",
+    "Bisnis Bali",
+    "Balinetizen",
+    "ANTARA",
+    "NusaBali"
+   ]
+  },
+  {
+   "kicker": "Regulation · Germany",
+   "headline": "Schleswig-Holstein: CDU and Greens want to allow municipalities to require registration of holiday apartments, the fine ceiling is to rise to 200,000 euros",
+   "deck": "The draft amending the Housing Protection Act has been available since 26 October and has been in the Interior and Legal Affairs Committee since the first reading. Nothing has been decided. Whether a municipality, such as Sylt, introduces the requirement is to be its own decision.",
+   "stat": {
+    "num": "€200,000",
+    "text": "Fine ceiling for violations of the law under the draft, previously 100,000 euros (Drucksache 20/5013, according to SYLT1, 26 November)"
+   },
+   "paragraphs": [
+    "The draft. Municipalities are to be able to require, by a misuse-prevention bylaw, that furnished accommodation rented out short-term via online platforms be registered beforehand. The number is to be issued automatically and free of charge, appear in the listing and go into a public register; hotels and guesthouses are exempt. The previous hurdle for such a bylaw, that the housing shortage cannot be remedied any other way, is to be dropped. Through a central digital office, municipalities are to receive booking data from the platforms, based on the EU regulation that has applied since 20 May; this is how Green member of parliament Bina Braun explains it (SYLT1). All details of the draft come from this one report.",
+    "The procedure. According to t-online, the state parliament debated the draft together with an SPD draft on the state planning act; both went unanimously to the Interior and Legal Affairs Committee. Interior Minister Magdalena Finke (CDU) justifies registration by saying that municipalities would get «einen besseren Überblick» and could enforce their bylaws better; this is a wish of the municipalities. According to the municipality of Sylt (as of February, quoted by SYLT1), no misuse-prevention bylaw and thus no registration requirement applies there so far. None of the sources names a date for the second reading; the newsroom has not seen the text of the Drucksache."
+   ],
+   "from_memory": "Other cities are going the same way. In Nuremberg, anyone renting out via platforms for up to six months at a stretch has had to register since early December; Munich wants to follow by early January at the latest (dpa via Onetz, 2 December; here on 3 December). Hamburg already has the housing protection number and on 1 January drops the exemption for partial letting, after which the eight-week limit applies to everyone (City of Hamburg, 6 May; here on 7 December).",
+   "my_read": "Schleswig-Holstein would be the next state where the registration number depends on the municipality, not the state. For managers on the North and Baltic Seas this means: the requirement comes, if at all, municipality by municipality, with its own bylaw and its own date. The pattern resembles Bavaria, where Nuremberg already registers and Munich is following (editorial assessment). The common basis is the EU data regulation: number in the listing, data from the platforms. What matters is whether the holiday municipalities use the new option; Sylt has not done so so far. The next signal is the further deliberation in the Interior and Legal Affairs Committee.",
+   "sources": [
+    "SYLT1",
+    "t-online",
+    "Onetz (dpa)",
+    "Stadt Hamburg"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Distribution · AI",
+   "headline": "Sabre: AI bookings are still small, hotels are to bring growth in 2027",
+   "text": "Around 80 companies use the connections for AI bookings, according to Sabre's product chief Garry Wiseman; finance chief Mike Randolfi says «Volumes today are small», and AI is not in the forecast. Hotels alone are to contribute 1 to 1.5 percent of bookings in 2027. Sabre showed a connector for Grok and promises ChatGPT, Claude and Gemini over the course of 2027.",
+   "sources": [
+    "Hospitality.today (after TDN)"
+   ]
+  },
+  {
+   "kicker": "Regulation · Germany",
+   "headline": "Duisburg and Meßstetten want to levy overnight taxes from 1 January",
+   "text": "Duisburg charges 3 euros per guest and night, also for holiday apartments and private rooms, regardless of the purpose of travel; Dehoga Nordrhein fears that guests will shift to Moers or Oberhausen. According to a search hit in the official gazette, the Duisburg bylaw dates from 16 July; the newsroom has not read it. Meßstetten in the Zollernalbkreis charges 2 euros per adult and night, with no exemption for workers' lodgings; the municipal council decided this in October 2025 (Schwäbische Zeitung).",
+   "sources": [
+    "Tageskarte",
+    "Schwäbische Zeitung"
+   ]
+  },
+  {
+   "kicker": "Markets · Bali",
+   "headline": "Colliers: 1,821 planned five-star rooms by 2029, foreign guests 2.4 percent down through July",
+   "text": "According to Colliers Indonesia, 2.4 percent fewer foreign guests came to Bali from January to July, domestic guests 2 percent more. By 2029, around 1,821 rooms are planned in the five-star segment. Hotels would have to earn more outside room sales, with food, wellness and events. Supplements the Colliers report, here on 4 December.",
+   "sources": [
+    "Property & Bank"
+   ]
+  },
+  {
+   "kicker": "Regulation · Bali",
+   "headline": "Revenue from the tourist levy for foreigners reaches 368 billion rupiah",
+   "text": "So reports Kilas Bali on 9 December. Only the headline was readable; the cut-off date, target and comparison with the previous year could not be checked by the newsroom in the text.",
+   "sources": [
+    "Kilas Bali"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Germany and Austria: Vienna earns 15 percent more per room in October, Austria closes the summer with a record",
+  "deck": "Wednesday is for Germany and Austria. New are the final summer figures from Statistik Austria of 4 December, with October values for Vienna delivered later. There are no October figures from Germany yet.",
+  "stat": {
+   "num": "€126.66",
+   "text": "Revenue per available room (RevPAR) in Vienna in October 2026, plus 15.2 percent; average price 154.03 euros (WienTourismus according to LEADERSNET, 30 November)"
+  },
+  "paragraphs": [
+   "Austria. From May to October, Austria counted 85.7 million overnight stays, 2.8 percent more than in the record summer of 2025, and just under 28.2 million arrivals (plus 4.1 percent). In October alone there were 9.3 million overnight stays, plus 0.7 percent (Statistik Austria, final, according to APA via tip-online, 4 December). The preliminary summer figure of 25 November had been plus 2.7 percent; Vienna had then been extrapolated with prior-year values because of a fault in the reporting system.",
+   "Vienna. In summer a good 11.3 million overnight stays, plus 4.2 percent (preliminary figures were 11.22 million and plus 3.8 percent, here on 2 December); in October a good 1.9 million, plus 2.3 percent (tip-online). After nine months, Viennese businesses broke the billion-euro revenue mark for the first time; in September, net accommodation revenue was 139.4 million euros. In October, two medical congresses brought almost full hotels (WienTourismus according to LEADERSNET). The revenue per room comes from WienTourismus and concerns hotels; there are no separate figures for holiday apartments.",
+   "Germany. The latest figure from the Federal Statistical Office concerns September: 48.9 million overnight stays, plus 0.8 percent; domestic guests unchanged, foreign guests plus 4.8 percent; January to September 389.8 million, plus 0.6 percent (Destatis, 11 November; unchanged since the issue of 2 December). Destatis covers only businesses with ten or more beds, so most holiday apartments are not included; the newsroom found no newer data on them."
+  ],
+  "outlook": "Editorial assessment. Vienna goes into December with a tailwind: according to city councillor Novak, the pre-Christmas period was already better booked in October than Paris, Barcelona, Amsterdam, Berlin and Munich, though she gives no figure for it. If October, with 15 percent more revenue per room, is typical, price is rising faster than demand; that also gives holiday apartments room to manoeuvre, but only as long as congresses and markets fill the city. In Germany, new overnight taxes arrive on 1 January, among others in Bielefeld, Neuss, Duisburg (planned; 3 euros each), Hürth (2.50), Kevelaer, Weingarten, Meßstetten (2 each) and Stendal (1.50 euros); Hamburg extends the eight-week limit. Austria: Vienna requires registration from 1 January, with a transition period until 31 March; Lower Austria raises the overnight tax, Carinthia puts its tourism act into force. The October figures from Germany should come in mid-December, the November figures from Austria before Christmas (date derived from the previous year).",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "10 December · Booking.com · in force from",
+    "headline": "New customer terms: price guarantee in Wallet Credits, ID filter for short-notice searches",
+    "text": "Here on 7 December.",
+    "sources": [
+     "Booking.com",
+     "Hospitality.today"
+    ]
+   },
+   {
+    "kicker": "15 and 16 December · Vrbo · platform rule",
+    "headline": "Last day to object to Rate Match, then start",
+    "text": "Vrbo automatically lowers prices to the cheapest offer elsewhere.",
+    "sources": [
+     "Vrbo",
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "around 16 December · Bali · threatened",
+    "headline": "Deadline from Commission I for missing permits",
+    "text": "Date derived from «14 days» from 2 December.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "16 and 17 December · EU · opinion",
+    "headline": "EESC plenary votes on TEN/890 on the Affordable Housing Act",
+    "text": "Here on 8 December.",
+    "sources": [
+     "EWSA via Wisevoter"
+    ]
+   },
+   {
+    "kicker": "before 25 December · Bali · draft",
+    "headline": "Target date for the regulation on the tourism sector",
+    "text": "Ban on loss-making prices proposed.",
+    "sources": [
+     "ANTARA"
+    ]
+   },
+   {
+    "kicker": "End of December · Portugal · draft",
+    "headline": "Working group presents recommendations on municipal finances",
+    "text": "Including a cap of 5 euros on tourist taxes.",
+    "sources": [
+     "Essential Business"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · decided",
+    "headline": "Old Content API endpoints are switched off",
+    "text": "Trade press has not reported so far (checked on 9 December).",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1 January · Duisburg, Meßstetten · planned or decided · new",
+    "headline": "Overnight tax of 3 euros (Duisburg, also holiday apartments) and 2 euros (Meßstetten)",
+    "text": "Duisburg bylaw not read; see In brief.",
+    "sources": [
+     "Tageskarte",
+     "Schwäbische Zeitung"
+    ]
+   },
+   {
+    "kicker": "1 January · Esslingen, Bielefeld, Neuss, Hürth, Kevelaer, Weingarten, Stendal · decided",
+    "headline": "New overnight taxes from 1.50 to 3 euros",
+    "text": "Esslingen: existing businesses to report by 31 January.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1 January · Slovakia · decided",
+    "headline": "Register for short-term rental, entry by 28 February",
+    "text": "No number, no letting.",
+    "sources": [
+     "AKMV"
+    ]
+   },
+   {
+    "kicker": "1 January · Carinthia · decided",
+    "headline": "Tourism act with nine associations in force",
+    "text": "Stay levy of 4.50 euros since 1 November.",
+    "sources": [
+     "Land Kärnten"
+    ]
+   },
+   {
+    "kicker": "1 January · Hamburg, Vienna, Lower Austria, Willisau, Finland, Amsterdam · decided",
+    "headline": "Eight-week limit for all, registration requirement, higher levies, 90-day limit, 16 percent tourist tax",
+    "text": "Vienna with a transition period until 31 March.",
+    "sources": [
+     "Stadt Hamburg",
+     "Stadt Wien",
+     "Land Niederösterreich",
+     "Willisau Tourismus",
+     "Yle",
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · set",
+    "headline": "Minimum wage rises by 42.15 percent to 4,559,287 rupiah",
+    "text": "Applies to the whole province.",
+    "sources": [
+     "NusaBali",
+     "ANTARA"
+    ]
+   },
+   {
+    "kicker": "Early January · Munich · announced",
+    "headline": "Registration requirement for holiday apartments to take effect",
+    "text": "Nuremberg already registers, see page 3.",
+    "sources": [
+     "Onetz (dpa)"
+    ]
+   },
+   {
+    "kicker": "4 January · Zurich · deadline",
+    "headline": "Counter-proposal to the Airbnb initiative",
+    "text": "The initiative aims at 90 nights a year.",
+    "sources": [
+     "Stadt Zürich",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "January · Edinburgh · report",
+    "headline": "New forecast on the visitor levy to the finance committee",
+    "text": "Here on 8 December.",
+    "sources": [
+     "City of Edinburgh Council"
+    ]
+   },
+   {
+    "kicker": "Early 2027 · Lucerne · review",
+    "headline": "City evaluates platform data on the Airbnb regulation",
+    "text": "Here on 8 December.",
+    "sources": [
+     "zentralplus"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · proceedings",
+    "headline": "Competition commission deliberates on Booking.com",
+    "text": "Postponed from 28 December.",
+    "sources": [
+     "Protothema"
+    ]
+   },
+   {
+    "kicker": "20 January · Lucerne · initiative",
+    "headline": "Signature deadline of the SP initiative against business apartments",
+    "text": "800 signatures needed.",
+    "sources": [
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "25 January · Glasgow · decided",
+    "headline": "Visitor levy of 5 percent",
+    "text": "Same rate as in Edinburgh.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "31 January · EU, Styria · deadlines",
+    "headline": "DAC7 reporting by platforms for 2026; end of the petition against the higher overnight levy",
+    "text": "DAC7 date derived from the annual deadline.",
+    "sources": [
+     "BDO",
+     "steiermark.biz"
+    ]
+   },
+   {
+    "kicker": "Q1 2027 · Tyrol · planned",
+    "headline": "Registration requirement under the EU regulation",
+    "text": "Legal text and date not published.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "open · Schleswig-Holstein · proposed · new",
+    "headline": "Municipalities are to be allowed to introduce a registration requirement by bylaw",
+    "text": "In committee, no date; see page 3.",
+    "sources": [
+     "SYLT1",
+     "t-online"
+    ]
+   },
+   {
+    "kicker": "February · Ireland · decided",
+    "headline": "Registration number in every listing",
+    "text": "Register deadline 31 January or 2 February, depending on the source.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "15 February · Booking.com · decided",
+    "headline": "Review iFrame is switched off",
+    "text": "Replacement is the Guest Review API.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "28 February · Slovakia · deadline",
+    "headline": "Existing hosts must enter the register",
+    "text": "No fine until then.",
+    "sources": [
+     "AKMV"
+    ]
+   }
+  ],
+  "sources": [
+   "Statistik Austria (APA via tip-online)",
+   "WienTourismus (LEADERSNET)",
+   "Destatis"
+  ]
+ },
+ "theses": [
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.75,
+   "move": "→",
+   "why": "No new measure against unlicensed villas since yesterday; the Commission I deadline runs out around 16 December."
+  },
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "No new AI feature in the standard plan of a large PMS; Muse and Accor concern distribution, not guest service."
+  },
+  {
+   "name": "PMS consolidation",
+   "p": 0.6,
+   "move": "→",
+   "why": "No new acquisition among PMS providers; Hosthub–Primehost is still not reported as completed."
+  }
+ ],
+ "letter": "Meta's Muse has been in the EU since Monday, and chains like Accor are docking in directly. Should the paper track which PMS and channel managers for holiday apartments get an interface to such AI agents, and does that belong at Elev8 to the platforms desk or the AI desk? And on the North and Baltic Seas: do Elev8 customers manage apartments there, so that the bylaws of the municipalities in Schleswig-Holstein should be tracked individually?",
+ "links": [],
+ "cover_date": "Wednesday, 9 December 2026",
+ "date": "2026-12-09",
+ "lang": "en"
+}
