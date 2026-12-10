@@ -1,0 +1,507 @@
+{
+ "number": 20,
+ "date": "2026-12-10",
+ "lang": "de",
+ "heard": [],
+ "stories": [
+  {
+   "kicker": "Plattformen und Vertrieb · PMS",
+   "headline": "Airbnb gibt PMS und Channel Managern keine echten Telefonnummern von Gästen mehr, in keinem Land",
+   "deck": "Laut Airbnbs Hilfeseite bekommt verbundene Software die echte Nummer eines Gastes nirgends mehr. Temporäre Nummern gibt es nur in den USA und Kanada, sonst kommt die Buchung ohne Nummer an. Für Buchungen ab dem 20. November dürfen Gastgeber Gäste zudem nicht mehr selbst danach fragen.",
+   "stat": {
+    "num": "0",
+    "text": "Länder, in denen Airbnb die echte Telefonnummer eines Gastes noch an verbundene Software weitergibt (Airbnb-Hilfe, Artikel 3764, gelesen am 10. Dezember)"
+   },
+   "paragraphs": [
+    "Die Regel. Auf der Hilfeseite zu temporären Telefonnummern steht: «Die tatsächlichen Telefonnummern von Gästen werden in keinem Land und in keiner Region mehr an verbundene Software weitergegeben.» Bei Buchungen mit temporärer Nummer, heute nur in den USA und Kanada, sehen Software und App diese Nummer. Bei allen anderen erhält die Software keine Nummer; Gastgeber finden sie weiter in der Airbnb-App oder auf der Website. Airbnb schreibt dazu, Softwareanbieter müssten «möglicherweise» anpassen, wie sie Buchungen ohne Telefonnummer verarbeiten. Den Shortcut für die Gästenummer in schnellen Antworten gibt es nicht mehr; für Türcodes soll man den von Airbnb vorgeschlagenen Code nutzen statt der letzten vier Ziffern aus der Software. Temporäre Nummern unterstützen kein WhatsApp.",
+    "Seit wann. Ein Datum nennt Airbnb auf der Seite nicht. Der Gästekommunikations-Anbieter Guestway schrieb am 3. November, Airbnb habe «largely stopped» echte Nummern an verbundene Software zu senden, «since late October 2026». Der PMS-Anbieter Uplisting führt die Änderung am 18. November als «already in effect» für Buchungen in jedem Land. Beide sind Softwarefirmen, die davon betroffen sind. Die Änderung ist also gut fünf Wochen alt; diese Zeitung hat sie bisher nicht gemeldet. Anlass ist ein Bericht von PhocusWire vom 8. Dezember über Kritik professioneller Verwalter an den neuen Regeln; der Text war für die Redaktion nur im Auszug zugänglich. Eine Mitteilung von Airbnb an die Presse fand die Redaktion nicht.",
+    "Die zweite Regel. Für Buchungen ab dem 20. November dürfen Gastgeber «zu keinem Zeitpunkt» während Buchung oder Aufenthalt Telefonnummer, Wohnadresse oder E-Mail verlangen, auch keine Ausweiskopien (Airbnb-Hilfe, Artikel 4169). Ausnahmen gelten, wenn Gesetz, Eigentümergemeinschaft oder ein zulässiger Vertrag es verlangen; dann muss das vor der Buchung unter «Zusätzliche Regeln» im Inserat stehen. Uplisting schaltet deshalb für Airbnb-Buchungen Ausweisprüfung und elektronische Mietverträge ab und schreibt, für Software gebe es bei Kontaktdaten, Ausweisen und Verträgen keine Ausnahme."
+   ],
+   "from_memory": "Booking.com ging zuerst: Seit dem 28. September liefert die Reservations API laut Booking.com-Changelog weltweit keine Telefonnummern von Gästen mehr (hier am 1. Dezember). Die aktuelle Roadmap von Booking.com beschreibt die Änderung enger, nur für Reservationen «neuerer» Unterkünfte; die beiden Seiten widersprechen sich. Zeitlich fällt das zusammen mit einer Serie von Datenlecks: Seit September meldeten mindestens 13 Anbieter von Buchungssoftware unbefugte Zugriffe, Betrüger schrieben Gästen per WhatsApp mit echten Buchungsdaten (Aeve, 2. Dezember; hier am 3. Dezember). Einen Zusammenhang belegt keine Quelle; Booking.com nennt in der Roadmap den Schutz der Gästedaten als Grund.",
+   "my_read": "Airbnb nimmt der Software der Verwalter die Telefonnummer weltweit weg; bei Booking.com ist der Umfang unklar, weil sich Changelog und Roadmap widersprechen. Was eine Software bisher automatisch über die Nummer schickte, etwa WhatsApp-Nachrichten, SMS mit Türcode oder Check-in-Links, hat bei Airbnb-Buchungen ausserhalb der USA und Kanadas keinen Empfänger mehr in den Buchungsdaten; der Gast kann seine Nummer selbst nennen, aber darum bitten darf der Gastgeber nicht. Für einen KI-Gastassistenten heisst das: Der verlässliche Kanal ist der Nachrichtenverlauf der Plattform, nicht WhatsApp (Einschätzung der Redaktion). Wer schon dort arbeitet, verliert wenig. Wer Gäste ausserhalb der Plattform erreichen will, braucht eine gesetzliche Grundlage, etwa eine Meldepflicht für Gäste, und muss sie vor der Buchung im Inserat nennen. Dazu kommt ein Datenproblem: Abläufe, die eine Buchung über die Nummer zuordnen oder Türcodes daraus bilden, dürften bei Airbnb-Buchungen ohne Nummer brechen (Einschätzung der Redaktion; laut dem Auszug von PhocusWire nutzen manche PMS die Nummer als Buchungsreferenz). Offen ist, wann temporäre Nummern nach Europa kommen; Airbnb schreibt nur, weitere Märkte kämen «im Laufe der Zeit».",
+   "sources": [
+    "Airbnb-Hilfe",
+    "Uplisting",
+    "Guestway",
+    "Booking.com Developers"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 3,
+    "depth": 3,
+    "total": 11
+   },
+   "body": "Die Regel. Auf der Hilfeseite zu temporären Telefonnummern steht: «Die tatsächlichen Telefonnummern von Gästen werden in keinem Land und in keiner Region mehr an verbundene Software weitergegeben.» Bei Buchungen mit temporärer Nummer, heute nur in den USA und Kanada, sehen Software und App diese Nummer. Bei allen anderen erhält die Software keine Nummer; Gastgeber finden sie weiter in der Airbnb-App oder auf der Website. Airbnb schreibt dazu, Softwareanbieter müssten «möglicherweise» anpassen, wie sie Buchungen ohne Telefonnummer verarbeiten. Den Shortcut für die Gästenummer in schnellen Antworten gibt es nicht mehr; für Türcodes soll man den von Airbnb vorgeschlagenen Code nutzen statt der letzten vier Ziffern aus der Software. Temporäre Nummern unterstützen kein WhatsApp.\n\nSeit wann. Ein Datum nennt Airbnb auf der Seite nicht. Der Gästekommunikations-Anbieter Guestway schrieb am 3. November, Airbnb habe «largely stopped» echte Nummern an verbundene Software zu senden, «since late October 2026». Der PMS-Anbieter Uplisting führt die Änderung am 18. November als «already in effect» für Buchungen in jedem Land. Beide sind Softwarefirmen, die davon betroffen sind. Die Änderung ist also gut fünf Wochen alt; diese Zeitung hat sie bisher nicht gemeldet. Anlass ist ein Bericht von PhocusWire vom 8. Dezember über Kritik professioneller Verwalter an den neuen Regeln; der Text war für die Redaktion nur im Auszug zugänglich. Eine Mitteilung von Airbnb an die Presse fand die Redaktion nicht.\n\nDie zweite Regel. Für Buchungen ab dem 20. November dürfen Gastgeber «zu keinem Zeitpunkt» während Buchung oder Aufenthalt Telefonnummer, Wohnadresse oder E-Mail verlangen, auch keine Ausweiskopien (Airbnb-Hilfe, Artikel 4169). Ausnahmen gelten, wenn Gesetz, Eigentümergemeinschaft oder ein zulässiger Vertrag es verlangen; dann muss das vor der Buchung unter «Zusätzliche Regeln» im Inserat stehen. Uplisting schaltet deshalb für Airbnb-Buchungen Ausweisprüfung und elektronische Mietverträge ab und schreibt, für Software gebe es bei Kontaktdaten, Ausweisen und Verträgen keine Ausnahme.",
+   "stat_text": "0 Länder, in denen Airbnb die echte Telefonnummer eines Gastes noch an verbundene Software weitergibt (Airbnb-Hilfe, Artikel 3764, gelesen am 10. Dezember)",
+   "desk": [
+    "Atlas"
+   ]
+  },
+  {
+   "kicker": "Plattformen und Vertrieb · Channel Manager",
+   "headline": "Booking.com: HotelRunner erhält den Status «Seamless Experience», die Roadmap zeigt, was Channel Manager als Nächstes liefern sollen",
+   "deck": "Der Status geht an Anbieter, über die Unterkünfte Booking.com ohne Extranet betreiben können. Im Frühjahr 2025 hatten ihn laut einem anderen Anbieter 16 von über 600 Anbindungen. Die Roadmap von Booking.com nennt Lizenzpflichten, Zahlungen und KI-Beschreibungen als nächste Bausteine.",
+   "stat": {
+    "num": "16 von 600+",
+    "text": "Anbindungen hatten laut STAAH das Seamless-Experience-Programm abgeschlossen (Business News Week, 2. Mai 2025)"
+   },
+   "paragraphs": [
+    "Der Status. HotelRunner, ein Anbieter von Channel Manager, PMS und Buchungsmaschine, hat am 9. Dezember in London mitgeteilt, er habe den Status «Seamless Experience» im Connectivity Partner Programme von Booking.com erhalten. Bedingung ist laut HotelRunner, dass ein Anbieter die Kern-APIs von Booking.com vollständig nutzt und die Funktionen des Extranets «with fast, reliable, near-real-time updates» abbildet. Geprüft werden Raten, Verfügbarkeit und Inventar, Inhalte und Onboarding der Unterkunft sowie Zahlungen und Reporting. Alles stammt aus der Mitteilung von HotelRunner, die Hospitality Net weiterverbreitete; eine Stellungnahme von Booking.com gibt es nicht. Neu ist der Status nicht: STAAH bezeichnete sich im Mai 2025 als ersten Anbieter weltweit damit und nannte die Zahl von 16 aus über 600 Anbindungen; eine neuere Zahl fand die Redaktion nicht.",
+    "Die Roadmap. Auf der Entwicklerseite von Booking.com stehen unter «Seamless Experience: Our Foundational Solutions» fünf Bausteine: ein Onboarding für Zahlungen ohne Extranet, eine neue Version der Schnittstelle für Zimmer und Raten, je eine Schnittstelle für Abrechnung und Zahlungsdetails sowie die Licences API, über die ein Anbieter abfragt, ob eine Unterkunft regionale Lizenzpflichten erfüllen muss. Weiter angekündigt: Unterkünfte schicken einen Freitext mit Sprachcode, Booking.com macht daraus KI-Beschreibungen; Nachrichten kommen per Push statt per Abfrage, mit Verweis auf den Digital Markets Act der EU; eine Property Health API zeigt, warum eine Unterkunft nicht buchbar ist. Termine nennt die Seite kaum, sie behält sich Änderungen vor; sie trägt das Datum 1. Oktober, die Redaktion hat sie am 10. Dezember gelesen."
+   ],
+   "from_memory": "Die Fristen für die Umstellung stehen fest: Am 31. Dezember schaltet Booking.com den Endpunkt OTA_HotelDescriptiveContentNotif ab, über den Channel Manager Beschreibungen und Ausstattung senden, am 15. Februar das Bewertungs-iFrame, am 31. März den bisherigen Abruf von Gästenachrichten, Ende 2027 OTA_HotelInvNotif für das Inventar (Booking.com Developers, 24. November; hier am 1. Dezember).",
+   "my_read": "Booking.com sortiert seine Software-Partner nach Tiefe der Anbindung. Ein Anbieter mit «Seamless Experience» erspart seinen Kunden das Extranet; einer ohne lässt sie zwischen zwei Oberflächen wechseln. Die Roadmap zeigt, wohin die Prüfung geht: Zahlungen, Lizenzen und Registrierungsnummern, Inhalte, Nachrichten. Für ein PMS, das Ferienwohnungen in Europa verwaltet, ist die Licences API der wichtigste Punkt, weil Wien, Irland und Spanien Registrierungsnummern im Inserat verlangen und weitere Länder folgen (Einschätzung der Redaktion). Wer die Endpunkte vom 31. Dezember noch nutzt, hat drei Wochen. Ob der Status bei Booking.com mehr bringt als ein Abzeichen, etwa im Ranking oder bei Kosten, sagt keine Quelle. Die Grundlage ist dünn: eine Anbietermitteilung und eine undatierte Roadmap.",
+   "sources": [
+    "HotelRunner",
+    "Booking.com Developers",
+    "STAAH (Business News Week)"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 2,
+    "total": 8
+   },
+   "body": "Der Status. HotelRunner, ein Anbieter von Channel Manager, PMS und Buchungsmaschine, hat am 9. Dezember in London mitgeteilt, er habe den Status «Seamless Experience» im Connectivity Partner Programme von Booking.com erhalten. Bedingung ist laut HotelRunner, dass ein Anbieter die Kern-APIs von Booking.com vollständig nutzt und die Funktionen des Extranets «with fast, reliable, near-real-time updates» abbildet. Geprüft werden Raten, Verfügbarkeit und Inventar, Inhalte und Onboarding der Unterkunft sowie Zahlungen und Reporting. Alles stammt aus der Mitteilung von HotelRunner, die Hospitality Net weiterverbreitete; eine Stellungnahme von Booking.com gibt es nicht. Neu ist der Status nicht: STAAH bezeichnete sich im Mai 2025 als ersten Anbieter weltweit damit und nannte die Zahl von 16 aus über 600 Anbindungen; eine neuere Zahl fand die Redaktion nicht.\n\nDie Roadmap. Auf der Entwicklerseite von Booking.com stehen unter «Seamless Experience: Our Foundational Solutions» fünf Bausteine: ein Onboarding für Zahlungen ohne Extranet, eine neue Version der Schnittstelle für Zimmer und Raten, je eine Schnittstelle für Abrechnung und Zahlungsdetails sowie die Licences API, über die ein Anbieter abfragt, ob eine Unterkunft regionale Lizenzpflichten erfüllen muss. Weiter angekündigt: Unterkünfte schicken einen Freitext mit Sprachcode, Booking.com macht daraus KI-Beschreibungen; Nachrichten kommen per Push statt per Abfrage, mit Verweis auf den Digital Markets Act der EU; eine Property Health API zeigt, warum eine Unterkunft nicht buchbar ist. Termine nennt die Seite kaum, sie behält sich Änderungen vor; sie trägt das Datum 1. Oktober, die Redaktion hat sie am 10. Dezember gelesen.",
+   "stat_text": "16 von 600+ Anbindungen hatten laut STAAH das Seamless-Experience-Programm abgeschlossen (Business News Week, 2. Mai 2025)",
+   "desk": [
+    "Atlas"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Spanien",
+   "headline": "Madrid: Die Sozialisten wollen eine Touristensteuer von 150 Millionen Euro im Jahr und eine Kontrolleinheit gegen illegale Ferienwohnungen",
+   "deck": "Die Vorschläge sind Änderungsanträge der Opposition zum Haushalt 2027 der Stadt. Beschlossen ist nichts; laut Short Term Rentalz stimmt der Stadtrat am 22. Dezember über den Haushalt ab.",
+   "stat": {
+    "num": "8000",
+    "text": "Wohnungen will die PSOE mit einer städtischen Kontrolleinheit aus der touristischen Vermietung zurück auf den Wohnungsmarkt holen (Madridpress, 9. Dezember)"
+   },
+   "paragraphs": [
+    "Die Anträge. Die sozialistische Fraktionssprecherin Reyes Maroto und die Finanzpolitikerin Enma López stellten am Mittwoch, 9. Dezember, ihre Alternative zum Haushalt von Bürgermeister José Luis Martínez-Almeida vor. Eine Touristensteuer soll 150 Millionen Euro im Jahr bringen, 100 Millionen für Schulen, 50 Millionen für die Strassenreinigung. «Los beneficios del turismo tienen que revertir para todos», sagte López (Madridpress). Eine städtische Einheit soll illegale Ferienwohnungen kontrollieren und mindestens 8000 Wohnungen in den Wohnungsmarkt zurückbringen.",
+    "Mehr. Laut Short Term Rentalz gehören die Punkte zu 287 Änderungsanträgen; Ferienwohnungen sollen bei städtischen Abgaben wie Gastronomie- und Freizeitbetriebe behandelt werden, für leere Wohnungen und Ferienwohnungen soll ein Zuschlag auf die Grundsteuer kommen. Die Wohnungspläne der PSOE umfassen 615 Millionen Euro. Maroto forderte Almeida auf, wenigstens zwei Anträge anzunehmen; beide betreffen Wohnungen der Stadt, nicht die Steuer. Short Term Rentalz fasst denselben Auftritt vom Mittwoch zusammen, die beiden Berichte sind also keine unabhängige Bestätigung. Ob die Stadt eine Touristensteuer überhaupt einführen darf und wie hoch sie pro Nacht wäre, sagen sie nicht."
+   ],
+   "from_memory": "Spanien zieht schon national an: Das Konsumministerium forderte im November zwei Plattformen auf, 8352 Inserate ohne gültige Registrierungsnummer zu entfernen; schon zuvor waren 4443 Madrider Inserate in Spanien gesperrt, im Ausland aber noch sichtbar (Konsumministerium, 12. November, und Moncloa.com; hier am 23. November). Seit dem 1. Dezember gilt auf kurzen Vermietungen 10 Prozent Mehrwertsteuer (Short Term Rentalz, 23. November; hier am 30. November). In Bilbao soll ab Januar eine Abgabe von bis zu 6,50 Euro pro Nacht gelten (Euronews, 30. November).",
+   "my_read": "Für dieses Budget ist die Touristensteuer ein Signal, keine Regel: Die Anträge kommen von der Opposition, und ihre Sprecherin bittet den Bürgermeister nur um zwei Punkte, die Steuer gehört nicht dazu. Ob einzelne Anträge eine Mehrheit finden, sagen die Quellen nicht. Wichtiger ist das Datum, das Maroto selbst nennt: Die Anträge seien eine «hoja de ruta para gobernar Madrid a partir de mayo del año 2027», also nach der Kommunalwahl. Gewinnt die PSOE dann, stehen Steuer und Kontrolleinheit auf ihrem Programm (Einschätzung der Redaktion). Für Verwalter in Madrid zählt bis dahin vor allem die nationale Registrierungsnummer, die das Ministerium schon durchsetzt. Das nächste Datum ist die Abstimmung am 22. Dezember (laut Short Term Rentalz).",
+   "sources": [
+    "Madridpress",
+    "Short Term Rentalz",
+    "Moncloa.com",
+    "Euronews"
+   ],
+   "score": {
+    "impact": 1,
+    "novelty": 3,
+    "origins": 1,
+    "depth": 2,
+    "total": 7
+   },
+   "body": "Die Anträge. Die sozialistische Fraktionssprecherin Reyes Maroto und die Finanzpolitikerin Enma López stellten am Mittwoch, 9. Dezember, ihre Alternative zum Haushalt von Bürgermeister José Luis Martínez-Almeida vor. Eine Touristensteuer soll 150 Millionen Euro im Jahr bringen, 100 Millionen für Schulen, 50 Millionen für die Strassenreinigung. «Los beneficios del turismo tienen que revertir para todos», sagte López (Madridpress). Eine städtische Einheit soll illegale Ferienwohnungen kontrollieren und mindestens 8000 Wohnungen in den Wohnungsmarkt zurückbringen.\n\nMehr. Laut Short Term Rentalz gehören die Punkte zu 287 Änderungsanträgen; Ferienwohnungen sollen bei städtischen Abgaben wie Gastronomie- und Freizeitbetriebe behandelt werden, für leere Wohnungen und Ferienwohnungen soll ein Zuschlag auf die Grundsteuer kommen. Die Wohnungspläne der PSOE umfassen 615 Millionen Euro. Maroto forderte Almeida auf, wenigstens zwei Anträge anzunehmen; beide betreffen Wohnungen der Stadt, nicht die Steuer. Short Term Rentalz fasst denselben Auftritt vom Mittwoch zusammen, die beiden Berichte sind also keine unabhängige Bestätigung. Ob die Stadt eine Touristensteuer überhaupt einführen darf und wie hoch sie pro Nacht wäre, sagen sie nicht.",
+   "stat_text": "8000 Wohnungen will die PSOE mit einer städtischen Kontrolleinheit aus der touristischen Vermietung zurück auf den Wohnungsmarkt holen (Madridpress, 9. Dezember)",
+   "desk": [
+    "Lex"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "PMS · KI",
+   "headline": "Hostfully startet KI-Gästekommunikation und Buchhaltung als Zusatzmodule",
+   "text": "Hostfully Assist beantwortet Gästenachrichten rund um die Uhr über Airbnb, Vrbo, Booking.com und Direktbuchungen und meldet Gespräche, die einen Menschen brauchen. Hostfully Accounting gleicht Zahlungen der Portale und von Stripe ab und erstellt Eigentümerabrechnungen, nur in den USA und Kanada. Laut Hostfully sind bis zu 95 Prozent der Nachrichten automatisierbar; das ist eine Angabe des Anbieters. Beide sind Zusatzmodule, nicht Teil des Grundplans.",
+   "sources": [
+    "Wisevoter (nach Mitteilung von Hostfully, 9. Dezember)"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Airbnb",
+   "headline": "Chesky setzt beim Preis auf den Ex-Booking.com-Manager Pepijn Rijvers",
+   "text": "Laut Skift nannte Brian Chesky seinen Chief Business Officer im Gespräch zu den Quartalszahlen rund sechs Mal, vor allem beim Thema Preis; Rijvers habe ihm gesagt: «wait till you see what we can do with pricing». Jetzt buchen, später zahlen brachte im dritten Quartal 3 Prozentpunkte mehr gebuchte Nächte. Rijvers war über zehn Jahre bei Booking.com und kam im September von Tripadvisor. Der Rest des Artikels liegt hinter der Bezahlschranke.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Vertrieb · KI",
+   "headline": "Google will Werbung im KI-Modus international ausbauen",
+   "text": "Googles Regionaldirektor für Nahost und Nordafrika, Charbel Sarkis, sagte an einer Skift-Konferenz, Google baue Werbung im KI-Modus international aus und teste Hotels in den USA; sein Buchungsprotokoll für Unterkünfte sei im September mit grossen Portalen und Hotelgruppen gestartet. Google sei «just a market maker». Skift nennt keine Länder.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Vertrieb · KI",
+   "headline": "Wer für KI-Reiseagenten zahlt: laut Meta die Betriebe",
+   "text": "Muse soll für die meisten Nutzer gratis sein, Meta nimmt eine Gebühr auf vermittelte Transaktionen, «paid for by businesses», sagte Mark Zuckerberg am 21. Oktober; eine Gebühr ist nicht veröffentlicht (Hospitality.today). Amadeus-Reisechef Decius Valmorbida erwartet zwei Modelle nebeneinander: Anbieter zahlen KI-Plattformen für Kunden, Reisende zahlen Abos für eigene Agenten (Skift, 9. Dezember).",
+   "sources": [
+    "Hospitality.today",
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Airbnb",
+   "headline": "Airbnb wirbt in Dubai mit einer Studie für Ferienwohnungen",
+   "text": "Laut einem Airbnb-Bericht hatte Dubai 2025 rund 154 000 Hotelzimmer bei etwa 80 Prozent Auslastung; für 40 Millionen Besucher bis 2031 bräuchte es allein mit Hotels rund 20 000 neue Zimmer pro Jahr, in der Pipeline sind insgesamt etwa 28 000. Seit dem Krieg zwischen den USA und Iran ab Ende Februar fiel die Hotelauslastung im Oktober auf 68,4 Prozent von 84,9 Prozent (CoStar). Ein Bericht in eigener Sache.",
+   "sources": [
+    "Skift"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "EU-Märkte: Ferienwohnungen in Spanien 13,8 Prozent teurer, Griechenland verdient fast 22 Milliarden Euro bis September",
+  "deck": "Donnerstag gilt den EU-Märkten der Elev8-Kunden. Auslastung und Übernachtungen für Oktober standen hier am 3. Dezember; neu sind Preise und Erlöse aus Spanien und Portugal sowie die Reiseeinnahmen Griechenlands.",
+  "stat": {
+   "num": "+13,8 %",
+   "text": "Preisindex touristischer Apartments in Spanien, Oktober 2026 gegenüber Vorjahr; September +9,8 Prozent (INE, provisorisch, laut Brainsre, 1. Dezember)"
+  },
+  "paragraphs": [
+   "Spanien. Der Preisindex des Statistikamts INE für touristische Apartments stieg im Oktober um 13,8 Prozent, so stark wie seit 13 Monaten nicht. Die Übernachtungen wuchsen im selben Monat um 3,6 Prozent (hier am 3. Dezember); die Preise steigen also deutlich schneller als die Nachfrage (Brainsre nach INE).",
+   "Portugal. Im Oktober kamen die Beherbergungsbetriebe auf einen Erlös pro verfügbarem Zimmer von 82 Euro, 5,7 Prozent mehr, und einen Durchschnittspreis von 128,8 Euro (+5,5 Prozent); im Grossraum Lissabon lag der Erlös pro Zimmer bei 138,8 Euro. Die Beherbergungserlöse stiegen um 9,6 Prozent auf 569,9 Millionen Euro, von Januar bis Oktober kamen 6,8 Milliarden Gesamterlöse zusammen, +5,7 Prozent (INE-Schnellstatistik laut DN, 30. November). Kleine Ferienwohnungen erfasst diese Reihe nicht.",
+   "Griechenland. Von Januar bis September nahm Griechenland laut Bank of Greece 21,96 Milliarden Euro aus Reisen ein, 9,7 Prozent mehr, bei 34,2 Millionen Einreisen (+8,3 Prozent). Aus Deutschland kamen 5,26 Millionen Gäste (+8,5 Prozent), aus Italien 2,29 Millionen (+17,3 Prozent). Im September stiegen die Einnahmen um 11,1 Prozent, die Einreisen nur um 0,6 Prozent (vorläufig, laut Euronews, 25. November). Italien: Neuere Zahlen als das zweite Quartal (hier am 3. Dezember) hat die Redaktion nicht gelesen."
+  ],
+  "outlook": "Einschätzung der Redaktion. Am Ende der Saison wuchsen Preise und Erlöse schneller als die Gäste: in Spanien im Oktober Apartmentpreise +13,8 gegen Übernachtungen +3,6 Prozent, in Portugal im Oktober Erlöse +9,3 gegen Gäste +4,3 Prozent, in Griechenland im September Einnahmen +11,1 gegen Einreisen +0,6 Prozent. Übers Jahr wuchs Griechenland auch bei den Gästen kräftig. Für den Winter heisst das: Wer in Spanien Ferienwohnungen verwaltet, hält höhere Preise in einem Markt, dessen Nachfrage langsamer wächst. Dazu kommen Kosten: In Spanien gilt seit 1. Dezember 10 Prozent Mehrwertsteuer auf kurze Vermietungen, ab 2027 ein Grundsteuer-Zuschlag für touristische Wohnungen, in Bilbao ab Januar eine Abgabe bis 6,50 Euro pro Nacht. In Athen sind neue Registrierungsnummern in drei Bezirken bis Ende 2027 gesperrt. Die griechische Wettbewerbskommission berät am 19. Januar über Booking.com. Madrid stimmt am 22. Dezember über den Haushalt ab (siehe Seite 3).",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "ab 10. Dezember · Booking.com · in Kraft",
+    "headline": "Neue Kundenbedingungen: Preisgarantie in Wallet Credits, Ausweis-Filter für kurzfristige Suchen",
+    "text": "Hier am 7. Dezember.",
+    "sources": [
+     "Booking.com",
+     "Hospitality.today"
+    ]
+   },
+   {
+    "kicker": "15. und 16. Dezember · Vrbo · Plattformregel",
+    "headline": "Letzter Tag für den Widerspruch gegen Rate Match, danach Start",
+    "text": "Vrbo senkt Preise automatisch auf das günstigste Angebot anderswo.",
+    "sources": [
+     "Vrbo",
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "um 16. Dezember · Bali · angedroht",
+    "headline": "Frist der Kommission I für fehlende Bewilligungen",
+    "text": "Datum aus «14 Tagen» ab 2. Dezember abgeleitet; keine neue Meldung seither.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "16. und 17. Dezember · EU · Stellungnahme",
+    "headline": "EWSA-Plenum stimmt über TEN/890 zum Affordable Housing Act ab",
+    "text": "Hier am 8. Dezember.",
+    "sources": [
+     "EWSA via Wisevoter"
+    ]
+   },
+   {
+    "kicker": "22. Dezember · Madrid · Abstimmung · neu",
+    "headline": "Stadtrat stimmt über den Haushalt 2027 ab, mit den Anträgen der PSOE zu Touristensteuer und Kontrolleinheit",
+    "text": "Siehe Seite 3.",
+    "sources": [
+     "Short Term Rentalz",
+     "Madridpress"
+    ]
+   },
+   {
+    "kicker": "vor 25. Dezember · Bali · Entwurf",
+    "headline": "Zieltermin für die Verordnung zur Tourismusbranche",
+    "text": "Verbot von Verlustpreisen vorgeschlagen.",
+    "sources": [
+     "ANTARA"
+    ]
+   },
+   {
+    "kicker": "Ende Dezember · Portugal · Entwurf",
+    "headline": "Arbeitsgruppe legt Empfehlungen zu Gemeindefinanzen vor",
+    "text": "Darin eine Obergrenze von 5 Euro für Touristensteuern.",
+    "sources": [
+     "Essential Business"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "Siehe Seite 2.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Duisburg, Meßstetten · geplant bzw. beschlossen",
+    "headline": "Übernachtungssteuer 3 Euro (Duisburg, auch Ferienwohnungen) und 2 Euro (Meßstetten)",
+    "text": "Duisburger Satzung nicht gelesen.",
+    "sources": [
+     "Tageskarte",
+     "Schwäbische Zeitung"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Esslingen, Bielefeld, Neuss, Hürth, Kevelaer, Weingarten, Stendal · beschlossen",
+    "headline": "Neue Übernachtungssteuern von 1,50 bis 3 Euro",
+    "text": "Esslingen: Meldung bestehender Betriebe bis 31. Januar.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Slowakei · beschlossen",
+    "headline": "Register für Kurzzeitvermietung, Eintrag bis 28. Februar",
+    "text": "Ohne Nummer keine Vermietung ab 1. März.",
+    "sources": [
+     "AKMV"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kärnten · beschlossen",
+    "headline": "Tourismusgesetz mit neun Verbänden in Kraft",
+    "text": "Aufenthaltsabgabe von 4,50 Euro gilt seit 1. November.",
+    "sources": [
+     "Land Kärnten"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Hamburg, Wien, Niederösterreich, Willisau, Finnland, Amsterdam · beschlossen",
+    "headline": "Acht-Wochen-Grenze für alle, Registrierungspflicht, höhere Abgaben, 90-Tage-Grenze, 16 Prozent Touristensteuer",
+    "text": "Wien mit Übergangsfrist für bestehende Inserate bis Ende März.",
+    "sources": [
+     "Stadt Hamburg",
+     "Stadt Wien",
+     "Land Niederösterreich",
+     "Willisau Tourismus",
+     "Yle",
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "Januar · Spanien, Bilbao · beschlossen",
+    "headline": "Grundsteuer-Zuschlag für touristische Wohnungen, Abgabe bis 6,50 Euro pro Nacht in Bilbao",
+    "text": "Siehe Ausblick.",
+    "sources": [
+     "idealista",
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bali · festgelegt",
+    "headline": "Mindestlohn steigt um 42,15 Prozent auf 4 559 287 Rupiah",
+    "text": "Gilt für die ganze Provinz.",
+    "sources": [
+     "NusaBali",
+     "ANTARA"
+    ]
+   },
+   {
+    "kicker": "Anfang Januar · München · angekündigt",
+    "headline": "Registrierungspflicht für Ferienwohnungen soll greifen",
+    "text": "Nürnberg registriert schon.",
+    "sources": [
+     "Onetz (dpa)"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Zürich · Frist",
+    "headline": "Gegenvorschlag zur Airbnb-Initiative",
+    "text": "Die Initiative zielt auf 90 Nächte im Jahr.",
+    "sources": [
+     "Stadt Zürich",
+     "SRF"
+    ]
+   },
+   {
+    "kicker": "Anfang 2027 · Luzern · Bilanz",
+    "headline": "Stadt wertet Plattformdaten zum Airbnb-Reglement aus",
+    "text": "Hier am 8. Dezember.",
+    "sources": [
+     "zentralplus"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Verfahren",
+    "headline": "Wettbewerbskommission berät über Booking.com",
+    "text": "Verschoben vom 28. Dezember.",
+    "sources": [
+     "Protothema"
+    ]
+   },
+   {
+    "kicker": "20. Januar · Luzern · Initiative",
+    "headline": "Sammelfrist der SP-Initiative gegen Business-Apartments",
+    "text": "800 Unterschriften nötig.",
+    "sources": [
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU, Steiermark · Fristen",
+    "headline": "DAC7-Meldung der Plattformen für 2026; Ende der Petition gegen die höhere Nächtigungsabgabe",
+    "text": "DAC7-Datum aus der jährlichen Frist abgeleitet.",
+    "sources": [
+     "BDO",
+     "steiermark.biz"
+    ]
+   },
+   {
+    "kicker": "1. Quartal 2027 · Tirol · geplant",
+    "headline": "Registrierungspflicht nach EU-Verordnung",
+    "text": "Gesetzestext und Datum nicht veröffentlicht.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "offen · Schleswig-Holstein · vorgeschlagen",
+    "headline": "Gemeinden sollen Registrierungspflicht per Satzung einführen dürfen",
+    "text": "Im Innen- und Rechtsausschuss, kein Datum.",
+    "sources": [
+     "SYLT1",
+     "t-online"
+    ]
+   },
+   {
+    "kicker": "Februar · Irland · beschlossen",
+    "headline": "Registrierungsnummer in jedem Inserat",
+    "text": "Registerfrist 31. Januar oder 2. Februar, je nach Quelle.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "15. Februar · Booking.com · beschlossen",
+    "headline": "Bewertungs-iFrame wird abgeschaltet",
+    "text": "Ersatz ist die Guest Review API.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "28. Februar · Slowakei · Frist",
+    "headline": "Bestehende Gastgeber müssen ins Register",
+    "text": "Bis dahin keine Busse.",
+    "sources": [
+     "AKMV"
+    ]
+   }
+  ],
+  "sources": [
+   "INE (Brainsre)",
+   "INE Portugal (DN)",
+   "Bank of Greece (Euronews)"
+  ]
+ },
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.75,
+   "move": "→",
+   "why": "Keine neue Massnahme gegen unbewilligte Villen gefunden; die Frist der Kommission I läuft um den 16. Dezember ab."
+  },
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Hostfully bringt KI-Antworten als Zusatzmodul, nicht im Grundplan; das spricht leicht gegen die These, ändert die Wahrscheinlichkeit aber nicht."
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.6,
+   "move": "→",
+   "why": "Keine neue Übernahme unter PMS-Anbietern gefunden; Amadeus und IDeaS verhandeln laut Skift weiter, das betrifft Hotel-Revenue-Software, nicht PMS."
+  }
+ ],
+ "letter": "Airbnb gibt der Software keine Telefonnummern von Gästen mehr, laut Changelog auch Booking.com. Läuft der Gastassistent von Elev8 bei Kunden in Europa schon über die Nachrichten der Plattformen, oder soll die Zeitung verfolgen, wie andere PMS das lösen? Und: Ist Elev8 bei Booking.com ein Connectivity-Partner, sodass die Fristen der Entwicklerseite hier einzeln verfolgt werden sollen?",
+ "links": [
+  {
+   "url": "https://de.airbnb.com/help/article/3764",
+   "title": "Airbnb-Hilfe: So funktionieren temporäre Telefonnummern (Artikel 3764)"
+  },
+  {
+   "url": "https://de.airbnb.com/help/article/4169",
+   "title": "Airbnb-Hilfe: Beschränkung von Verträgen und anderen Anforderungen (Artikel 4169)"
+  },
+  {
+   "url": "https://www.uplisting.io/blog/airbnb-new-rules-20-november-2026",
+   "title": "Uplisting: Airbnb's new rules from 20 November"
+  },
+  {
+   "url": "https://guestway.io/blog/airbnb-guest-phone-numbers/",
+   "title": "Guestway: Airbnb guest phone numbers and emails"
+  },
+  {
+   "url": "https://www.phocuswire.com/news/online/airbnb-updates-test-relationship-with-professional-hosts",
+   "title": "PhocusWire: Airbnb updates test relationship with professional hosts (nicht lesbar)"
+  },
+  {
+   "url": "https://www.aeve.ai/blog/property-management-system-data-breaches-2026",
+   "title": "Aeve: PMS breaches and the WhatsApp booking scam"
+  },
+  {
+   "url": "https://hotelrunner.com/en/news/corporate/booking-com-seamless-experience/",
+   "title": "HotelRunner: Booking.com Seamless Experience status"
+  },
+  {
+   "url": "https://www.hospitalitynet.org/news/4135943/hotelrunner-earns-bookingcom-seamless-experience-status",
+   "title": "Hospitality Net: HotelRunner Earns Booking.com Seamless Experience Status"
+  },
+  {
+   "url": "https://developers.booking.com/connectivity/roadmap",
+   "title": "Booking.com Developers: Connectivity Solutions Roadmap"
+  },
+  {
+   "url": "https://developers.booking.com/connectivity/docs/changelog/changelog",
+   "title": "Booking.com Developers: Changelog"
+  },
+  {
+   "url": "https://businessnewsweek.in/business/staah-earns-prestigious-seamless-product-badge-from-booking-com/",
+   "title": "Business News Week: STAAH earns Seamless Product badge"
+  },
+  {
+   "url": "https://madridpress.com/art/352455/el-psoe-plantea-una-tasa-turistica-para-recaudar-150-millones-anuales",
+   "title": "Madridpress: El PSOE plantea una tasa turística"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/madrid-psoe-tourist-tax-illegal-rental-enforcement-unit/",
+   "title": "Short Term Rentalz: Madrid PSOE proposes tourist tax and enforcement unit"
+  },
+  {
+   "url": "https://wisevoter.com/world/us/2026/12/09/hostfully-launches-ai-assist-accounting-tools",
+   "title": "Wisevoter: Hostfully launches AI Assist and Accounting"
+  },
+  {
+   "url": "https://skift.com/2026/12/09/pepijn-rijvers-is-the-booking-com-veteran-brian-chesky-is-counting-on-to-transform-airbnb/",
+   "title": "Skift: Pepijn Rijvers, the Booking.com veteran Chesky is counting on"
+  },
+  {
+   "url": "https://skift.com/2026/12/09/how-search-agents-and-gen-ai-are-reshaping-travel-discovery/",
+   "title": "Skift: How search, agents and gen AI are reshaping travel discovery"
+  },
+  {
+   "url": "https://www.hospitality.today/article/muse-is-free-to-travelers-someone-else-is-paying-for-it",
+   "title": "Hospitality.today: Muse is free to travelers, someone else is paying"
+  },
+  {
+   "url": "https://skift.com/2026/12/09/who-pays-for-the-ai-travel-agent/",
+   "title": "Skift: Who pays for the AI travel agent?"
+  },
+  {
+   "url": "https://skift.com/2026/12/09/airbnb-says-dubai-cant-hit-its-tourism-goals-on-hotels-alone/",
+   "title": "Skift: Airbnb says Dubai can't hit its tourism goals on hotels alone"
+  },
+  {
+   "url": "https://brainsre.news/pernoctaciones-extrahoteleras-octubre-2026/",
+   "title": "Brainsre: Las pernoctaciones extrahoteleras suben un 4,4% en octubre (INE)"
+  },
+  {
+   "url": "https://www.dn.pt/economia/turismo-mantm-dinamismo-em-outubro-e-dormidas-de-residentes-do-o-maior-salto-em-18-meses",
+   "title": "DN: Turismo mantém dinamismo em outubro (INE)"
+  },
+  {
+   "url": "https://euronews.com/2026/11/25/greek-tourism-revenues-are-up-97-generating-almost-22bn-in-nine-months",
+   "title": "Euronews: Greek tourism revenues are up 9.7%"
+  }
+ ],
+ "cover_date": "Donnerstag, 10. Dezember 2026"
+}

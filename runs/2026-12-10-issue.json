@@ -1,0 +1,166 @@
+{
+ "kind": "issue",
+ "date": "2026-12-10",
+ "start": "2026-12-10T03:46Z",
+ "end": "2026-12-10T04:06Z",
+ "engine": "submodule not checked out at start; git submodule update --init engine worked",
+ "engine_version": "v0.3.2",
+ "environment_cached": false,
+ "environment": "env_setup.sh run before fetch.py sources (lesson of 9.12. applied); took ~1 min",
+ "headless_browser": "available; used by fetch for stuff-nz and iol feeds; hospitalitynet, phocuswire, rentalscaleup still 403",
+ "sync": {
+  "switched": "claude/eager-volta-5lbhho -> main",
+  "conflicts": []
+ },
+ "replies": "none new (ArtifactData query status==new: 0)",
+ "sources": {
+  "read": 29,
+  "ok": 27,
+  "failed": [
+   {
+    "id": "source:stadt-nuernberg",
+    "error": "HTTP 403"
+   },
+   {
+    "id": "source:wientourismus-b2b",
+    "error": "HTTP 404"
+   }
+  ],
+  "new_items": 272,
+  "undated_backlog_dropped": 278,
+  "note": "Ranking noisy: stuff-nz, iol, gebrak, idxchannel, croatiaweek, gnews-bali (Swiss/German politics) dominate the top 150 with off-topic items"
+ },
+ "reporters": {
+  "Atlas": "Rijvers (Skift paywall, Chesky RNPL quote), Airbnb Dubai report, HotelRunner Seamless (original release read), Booking B2B article node, PhocusWire house-rules piece (403; node from search snippet). Airbnb DACH hotels job: only job boards, posting dates May-Oct, likely older than signal framing.",
+  "Lex": "Madrid PSOE tourist tax + enforcement unit (STRz + Madridpress); UK skipped; no new DACH/CH/Bali rules 7-10 Dec",
+  "Stack": "Hostfully Assist/Accounting (Wisevoter rewrite of release); Amadeus-IDeaS: only Skift relays; no PMS deals",
+  "Echo": "Skift who-pays, Google AI Mode ads intl, Muse paid-by-businesses (hospitality.today 23.11.); no new AI launches",
+  "Tide": "Spain IPAP +13.8%, Portugal Oct RevPAR/ADR, Greece BoG Jan-Sep; Corfu/UN Tourism 403; INE ES SSL error",
+  "Compass": "radar.json 46 entries from graph; verified Wien, Hamburg, Slovakia, Vrbo, Stendal, Weingarten; Meßstetten status disputed (kept as 'geplant bzw. beschlossen'); no new dates"
+ },
+ "editor_added": [
+  "Airbnb help 3764 + 4169 (primary), Uplisting and Guestway blogs: Airbnb stops passing real guest phone numbers to connected software worldwide (new Policy node)",
+  "Booking.com connectivity roadmap (dated 2026-10-01) and STAAH 2025 release (Seamless Experience 16/600+)"
+ ],
+ "web_searches": [
+  "Airbnb Regeln Schweiz Dez 2026 (nothing new)",
+  "vila ilegal Bali Desember 2026 (nothing new)",
+  "Pepijn Rijvers Airbnb (role old, Sept)",
+  "Airbnb house rules phone numbers property managers (found Uplisting, Guestway, rentalscaleup)",
+  "Booking.com Seamless Experience (STAAH 2025)",
+  "Hostfully Assist launch (no second outlet)"
+ ],
+ "candidates": [
+  {
+   "story": "Airbnb: keine echten Gästetelefonnummern an verbundene Software",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 3,
+   "depth": 3,
+   "total": 11,
+   "corroboration": "Airbnb help 3764 primary (=2) + Uplisting + Guestway; PhocusWire unreadable",
+   "result": "story 1"
+  },
+  {
+   "story": "Booking.com Seamless Experience (HotelRunner) + roadmap",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 2,
+   "total": 8,
+   "corroboration": "HotelRunner release primary for own claim; STAAH 2025; no Booking statement",
+   "result": "story 2"
+  },
+  {
+   "story": "Madrid PSOE tourist tax + enforcement unit",
+   "impact": 1,
+   "novelty": 3,
+   "origins": 1,
+   "depth": 2,
+   "total": 7,
+   "corroboration": "Madridpress + STRz (STRz a rewrite of same appearance)",
+   "result": "story 3 (below bar, filled to min_stories)"
+  },
+  {
+   "story": "Hostfully Assist/Accounting",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 1,
+   "total": 6,
+   "result": "in brief"
+  },
+  {
+   "story": "Rijvers/Chesky pricing",
+   "impact": 2,
+   "novelty": 1,
+   "origins": 0,
+   "depth": 1,
+   "total": 4,
+   "result": "in brief (paywall)"
+  },
+  {
+   "story": "Google AI Mode ads international",
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "story": "Muse fees / Amadeus two models",
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "story": "Airbnb Dubai report",
+   "total": 3,
+   "result": "in brief"
+  },
+  {
+   "story": "Holidaycottages UK +11%",
+   "result": "skipped (UK)"
+  },
+  {
+   "story": "Edinburgh levy £14.3m",
+   "result": "skipped (printed 8.12.)"
+  }
+ ],
+ "dossiers": {
+  "story1": [
+   "policy:airbnb-no-guest-phone-to-connected-software",
+   "policy:airbnb-reasonable-house-rules-and-requests"
+  ],
+  "story2": [
+   "company:hotelrunner",
+   "project:booking-com-seamless-experience"
+  ],
+  "story3": [
+   "regulator:ayuntamiento-madrid"
+  ]
+ },
+ "desk_check": "Proof: STAAH figure dated 2 May 2025 (fixed); Guestway/Uplisting dated 3/18 Nov not undated (fixed, story now says change is ~5 weeks old, trigger PhocusWire 8.12.); Booking.com phone scope hedged; Greece demand claim limited to September; Madrid 22.12. vote attributed to STRz, Moncloa claim corrected to 'forderte auf' with Consumo 12.11.; breach link marked as unproven; Dubai/Google briefs sourced; Slowakei removed from listing-number list",
+ "rival_read": "Contra: 'both platforms' overstated, WhatsApp breakage an inference -> My read qualified (Booking scope unclear; 'wer schon im Plattform-Thread arbeitet, verliert wenig')",
+ "grounding_refusals": [],
+ "rules_counted": [
+  "Seitenbeschriftungen gleich deutsch schreiben: helpful",
+  "Agenten mit festen Namen: helpful",
+  "Jede Ausgabe auch auf Englisch: helpful",
+  "Seite Märkte und Ausblick: helpful",
+  "Unlesbare Treffer: Originalmeldung suchen: helpful (HotelRunner original)",
+  "Agenturmeldungen zählen als ein Ursprung: helpful (Madridpress/STRz)"
+ ],
+ "signals": {
+  "published": [],
+  "checked": "none due; Airbnb DACH job: aggregator dates May-Oct 2026, possibly older than signal framing (left unchanged)"
+ },
+ "theses": {
+  "KI-Gästeservice wird Standard": "EVIDENCE_AGAINST Hostfully Assist as add-on; 60% unchanged",
+  "others": "unchanged"
+ },
+ "website": "pending",
+ "problems": [
+  "Thin news day again; registry ranking dominated by general-news feeds (stuff-nz, iol, gnews-bali) — Mnemo should demote noisy sources",
+  "Artifact publish refused twice until the saved live version was read in full (588 lines)",
+  "Lingua translated two German source quotes into English; fixed by hand"
+ ],
+ "engine_issues": [],
+ "do_differently": "Check cached fetch dates (`date` field) before writing 'undatiert'; search platform help centres directly for policy changes affecting PMS (the Airbnb phone change was 5 weeks old before the paper noticed)."
+}
