@@ -1,0 +1,590 @@
+{
+ "number": 21,
+ "date": "2026-12-11",
+ "lang": "de",
+ "stories": [
+  {
+   "kicker": "Plattformen und Vertrieb · Vrbo",
+   "headline": "Vrbo zieht nach: Ab Februar 2027 gelten Check-in bis 16 Uhr, Check-out frühestens um 10 Uhr, kein WLAN-Zuschlag und keine aufwendigen Abreise-Pflichten mehr",
+   "deck": "Vrbo hat am 10. Dezember Standards für Aufenthalte angekündigt, die Airbnbs Hausregeln vom 20. November in wichtigen Punkten folgen. Für Gastgeber auf beiden Plattformen heisst das: ähnliche, aber nicht gleiche Listen, und die Reinigung bleibt beim Verwalter. Den genauen Tag im Februar nennt Vrbo nicht.",
+   "stat": {
+    "num": "99 %",
+    "text": "der Gastgeber halten sich laut Vrbo bei Ankunftszeit, Abreisezeit und WLAN schon an die neuen Standards (Expedia Group, interne Daten Oktober bis November 2026, laut Vrbo-Gastgeberleitfaden vom 10. Dezember)"
+   },
+   "paragraphs": [
+    "Die Regeln. Laut dem Gastgeberleitfaden auf dem Partnerportal der Expedia Group vereinheitlicht Vrbo «In February 2027» drei Teile des Aufenthalts. Erstens die Zeiten: Gäste müssen spätestens um 16 Uhr einchecken dürfen, der Check-out darf nicht vor 10 Uhr liegen. Zweitens das WLAN: Wer es anbietet, darf dafür keine eigene Gebühr mehr verlangen; anbieten muss man es nicht. Drittens die Pflichten bei der Abreise. Erlaubt bleiben einfache Handgriffe, wenn der Gast sie vor der Buchung sieht: Handtücher einsammeln, Recycling trennen, Abfall an die Strasse oder in den Container auf dem Grundstück bringen, Geschirrspüler einräumen und starten, Essensreste entfernen, hinter Haustieren aufräumen, grob aufräumen, den Whirlpool abdecken. Nicht mehr erlaubt: Abfall an einen Ort ausserhalb des Grundstücks bringen (ausser Eigentümergemeinschaft, Gesetz oder Sicherheit verlangen es), Geschirr von Hand spülen, den Geschirrspüler ausräumen, Betten abziehen, die Waschmaschine starten, Zusatzbetten verstauen, gründlich putzen. Für ausgelassene Pflichten darf der Gastgeber weder eine Gebühr verlangen noch Schadens- oder Kautionsansprüche stellen.",
+    "Was offen ist. Wie Vrbo die Regeln durchsetzt, sagte die Firma laut Skift nicht. Den Tag des Inkrafttretens nennt Vrbo nicht; Gastgeber sollen «Before February» weitere Informationen bekommen und bis dahin Inserat und Hausregeln «in the Vrbo Dashboard or through your software provider» prüfen. Eine technische Vorgabe für PMS und Channel Manager fand die Redaktion nicht. Laut Short Term Rentalz sagte Larry Plawsky, Senior Vice President und General Manager von Vrbo: «We’ll keep strengthening traveller protections and setting clearer, more consistent standards». Skift, Short Term Rentalz und Daily Voice berichten alle nach der Mitteilung vom 10. Dezember; die Quelle der Regeln ist Vrbo selbst.",
+    "Der Vergleich mit Airbnb. Airbnb gibt seit dem 20. November für neue Buchungen sieben Standard-Hausregeln vor; Gäste sollen grundsätzlich kein Geschirr spülen, keine Betten abziehen und keinen Abfall hinausbringen, Bussen sind verboten. Vrbo ist an zwei Stellen weniger streng: Abfall an die Strasse und Geschirrspüler einräumen bleiben erlaubt. An einer Stelle geht Vrbo weiter: Das Verbot des WLAN-Zuschlags steht so nicht in Airbnbs Regeln. Die Zeitgrenzen entsprechen laut Skift den heutigen Regeln von Airbnb."
+   ],
+   "from_memory": "Es ist die dritte Regeländerung, die Vrbo in zehn Wochen angekündigt hat. Seit dem 29. Oktober zahlen Gastgeber eine einheitliche Kommission von 12 Prozent; zuvor zahlten Verwalter mit PMS-Anbindung 5 und andere 8 Prozent (Skift, 29. September; hier am 23. November). Rund 55 Prozent der Vrbo-Inserate sind laut AirDNA über ein PMS angebunden (Skift, 29. September). Ab 16. Dezember senkt Vrbo mit «Rate Match» Gastgeberpreise automatisch, wenn dieselbe Unterkunft anderswo günstiger ist; widersprechen kann man pro Inserat bis zum 15. Dezember (Skift und Vrbo-Hilfe, 3. Dezember; hier am 4. Dezember).",
+   "my_read": "Die zwei grossen Ferienwohnungs-Portale gehen in dieselbe Richtung, mit verschiedenen Listen. Eine Abreise-Anweisung, die Airbnbs Regeln erfüllt, ist bei Vrbo nicht automatisch erlaubt: Vrbo verbietet ausdrücklich auch Waschmaschine starten, Zusatzbetten verstauen und gründliches Putzen und verlangt, dass jede Pflicht vor der Buchung sichtbar ist; umgekehrt erlaubt Vrbo Abfall an die Strasse und Geschirrspüler einräumen. Wer auf beiden inseriert, hat also zwei Prüflisten, nicht eine (Einschätzung der Redaktion). Die Richtung der Kosten ist dagegen klar: Bettwäsche, Waschmaschine und Geschirr fallen beim Reinigungsteam an, nicht beim Gast; wer bisher mit Abreise-Pflichten Reinigungszeit gespart hat, trägt diese Kosten nun auf beiden Portalen selbst. Neu für die Software ist vor allem der WLAN-Zuschlag: Ein PMS, das WLAN als eigene Gebühr an Vrbo schickt, verstösst ab Februar gegen die Regel. Wie Vrbo kontrolliert und an welchem Tag im Februar die Regeln gelten, ist offen. Näher liegt der 15. Dezember: Wer bis dahin nicht widerspricht, ist ab 16. Dezember bei Rate Match dabei; ein späterer Widerspruch gilt laut Vrbo nur für künftige Buchungen.",
+   "sources": [
+    "Expedia Group (Vrbo-Gastgeberleitfaden)",
+    "Skift",
+    "Short Term Rentalz",
+    "Daily Voice"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 3,
+    "depth": 3,
+    "total": 12
+   },
+   "body": "Die Regeln. Laut dem Gastgeberleitfaden auf dem Partnerportal der Expedia Group vereinheitlicht Vrbo «In February 2027» drei Teile des Aufenthalts. Erstens die Zeiten: Gäste müssen spätestens um 16 Uhr einchecken dürfen, der Check-out darf nicht vor 10 Uhr liegen. Zweitens das WLAN: Wer es anbietet, darf dafür keine eigene Gebühr mehr verlangen; anbieten muss man es nicht. Drittens die Pflichten bei der Abreise. Erlaubt bleiben einfache Handgriffe, wenn der Gast sie vor der Buchung sieht: Handtücher einsammeln, Recycling trennen, Abfall an die Strasse oder in den Container auf dem Grundstück bringen, Geschirrspüler einräumen und starten, Essensreste entfernen, hinter Haustieren aufräumen, grob aufräumen, den Whirlpool abdecken. Nicht mehr erlaubt: Abfall an einen Ort ausserhalb des Grundstücks bringen (ausser Eigentümergemeinschaft, Gesetz oder Sicherheit verlangen es), Geschirr von Hand spülen, den Geschirrspüler ausräumen, Betten abziehen, die Waschmaschine starten, Zusatzbetten verstauen, gründlich putzen. Für ausgelassene Pflichten darf der Gastgeber weder eine Gebühr verlangen noch Schadens- oder Kautionsansprüche stellen.\n\nWas offen ist. Wie Vrbo die Regeln durchsetzt, sagte die Firma laut Skift nicht. Den Tag des Inkrafttretens nennt Vrbo nicht; Gastgeber sollen «Before February» weitere Informationen bekommen und bis dahin Inserat und Hausregeln «in the Vrbo Dashboard or through your software provider» prüfen. Eine technische Vorgabe für PMS und Channel Manager fand die Redaktion nicht. Laut Short Term Rentalz sagte Larry Plawsky, Senior Vice President und General Manager von Vrbo: «We’ll keep strengthening traveller protections and setting clearer, more consistent standards». Skift, Short Term Rentalz und Daily Voice berichten alle nach der Mitteilung vom 10. Dezember; die Quelle der Regeln ist Vrbo selbst.\n\nDer Vergleich mit Airbnb. Airbnb gibt seit dem 20. November für neue Buchungen sieben Standard-Hausregeln vor; Gäste sollen grundsätzlich kein Geschirr spülen, keine Betten abziehen und keinen Abfall hinausbringen, Bussen sind verboten. Vrbo ist an zwei Stellen weniger streng: Abfall an die Strasse und Geschirrspüler einräumen bleiben erlaubt. An einer Stelle geht Vrbo weiter: Das Verbot des WLAN-Zuschlags steht so nicht in Airbnbs Regeln. Die Zeitgrenzen entsprechen laut Skift den heutigen Regeln von Airbnb.",
+   "stat_text": "99 % der Gastgeber halten sich laut Vrbo bei Ankunftszeit, Abreisezeit und WLAN schon an die neuen Standards (Expedia Group, interne Daten Oktober bis November 2026, laut Vrbo-Gastgeberleitfaden vom 10. Dezember)",
+   "desk": [
+    "Atlas"
+   ]
+  },
+  {
+   "kicker": "PMS und Sicherheit · DACH",
+   "headline": "Datenlecks bei Buchungssoftware: Die Verbraucherzentrale NRW warnt vor WhatsApp-Betrug mit echten Buchungen, der Freiburger Anbieter Viato nennt den Zugang",
+   "deck": "Gäste von Hotels und Ferienunterkünften bekommen Nachrichten mit ihren echten Buchungsdaten und einem Link zum «Bestätigen»; bei Viato meldeten Hotels die ersten am 20. November. Die Verbraucherzentrale NRW nennt drei Dienstleister als Beispiele, bei denen die Daten wahrscheinlich gestohlen wurden. Bei Viato lief der Angriff über ein Zusatzmodul für Preisvergleiche.",
+   "stat": {
+    "num": "20.11.",
+    "text": "Zwei Vorfälle, ein Datum: Am 20. November begann bei Cendyn der unbefugte Zugriff über eine Schnittstelle (bis 23. November, laut Rosewood nach Angaben von Cendyn), am selben Tag meldeten Hotels Viato die ersten Betrugsnachrichten (Viato)"
+   },
+   "paragraphs": [
+    "Die Warnung. Die Verbraucherzentrale NRW schrieb am 10. Dezember, Reisende erhielten Nachrichten über WhatsApp und andere Messenger mit «korrekte Buchungsdaten: Der eigene Name und von wann bis wann man wo übernachten will», dazu einen Link; wer nicht binnen 24 Stunden bestätige, verliere das Zimmer. In einem Fall schrieb ein Konto «MyMoneyMantra» mit indischer Vorwahl zu einem deutschen Hotel, in einem anderen «Pedidos.com» mit mexikanischer Vorwahl zu einem französischen. Die Verbraucherzentrale nennt Meldungen zu Sicherheitsvorfällen «zum Beispiel bei Cendyn, Septeo oder Viato», die Daten seien wahrscheinlich bei Angriffen auf technische Dienstleister gestohlen worden, und schreibt: «Doch jetzt werden die Folgen der Vorfälle im November 2026 sichtbar». Datenschutzrechtlich verantwortlich sei in der Regel die Unterkunft, auch wenn sie Dienstleister einsetzt; sie muss Auskunftsgesuche innert eines Monats beantworten.",
+    "Die Anbieter. Viato, ein Hotelsoftware-Anbieter aus Freiburg, bekam laut eigener Seite am 20. November erste Meldungen von Hotelpartnern. Die Angreifer kamen über «ein Zusatzmodul („Add-On“) für Preisvergleiche» an Buchungsdaten; am 21. November schaltete Viato Systeme ab. Betroffen sind Buchungen vor dem 21. November mit Aufenthalt nach dem 19. November: Namen, von Portalen übermittelte E-Mail-Adressen, Telefonnummern, Unterkunft, Daten und Gesamtpreis, keine Kartendaten (Viato, Stand 2. Dezember). Wie viele Hotels und Buchungen betroffen sind, sagt Viato nicht (Tageskarte, 4. Dezember). Bei Cendyn, einem US-Anbieter von Hotelsoftware, nutzten Unbefugte vom 20. bis 23. November eine Lücke in einer Schnittstelle; das schreibt die Hotelgruppe Rosewood nach Angaben von Cendyn, betroffen seien auch andere Betriebe. Zu Septeo fand die Redaktion heute keine neue Angabe."
+   ],
+   "from_memory": "Die Serie läuft seit September: Mindestens 13 Anbieter von Buchungssoftware meldeten seither unbefugte Zugriffe, darunter SuperControl, Guestline, Avantio, SECRA Bookings, Medialog, OwnerRez, RMS Cloud und Temairazu; Gäste in Grossbritannien, Spanien, Österreich, den USA, Australien, Neuseeland und Japan bekamen WhatsApp-Nachrichten mit ihrer Buchungsreferenz (Short Term Rentalz nach Recherchen des Beraters Simon Lehmann, 2. Dezember; hier am 3. Dezember). Lehmanns Liste nennt nur 8 der 13 Anbieter, einen Primärbericht fand die Redaktion nicht. Temairazu nannte bis zu 4,45 Millionen möglicherweise Betroffene (Cybersecurity.jp, 11. Oktober), bei Medialog wurden rund 135 GB Gästedaten kopiert (Clubic, 7. Oktober). Airbnb gibt verbundener Software laut dem Anbieter Guestway seit Ende Oktober keine echten Telefonnummern von Gästen mehr (hier am 10. Dezember); einen Zusammenhang mit den Lecks nennt Airbnb nicht.",
+   "my_read": "Neu ist zweierlei. Mit Viato ist ein deutscher Anbieter mit Kunden im deutschsprachigen Raum betroffen, und eine Verbraucherzentrale erklärt Gästen, dass in der Regel die Unterkunft datenschutzrechtlich verantwortlich ist, auch wenn ein Dienstleister die Buchung abwickelt. Und bei Viato war es kein Hauptsystem, sondern ein Zusatzmodul für Preisvergleiche: Jede Anbindung, die Buchungsdaten lesen darf, ist ein Zugang (Einschätzung der Redaktion). Für ein PMS mit Preis-, Schloss- und KI-Anbindungen heisst das: Welche Partner welche Felder einer Buchung lesen, ist eine Frage, die Kunden jetzt stellen werden. Für Gästekommunikation zählt der Kanal: Eine Nachricht im Plattform-Thread oder von der bekannten Adresse der Unterkunft ist für den Gast prüfbar, eine WhatsApp-Nachricht von einer fremden Nummer nicht mehr. Viato erwartet weitere Wellen über WhatsApp, SMS, E-Mail und gefälschte Newsletter; die Festtage mit vielen Anreisen stehen bevor.",
+   "sources": [
+    "Verbraucherzentrale NRW",
+    "Viato",
+    "Tageskarte",
+    "Rosewood"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 3,
+    "depth": 3,
+    "total": 11
+   },
+   "body": "Die Warnung. Die Verbraucherzentrale NRW schrieb am 10. Dezember, Reisende erhielten Nachrichten über WhatsApp und andere Messenger mit «korrekte Buchungsdaten: Der eigene Name und von wann bis wann man wo übernachten will», dazu einen Link; wer nicht binnen 24 Stunden bestätige, verliere das Zimmer. In einem Fall schrieb ein Konto «MyMoneyMantra» mit indischer Vorwahl zu einem deutschen Hotel, in einem anderen «Pedidos.com» mit mexikanischer Vorwahl zu einem französischen. Die Verbraucherzentrale nennt Meldungen zu Sicherheitsvorfällen «zum Beispiel bei Cendyn, Septeo oder Viato», die Daten seien wahrscheinlich bei Angriffen auf technische Dienstleister gestohlen worden, und schreibt: «Doch jetzt werden die Folgen der Vorfälle im November 2026 sichtbar». Datenschutzrechtlich verantwortlich sei in der Regel die Unterkunft, auch wenn sie Dienstleister einsetzt; sie muss Auskunftsgesuche innert eines Monats beantworten.\n\nDie Anbieter. Viato, ein Hotelsoftware-Anbieter aus Freiburg, bekam laut eigener Seite am 20. November erste Meldungen von Hotelpartnern. Die Angreifer kamen über «ein Zusatzmodul („Add-On“) für Preisvergleiche» an Buchungsdaten; am 21. November schaltete Viato Systeme ab. Betroffen sind Buchungen vor dem 21. November mit Aufenthalt nach dem 19. November: Namen, von Portalen übermittelte E-Mail-Adressen, Telefonnummern, Unterkunft, Daten und Gesamtpreis, keine Kartendaten (Viato, Stand 2. Dezember). Wie viele Hotels und Buchungen betroffen sind, sagt Viato nicht (Tageskarte, 4. Dezember). Bei Cendyn, einem US-Anbieter von Hotelsoftware, nutzten Unbefugte vom 20. bis 23. November eine Lücke in einer Schnittstelle; das schreibt die Hotelgruppe Rosewood nach Angaben von Cendyn, betroffen seien auch andere Betriebe. Zu Septeo fand die Redaktion heute keine neue Angabe.",
+   "stat_text": "20.11. Zwei Vorfälle, ein Datum: Am 20. November begann bei Cendyn der unbefugte Zugriff über eine Schnittstelle (bis 23. November, laut Rosewood nach Angaben von Cendyn), am selben Tag meldeten Hotels Viato die ersten Betrugsnachrichten (Viato)",
+   "desk": [
+    "Echo"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Spanien",
+   "headline": "Kanaren: Das Parlament bestätigt die Auflagen für Ferienwohnungen, Vermieter haben bis Ende 2027 für die Meldung als «klassifizierte Tätigkeit»",
+   "deck": "Das Gesetzesdekret 10/2026 legt erstmals fest, welche Unterlagen ein Vermieter einreichen muss: Pläne, Fotos, Brandschutz, ein Bericht eines Fachmanns. Wer die Frist verpasst, darf noch fünf Jahre vermieten, dann ist Schluss. Für La Palma, La Gomera und El Hierro gelten Teile erst ab Ende 2030.",
+   "stat": {
+    "num": "31.12.2027",
+    "text": "Frist für die Vorabmeldung als klassifizierte Tätigkeit für Vermieter, die schon eine Eigenerklärung eingereicht hatten (Gesetzesdekret 10/2026, laut Canarias Ahora und RTVC, 10. Dezember)"
+   },
+   "paragraphs": [
+    "Der Beschluss. Das Parlament der Kanaren hat am Donnerstag, 10. Dezember, das Gesetzesdekret bestätigt, «con 39 votos a favor y 25 abstenciones» (Canarias Ahora); die drei Oppositionsfraktionen PSOE, NC-bc und Vox enthielten sich (RTVC). Es ändert das Gesetz über die touristische Nutzung von Wohnungen, das vor einem Jahr beschlossen wurde. Wer vor Inkrafttreten des Gesetzes eine Eigenerklärung abgegeben, die Meldung als klassifizierte Tätigkeit aber nicht abgeschlossen hat, hat dafür bis zum 31. Dezember 2027 Zeit; dasselbe gilt, wenn die Meldung abgelehnt wurde. Wer die Frist nicht einhält, darf laut RTVC noch fünf Jahre weiter vermieten und muss dann die touristische Nutzung aufgeben. Eine Behandlung als ordentliches Gesetz im Eilverfahren lehnte das Parlament ab.",
+    "Die Auflagen. Verlangt wird ein Bericht eines Fachmanns mit Lage- und Grundrissplänen, Fotos, Nachweis der Erstbezugsbewilligung und, wo nötig, der Statik, dazu Brandschutz mit Rauchmeldern, Feuerlöschern und Fluchtwegschildern; für Wohnungen mit Pool und für den Zugang gelten eigene Regeln (RTVC). Die Gemeinden müssen innert zwei Jahren nach Inkrafttreten der Regeln über klassifizierte Tätigkeiten Kontrollpläne beschliessen und anwenden. Präsidiumsrätin Nieves Lady Barreto sagt, das Dekret bringe keine neuen Pflichten, es konkretisiere eine bestehende. Auf La Palma, La Gomera und El Hierro gelten bestimmte raumplanerische Vorgaben erst ab dem 13. Dezember 2030. Im Tourismusregister der Kanaren stehen laut Teneriffa News 71 774 Ferienwohnungen mit 306 160 Betten. Der PSOE-Abgeordnete Gustavo Santana sagte, seit der Ankündigung des Gesetzes im September 2023 seien über 32 000 Wohnungen in die Ferienvermietung gekommen; das ist eine Angabe der Opposition."
+   ],
+   "from_memory": "National geht Spanien den anderen Weg: Seit dem 1. Dezember gilt auf dem Festland und den Balearen 10 Prozent Mehrwertsteuer auf Vermietungen bis 30 Nächte, auf den Kanaren nicht (Real Decreto-ley 29/2026; hier am 30. November). Das Konsumministerium forderte im November zwei Plattformen auf, 8352 Inserate ohne gültige nationale Registrierungsnummer zu entfernen (Konsumministerium, 12. November; hier am 23. November).",
+   "my_read": "Für Vermieter auf den Kanaren ist das eine Fristverlängerung, keine Lockerung: Die Pflicht zur klassifizierten Tätigkeit bleibt, jetzt mit genauer Liste der Unterlagen. Zusammen mit der nationalen Registrierungsnummer braucht eine Ferienwohnung dort zwei Nachweise, einen regionalen und einen nationalen (Einschätzung der Redaktion). Für ein PMS werden damit zwei Felder pro Inserat relevant, und Wohnungen ohne Meldung bis Ende 2027 haben ab dann ein Enddatum für die Vermietung. Wann tatsächlich kontrolliert wird, hängt von den Kontrollplänen der Gemeinden ab, für die sie zwei Jahre Zeit haben. Laut Vox ist es der dritte Versuch, das Gesetz zu ändern; Planungssicherheit gibt das nur bedingt.",
+   "sources": [
+    "Canarias Ahora (elDiario.es)",
+    "RTVC",
+    "Teneriffa News"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 3,
+    "depth": 1,
+    "total": 9
+   },
+   "body": "Der Beschluss. Das Parlament der Kanaren hat am Donnerstag, 10. Dezember, das Gesetzesdekret bestätigt, «con 39 votos a favor y 25 abstenciones» (Canarias Ahora); die drei Oppositionsfraktionen PSOE, NC-bc und Vox enthielten sich (RTVC). Es ändert das Gesetz über die touristische Nutzung von Wohnungen, das vor einem Jahr beschlossen wurde. Wer vor Inkrafttreten des Gesetzes eine Eigenerklärung abgegeben, die Meldung als klassifizierte Tätigkeit aber nicht abgeschlossen hat, hat dafür bis zum 31. Dezember 2027 Zeit; dasselbe gilt, wenn die Meldung abgelehnt wurde. Wer die Frist nicht einhält, darf laut RTVC noch fünf Jahre weiter vermieten und muss dann die touristische Nutzung aufgeben. Eine Behandlung als ordentliches Gesetz im Eilverfahren lehnte das Parlament ab.\n\nDie Auflagen. Verlangt wird ein Bericht eines Fachmanns mit Lage- und Grundrissplänen, Fotos, Nachweis der Erstbezugsbewilligung und, wo nötig, der Statik, dazu Brandschutz mit Rauchmeldern, Feuerlöschern und Fluchtwegschildern; für Wohnungen mit Pool und für den Zugang gelten eigene Regeln (RTVC). Die Gemeinden müssen innert zwei Jahren nach Inkrafttreten der Regeln über klassifizierte Tätigkeiten Kontrollpläne beschliessen und anwenden. Präsidiumsrätin Nieves Lady Barreto sagt, das Dekret bringe keine neuen Pflichten, es konkretisiere eine bestehende. Auf La Palma, La Gomera und El Hierro gelten bestimmte raumplanerische Vorgaben erst ab dem 13. Dezember 2030. Im Tourismusregister der Kanaren stehen laut Teneriffa News 71 774 Ferienwohnungen mit 306 160 Betten. Der PSOE-Abgeordnete Gustavo Santana sagte, seit der Ankündigung des Gesetzes im September 2023 seien über 32 000 Wohnungen in die Ferienvermietung gekommen; das ist eine Angabe der Opposition.",
+   "stat_text": "31.12.2027 Frist für die Vorabmeldung als klassifizierte Tätigkeit für Vermieter, die schon eine Eigenerklärung eingereicht hatten (Gesetzesdekret 10/2026, laut Canarias Ahora und RTVC, 10. Dezember)",
+   "desk": [
+    "Lex"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Plattformen · Booking.com",
+   "headline": "Booking.com will KI in den Support für Partner bringen, Termine nennt es keine",
+   "text": "An der Partnerkonferenz Elevate in Paris stellte laut Travolution vom 9. Dezember Stephen Booth, Standortleiter im Kundendienst, die Pläne vor: ein KI-Werkzeug für einfache Fragen und Routineaufgaben von Unterkünften, ein Assistent für Support-Mitarbeitende, eine feste Ansprechperson pro Fall und ein Zwischenstand mindestens alle 48 Stunden. Erprobt wird ein Chat-Agent für das Onboarding, der nur aus dem Partner-Hilfecenter antwortet; Booking.com testete ihn an rund 2000 Gesprächen. «AI for scale and humans for the moments that matter», sagte Booth. Termine für die neuen Werkzeuge nannte Booking.com laut Travolution nicht.",
+   "sources": [
+    "Travolution"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Booking Holdings",
+   "headline": "Finanzchef: Zwei Drittel des Verkehrs kommen direkt, Genius soll Anfang 2027 «optimiert» werden",
+   "text": "Ewout Steenbergen sagte an einer Investorenkonferenz in London am 8. Dezember, Booking investiere in eigene KI-Agenten, Treueprogramm und Marke; Genius-Mitglieder der Stufen zwei und drei stünden für knapp 60 Prozent der Buchungen von Booking.com (laut Wisevoter «a high-50% share»). Ferienwohnungen blieben ein grosser Wachstumsbereich, vor allem in den USA. Booking wolle Genius Anfang 2027 optimieren; was sich ändert, sagte er nicht. Beide Berichte geben Dritte wieder.",
+   "sources": [
+    "Wisevoter (nach PhocusWire)",
+    "AD HOC NEWS (nach Reuters)"
+   ]
+  },
+  {
+   "kicker": "PMS · Hospitable",
+   "headline": "Hospitable bündelt Schadenversicherung, Kautionen und Gästeprüfung",
+   "text": "Hospitable Protect fasst eine Schadenversicherung für Gästeschäden (Inhalt bis 25 000 Dollar, Haftpflicht bis 1 Million), vom Gast bezahlte Schadenverzichte, automatische Kautionen, Gästeprüfung und Reiseversicherung zusammen; die Gebühr von 2 Prozent für die Zahlungsabwicklung entfällt, wenn Verzicht und Kaution angeboten werden. Auf der Hilfeseite von Hospitable heisst Protect noch Pilot in den USA; ob es allgemein verfügbar ist, ist unklar.",
+   "sources": [
+    "Travel And Tour World (nach Mitteilung von Hospitable, 10. Dezember)"
+   ]
+  },
+  {
+   "kicker": "PMS · Guesty",
+   "headline": "Guesty Pro verbindet jetzt mit über 70 statt über 60 Kanälen",
+   "text": "Laut Preisseite von Guesty, gelesen am 11. Dezember, synchronisiert der Plan Pro «70+ listing channels», darunter Expedia und Google Vacation Rentals; ein Preis-Tracker datiert die Änderung auf den 6. Dezember. Den Listenpreis änderte Guesty nicht; Lite kostet 9 Dollar pro Inserat und Monat plus 1 Prozent pro Buchung.",
+   "sources": [
+    "Guesty",
+    "PricingSaaS"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Bayern",
+   "headline": "Unterschleißheim will Ferienwohnungen stadtweit begrenzen, Bussen bis 500 000 Euro",
+   "text": "Die Stadt im Landkreis München plant eine Zweckentfremdungssatzung: Wer Wohnraum mehr als acht Wochen im Jahr als Ferienunterkunft anbietet oder mehr als drei Monate leer stehen lässt, riskiert bis zu 500 000 Euro Busse. Der Bauausschuss empfahl sie einstimmig, der Stadtrat entscheidet am 16. Dezember; gelten soll sie fünf Jahre. Schon seit Februar sind Ferienwohnungen in einzelnen Wohngebieten verboten.",
+   "sources": [
+    "Merkur"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Griechenland",
+   "headline": "Athen will Ferienwohnungen aus der Ferne kontrollieren",
+   "text": "Das Tourismusministerium bereitet einen gemeinsamen Ministerialbeschluss vor, «in Kürze», ohne Datum: Unterlagen sollen aus der Ferne geprüft und Kontrollen wo möglich ferngeführt werden, die Ausstattung wird genauer geregelt. Eine erste Runde prüfte rund 1500 Wohnungen, eine zweite mit mindestens 1500 ist geplant. Die Busse bleibt bei 5000 Euro, bei Wiederholung höher.",
+   "sources": [
+    "Dimokratiki (nach Capital.gr)"
+   ]
+  },
+  {
+   "kicker": "Steuern · Spanien",
+   "headline": "Mehrwertsteuer auf Ferienwohnungen: Erste Abrechnung am 1. Februar, die Plattformen ziehen nicht ein",
+   "text": "Seit 1. Dezember gelten auf dem Festland und den Balearen 10 Prozent auf Vermietungen bis 30 Nächte. Laut einem gesponserten Ratgeber in Sur in English ziehen Airbnb und Booking.com die Steuer nicht ein; der Eigentümer meldet sich vor der ersten Vermietung an (Modelo 036) und rechnet vierteljährlich ab, zuerst für Dezember bis 1. Februar 2027. Eigentümer aus Grossbritannien brauchen einen steuerlichen Vertreter in Spanien.",
+   "sources": [
+    "Sur in English (Beitrag von CasitaTax)"
+   ]
+  },
+  {
+   "kicker": "Vertrieb · KI",
+   "headline": "Google: Mehr als die Hälfte der Europäer plant Reisen mit KI, gebucht wird dort unter 1 Prozent",
+   "text": "Charbel Sarkis, Regionaldirektor von Google für Nahost und Nordafrika, sagte an einer Skift-Konferenz in Abu Dhabi, in Europa nutze über die Hälfte der Reisenden KI-Plattformen für die Planung, bei Fernreisen über 70 Prozent; abgeschlossen würden auf generativen KI-Plattformen aber weniger als 1 Prozent der Buchungen. Google wolle diese Lücke schliessen. Lesbar war nur der Anfang des Artikels.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Zahlungen · EU",
+   "headline": "Digitaler Euro: Keine Händlergebühren bis 10 Euro, Gastgewerbe will mehr",
+   "text": "Rat und Parlament haben sich auf das Paket zum digitalen Euro und zum Bargeld geeinigt. Laut dem Branchenverband HOTREC fallen bei Zahlungen bis 10 Euro keine Händlergebühren an, Offline-Zahlungen bleiben mindestens zwei Jahre nach dem Start gebührenfrei, unbediente Verkaufsstellen müssen kein Bargeld annehmen. HOTREC wünscht eine höhere Grenze. Ein Starttermin steht nicht fest.",
+   "sources": [
+    "HOTREC"
+   ]
+  },
+  {
+   "kicker": "Märkte · Kroatien",
+   "headline": "Kroatien: Deutsche Gäste im Oktober 8,5 Prozent weniger",
+   "text": "Die gewerblichen Unterkünfte zählten im Oktober 3,6 Millionen Übernachtungen (+1 Prozent); aus Deutschland, dem grössten Auslandsmarkt, kamen 797 000 Nächte, 8,5 Prozent weniger. Istrien wuchs um 5,8 Prozent, Split-Dalmatien verlor 5,1 Prozent. Von Januar bis Oktober waren es 94 Millionen Übernachtungen (+1,1 Prozent). Private Unterkünfte erfasst diese Reihe nicht.",
+   "sources": [
+    "Croatia Week (nach Statistikamt DZS)"
+   ]
+  },
+  {
+   "kicker": "Flüge · Bali",
+   "headline": "TransNusa fliegt seit 10. Dezember viermal pro Woche von Bali nach Kuala Lumpur",
+   "text": "Die Route läuft montags, donnerstags, freitags und sonntags, Einführungspreis ab 1,499 Millionen Rupiah. Bali–Phuket und Bali–Melbourne werden von vier auf sieben Flüge pro Woche erhöht. Die Verbindung Darwin–Bali bleibt für März 2027 geplant (hier am 4. Dezember).",
+   "sources": [
+    "Jejak Kata"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.75,
+   "move": "→",
+   "why": "Keine neue Massnahme gegen unbewilligte Villen gefunden; die Frist der Kommission I läuft um den 16. Dezember ab, die Tourismus-Verordnung soll vor dem 25. Dezember kommen."
+  },
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Booking.com plant KI im Support für Partner, nicht für Gäste; Hospitable bündelt Versicherungen, keine KI. Keine neue Evidenz für KI-Antworten im Grundplan."
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.6,
+   "move": "→",
+   "why": "Keine Übernahme unter PMS-Anbietern; Capital One kaufte das KI-Reiseplanungs-Startup Outfit Labs, das ist kein PMS."
+  }
+ ],
+ "heard": [],
+ "letter": "Zwei Fragen nach dieser Woche. Erstens: Die Datenlecks laufen über Zusatzmodule und Schnittstellen von Dienstleistern. Soll die Zeitung verfolgen, welche Anforderungen Plattformen und Behörden an angebundene Software stellen, etwa bei Zugriffsrechten auf Buchungsdaten? Zweitens: Ist Vrbo für Elev8-Kunden ein Kanal, der hier eng verfolgt werden soll, oder reicht es, Vrbo-Regeln nur im Vergleich mit Airbnb zu melden?",
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Bali vor dem Jahreswechsel: Badung hofft auf volle Hotels, Denpasar erwartet 40 bis 50 Prozent",
+  "deck": "Freitag gilt dem Markt mit der grössten Bewegung der Woche. Das ist Bali: Zwei Wochen vor dem Höhepunkt der Festtage liefert derselbe Hotelverband zwei sehr verschiedene Bilder, und die Rupie steht schwach. Alle Zahlen sind Erwartungen von Verbänden oder Zahlen aus Mitgliedshotels, keine gemessenen Werte für die Festtage.",
+  "stat": {
+   "num": "40–50 %",
+   "text": "erwartete Auslastung der Mitgliedshotels in Denpasar über Weihnachten und Neujahr; im Vorjahr rund 80 Prozent (PHRI Denpasar, Ida Bagus Gde Sidharta Putra, laut Warta Bali, 9. Dezember)"
+  },
+  "paragraphs": [
+   "Süden gegen Stadt. Für Badung, den Bezirk mit Kuta, Seminyak und Canggu, wiederholt der Hotelverband PHRI Bali die Projektion von 95 bis 100 Prozent für den 27. Dezember bis 5. Januar; Anfang Dezember lag die Auslastung dort bei rund 60 Prozent (beides hier am 9. Dezember). PHRI betont selbst, das sei eine Projektion von PHRI Badung und nicht der Durchschnitt Balis (Pressemitteilung vom 10. Dezember, laut Tribun Bali und Diksimerdeka; ein Ursprung). In Denpasar liegen die Vorbuchungen bei rund 40 Prozent, die Auslastung in der zweiten Dezemberwoche bei 20 bis 30 Prozent. Der Vorsitzende von PHRI Denpasar nennt teure Flüge und fehlende grosse Anlässe als Gründe und schränkt ein: Gäste in Kos, bei Airbnb und in nicht erfassten Unterkünften fehlen in seiner Zahl.",
+   "Das Jahr. Von Januar bis Oktober kamen 5 845 504 ausländische Gäste direkt nach Bali, 0,8 Prozent weniger als im Vorjahr (hier am 7. Dezember); laut Statistikamt BPS könnte das ganze Jahr rund 6,9 Millionen erreichen, so viel wie 2025. Inländische Reisen nach Bali stiegen um 4,58 Prozent auf 19,1 Millionen (Tourismusministerium). Die Sternehotels kamen im Oktober auf 64,68 Prozent Auslastung, landesweit waren es 53,84 Prozent (BPS, laut PHRI-Mitteilung in Tribun Bali, 10. Dezember; die Bali-Zahl hier am 3. Dezember). PHRI-Generalsekretär Perry Markus nennt Durchschnittspreis und Erlös pro Zimmer als eigentliche Herausforderung.",
+   "Die Rupie. Ein US-Dollar kostet 18 300 bis 18 450 Rupiah (Bisnis Bali, 10. Dezember). Zwei Ökonomen, darunter der frühere Leiter der Bank Indonesia in Bali, Trisno Nugroho, halten es für möglich, dass Bali für ausländische Gäste günstiger wird, die Kosten der Betriebe für Importe, Energie und Technik aber steigen; das ist ihre Einschätzung, keine Messung."
+  ],
+  "outlook": "Einschätzung der Redaktion. Für die Festtage verteilt sich die Nachfrage ungleich: Nach den Zahlen des Verbands dürfte der Süden mit Villen und Ferienwohnungen deutlich voller werden als die Stadthotels in Denpasar; die Auslastung von Villen misst keine dieser Zahlen. Wer in Canggu vermietet, sah die Silvesterwoche am 7. Dezember erst zu 24 Prozent gebucht (AirROI; hier am 7. Dezember); spätes Buchen ist dort üblich, ob es reicht, zeigen erst die Zahlen im Januar. Dann steigen die Kosten: Ab 1. Januar gilt in Bali ein um 42,15 Prozent höherer Provinz-Mindestlohn von 4 559 287 Rupiah; die Mindestlöhne der Bezirke liegen darüber. Bei den Regeln laufen zwei Daten: die Frist der Kommission I des Provinzparlaments für fehlende Bewilligungen um den 16. Dezember und der Zieltermin für die Tourismus-Verordnung mit dem Verbot von Verlustpreisen vor dem 25. Dezember. Wenn die Verordnung kommt, betrifft sie die Preissetzung von Villen direkt.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "15. und 16. Dezember · Vrbo · Plattformregel",
+    "headline": "Letzter Tag für den Widerspruch gegen Rate Match vor dem Start",
+    "text": "Vrbo senkt Preise automatisch auf das günstigste Angebot anderswo; ein späterer Widerspruch gilt nur für künftige Buchungen.",
+    "sources": [
+     "Vrbo",
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "16. Dezember · Unterschleißheim · Entscheid · neu",
+    "headline": "Stadtrat entscheidet über Zweckentfremdungssatzung, Bussen bis 500 000 Euro",
+    "text": "Siehe Kurz notiert.",
+    "sources": [
+     "Merkur"
+    ]
+   },
+   {
+    "kicker": "um 16. Dezember · Bali · angedroht",
+    "headline": "Frist der Kommission I für fehlende Bewilligungen",
+    "text": "Datum aus «14 Tagen» ab 2. Dezember abgeleitet; keine neue Meldung seither.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "16. und 17. Dezember · EU · Stellungnahme",
+    "headline": "EWSA-Plenum stimmt über TEN/890 zum Affordable Housing Act ab",
+    "text": "Beratend, ohne Rechtswirkung für Gastgeber.",
+    "sources": [
+     "EWSA via Wisevoter"
+    ]
+   },
+   {
+    "kicker": "22. Dezember · Madrid · Abstimmung",
+    "headline": "Stadtrat stimmt über den Haushalt 2027 ab, mit den Anträgen der PSOE zu Touristensteuer und Kontrolleinheit",
+    "text": "Hier am 10. Dezember.",
+    "sources": [
+     "Short Term Rentalz",
+     "Madridpress"
+    ]
+   },
+   {
+    "kicker": "vor 25. Dezember · Bali · Entwurf",
+    "headline": "Zieltermin für die Verordnung zur Tourismusbranche",
+    "text": "Verbot von Verlustpreisen vorgeschlagen.",
+    "sources": [
+     "ANTARA"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "Channel Manager müssen umgestellt haben.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Wien, Hamburg, Slowakei · beschlossen",
+    "headline": "Registrierungsnummer im Inserat (Wien, Slowakei), Acht-Wochen-Grenze für Zimmer (Hamburg)",
+    "text": "Wien mit Übergangsfrist für bestehende Inserate bis Ende März.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "AKMV"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Niederösterreich, Kärnten, Willisau, Amsterdam, neun deutsche Städte · beschlossen",
+    "headline": "Höhere oder neue Abgaben pro Nacht",
+    "text": "In Deutschland 1,50 bis 3 Euro, Willisau 3 Franken, Amsterdam 16 Prozent.",
+    "sources": [
+     "Länder, Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Finnland · beschlossen",
+    "headline": "90-Tage-Grenze für Kurzzeitvermietung, Gemeinden können auf 180 Tage erhöhen",
+    "text": "Hier am 4. Dezember.",
+    "sources": [
+     "Yle"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Brüssel · beschlossen · neu",
+    "headline": "Vermietung des Hauptwohnsitzes braucht kein Stadtplanungszertifikat mehr",
+    "text": "Registrierung und Steuer bleiben; nur Pressebericht gelesen.",
+    "sources": [
+     "Brussels Morning"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bali · festgelegt",
+    "headline": "Provinz-Mindestlohn steigt um 42,15 Prozent auf 4 559 287 Rupiah",
+    "text": "Die Mindestlöhne der Bezirke liegen darüber.",
+    "sources": [
+     "CNBC Indonesia",
+     "NusaBali"
+    ]
+   },
+   {
+    "kicker": "Januar · Spanien, Bilbao · beschlossen",
+    "headline": "Grundsteuer-Zuschlag für touristische Wohnungen, Abgabe bis 6,50 Euro pro Nacht in Bilbao",
+    "text": "Hier am 10. Dezember.",
+    "sources": [
+     "idealista",
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "Anfang Januar · München · beschlossen",
+    "headline": "Registrierungspflicht für Ferienwohnungen soll greifen",
+    "text": "Satzung vom Juli; Startdatum nicht bestätigt.",
+    "sources": [
+     "Onetz (dpa)"
+    ]
+   },
+   {
+    "kicker": "Anfang 2027 · Bern · beschlossen · neu",
+    "headline": "«Lex Airbnb» für die Altstadt mit 90 Nächten tritt frühestens in Kraft",
+    "text": "Nach einer Beschwerde blockiert gewesen.",
+    "sources": [
+     "Baublatt"
+    ]
+   },
+   {
+    "kicker": "Anfang 2027 · Luzern · Bilanz",
+    "headline": "Stadt wertet Plattformdaten zum Airbnb-Reglement aus",
+    "text": "Hier am 8. Dezember.",
+    "sources": [
+     "zentralplus"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Zürich · Frist",
+    "headline": "Gegenvorschlag zur Airbnb-Initiative",
+    "text": "Die Initiative zielt auf 90 Nächte im Jahr.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Verfahren",
+    "headline": "Wettbewerbskommission berät über Booking.com",
+    "text": "Verschoben vom 28. Dezember.",
+    "sources": [
+     "Protothema"
+    ]
+   },
+   {
+    "kicker": "20. Januar · Luzern · Initiative",
+    "headline": "Sammelfrist der SP-Initiative gegen Business-Apartments",
+    "text": "800 Unterschriften nötig.",
+    "sources": [
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "27. Januar · Booking.com · beschlossen · neu",
+    "headline": "Schnittstellen für Gästenachrichten werden als veraltet markiert, Abschaltung am 31. März",
+    "text": "Ersatz ist der Connectivity Notification Service.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU, Steiermark · Fristen",
+    "headline": "DAC7-Meldung der Plattformen für 2026; Ende der Petition gegen die höhere Nächtigungsabgabe",
+    "text": "DAC7-Datum aus der jährlichen Frist abgeleitet.",
+    "sources": [
+     "BDO",
+     "steiermark.biz"
+    ]
+   },
+   {
+    "kicker": "1. Quartal 2027 · Tirol · geplant",
+    "headline": "Registrierungspflicht nach EU-Verordnung",
+    "text": "Gesetzestext und Datum nicht veröffentlicht.",
+    "sources": [
+     "ÖHV (OTS)"
+    ]
+   },
+   {
+    "kicker": "1. Februar · Spanien · Frist · neu",
+    "headline": "Erste Abrechnung der Mehrwertsteuer auf kurze Vermietungen",
+    "text": "Siehe Kurz notiert.",
+    "sources": [
+     "Sur in English"
+    ]
+   },
+   {
+    "kicker": "Februar · Vrbo · beschlossen · neu",
+    "headline": "Aufenthaltsstandards: Check-in bis 16 Uhr, Check-out ab 10 Uhr, kein WLAN-Zuschlag",
+    "text": "Siehe Seite 1.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "Februar · Irland · beschlossen",
+    "headline": "Registrierungsnummer in jedem Inserat",
+    "text": "Registerfrist 31. Januar oder 2. Februar, je nach Quelle.",
+    "sources": [
+     "DETE (gov.ie)"
+    ]
+   },
+   {
+    "kicker": "15. Februar · Booking.com · beschlossen",
+    "headline": "Bewertungs-iFrame wird abgeschaltet",
+    "text": "Ersatz ist die Guest Review API.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "28. Februar · Slowakei · Frist",
+    "headline": "Bestehende Gastgeber müssen ins Register",
+    "text": "Ab 1. März keine Vermietung ohne Nummer.",
+    "sources": [
+     "AKMV"
+    ]
+   }
+  ],
+  "sources": [
+   "PHRI Bali",
+   "PHRI Denpasar (Warta Bali)",
+   "BPS",
+   "Bisnis Bali"
+  ],
+  "desk": [
+   "Tide",
+   "Compass"
+  ]
+ },
+ "links": [
+  {
+   "url": "https://partner.expediagroup.com/en-us/resources/blog/vrbo-host-guide",
+   "title": "Expedia Group: Vrbo Host Guide, Upcoming Vrbo Policy Changes"
+  },
+  {
+   "url": "https://skift.com/2026/12/10/vrbo-follows-airbnb-with-limits-on-checkout-chores-and-guest-penalties/",
+   "title": "Skift: Vrbo Follows Airbnb With Limits on Checkout Chores and Guest Penalties"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/vrbo-limits-checkout-chores-seperate-wifi-fees/",
+   "title": "Short Term Rentalz: Vrbo limits checkout chores and separate Wi-Fi fees"
+  },
+  {
+   "url": "https://www.aol.com/articles/vrbo-makes-big-changes-chores-173715000.html",
+   "title": "Daily Voice (via AOL): Vrbo Makes Big Changes To Chores At Checkout"
+  },
+  {
+   "url": "https://www.verbraucherzentrale.nrw/warnungen/hotel-oder-ferienunterkunft-gebucht-betrugsversuche-bei-whatsapp-und-anderen-messengern-127848",
+   "title": "Verbraucherzentrale NRW: Hotel oder Ferienunterkunft gebucht? Betrugsversuche bei WhatsApp"
+  },
+  {
+   "url": "https://www.viato.net/neuigkeiten/information-sicherheitsvorfall/",
+   "title": "Viato: Information zum Sicherheitsvorfall"
+  },
+  {
+   "url": "https://www.tageskarte.io/hotellerie/detail/viato-bestaetigt-abfluss-von-buchungsdaten-nach-cyber-angriff.html",
+   "title": "Tageskarte: Viato bestätigt Abfluss von Buchungsdaten nach Cyber-Angriff"
+  },
+  {
+   "url": "https://www.rosewoodhotels.com/en/cendyn-data-security-incident",
+   "title": "Rosewood: Cendyn Data Security Incident"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/booking-software-data-breaches-guest-phishing/",
+   "title": "Short Term Rentalz: Datenlecks bei Buchungssoftware (2. Dezember)"
+  },
+  {
+   "url": "https://www.eldiario.es/canariasahora/sociedad/gobierno-canario-vuelve-modificar-ley-viviendas-vacacionales-amplia-plazos-cumplir-requisitos_1_13727629.html",
+   "title": "Canarias Ahora: El Parlamento de Canarias vuelve a modificar la ley de viviendas vacacionales"
+  },
+  {
+   "url": "https://rtvc.es/convalidado-el-decreto-del-uso-turistico-de-las-viviendas-10-diciembre-2026/",
+   "title": "RTVC: Convalidado el decreto del uso turístico de las viviendas"
+  },
+  {
+   "url": "https://www.teneriffa-news.com/news/kanaren/kanaren-parlament-ferienwohnungen-brauchen-rauchmelder-frist-bis-ende-2027_1504499.html",
+   "title": "Teneriffa News: Kanaren-Parlament bestätigt Auflagen für Ferienwohnungen"
+  },
+  {
+   "url": "https://www.travolution.com/en/distribution/booking-com-wants-to-integrate-ai-into-support-for-its-partners",
+   "title": "Travolution: Booking.com wants to integrate AI into support for its partners"
+  },
+  {
+   "url": "https://wisevoter.com/world/2026/12/08/booking-holdings-agentic-tools-loyalty-investment",
+   "title": "Wisevoter: Booking Holdings Invests in Agentic Tools and Loyalty"
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/booking-holdings-stock-cfo-reaffirms-8-prozent-revenue-15-prozent-eps-goals/70657700",
+   "title": "AD HOC NEWS: Booking Holdings CFO reaffirms goals"
+  },
+  {
+   "url": "https://www.travelandtourworld.com/news/article/christmas-damage-fears-spark-hospitables-new-protection-for-holiday-rental-hosts/",
+   "title": "Travel And Tour World: Hospitable Protect"
+  },
+  {
+   "url": "https://www.guesty.com/pricing/",
+   "title": "Guesty: Pricing"
+  },
+  {
+   "url": "https://pricingsaas.com/companies/guesty/diffs/2026W50",
+   "title": "PricingSaaS: Guesty Pro 70+ channels"
+  },
+  {
+   "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/unterschleissheim-plant-zweckentfremdungssatzung-bis-zu-500-000-euro-bussgeld-94631323.html",
+   "title": "Merkur: Unterschleißheim plant Zweckentfremdungssatzung"
+  },
+  {
+   "url": "https://www.dimokratiki.gr/en/10-12-2026/vrachychronies-misthosis-erchete-nea-kya-gia-tous-elegchous-me-tachyteri-epivoli-prostimon/",
+   "title": "Dimokratiki: New joint ministerial decision on short-term rental inspections"
+  },
+  {
+   "url": "https://www.surinenglish.com/lifestyle/finance/costa-sol-homes-owned-from-abroad-the-20261202111852-nt.html",
+   "title": "Sur in English: Costa del Sol homes owned from abroad (gesponsert)"
+  },
+  {
+   "url": "https://skift.com/2026/12/10/google-wants-ai-to-book-trips-not-just-plan-them/",
+   "title": "Skift: Google Wants AI to Book Trips, Not Just Plan Them"
+  },
+  {
+   "url": "https://www.hotrec.eu/en/every-euro-matters-hotrec-s-first-takeaways-on-the-single-currency-package-agreement.html",
+   "title": "HOTREC: Every euro matters"
+  },
+  {
+   "url": "https://www.croatiaweek.com/croatia-tourism-2026-overnight-stays/",
+   "title": "Croatia Week: Croatia closes in on 100 million tourist overnight stays"
+  },
+  {
+   "url": "https://www.jejakkata.news/2026/12/10/buka-rute-bali-kuala-lumpur-transnusa-perluas-jaringan-internasional/",
+   "title": "Jejak Kata: TransNusa Bali–Kuala Lumpur"
+  },
+  {
+   "url": "https://wartabalionline.com/2026/12/09/okupansi-hotel-denpasar-saat-nataru-diprediksi-hanya-40-50-persen-phri-soroti-tiket-pesawat",
+   "title": "Warta Bali: Okupansi Hotel Denpasar saat Nataru 40–50 Persen"
+  },
+  {
+   "url": "https://bali.tribunnews.com/travel/610905/kesiapan-pariwisata-bali-sambut-libur-natal-tahun-baru-2027-phri-harap-kue-juga-dinikmati-rakyat",
+   "title": "Tribun Bali: Kesiapan Pariwisata Bali sambut Nataru"
+  },
+  {
+   "url": "https://diksimerdeka.com/2026/12/10/phri-proyeksi-okupansi-hotel-badung-capai-95-100-persen-pada-akhir-tahun",
+   "title": "Diksimerdeka: PHRI Proyeksi Okupansi Hotel Badung 95–100 Persen"
+  },
+  {
+   "url": "https://www.bisnisbali.com/2026/12/10/30377/pelemahan-rupiah-berpotensi-tekan-pelaku-pariwisata-di-bali",
+   "title": "Bisnis Bali: Pelemahan Rupiah berpotensi tekan pelaku pariwisata"
+  }
+ ],
+ "cover_date": "Freitag, 11. Dezember 2026"
+}
