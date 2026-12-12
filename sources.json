@@ -16,7 +16,7 @@
       "url": "https://news.airbnb.com",
       "lang": "en",
       "cadence": "weekly",
-      "status": "candidate"
+      "status": "active"
     },
     {
       "id": "source:booking-newsroom",
@@ -157,7 +157,7 @@
       "feed": "https://news.google.com/rss/search?q=Kurzzeitvermietung%20OR%20Airbnb%20Wien%20OR%20Tirol%20OR%20Salzburg%20OR%20Berlin%20OR%20M%C3%BCnchen%20OR%20Z%C3%BCrich%20OR%20Luzern%20when%3A2d&hl=de&gl=AT&ceid=AT:de",
       "lang": "de",
       "cadence": "daily",
-      "status": "candidate"
+      "status": "active"
     },
     {
       "id": "source:gnews-plattformen",

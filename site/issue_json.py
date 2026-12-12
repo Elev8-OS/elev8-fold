@@ -114,6 +114,10 @@ def main():
             if i < len(old.get("stories", [])):
                 s["score"] = old["stories"][i].get("score")
                 s["body"] = "\n\n".join(s["paragraphs"])
+                # keep fields the pages don't carry (e.g. desk, sources list from the run)
+                for k, v in old["stories"][i].items():
+                    if k not in s or s[k] in (None, [], ""):
+                        s[k] = v
         for s in data["stories"]:
             if isinstance(s.get("stat"), dict):
                 s["stat_text"] = s["stat"]["num"] + " " + s["stat"]["text"]
