@@ -84,5 +84,13 @@
    "seen_on": "v0.4.0"
   }
  ],
- "do_differently": "Still no calendar Sources (BFS/BPS release calendars, parlament.ch, IR pages); the week rests on graph events and search."
+ "do_differently": "Still no calendar Sources (BFS/BPS release calendars, parlament.ch, IR pages); the week rests on graph events and search.",
+ "website": "node web/build.js ok (3 week-ahead); after sync --push triggered Railway connect-service-source; version.json rebuilt 2026-12-13T03:52:33Z (latest daily stays 2026-12-11, week file via issues/2026-12-13-week.json)",
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y: remote end hung up"
+ }
 }
