@@ -1,0 +1,233 @@
+{
+ "title": "Elev8 Fold",
+ "place": "Zürich",
+ "kind": "Wochenvorschau",
+ "issued": "Sonntag, 13. Dezember 2026",
+ "week_label": "14. – 20. Dezember",
+ "lede": "Die Woche hat einen Knoten am 15. und 16. Dezember: Vrbo schaltet Rate Match für alle ein, die nicht abgemeldet sind, der Wirtschafts- und Sozialausschuss der EU stimmt über seine Kritik am Wohnungsgesetz ab, und in Bali läuft die 14-Tage-Frist des Provinzparlaments aus.",
+ "days": [
+  {
+   "date": "2026-12-14",
+   "items": []
+  },
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "title": "Vrbo Rate Match: letzter Tag für das Opt-out der Gastgeber",
+     "kind": "deadline",
+     "why": "Wer nicht abmeldet, ist ab dem 16. Dezember drin: Vrbo senkt dann den Preis automatisch, wenn dasselbe Objekt anderswo günstiger ist. Für Kunden, die Preise über PMS und Pricing-Tool steuern, entsteht eine zweite Preislogik ausserhalb ihrer Kontrolle."
+    },
+    {
+     "title": "IntelliHost und OwnerRez: Webinar zu KI im Revenue Management (Prompts, Konnektoren, Agenten)",
+     "kind": "other",
+     "why": "Klein, aber ein Zeichen: Ein PMS-Anbieter schult Gastgeber darauf, Pricing über KI-Agenten und Konnektoren zu steuern."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "title": "Vrbo Rate Match startet",
+     "kind": "other",
+     "why": "Nach den Aufenthaltsstandards ab Februar die zweite Regel, mit der Vrbo Gastgebern Spielraum nimmt. Für Kunden mit Direktbuchung und mehreren Kanälen zählt, wie Vrbo den günstigeren Preis findet."
+    },
+    {
+     "title": "EU-Wirtschafts- und Sozialausschuss: Plenum stimmt über die Stellungnahme zum Affordable Housing Act ab (bis 17. Dezember)",
+     "kind": "regulatory",
+     "why": "Die Fachgruppe sagt, das Gesetz gebe Städten in seiner jetzigen Form keine Handhabe gegen Kurzzeitvermietung. Die Stellungnahme ist nicht bindend, aber Parlament und Rat lesen sie."
+    },
+    {
+     "title": "Unterschleissheim: Stadtrat entscheidet über die Zweckentfremdungssatzung",
+     "kind": "regulatory",
+     "why": "Ferienvermietung ab acht Wochen im Jahr würde genehmigungspflichtig, Bussen bis 500 000 Euro. Der Bauausschuss war einstimmig dafür; ein weiterer Ort im Münchner Umland zieht nach."
+    },
+    {
+     "title": "Bali: Die 14-Tage-Frist der Kommission I des Provinzparlaments für fehlende Bewilligungen läuft aus",
+     "kind": "deadline",
+     "confirmed": false,
+     "why": "Das Datum ist aus der Anhörung vom 2. Dezember plus 14 Tage errechnet, kein Medium nennt es. Danach droht die Empfehlung an Satpol PP, Betriebe vorläufig zu schliessen."
+    },
+    {
+     "title": "OwnerRez: Fokus-Session zum eigenen MCP-Server",
+     "kind": "other",
+     "why": "Ein PMS öffnet seine Daten für KI-Assistenten über das Model Context Protocol. Das ist die Schnittstelle, über die Agenten künftig Buchungen und Preise lesen."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "items": []
+  },
+  {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "title": "Nusa Dua: Weihnachts- und Neujahrsfest des Betreibers ITDC auf Peninsula Island",
+     "kind": "other",
+     "why": "Auftakt der Festtagssaison im Süden Balis. ITDC projiziert laut Balitribune für den 20. Dezember bis 5. Januar 74 Prozent Auslastung, gestützt auf die Meldungen von 21 Hotels."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "items": []
+  },
+  {
+   "date": "2026-12-20",
+   "items": []
+  }
+ ],
+ "later": [
+  {
+   "date": "22. Dez.",
+   "title": "Madrid: Stadtrat stimmt über den Haushalt 2027 ab (die Sozialisten wollen darin eine Touristensteuer und eine Kontrolleinheit gegen illegale Ferienwohnungen)"
+  },
+  {
+   "date": "25. Dez.",
+   "title": "Bali: Ziel des Provinzparlaments für den Beschluss der Raperda «Pariwisata Berkualitas» mit Verbot von Verlustpreisen (Ziel, kein fester Termin)"
+  },
+  {
+   "date": "27. Dez. – 5. Jan.",
+   "title": "Bali: Spitze der Festtagssaison; PHRI Badung hofft auf 95 bis 100 Prozent, PHRI Denpasar erwartet 40 bis 50 Prozent"
+  },
+  {
+   "date": "31. Dez.",
+   "title": "Booking.com schaltet alte Content-API-Endpunkte ab (HDCN, HSN, HDI, Hausregeln); Hürth: Anmeldefrist Beherbergungssteuer; Spanien: Frist Modelo 210 für Nichtansässige"
+  },
+  {
+   "date": "1. Jan.",
+   "title": "Wien: Registrierungspflicht (WKVRG); Hamburg: Acht-Wochen-Regel ohne 50-Prozent-Ausnahme; Slowakei: Register; Finnland: 90-Tage-Grenze; Amsterdam: Touristensteuer 16 Prozent; Bettensteuern u.a. in Duisburg, Esslingen, Bielefeld, Neuss; Region Willisau: CHF 3.00 pro Nacht"
+  },
+  {
+   "date": "Januar",
+   "title": "Booking.com: Partner Division nimmt den Betrieb auf; München: Registrierungspflicht soll greifen"
+  },
+  {
+   "date": "4. Jan.",
+   "title": "Zürich: Frist für den Gegenvorschlag des Stadtrats zur Airbnb-Initiative; Tripadvisor: Alex Dichter wird Interim-Chef"
+  }
+ ],
+ "watch": [
+  {
+   "what": "Bali, nach dem 16. Dezember",
+   "signal": "Satpol PP schliesst Villen ohne Bewilligung vorläufig, oder Provinz oder Regentschaft verkünden eine eigene Frist. Eine blosse Empfehlung des Parlaments reicht nicht; ebenso zählt ein Beschluss der Raperda mit Registrierungs- oder Zählpflicht.",
+   "theses": [
+    "Bali-Registrierung greift"
+   ]
+  },
+  {
+   "what": "Vrbo Rate Match ab dem 16. Dezember",
+   "signal": "Eine Hilfeseite von Vrbo oder ein PMS-Anbieter sagt, in welchen Ländern Rate Match gilt und ob es über die API abschaltbar ist.",
+   "theses": []
+  },
+  {
+   "what": "PMS-Anbieter zum Jahresende",
+   "signal": "Eine Preis- oder Produktseite von Hostaway, Guesty, Hospitable, Lodgify oder Smoobu, die KI-Antworten im Standardplan ausweist, oder eine angekündigte Übernahme unter PMS-Anbietern.",
+   "theses": [
+    "KI-Gästeservice wird Standard",
+    "PMS-Konsolidierung"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "claim": "Zwischen dem 18.11.2026 und dem 30.06.2027 verkündet eine indonesische Behörde (national oder Provinz Bali) eine neue Frist oder Durchsetzungsmassnahme für Registrierung, Lizenz oder Steuer bei Villa- und Kurzzeitvermietungen in Bali, die ausdrücklich Online-Plattformen oder Betreiber betrifft.",
+   "p": 0.75,
+   "history": [
+    0.4,
+    0.7,
+    0.75
+   ],
+   "resolves": "2027-06-30",
+   "why": "Unverändert. Der Entwurf der Raperda sieht eine Zählung von Villen und Zimmern durch die Dorfvorsteher innert drei Monaten vor (7.12.); beschlossen ist nichts."
+  },
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "claim": "Bis zum 31.03.2027 bieten mindestens drei der grossen PMS-Anbieter (Hostaway, Guesty, Hospitable, Lodgify, Smoobu) eine allgemein verfügbare KI-Funktion für Gästenachrichten in ihren Standardplänen an, offiziell angekündigt auf der Produktseite oder im Newsroom.",
+   "p": 0.6,
+   "history": [
+    0.7,
+    0.6
+   ],
+   "resolves": "2027-03-31",
+   "why": "Unverändert. Hostfully bringt KI-Gästenachrichten als Zusatzmodul, nicht im Standardplan (9.12.); Hostfully gehört nicht zu den fünf der These."
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "claim": "Bis zum 30.06.2027 gibt mindestens ein grosser PMS- oder Channel-Manager-Anbieter für Kurzzeitvermietung eine Übernahme eines anderen PMS-Anbieters oder eine Übernahme durch einen grösseren Käufer öffentlich bekannt.",
+   "p": 0.6,
+   "history": [
+    0.45,
+    0.6
+   ],
+   "resolves": "2027-06-30",
+   "why": "Unverändert. Amadeus verhandelt laut Skift über IDeaS (8.12.); das ist Revenue-Management-Software für Hotels, kein PMS-Deal im Sinn der These."
+  }
+ ],
+ "record": {
+  "theses_resolved": 0,
+  "signals_published": 2,
+  "signals_confirmed": 0
+ },
+ "sources": [
+  {
+   "title": "Skift: Vrbo Will Auto-Enroll Hosts in New Rate Match Program",
+   "url": "https://skift.com/2026/12/03/vrbo-will-auto-enroll-hosts-in-new-rate-match-program/"
+  },
+  {
+   "title": "OwnerRez: December Webinars 2026",
+   "url": "https://ownerrez.com/blog/december-webinars-2026"
+  },
+  {
+   "title": "Wisevoter: EESC Section Adopts Opinion on EU Affordable Housing Act",
+   "url": "https://wisevoter.com/world/2026/12/07/eesc-opinion-eu-affordable-housing-act"
+  },
+  {
+   "title": "Merkur: Unterschleissheim plant Zweckentfremdungssatzung",
+   "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/unterschleissheim-plant-zweckentfremdungssatzung-bis-zu-500-000-euro-bussgeld-94631323.html"
+  },
+  {
+   "title": "atnews: Komisi I DPRD Bali gibt 14 Tage für Bewilligungen",
+   "url": "https://atnews.id/portal/news/36122/"
+  },
+  {
+   "title": "Balitribune: Nataru, Auslastung in Nusa Dua bei 74 Prozent erwartet",
+   "url": "https://balitribune.co.id/content/periode-nataru-okupansi-hotel-di-nusa-dua-diproyeksikan-capai-74-persen"
+  },
+  {
+   "title": "Shorttermrentalz: Madrid PSOE tourist tax and enforcement unit",
+   "url": "https://shorttermrentalz.com/news/madrid-psoe-tourist-tax-illegal-rental-enforcement-unit/"
+  },
+  {
+   "title": "Antara Bali: DPRD und Provinz beraten Raperda Pariwisata Berkualitas",
+   "url": "https://bali.antaranews.com/berita/420123/dprd-pemprov-bali-godok-muatan-rancangan-perda-pariwisata-berkualitas"
+  },
+  {
+   "title": "Diksimerdeka: PHRI Badung projiziert 95 bis 100 Prozent",
+   "url": "https://diksimerdeka.com/2026/12/10/phri-proyeksi-okupansi-hotel-badung-capai-95-100-persen-pada-akhir-tahun"
+  },
+  {
+   "title": "Warta Bali: PHRI Denpasar erwartet 40 bis 50 Prozent",
+   "url": "https://wartabalionline.com/2026/12/09/okupansi-hotel-denpasar-saat-nataru-diprediksi-hanya-40-50-persen-phri-soroti-tiket-pesawat"
+  },
+  {
+   "title": "Booking.com Connectivity: Deprecation and sunsetting",
+   "url": "https://developers.booking.com/connectivity/docs/deprecation-policy/deprecation-and-sunsetting"
+  },
+  {
+   "title": "Sur in English: Modelo 210 bis 31. Dezember",
+   "url": "https://www.surinenglish.com/lifestyle/finance/costa-sol-homes-owned-from-abroad-the-20261202111852-nt.html"
+  },
+  {
+   "title": "Stadt Wien: Registrierungspflicht ab 1. Januar 2027",
+   "url": "https://www.wien.gv.at/kontakt/wohnungen-kurzzeitvermietung-registrierungspflicht"
+  },
+  {
+   "title": "Stadt Zürich: Airbnb-Initiative gültig, Gegenvorschlag bis 4. Januar 2027",
+   "url": "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/03/volksinitiative-wohnraum-schuetzen-airbnb-und-business-apartments-regulieren-ist-gueltig.html"
+  }
+ ]
+}

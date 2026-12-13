@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-13",
+ "kind": "week-ahead",
+ "start": "2026-12-13T03:46:00Z",
+ "end": "2026-12-13T03:58:00Z",
+ "engine": "git submodule update --init engine worked",
+ "engine_version": "v0.4.0",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "installed",
+  "audio_extra": "installed",
+  "seconds": 36,
+  "hook_ran": true
+ },
+ "environment_cached": false,
+ "environment": "core_installed: installed (cached setup lacks packages; every run pays ~36 s); audio extra installed by hook; Kokoro voice 'martin' downloaded (326 MB) at synth",
+ "sync": {
+  "switched": "claude/eager-volta-xmp1n7 -> main",
+  "merged": [],
+  "conflicts": []
+ },
+ "replies": "none new (replies, answers, reactions: 0 with status new)",
+ "podcasts": "no podcast sources; nothing transcribed",
+ "calendar_sources": "none (no Source with kind calendar)",
+ "graph_events_window": [
+  "vrbo-rate-match-optout-2026-12-15",
+  "intellihost-ownerrez-ai-revenue-bootcamp-2026-12-15",
+  "vrbo-rate-match-live-2026-12-16",
+  "eesc-plenary-ten890-2026-12-16",
+  "unterschleissheim-stadtrat-zweckentfremdung-2026-12-16",
+  "dprd-bali-frist-perizinan-2026-12-16 (derived)",
+  "ownerrez-mcp-focus-session-2026-12-16",
+  "nusa-dua-christmas-new-year-celebration-2026-12-18",
+  "later: madrid budget 22.12, bali raperda target 25.12, booking content api sunset 31.12, 1.1. regulatory cluster, zh gegenvorschlag 4.1."
+ ],
+ "searches": [
+  "Airbnb/Booking/Expedia announcements 15-17 Dec -> none scheduled",
+  "Swiss STR votes Kantonsrat/Gemeinderat December -> none found (Geneva motion 5.11. already older)",
+  "DPRD Bali villa enforcement December -> nothing new since atnews 3.12.",
+  "EU Parliament Affordable Housing Act December vote -> none; EESC plenary 16-17 Dec confirmed (already in graph)",
+  "Registrierungspflicht/Beherbergungssteuer Stadtrat 17.12. -> nothing new",
+  "Wintersession Schlussabstimmungen 18.12. tourism -> MWST-Sondersatz Beherbergung already settled in Herbstsession (until 2031); not listed",
+  "Raperda Pariwisata Berkualitas paripurna December -> no plenary date found; 25.12 stays a target",
+  "Vrbo Rate Match 15/16 Dec -> confirmed by several outlets"
+ ],
+ "events_stored": [],
+ "corrections": [
+  "Dropped 'Schlussabstimmungen Wintersession, Budget inkl. Schweiz Tourismus' (last week's later list) - VAT special rate already final in autumn, no STR item found",
+  "Rate Match line: removed unverified claim that calendar rate stays unchanged (blog only)",
+  "Nusa Dua 74%: attributed to ITDC projection of 21 hotels, not 'the hotels'"
+ ],
+ "writes_refused": [],
+ "theses_week": {
+  "Bali-Registrierung greift": "0.75 -> 0.75",
+  "KI-Gästeservice wird Standard": "0.6 -> 0.6 (Hostfully add-on evidence against, not one of the five)",
+  "PMS-Konsolidierung": "0.6 -> 0.6"
+ },
+ "rules": {
+  "Vor dem Publizieren die gespeicherte Live-Version ganz lesen": "helpful",
+  "Seite Märkte und Ausblick: Termine als Event-Knoten sammeln": "helpful",
+  "Seitenbeschriftungen gleich deutsch schreiben": "not needed: engine v0.4.0 localises week labels from fold:lang"
+ },
+ "publish": "Artifact read (all 648 lines) then publish ok, version 24; check_issue --week ok; labels German without patching",
+ "capabilities": "data/pending_capabilities.json passed on publish; stored declaration now has assets; reply probe set/delete ok, view-level list empty; file deleted",
+ "issue_json": "issues/2026-12-13-week.json",
+ "audio": {
+  "seconds": 91.3,
+  "words": 204,
+  "took_s": 44.8,
+  "hints_applied": 5,
+  "pronunciations_applied": 0,
+  "remembered": 2,
+  "asset_id": "333686fef17af67243022010429a0f47",
+  "skipped_reason": null
+ },
+ "audio_retention": "audio collection held only today's doc; nothing deleted",
+ "problems": [
+  "speak.py check refuses the masthead 'Elev8' (digit); spoken as [Elevate Fold](en)"
+ ],
+ "engine_issues": [
+  {
+   "issue": "speak.py check counts the digit in a masthead such as 'Elev8' as a number to spell out; mastheads with digits need a workaround",
+   "seen_on": "v0.4.0"
+  }
+ ],
+ "do_differently": "Still no calendar Sources (BFS/BPS release calendars, parlament.ch, IR pages); the week rests on graph events and search."
+}
