@@ -2,7 +2,7 @@
  "kind": "issue",
  "date": "2026-12-14",
  "start": "2026-12-14T03:47:10Z",
- "end": null,
+ "end": "2026-12-14T04:08:08Z",
  "engine": "submodule (git submodule, present)",
  "engine_version": "v0.4.0",
  "session_start": {
@@ -209,8 +209,17 @@
  "theses": "no change (Bali-Registrierung 75, KI-Gästeservice 60, PMS-Konsolidierung 60); HomeToGo/GetAway does not count (GetAway not a PMS)",
  "translation": "Lingua: pages_en.html, bilingual.py ok",
  "publish": "artifact version 25, first attempt ok, no capabilities passed",
- "website": null,
- "audio": null,
+ "website": "connect-service-source triggered build after push; version.json shows latest 2026-12-14",
+ "audio": {
+  "seconds": 229.6,
+  "words": 495,
+  "took_s": 103.8,
+  "hints_applied": 19,
+  "pronunciations_applied": 0,
+  "remembered": 11,
+  "asset_id": "13da15a20804c070f92ce79b8c56fd3b",
+  "skipped_reason": null
+ },
  "problems": [
   "htr.ch timeout, stadt-nuernberg 403, vrmintel 500, wientourismus-b2b 404",
   "Courier Mail lockbox story unreadable via Google News; no second outlet",
@@ -220,5 +229,13 @@
   "event:muenchen-registrierung-start-2027-01 doubtful (Compass): check in dreaming run"
  ],
  "engine_issues": [],
- "do_differently": "Tell reporters explicitly not to use WebFetch; check the brief kicker against site/issue_json.py before drafting."
+ "do_differently": "Tell reporters explicitly not to use WebFetch; check the brief kicker against site/issue_json.py before drafting.",
+ "audio_retention": "1 doc (2026-12-13) within 14 days; nothing deleted",
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y: remote hung up"
+ }
 }
