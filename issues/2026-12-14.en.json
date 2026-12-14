@@ -1,0 +1,353 @@
+{
+ "stories": [
+  {
+   "kicker": "Regulation · Poland · EU regulation",
+   "headline": "Poland: President Nawrocki signs the short-term rental law, with a register, an ID number in every listing and ban zones from 2028",
+   "deck": "With the signature of 11 December, Poland implements the EU regulation on short-term rental data and goes beyond it: from 2028, homeowner associations, cooperatives and municipalities may ban rentals. When the first obligations apply depends on publication in the Journal of Laws; the editors have not yet found a date for that.",
+   "stat": {
+    "num": "407 : 24",
+    "text": "votes in the Sejm for the law on 8 October, with 9 abstentions; the Senate proposed 18 amendments on 6 November, which the Sejm adopted on 19 November (finwire, CEO Magazyn)"
+   },
+   "paragraphs": [
+    "What applies. The Presidential Chancellery announced the signature on 11 December; Superbiz, Money.pl, finwire and CEO Magazyn (11 and 12 December) rely on that and on the text of the law. Under it, publicly offered rental for under 30 days will count as an accommodation service, including for single apartments. Every property needs an ID number in the central register CWTON. The host must report the number to the platform before listing, and it must appear in every offer. Neighbours, associations and cooperatives can trigger inspections. After three violations of safety and public order within six months, a property is struck from the register. According to CEO Magazyn, fines run up to 50,000 zloty; the Senate changed the fine amounts, and the editors could not check the exact rule for platforms in the adopted version. Platforms have seven days to respond to a removal request.",
+    "What comes in 2028. From 1 January 2028, homeowner associations and cooperatives can ban short-term rental in their building; for cooperatives this requires more than 50 percent of those entitled to vote. Municipal councils can set ban zones at the mayor's request. After a ban, operators have six months to stop (Money.pl). The lawyer Maciej Boryczko of the firm Gessel estimates in CEO Magazyn that supply could fall by around 25 percent, in sought-after locations by up to half; that is an assessment, not a forecast by an authority.",
+    "What is open. Most obligations apply 14 days after publication in the Journal of Laws, Dziennik Ustaw; the editors could not confirm the publication by Monday morning. The version before the Senate, which a law firm described in October, is outdated: the municipal ban zones had been struck in summer and reinserted in September."
+   ],
+   "from_memory": "At the end of November, Poland was one of ten countries whose national parliaments challenged the choice of a regulation in the EU housing act (Affordable Housing Act) (Agence Europe). And the growth is there: according to Eurostat, nights booked via platforms in Poland rose by 8.9 percent in the second quarter of 2026, slightly faster than in Greece (8.3) and Italy (8.1) and clearly faster than in Germany (6.5).",
+   "my_read": "Poland shows how the EU regulation arrives in the member states: the register is the obligation from Brussels, Poland adds its own levers. The bans by homeowner associations and municipalities become possible from 2028, none has been decided yet; how far supply will fall is so far only one lawyer's estimate. For PMS, the ID obligation means one more registration number per listing and country, which must be there before publishing; Vienna and Slovakia require this from 1 January 2027. Beyond Poland, the pattern counts: owners in the building as decision-makers, not only the city.",
+   "sources": [
+    "Presidential Chancellery via Superbiz, Money.pl, finwire, CEO Magazyn",
+    "Dudkowiak",
+    "Agence Europe",
+    "Eurostat (Q2 2026)"
+   ]
+  },
+  {
+   "kicker": "PMS and guest data · Security",
+   "headline": "Data incidents and WhatsApp phishing: After Viato, the youth hostels in Rhineland-Palatinate and Premier Inn report incidents, Holidu too according to a guest notice",
+   "deck": "The series of data incidents around bookings now reaches youth hostels, a British hotel chain and, according to a guest notice passed on by a reader, the Munich holiday home portal Holidu. At the youth hostels, WhatsApp messages to guests followed; at Premier Inn, phishing has not so far been mentioned.",
+   "stat": {
+    "num": "40",
+    "text": "youth hostels are run by the affected DJH regional association Rhineland-Palatinate/Saarland; according to the DJH national association, the Berlin Ostkreuz youth hostel is also affected (heise online, 11 December)"
+   },
+   "paragraphs": [
+    "The youth hostels. Unknown parties attacked the booking system of the youth hostels in Rhineland-Palatinate and Saarland; online booking for these houses is restricted. The regional association confirmed the attack to heise online (11 December); SWR reported first, and according to Borncity the Tagesschau already on 4 December. Since then, fraudsters have been writing to guests on WhatsApp, demanding confirmation of the booking via a link and otherwise threatening loss of the reservation; some demand payments. The DJH national association limits the incident to this regional association; the central data centre in Detmold is not affected. Whether personal data was taken and how many guests are affected, the association does not say.",
+    "Premier Inn and Holidu. According to the IT blog Borncity (13 December), the British hotel chain Premier Inn (Whitbread, with houses in Germany) informed its guests on 11 December about a security incident: names, phone numbers, email addresses, hotel and stay data are affected, card data is not; stays from 14 December get new booking numbers. In the same post, Borncity quotes a notice on the Holidu website, linked by a reader: booking information was accessed without authorisation in a «am 6. Dezember 2026 entdeckten Cyberangriff», including name, email, phone number, travel dates, number of guests and total price, but not card, bank or ID data. This claim rests on a single source: the editors found no press release from Holidu and no second report. The reader received a WhatsApp message with real booking data after a booking via FeWo.de; whether it stems from this incident is the blogger's supposition. Whether the incident is connected to the attack on Secra Bookings in October is likewise open.",
+    "What many cases have in common is the sequence, not the software: the attackers get into booking systems or accounts, followed by messages to guests over a channel the business itself does not use. The youth hostels stress that they do not communicate via WhatsApp and do not ask for bank details before a stay."
+   ],
+   "from_memory": "On 2 December, the consultant Simon Lehmann named in Short Term Rentalz at least 13 providers with incidents since September 2026, including SuperControl, Guestline, Avantio, Secra Bookings, Medialog, OwnerRez, RMS Cloud and Temairazu. At the French hotel PMS Medialog, attackers copied around 135 GB of guest data from about 1,500 businesses, according to Clubic (7 October). Here on 11 December: the Freiburg provider Viato and the warning from the Verbraucherzentrale NRW.",
+   "my_read": "For Elev8 and its customers, what matters less is which provider is hit next than that guests must now distrust every message containing booking data. A PMS that demonstrably writes to guests over a fixed, announced channel and logs access to booking data thereby becomes a selling point. If the Holidu case is confirmed, then after Expedia's incident with FeWo-direkt and Vrbo in November, a second large intermediary of holiday apartments in the DACH region would be affected; the question of access rights of connected software then gets louder at platforms too.",
+   "sources": [
+    "heise online",
+    "Borncity",
+    "Short Term Rentalz",
+    "Clubic"
+   ]
+  },
+  {
+   "kicker": "PMS and platforms · HomeToGo",
+   "headline": "HomeToGo wants to take over GetAway entirely and names more room for acquisitions and the business with professional hosts as its goal",
+   "deck": "The holiday home group listed in Frankfurt, which has owned the Berlin PMS Smoobu since 2021, is buying the remaining 49 percent of the short-break provider GetAway. The deal itself does not concern rental software, the rationale does: more funds for acquisitions and for HomeToGo_PRO.",
+   "stat": {
+    "num": "€54 million",
+    "text": "enterprise value of GetAway in the deal, about 4.2 times expected adjusted EBITDA for 2026 (PhocusWire and Short Term Rentalz, 11 December)"
+   },
+   "paragraphs": [
+    "The deal. According to its own ad hoc announcement of 8 December, HomeToGo has a preliminary agreement under which HomeToGo GmbH will buy the remaining 49 percent of GetAway Group. HomeToGo has held 51 percent since January 2024, having paid 31 million euros for it according to PhocusWire. GetAway sells short trips with hotel and experiences in Germany, Austria and Switzerland (brands Kurzurlaub, Kurz-Mal-Weg, Kurzreisen, Beauty24) and, according to PhocusWire and Short Term Rentalz, expects 36 million euros in revenue and 13 million euros in adjusted EBITDA for 2026. The fixed price is around 23.6 million euros, mostly in cash, part in new HomeToGo shares, plus an earn-out on EBITDA for the years 2027 to 2030.",
+    "The financing. HomeToGo intends to pay the cash portion with up to 19 million euros from a top-up of its Nordic bond. The bondholders vote by 23 December in a written procedure. Signing and closing depend on the financing; HomeToGo expects it «in den kommenden Tagen»; the editors found no report of closing by Monday morning. Short Term Rentalz and PhocusWire (both 11 December) rely on the company's statements.",
+    "The rationale. HomeToGo cites full access to GetAway's cash flows, around 3.5 million euros in tax savings per year and additional funds for acquisitions and for HomeToGo_PRO, the division for professional hosts, to which Smoobu belongs."
+   ],
+   "from_memory": "The last acquisition among PMS providers that the editors have recorded was Guesty's purchase of the French PMS Smily (formerly BookingSync), completed on 17 September 2026 according to a Guesty press release. It raised the thesis “PMS consolidation” from 45 to 60 percent on 23 November.",
+   "my_read": "For the thesis “PMS consolidation”, this deal does not count: GetAway is a travel provider, not a PMS. More important is the sentence about acquisitions. With Smoobu, HomeToGo already owns a European PMS and now says publicly that it wants more funds for purchases and for the professional division. HomeToGo does not name a PMS as a target. For Elev8, that means: besides Guesty, there is a second well-funded buyer in Europe that can tie PMS customers to demand through its own marketplace. For the thesis, such a purchase would be a hit.",
+   "sources": [
+    "HomeToGo (ad hoc announcement)",
+    "Short Term Rentalz",
+    "PhocusWire",
+    "Guesty"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "AI and distribution · United Kingdom",
+   "headline": "Travel associations want AI booking agents placed under the package travel rules",
+   "text": "On 11 December, the associations ABTA and ABTOT asked the competition authority CMA and the business secretary to confirm that AI agents that book travel must comply with the Package Travel Regulations, that is, insolvency protection and pre-contractual information. The background, according to Wisevoter, is the launch of Meta's agent Muse in England. Anyone who lets agents onto their offering is likely to hear the same question about liability soon.",
+   "sources": [
+    "Wisevoter (after TRAVEL Extra)"
+   ]
+  },
+  {
+   "kicker": "AI in guest service · Smoobu",
+   "headline": "One third of Smoobu hosts want to spend more on AI and automation in 2027",
+   "text": "The Berlin PMS Smoobu (HomeToGo group) surveyed 823 hosts on its platform in 51 countries: 33 percent expect higher spending on AI and automation, 30 percent more properties, 29 percent renovations. A provider survey of its own customers, not a representative figure.",
+   "sources": [
+    "Travolution"
+   ]
+  },
+  {
+   "kicker": "AI distribution · Sandals",
+   "headline": "Sandals and Beaches show rooms, prices and availability in ChatGPT, booking takes place on their own website",
+   "text": "The app draws on the resort group's own data and redirects with «Book Now» to Sandals.com or Beaches.com, without payment in the chat. Sandals does not give usage figures. It is the same pattern as at Minor Hotels: own data, booking with the provider.",
+   "sources": [
+    "Breaking Travel News"
+   ]
+  },
+  {
+   "kicker": "AI in operations · dailypoint",
+   "headline": "Munich hotel CRM dailypoint launches an AI agent with its own MCP server",
+   "text": "Teams are meant to work with guest data by text or voice, for example creating target groups and newsletters; via the MCP server the system can be connected to Claude and ChatGPT. The pilot customer is Hospitality X; the press release gives no customer numbers.",
+   "sources": [
+    "Hotel-Online"
+   ]
+  },
+  {
+   "kicker": "AI search · Kayak",
+   "headline": "Kayak chief: comparing is “no mistake”, 30 percent of AI users start without a date and destination",
+   "text": "Peer Bueller said at the Adopt AI conference that AI belongs in discovery and in help with disruptions after booking, and that the choice stays with the human. He gave the 30 percent for users of Kayak AI.",
+   "sources": [
+    "Travolution"
+   ]
+  },
+  {
+   "kicker": "Prices · USA",
+   "headline": "Class action against Delta over allegedly personalised airfares via AI",
+   "text": "The suit filed in Georgia on 1 December accuses Delta of feeding customer profiles into pricing models from Fetcherr and Sabre. Delta denies setting prices individually by AI. For dynamic pricing in rentals, it is a gauge of how far personalised prices hold up legally.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Regulation · DAC7",
+   "headline": "Platforms report 2026 income by 31 January, also for managers outside the EU",
+   "text": "Hostaway reminds: platforms must deliver the reported data to hosts by then, managers outside the EU with properties in the EU are also covered, and after two reminders and 60 days, platforms must block an account or withhold payouts. Not a new rule, but a deadline that falls in seven weeks.",
+   "sources": [
+    "Hostaway"
+   ]
+  },
+  {
+   "kicker": "Regulation · Croatia",
+   "headline": "Croatia wants to raise the flat-rate tax per bed for private landlords in popular places",
+   "text": "According to News.at (APA), the minimum in the two strongest groups of places is to rise from 2027 from 100 to 150 euros and from 70 to 100 euros per bed. Parliament has not yet decided; new on the radar.",
+   "sources": [
+    "News.at"
+   ]
+  },
+  {
+   "kicker": "Regulation · Italy",
+   "headline": "Amalfi Charter: Ten municipalities on the Campania coast demand tools against the growth of holiday accommodation",
+   "text": "Amalfi, Capri, Positano, Sorrento and six more places asked in Rome, at a meeting of several ministries, for «proportionate» means for mayors. There is no rule or date.",
+   "sources": [
+    "inITALY"
+   ]
+  },
+  {
+   "kicker": "Platforms · Airbnb · unconfirmed",
+   "headline": "Australian newspaper reports an Airbnb update made lockbox codes visible",
+   "text": "The editors know only the headline from the Courier Mail; they found neither the text, a second report nor a statement from Airbnb. Which field was affected and whether Airbnb has fixed the error is open. For managers with lockboxes and smart locks, it is worth asking where access codes appear in the listing and in messages.",
+   "sources": [
+    "The Courier Mail (headline only)"
+   ]
+  },
+  {
+   "kicker": "Markets · USA",
+   "headline": "Hostfully index: Denver plus 23 percent, Breckenridge minus 23 percent",
+   "text": "The provider index compares typical rental revenue from August to October 2026 with the previous year in 20 US markets: 16 improved compared with July to September, only 10 earned more than a year earlier.",
+   "sources": [
+    "Hostfully"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Bali: The tourism office expects over 7 million foreigners for 2026, a villa manager with 60 properties bets on price rather than occupancy in 2027",
+  "deck": "Monday belongs to Bali. There have been no new official figures since Friday. New are an annual forecast from the tourism office, an estimate through November, a manager's view and figures on Indonesians' trips to Thailand. What stood here on Friday is only referenced.",
+  "stat": {
+   "num": "over 7 million",
+   "text": "foreign arrivals are expected by the tourism office Dispar Bali for 2026, after 6.95 million in 2025 (ANTARA Bali, 14 December)"
+  },
+  "paragraphs": [
+   "The forecasts. Through October, 5.85 million foreigners arrived according to BPS, 0.8 percent fewer than the year before (here on 11 December). The tourism office nonetheless expects over 7 million for the whole year, while the statistics office BPS spoke on 5 December of around 6.9 million (Kompas). The observer Trisno Nugroho puts January to November provisionally at 6.35 million in Bisnis Bali, without a source; Dispar had spoken on 8 December of around 6.4 million through early December (Balinetizen). Measured against the BPS figures through October, only around 0.5 million remained for November, after 0.61 million in October; whether the figures count the same is open. The largest markets through October according to ANTARA: Australia 1.47 million, China 500,322, India 435,665, United Kingdom 256,656, France 237,011. On domestic trips the sources contradict each other: BPS reported 22.7 million on 2 December (plus 2.9 percent), the hotel association PHRI gives plus 4.6 percent.",
+   "A manager. GenuineHost, a brand of Pramana Experience, manages 60 properties at the end of 2026 in Ubud, Kintamani, Canggu, Seminyak, Sanur and Nusa Penida, 37 of them villas. For 2027, according to SWA (13 December), the firm bets on yield quality and ADR rather than occupancy with discounts: dynamic pricing, more direct bookings, OTAs still for international guests. As risks it names operating costs, growing supply, price competition and airfares. It does not publish occupancy or ADR.",
+   "The neighbours. According to Skift, Indonesians search for Thailand more often but book less: through November, a good 700,000 travelled to Thailand, 23 percent fewer; the rupiah lost around 10 percent against the dollar in 2026. The editors read from this that some of these travellers are likely to stay in the country; Skift does not say that."
+  ],
+  "outlook": "For the festive days, Friday's expectations still hold: PHRI Badung hopes for 95 to 100 percent from 27 December to 5 January, Denpasar expects 40 to 50 percent; measured values come early January at the earliest. After that, costs weigh: from 1 January the province's minimum wage rises by 42.15 percent to 4,559,287 rupiah. If the provincial parliament passes the regulation on the tourism industry before 25 December as planned, the proposed ban on loss-making prices brings a rule that reaches directly into villa price-setting. Such a ban would limit occupancy through discounts, which GenuineHost wants to leave behind, for everyone. In March 2027, TransNusa opens the Bali–Darwin route; the airline does not name the exact day.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "15 December · Vrbo · Deadline",
+    "headline": "Last day to object to Rate Match",
+    "text": "After that, Vrbo automatically lowers prices from 16 January to the cheapest offer elsewhere.",
+    "sources": [
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "around 16 December · Bali · Threatened",
+    "headline": "Deadline of Commission I of the provincial parliament for missing permits",
+    "text": "Derived from «14 Tagen» from 2 December; no new report found since.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "16 December · Unterschleißheim · Decision",
+    "headline": "Town council decides on the misuse-of-housing bylaw, fines up to 500,000 euros",
+    "text": "Holiday rental from eight weeks a year would require a permit.",
+    "sources": [
+     "Merkur"
+    ]
+   },
+   {
+    "kicker": "16 and 17 December · EU · Opinion · Date unconfirmed",
+    "headline": "EESC plenary on the Affordable Housing Act",
+    "text": "The date comes from a report; the editors did not find it on the committee's site. Advisory, without legal effect for hosts.",
+    "sources": [
+     "Wisevoter"
+    ]
+   },
+   {
+    "kicker": "22 December · Madrid · Vote",
+    "headline": "2027 budget with the PSOE's motions on tourist tax and enforcement unit",
+    "text": "Here on 10 December.",
+    "sources": [
+     "Short Term Rentalz"
+    ]
+   },
+   {
+    "kicker": "before 25 December · Bali · Draft",
+    "headline": "Target date for the regulation on the tourism industry",
+    "text": "Ban on loss-making prices proposed, minimum tariff under review.",
+    "sources": [
+     "ANTARA Bali"
+    ]
+   },
+   {
+    "kicker": "End of December or January · Poland · Adopted · New",
+    "headline": "CWTON register and ID number in every listing",
+    "text": "Applies 14 days after publication in the Journal of Laws, date still open; bans by building associations and municipalities from 1 January 2028. See page 1.",
+    "sources": [
+     "Superbiz",
+     "Money.pl",
+     "finwire"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · Adopted",
+    "headline": "Old content API endpoints will be switched off",
+    "text": "Channel managers must have migrated; the reviews iFrame follows on 15 February.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna, Hamburg, Slovakia · Adopted",
+    "headline": "Registration number in the listing (Vienna, Slovakia), eight-week limit for rooms (Hamburg)",
+    "text": "Vienna with a transition period for existing listings until the end of March; in Slovakia, registration by 28 February.",
+    "sources": [
+     "City of Vienna",
+     "City of Hamburg",
+     "AKMV"
+    ]
+   },
+   {
+    "kicker": "1 January · Germany, Austria, Willisau · Adopted",
+    "headline": "New or higher levies per night",
+    "text": "Esslingen, Duisburg, Bielefeld and Neuss 3 euros, Hürth 2.50 euros (registration by 31 December), Lower Austria 3.10 euros, Willisau 3 francs; Carinthia with a new tourism law.",
+    "sources": [
+     "Cities, states and local press"
+    ]
+   },
+   {
+    "kicker": "1 January · Croatia · Proposed · New",
+    "headline": "Higher flat-rate tax per bed in the most popular places",
+    "text": "See In brief.",
+    "sources": [
+     "News.at"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · Adopted",
+    "headline": "Provincial minimum wage rises by 42.15 percent",
+    "text": "4,559,287 rupiah; the regencies Badung and Denpasar are above it.",
+    "sources": [
+     "CNBC Indonesia"
+    ]
+   },
+   {
+    "kicker": "4 January · City of Zürich · Deadline",
+    "headline": "City council presents the counter-proposal to the Airbnb initiative (90 nights)",
+    "text": "It determines how strictly short-term rental and business apartments are regulated.",
+    "sources": [
+     "City of Zürich"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · Session",
+    "headline": "Competition commission deliberates Booking.com's commitments",
+    "text": "Among other things on price parity; the session of 28 December was postponed.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20 January · City of Lucerne · Deadline",
+    "headline": "Collection deadline of the SP initiative against business apartments",
+    "text": "800 signatures needed.",
+    "sources": [
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · Deadline",
+    "headline": "DAC7 reporting by platforms for 2026",
+    "text": "See In brief.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1 and 2 February · Spain, Ireland · Deadline",
+    "headline": "First VAT return for holiday rental (Spain), registration with Fáilte Ireland (Ireland)",
+    "text": "In Spain 10 percent VAT, which platforms do not collect.",
+    "sources": [
+     "Sur in English",
+     "gov.ie"
+    ]
+   },
+   {
+    "kicker": "February · Vrbo · Adopted",
+    "headline": "Stay standards: check-in by 4 pm, no Wi-Fi surcharge, fewer departure duties",
+    "text": "Vrbo does not name the exact day.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "March · Tyrol, federal government · Proposed",
+    "headline": "Tyrol plans the registration obligation, the Federal Council its tourism strategy",
+    "text": "Both without a fixed date.",
+    "sources": [
+     "OTS (ÖHV)",
+     "htr.ch"
+    ]
+   }
+  ],
+  "sources": [
+   "ANTARA Bali",
+   "Bisnis Bali",
+   "Kompas",
+   "Balinetizen",
+   "NusaBali",
+   "SWA",
+   "Skift",
+   "Radar: graph and sources as stated"
+  ]
+ },
+ "theses": [],
+ "letter": "A quiet weekend for the platforms, a loud one for regulation: Poland has cast the regulation on short-term rental data into law as a further EU country, and goes further than most with bans by building associations. The data leaks at booking systems remain a topic; we deliberately print the Holidu case with the note that it rests on a single source, and are pursuing it further. On the Airbnb report about visible lockbox codes, the editors found only a headline. Questions and requests, please, in the reply field.",
+ "links": [],
+ "cover_date": "Monday, 14 December 2026",
+ "date": "2026-12-14",
+ "lang": "en"
+}

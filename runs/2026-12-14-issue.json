@@ -1,0 +1,224 @@
+{
+ "kind": "issue",
+ "date": "2026-12-14",
+ "start": "2026-12-14T03:47:10Z",
+ "end": null,
+ "engine": "submodule (git submodule, present)",
+ "engine_version": "v0.4.0",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "installed",
+  "audio_extra": "installed",
+  "seconds": 35,
+  "hook_ran": true
+ },
+ "environment_cached": false,
+ "headless_browser": "available; no source rescued by it this run",
+ "sync": {
+  "switched": {
+   "from": "claude/eager-volta-nyjc0j",
+   "to": "main"
+  },
+  "conflicts": []
+ },
+ "replies": "none new (ArtifactData query status==new: replies 0, answers 0, reactions 0)",
+ "sources": {
+  "read": 37,
+  "ok": 33,
+  "failed": [
+   {
+    "id": "source:htr",
+    "error": "ReadTimeout: HTTPSConnectionPool(host='www.htr.ch', port=443): Read timed out. (read timeout=25)"
+   },
+   {
+    "id": "source:stadt-nuernberg",
+    "error": "HTTP 403"
+   },
+   {
+    "id": "source:vrmintel",
+    "error": "HTTP 500"
+   },
+   {
+    "id": "source:wientourismus-b2b",
+    "error": "HTTP 404"
+   }
+  ],
+  "new_items": 343,
+  "undated_backlog_dropped": 482,
+  "podcasts": "none listed"
+ },
+ "items_ranked": 342,
+ "items_assigned": 30,
+ "reporters": {
+  "Atlas": "Airbnb lockbox codes (Courier Mail via Google News): no text, no second outlet, no Airbnb statement; Kayak CEO (Travolution); ABTA/ABTOT letter on AI agents (Wisevoter); Bored Panda chores rehash and Marriott/Prism skipped; name searches Airbnb, Booking.com: 0 hits",
+  "Lex": "Poland STR law signed 11.12. (Superbiz, Money.pl, finwire, CEO Magazyn, KarloBag relay; Sejm API stages); HOTREC newsletter + Kotthaus interview (low value); Luzern LZ no text; Amalfi Charter article only; open-web search nothing new 11-14 Dec; EESC 16-17 Dec date unverified on EESC site",
+  "Stack": "HomeToGo/GetAway (EQS ad-hoc primary, STRz, PhocusWire); Hostaway DAC7; Hostfully HTI; Hostaway revenue mgmt and PriceLabs calculator skipped; name searches PriceLabs 0, Hostaway 1 (changelog, not written), Guesty 1 (minor), Elev8 0 (node company:elev8 created)",
+  "Echo": "Smoobu survey (Travolution), Borncity roundup (Holidu, Jugendherbergen, Premier Inn), Skift Curacity sponsored, Skift Delta lawsuit, Sandals ChatGPT (Breaking Travel News), dailypoint AI agent (Hotel-Online)",
+  "Tide": "Bali: Antara Wamenpar (Dispar >7 Mio.), Bisnis Bali (Nugroho Jan-Nov 6,35 Mio., not BPS-consistent), SWA GenuineHost, Skift Indonesians/Thailand; DPRD/UMP and Imigrasi no text; no new BPS release",
+  "Compass": "radar.json 34 entries (1 new: Croatia flat tax); no signals due; no new early-signal candidates; flagged event:muenchen-registrierung-start-2027-01 as doubtful (cites Nürnberg article)"
+ },
+ "editor_added": [
+  "heise online: Jugendherbergen (article:heise-jugendherbergen-whatsapp-phishing-2026-12-11)"
+ ],
+ "web_searches": [
+  {
+   "q": "Bali DPRD Komisi I villa izin tenggat Desember 2026",
+   "found": "nothing new after 2 Dec hearing"
+  },
+  {
+   "q": "Holidu Cyberangriff Dezember 2026",
+   "found": "only Borncity, Trustpilot; heise on Jugendherbergen"
+  }
+ ],
+ "name_search": [
+  {
+   "entity": "company:airbnb",
+   "hits": 0,
+   "outcome": "generic pages only"
+  },
+  {
+   "entity": "company:booking-com",
+   "hits": 0,
+   "outcome": "generic pages only"
+  },
+  {
+   "entity": "company:pricelabs",
+   "hits": 0,
+   "outcome": "nothing new"
+  },
+  {
+   "entity": "company:hostaway",
+   "hits": 1,
+   "outcome": "changelog headlines (Dynamic Pricing 2.0, guest portal), not written"
+  },
+  {
+   "entity": "company:guesty",
+   "hits": 1,
+   "outcome": "auto-payments retirement, Pro 70+ channels; minor"
+  },
+  {
+   "entity": "company:elev8",
+   "hits": 0,
+   "outcome": "node created; no coverage"
+  }
+ ],
+ "candidates": [
+  {
+   "name": "Polen: Gesetz zur Kurzzeitvermietung unterschrieben",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 2,
+   "total": 11,
+   "result": "story (lead)",
+   "corroboration": "Lex: Superbiz, Money.pl, finwire, CEO Magazyn (all on Präsidialkanzlei communiqué = primary), Sejm API"
+  },
+  {
+   "name": "Datenvorfälle: Jugendherbergen, Premier Inn, Holidu",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 2,
+   "total": 8,
+   "result": "story; Holidu flagged single source",
+   "corroboration": "WebSearch Holidu: only Borncity + Trustpilot; heise (+SWR, Tagesschau) for Jugendherbergen"
+  },
+  {
+   "name": "HomeToGo kauft GetAway ganz",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 2,
+   "total": 8,
+   "result": "story",
+   "corroboration": "EQS ad-hoc primary (=2), STRz and PhocusWire echo it"
+  },
+  {
+   "name": "Airbnb lockbox codes visible",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 1,
+   "total": 7,
+   "result": "Kurz notiert, flagged unconfirmed (headline only)",
+   "corroboration": "Atlas: 3 searches, nothing"
+  },
+  {
+   "name": "ABTA/ABTOT AI agents letter",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 1,
+   "depth": 1,
+   "result": "Kurz notiert"
+  },
+  {
+   "name": "Smoobu survey",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 1,
+   "result": "Kurz notiert"
+  },
+  {
+   "name": "Sandals ChatGPT, dailypoint, Kayak, Delta, DAC7, Kroatien, Amalfi, Hostfully",
+   "result": "Kurz notiert"
+  },
+  {
+   "name": "patterns: BPS Bali / Bali arrivals",
+   "result": "Märkte und Ausblick (Bali Monday)"
+  },
+  {
+   "name": "GenuineHost Bali",
+   "result": "Märkte und Ausblick"
+  }
+ ],
+ "dossiers": {
+  "p1": [
+   "policy:pl-hotel-services-act-str-2026"
+  ],
+  "p2": [
+   "topic:booking-software-breaches-2026"
+  ],
+  "p3": [
+   "company:hometogo",
+   "company:getaway-group"
+  ]
+ },
+ "desk_check": "Proof: p1 origins all rest on Kanzlei communiqué (said so), Senate 'proposed' amendments, fines wording qualified (post-Senate amounts unverified), 'öffentlich angeboten', Eurostat comparison widened, Zürich/Luzern sentence removed; p2 headline/deck no longer imply phishing for Premier Inn, Holidu notice described as reader-linked page, Lehmann attribution, 'erstmals' removed (Expedia Nov incident); p3 EV/EBITDA attributed to PhocusWire/STRz, 'Frankfurter' and 'Steuergruppe' fixed, buyer-in-DACH claim softened; p5 rebuilt around new items, conflicting domestic figures flagged (BPS 22,7 Mio. +2,86 % vs PHRI +4,58 %), Dispar 6,4 Mio. added, 'Erwartungen' not 'Projektionen', inference marked; TOC aligned",
+ "rival_read": "Contra: register is a 'first stage' overstated, bans only possible from 2028, supply estimate one lawyer's -> My read sharpened (bans possible, none decided; estimate is one lawyer's). Contra's claim of no EU link was wrong (Superbiz quote links 2024/1028).",
+ "grounding_refusals": [],
+ "rules_counted": {
+  "helpful": [
+   "Seitenbeschriftungen gleich deutsch schreiben",
+   "Agenturmeldungen zählen als ein Ursprung",
+   "Seite Märkte und Ausblick: Termine als Event-Knoten sammeln",
+   "Agenten mit festen Namen einsetzen und in issues/<D>.json als desk vermerken",
+   "Jede Ausgabe auch auf Englisch, per site/bilingual.py",
+   "Unlesbare Treffer: Originalmeldung suchen",
+   "Vor dem Publizieren die gespeicherte Live-Version ganz lesen",
+   "Einmal zitierte Medien als citation anlegen",
+   "Umfangreichere Ausgabe: breiter lesen, Kurz notiert füllen"
+  ],
+  "harmful": []
+ },
+ "signals": {
+  "published": [],
+  "checked": "none due"
+ },
+ "theses": "no change (Bali-Registrierung 75, KI-Gästeservice 60, PMS-Konsolidierung 60); HomeToGo/GetAway does not count (GetAway not a PMS)",
+ "translation": "Lingua: pages_en.html, bilingual.py ok",
+ "publish": "artifact version 25, first attempt ok, no capabilities passed",
+ "website": null,
+ "audio": null,
+ "problems": [
+  "htr.ch timeout, stadt-nuernberg 403, vrmintel 500, wientourismus-b2b 404",
+  "Courier Mail lockbox story unreadable via Google News; no second outlet",
+  "Brief kicker 'In Kürze' not recognised by site/issue_json.py (expects 'Kurz notiert'); renamed",
+  "Compass used WebFetch once (RUN.md says never)",
+  "radar.json UMP entry said +4,2 % (graph event text); page uses +42,15 % per CNBC Indonesia",
+  "event:muenchen-registrierung-start-2027-01 doubtful (Compass): check in dreaming run"
+ ],
+ "engine_issues": [],
+ "do_differently": "Tell reporters explicitly not to use WebFetch; check the brief kicker against site/issue_json.py before drafting."
+}
