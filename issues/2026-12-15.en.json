@@ -1,0 +1,342 @@
+{
+ "stories": [
+  {
+   "kicker": "Regulation · Vienna · Court",
+   "headline": "Vienna: Administrative Court takes away one of the city's arguments against short-term rentals in subsidised old buildings, according to Die Presse",
+   "deck": "Money from a basic renovation (Sockelsanierung) does not count as housing subsidy within the meaning of the building code. That removes one reason Vienna has used to refuse exemption permits for short-term rentals. The report rests on a single source; the editors did not find the ruling itself.",
+   "stat": {
+    "num": "45 %",
+    "text": "of the 1,322 applications for an exemption permit for short-term rentals were approved by Vienna's building police in 2026, as of the end of November according to profil (profil, 29 November)"
+   },
+   "paragraphs": [
+    "The case. A limited company (GmbH) applied to the city administration for an exemption permit to rent out an old-building flat short-term. In a city-subsidised basic renovation, the flat had been merged from two category D flats into one category A flat. The city administration and the Vienna Administrative Court saw in this the «Errichtung» of a flat with housing subsidy funds; in that case a permit is ruled out. The Administrative Court (VwGH) sees it differently, according to Die Presse (Benedikt Kommenda, 14 December): funds for a basic renovation are not housing subsidy funds within the meaning of the Vienna building code. The administrative court must review the application anew.",
+    "What remains. In residential zones a permit remains ruled out. Without a permit, only one's own primary residence may be rented out, for at most 90 days a year; a limited company may not even do that. So the ruling does not open a door for everyone; it only takes one argument away from the city in the case of renovated old buildings.",
+    "What is open. The editors found the case number, date and reasoning of the ruling neither in the legal information system RIS nor at the VwGH. The full text of Die Presse is behind a paywall; the editors read a short version and the summary on Beloud, which relies on Die Presse. There is no second, independent report so far, and no statement from the city."
+   ],
+   "from_memory": "The city tightened its rules in the autumn: on 20 October the state parliament passed an amendment to the building code under which, when a building is rezoned for accommodation use, at least 80 percent of the usable floor area in the building must remain residential; it applies to applications since mid-October. From 1 January 2027 the registration requirement is added (ORF Wien, DFZ, Stadt Wien). A court also ruled the other way in 2026, but between private parties: in March the Supreme Court sided with the Airbnb hosts in a dispute among co-owners of the Triiiple towers in Vienna-Erdberg; profil also points out that the owners had agreed to this when they bought (profil, 29 November).",
+   "my_read": "A single remand on a detail question, from a single source: the ruling takes one argument away from the city in the case of subsidised old-building renovations, nothing more. Whether it has an effect beyond the individual case depends on how many rejected applications failed on the subsidy question; nobody says, and the low approval rate can have many reasons. The framework stays narrow: residential zones, 90 days, consent of co-owners. For managers in Vienna it matters more that from January every unit needs a registration number and that the city made the rezoning of whole buildings harder with the October amendment. This ruling changes nothing about the direction of Viennese policy; it only shows that its justifications must hold up in court in the detail.",
+   "sources": [
+    "Die Presse (via short version)",
+    "Beloud",
+    "profil",
+    "ORF Wien",
+    "DFZ",
+    "Stadt Wien"
+   ]
+  },
+  {
+   "kicker": "Distribution · Google · AI search",
+   "headline": "Google writes down what websites need for AI answers: no llms.txt, no special markup, but the opt-in in Search Console",
+   "deck": "An official guide from Google Search Central, last updated on 2 December according to Hospitality.today, answers how a website appears in AI Overviews and in AI Mode. The answer is unspectacular, and that is exactly the point: classic search, plus a switch.",
+   "stat": {
+    "num": "0",
+    "text": "new files, markups or Markdown versions are needed, according to Google, to appear in the AI features of search; Google Search does not use llms.txt (Google Search Central)"
+   },
+   "paragraphs": [
+    "What Google writes. The AI features of search rest on the same ranking systems as normal search: they pull pages from the index (retrieval-augmented generation) and issue parallel queries for this. A page must be indexed and eligible for a snippet. One condition is added: a website must be included in the generative AI features in Search Console, otherwise it does not appear there. LLMS.txt files, special markup or Markdown are not needed, and structured data is not required for AI search either, but remains useful for rich results. For products and local businesses Google names Merchant Center feeds and business profiles. This can be measured with a separate performance report on generative AI features in Search Console.",
+    "What Hospitality.today adds. According to the trade outlet (13 December), the setting is called «Search generative AI» and has been new since 31 August; websites are included by default, and anyone who excludes them loses the traffic from AI answers. Charbel Sarkis of Google said at the Skift forum in Abu Dhabi on 9 December that what counts are detailed product feeds with good images and a fast, well-built website. For agents that book on behalf of users, Google's guide points to a separate guide for agent-friendly websites and to the Universal Commerce Protocol (UCP), which is still being developed."
+   ],
+   "from_memory": "Since 27 August, travellers in the US can book hotels in Google's AI Mode, through ten launch partners, five online travel agencies and five chains. For everyone else the route is via UCP; its rules for accommodation provided in the draft that the hotel's payment provider accepts Google's tokens and that the first version books only one room (Hospitality.today, 25 November). Here on 11 December: according to Google, more than half of Europeans plan trips with AI, but under 1 percent book there.",
+   "my_read": "For direct-booking sites of holiday flats this means: anyone who wants to appear in Google's AI answers needs no new AI files, but indexable pages and the right switch in Search Console; whether a business profile also helps holiday flats the guide does not say, the editors consider it plausible. Vendors who sell hosts «AI visibility» through llms.txt have Google against them, at least for Google's search. Google still lets people book in AI only through partners and UCP, though, and those so far are online travel agencies and chains. A website that is found is not yet a channel through which an agent books. For a provider of host websites such as Elev8, the difference between the two lies exactly in this gap.",
+   "sources": [
+    "Google Search Central",
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "Markets · Bali",
+   "headline": "Bali in November: 501,775 foreign visitors, only Australians and Russians are growing",
+   "deck": "According to the Bali Tourism Board, just under 1 percent more foreign guests came in November than a year ago. Eight of the ten largest markets shrank. The figure is provisional and rests on a single source; the official BPS figure from the statistics office comes in early January.",
+   "stat": {
+    "num": "29.2 %",
+    "text": "of all foreign arrivals in Bali in November came from Australia, up from 25.1 percent in November 2025 (Bali Tourism Board via NusaBali, 15 December)"
+   },
+   "paragraphs": [
+    "The numbers. 501,775 foreign arrivals in November, 4,928 or 0.99 percent more than in November 2025 (496,847), reports NusaBali citing the Bali Tourism Board (BTB). Australia rose by 17.68 percent to 146,571, Russia by 29.48 percent to 22,176, making it the fourth-largest market. In the minus: South Korea 27.91 percent (from 26,015 to 18,754), Malaysia 16.42 percent, France 9.45, Singapore 9.14, the US 8.34, India 7.09, the UK 5.53 and China 2.25 percent. The BTB chairman Ida Bagus Agung Partha Adnyana urges spreading markets more broadly and measuring success by length of stay and spending, not by heads.",
+    "What explains the number. Adding the BTB figure to the 5,845,504 arrivals BPS reported for January to October gives 6,347,279. Exactly this figure was cited on Sunday by the observer Trisno Nugroho in Bisnis Bali for January to November, noted here yesterday as a figure without a source; presumably he did the same calculation, so his figure is not a second source. BPS and BTB do not necessarily count the same way; the tourism office spoke on 8 December of around 6.4 million by early December. For the more than 7 million the tourism office expects for 2026, Bali would need, by this calculation, a good 650,000 arrivals in December; that is the editors' calculation, not a forecast.",
+    "Around the holidays. For the second year in a row Badung is dispensing with an official fireworks display on New Year's Eve, the tourism office citing a lack of budget; private celebrations remain possible (NusaBali). The vice-chair of the provincial parliament, Kresna Budi, supports the 42 percent higher minimum wage from January (here yesterday) but demands lower taxes for businesses in return (Tirto, 7 December); that has not been decided."
+   ],
+   "from_memory": "From January to October, according to BPS, 5,845,504 foreigners came, 0.8 percent fewer than the year before; Australia led with 1,469,497 arrivals, 7.8 percent more (ANTARA, 1 December). In October alone Australia grew by only 0.4 percent to 165,763, according to BPS; in November it jumps to plus 17.7 percent, according to BTB.",
+   "my_read": "Bali is not growing, it is shifting. Almost all of the growth comes from Australia and Russia, while the neighbouring Asian markets and the US give way. For villa managers this means: more guests with a short journey and the holiday rhythm of the southern hemisphere, more Russian-speaking enquiries, less demand from Korea and Singapore. Together with the higher minimum wage from January, this argues against growth through occupancy and for the line that managers such as GenuineHost are already announcing, according to SWA (here yesterday): yield per night instead of nights at any price. If BPS confirms the figure in January, the annual target of 7 million can hardly be reached; the editors already consider it unlikely today.",
+   "sources": [
+    "NusaBali (citing Bali Tourism Board)",
+    "Bisnis Bali",
+    "ANTARA Bali",
+    "Tirto",
+    "SWA"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Platforms · AI agents",
+   "headline": "AI agents book at the online travel agencies, and nothing is paid for it yet",
+   "text": "Meta's Muse and Google's AI Mode book rooms from the inventory of Booking.com and Expedia without the traveller seeing their sites. According to Bernstein, no fees are currently payable to the platforms for this. Zuckerberg wants a percentage, Expedia chief Ariane Gorin says the terms will be «worked out», Booking chief Glenn Fogel expects «some sort of economic relationship». AI referrals account for under 1 percent of room nights at Booking.com. Muse books only prepaid rooms and cannot change or cancel; customer service stays with the travel agency.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Platforms · AI agents",
+   "headline": "The assistant Instinct books hotels from Booking.com and Expedia by text message",
+   "text": "Users in the US can book hotels worldwide through the AI assistant, including in group chats; the integrations were built together with both travel agencies. There are no tools for other developers yet.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Platforms · Meta",
+   "headline": "Muse: Accor gets only the reservation, the conversation stays with Meta",
+   "text": "According to Skift, Meta passes on to Accor neither the conversation history nor any further preferences of the guest. Payment in the chat and sign-up for loyalty programmes are under construction. Trivago is extending its price comparison in Muse to France, Germany and Spain; the PMS Cloudbeds is to connect independent hotels in the US in the first quarter of 2027. Muse itself was covered here on 9 December.",
+   "sources": [
+    "Hospitality.today (citing Skift)"
+   ]
+  },
+  {
+   "kicker": "Platforms · Vrbo, Airbnb",
+   "headline": "Vrbo sells the first two search slots to hosts, Airbnb sees a billion in it",
+   "text": "Since 1 September Vrbo has been selling the top two search slots worldwide as sponsored listings. Airbnb chief Brian Chesky has described sponsored listings as a path to a billion dollars in revenue. For managers, visibility thus becomes an item that can be paid for.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Platforms · Airbnb",
+   "headline": "Airbnb: 35 percent of hotel guests also booked a flat within a year",
+   "text": "The figure comes from Airbnb's quarterly statement of November; how many of them would have booked anyway, Airbnb does not say. An unnamed hotel operator pays Airbnb around 13 percent commission, according to Skift; hotel guests receive up to 15 percent as credit toward a later Airbnb stay. The commission rests on a single, anonymous source.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Platforms · Airbnb",
+   "headline": "Airbnb checks New Year's Eve bookings in six countries for parties, DACH is not included",
+   "text": "In the US, Canada, the UK, France, Italy and Australia, Airbnb blocks risky bookings of whole properties over New Year's Eve or steers guests to private rooms and hotels. A year ago this deterred almost 49,500 people; in 2025, 0.03 percent of reservations led to a party report. The year-round screening runs worldwide.",
+   "sources": [
+    "Airbnb Newsroom"
+   ]
+  },
+  {
+   "kicker": "Dynamic pricing · PriceLabs",
+   "headline": "PriceLabs sells two new add-ons for 1 dollar each per listing and month",
+   "text": "According to the price tracker PricingSaaS, «Booking Surge Protection» and last-minute prices by time of day were added on 14 December; the add-on for additional syncs per day was dropped. The editors did not check this on PriceLabs' own site.",
+   "sources": [
+    "PricingSaaS"
+   ]
+  },
+  {
+   "kicker": "AI in distribution · Amex",
+   "headline": "American Express recommends hotels by AI from its cardholders' spending",
+   "text": "Wishlist Builder (for all adult cardholders) and Trip Explorer (for Platinum in the US) recommend properties from over 3,400 hotels in its own programmes in 116 countries, based on card data that hotels do not see. Card spending at Fine Hotels properties rose by almost 50 percent in the third quarter, according to Amex. Holiday flats are not included.",
+   "sources": [
+    "Skift",
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "PMS · RMS Cloud",
+   "headline": "RMS connects PMS and booking engine with Sojern's ad campaigns",
+   "text": "Clicks from ads and emails land on the property's own booking page, and bookings are attributed to the campaign in RMS; the offer applies to RMS customers worldwide (announcement of 9 December). Direct booking with measured advertising impact thus becomes part of the PMS.",
+   "sources": [
+    "Sojern"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Switzerland: Mountain railways and Switzerland Tourism report good winter bookings, holiday flats remain the problem child",
+  "deck": "Tuesday belongs to Switzerland. There have been no new official figures since 7 December; the first FSO estimate for hotels in November is still pending. New is the winter announcement from Switzerland Tourism and Seilbahnen Schweiz of 3 December. What stood here on 1 and 8 December is only referred to.",
+  "stat": {
+   "num": "−9 %",
+   "text": "overnight stays in holiday flats in the third quarter of 2026, to 2.0 million, while camping and group accommodation grew; January to September minus 8.9 percent to 5.7 million (FSO via AWP/SDA, 24 November)"
+  },
+  "paragraphs": [
+   "The numbers. Hotels reached 25.2 million overnight stays in summer (May to October), 0.2 percent more; domestic guests plus 1.5 percent, foreign guests minus 0.9 percent, Asia minus 9.2 percent. Graubünden grew by 5.8 percent, Bern by 1.5 and Geneva by 0.9 percent; Zürich lost 1.6, Valais 2.6 and Basel 2.9 percent. October alone: plus 1.6 percent to 3.5 million (FSO via Moneycab, 7 December). For the winter, KOF expects 18.7 million overnight stays (minus 0.1 percent), BAK Economics 18.9 million (plus 0.9 percent), both close to the record winter of 2025/26 (here on 1 December).",
+   "New from 3 December. According to a Switzerland Tourism survey from the end of October, bookings are good in the mountains and cities, especially where Switzerland, Europe and North America are the main markets; the US is strong. Brakes are geopolitics and energy prices for guests from Asia and the Gulf states, and everywhere the ever shorter booking windows. Day passes for adults cost on average 2.3 percent more this winter, season passes the same as the year before. A ski day actually paid for cost on average 37.60 francs in 2025/26 (sample of 39 lift operators). Artificial snowmaking secures 54 percent of the slopes. This is an industry survey, not a measurement. The editors found no figures on short-term rentals in Switzerland for October or November."
+  ],
+  "outlook": "For the winter, the next thing that counts is the first FSO estimate for November. If the good bookings are confirmed, the mountain regions benefit; the cities depend more on guests from Asia and the Gulf states. In January the Lauberhorn race in Wengen (15 to 17 January) and the WEF in Davos (18 to 22 January) follow, in Wengen a known peak week, in Davos a fixed date in landlords' calendars. Short booking windows push pricing decisions later. On rules, Switzerland is calm, but not silent: when the Zürich city council presents its counter-proposal to the Airbnb initiative (90 nights) by 4 January, it will be clear how strictly the largest city wants to regulate short-term rentals and business apartments. Bern can bring its Lex Airbnb for the old town into force in early 2027 at the earliest, and in Lucerne the signature-collection period for the SP initiative against business apartments runs until 20 January. That holiday flats lag behind on demand while the rules in the cities get stricter is the tension that shapes this market in winter.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "15 December · Vrbo · Deadline",
+    "headline": "Last day to object to Rate Match",
+    "text": "From tomorrow, 16 December, Vrbo automatically lowers prices to the cheapest offer elsewhere. Correction: yesterday this wrongly said 16 January.",
+    "sources": [
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "around 16 December · Bali · threatened",
+    "headline": "Deadline set by Commission I of the provincial parliament for missing permits",
+    "text": "Derived from «14 days» from 2 December; no new report found since.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "16 December · Unterschleißheim · Decision",
+    "headline": "City council decides on the misuse-of-housing bylaw, fines up to 500,000 euros",
+    "text": "Holiday rental of eight weeks a year or more would require a permit.",
+    "sources": [
+     "Merkur"
+    ]
+   },
+   {
+    "kicker": "16 and 17 December · EU · Session",
+    "headline": "EESC plenary on the Affordable Housing Act",
+    "text": "The committee's 610th plenary on 16 and 17 December is confirmed; the committee's page does not say that opinion TEN/890 is on it. Advisory, with no legal effect for hosts.",
+    "sources": [
+     "EESC",
+     "Wisevoter"
+    ]
+   },
+   {
+    "kicker": "22 December · Madrid · Vote",
+    "headline": "2027 budget with the PSOE's motions on tourist tax and an enforcement unit",
+    "text": "Here on 10 December.",
+    "sources": [
+     "Short Term Rentalz"
+    ]
+   },
+   {
+    "kicker": "before 25 December · Bali · Draft",
+    "headline": "Target date for the regulation on the tourism sector",
+    "text": "Ban on loss-making prices proposed, minimum rate under review.",
+    "sources": [
+     "ANTARA Bali"
+    ]
+   },
+   {
+    "kicker": "End of December or January · Poland · passed",
+    "headline": "CWTON register and ID number in every listing",
+    "text": "Signed on 11 December, takes effect 14 days after publication in the Journal of Laws; publication is not yet confirmed (one portal gives 1 January 2027 instead). Bans by homeowner associations and municipalities from 1 January 2028.",
+    "sources": [
+     "Superbiz",
+     "Money.pl",
+     "finwire"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · passed",
+    "headline": "Old Content API endpoints are switched off",
+    "text": "Channel managers must have migrated; the reviews iFrame follows on 15 February.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna, Hamburg, Slovakia, Finland · passed",
+    "headline": "Registration number in the listing (Vienna, Slovakia), eight-week limit for rooms (Hamburg), 90-day limit (Finland)",
+    "text": "Vienna with a transition period for existing listings until the end of March; in Slovakia, registration by 28 February.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "AKMV"
+    ]
+   },
+   {
+    "kicker": "1 January · Germany, Austria, Willisau, Amsterdam · passed",
+    "headline": "New or higher levies per night",
+    "text": "Esslingen, Duisburg, Bielefeld and Neuss 3 euros, Hürth 2.50 euros (registration by 31 December), Lower Austria 3.10 euros, Willisau 3 francs; Carinthia with a new tourism act; Amsterdam raises the tourist tax from 12 to 16 percent.",
+    "sources": [
+     "Cities, states and local press"
+    ]
+   },
+   {
+    "kicker": "1 January · Croatia · proposed",
+    "headline": "Higher flat-rate tax per bed in the most popular places",
+    "text": "The minimum in the two strongest groups of places is to rise from 100 to 150 and from 70 to 100 euros per bed; parliament has not yet decided.",
+    "sources": [
+     "News.at"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · passed",
+    "headline": "Provincial minimum wage rises by 42.15 percent",
+    "text": "4,559,287 rupiah; the regencies Badung and Denpasar are above it.",
+    "sources": [
+     "CNBC Indonesia"
+    ]
+   },
+   {
+    "kicker": "Early January · Munich · passed · new",
+    "headline": "Registration requirement for holiday flats",
+    "text": "According to the social affairs department, it is to take effect by early January at the latest; the city does not give an exact date.",
+    "sources": [
+     "dpa via Marktspiegel"
+    ]
+   },
+   {
+    "kicker": "4 January · City of Zürich · Deadline",
+    "headline": "City council presents the counter-proposal to the Airbnb initiative (90 nights)",
+    "text": "It determines how strictly short-term rentals and business apartments are regulated.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · Session",
+    "headline": "Competition commission deliberates on Booking.com's commitments",
+    "text": "Among other things on price parity; the session of 28 December was postponed.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20 January · City of Lucerne · Deadline",
+    "headline": "Signature-collection deadline for the SP initiative against business apartments",
+    "text": "800 signatures needed.",
+    "sources": [
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · Deadline",
+    "headline": "DAC7 reporting by platforms for 2026",
+    "text": "Managers outside the EU with properties in the EU are also covered; platforms must deliver the reported data to hosts by then.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1 and 2 February · Spain, Ireland · Deadline",
+    "headline": "First VAT return for holiday rentals (Spain), registration with Fáilte Ireland (Ireland)",
+    "text": "In Spain 10 percent VAT, which the platforms do not collect.",
+    "sources": [
+     "Sur in English",
+     "gov.ie"
+    ]
+   },
+   {
+    "kicker": "February · Vrbo · passed",
+    "headline": "Stay standards: check-in by 4 pm, no Wi-Fi surcharge, fewer departure chores",
+    "text": "Vrbo does not give the exact day.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "March · Tyrol, federal government · proposed",
+    "headline": "Tyrol plans the registration requirement, the Federal Council its tourism strategy",
+    "text": "Both without a fixed date.",
+    "sources": [
+     "OTS (ÖHV)",
+     "htr.ch"
+    ]
+   }
+  ],
+  "sources": [
+   "FSO via Moneycab, AWP/SDA",
+   "Switzerland Tourism and Seilbahnen Schweiz via Swiss-Press",
+   "KOF",
+   "Radar: graph and sources as stated"
+  ]
+ },
+ "theses": [],
+ "letter": "A thin day, and we say so openly: two of the three stories rest on a single source each. The editors know the Vienna ruling only from Die Presse and the Bali figure only from the Tourism Board; both still lead, because they matter to managers in Vienna and on Bali, and we will keep checking both as soon as the ruling appears in the RIS and BPS reports in January. Google's guide, by contrast, is the original document. One correction: Vrbo lowers prices with Rate Match from 16 December, so from tomorrow, not from 16 January as the radar here said yesterday; today is the last day to object. Questions and wishes, please, in the reply field.",
+ "links": [],
+ "cover_date": "Tuesday, 15 December 2026",
+ "date": "2026-12-15",
+ "lang": "en"
+}

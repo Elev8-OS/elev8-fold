@@ -1,0 +1,260 @@
+{
+ "kind": "issue",
+ "date": "2026-12-15",
+ "start": "2026-12-15T03:47:11Z",
+ "end": null,
+ "engine": "submodule (already initialised)",
+ "engine_version": "v0.4.0",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "installed",
+  "audio_extra": "installed",
+  "seconds": 34,
+  "hook_ran": true
+ },
+ "environment_cached": false,
+ "headless_browser": "available (not needed for a rescue today)",
+ "sync": {
+  "switched": {
+   "from": "claude/eager-volta-xax9ue",
+   "to": "main"
+  },
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 30,
+  "ok": 27,
+  "failed": [
+   {
+    "id": "source:stadt-nuernberg",
+    "error": "HTTP 403"
+   },
+   {
+    "id": "source:vrmintel",
+    "error": "HTTP 500"
+   },
+   {
+    "id": "source:wientourismus-b2b",
+    "error": "HTTP 404"
+   }
+  ],
+  "new_items": 339,
+  "undated_backlog_dropped": 316
+ },
+ "items_ranked": 339,
+ "items_assigned": 47,
+ "reporters": {
+  "Atlas": "Airbnb NYE anti-party (Airbnb newsroom, six countries, 49,500 deterred); Instinct x Booking/Expedia (Skift); Skift 'Booking no longer the business' (Airbnb 35 % hotel-first, ~13 % commission anon.); Skift AI agents/OTAs (no fees yet, <1 % referrals, Vrbo sponsored listings); Ixigo-Yatra. TravelMole washing-up: no original, skipped. Edited graph/edges.jsonl by hand to undo mis-targeted invalidations (two stray invalidated duplicates remain).",
+  "Lex": "Die Presse VwGH Sockelsanierung (teaser via headtopics + Beloud relay; 1 origin; no RIS decision found); EESC 610th plenary 16-17 Dec confirmed, TEN/890 not named; Unterschleißheim unchanged; Copenhagen, Maui, Lofoten, Heute skipped; 4 open-web searches nothing new.",
+  "Stack": "Evolve fee wording/guarantee (PricingSaaS, low); RMS x Sojern (release 9 Dec); PriceLabs add-ons (PricingSaaS); hospitalitynet 403s skipped; no PMS deal news.",
+  "Echo": "Amex AI hotel tools (Hospitality.today, 2nd origin to Skift); Google AI optimization guide (primary) + Hospitality.today; Accor/Meta Muse data angle; HFTP blueprint skipped (403, generic). Mis-invalidated and restored one Amex edge.",
+  "Tide": "Swiss: ST/SBS winter release 3 Dec (new); BFS figures already in graph; no Swiss STR data found. Bali: BTB November arrivals via NusaBali (501,775, +0.99 %), Badung no fireworks, Tirto DPRD tax demand.",
+  "Compass": "radar.json 20 entries (new: München registration 'spätestens Anfang Januar' via dpa/Marktspiegel; EESC confirmed; Finland/Amsterdam merged); created event:pl-str-law-in-force-14-days-after-publication; needed a nudge to finish (was waiting on its own background work)."
+ },
+ "editor_added": [
+  "Corroboration searches (VwGH, Bali November, Muse fees)",
+  "deleted wrong duplicate edge e:7b8a0fa376f49957 (Google launch dated 2025-08-31)"
+ ],
+ "web_searches": 3,
+ "name_search": "not today (Monday only)",
+ "candidates": [
+  {
+   "c": "Wien VwGH Sockelsanierung (Die Presse)",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 2,
+   "total": 8,
+   "corroboration": "WebSearch extended: only Presse relays (headtopics, Beloud); RIS/VwGH no decision",
+   "result": "story (min_stories fill, single report flagged)"
+  },
+  {
+   "c": "Google AI optimization guide",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 2,
+   "total": 8,
+   "corroboration": "primary document (Google Search Central) + Hospitality.today",
+   "result": "story"
+  },
+  {
+   "c": "Bali November arrivals (BTB via NusaBali)",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 3,
+   "total": 8,
+   "corroboration": "WebSearch extended: no second outlet, BPS November not yet out; Bisnis Bali 6,347,279 = BPS Jan-Oct + BTB Nov (not independent)",
+   "result": "story (min_stories fill, single report flagged)"
+  },
+  {
+   "c": "AI agents & OTA fees (Skift)",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 3,
+   "total": 7,
+   "corroboration": "WebSearch: no published Meta rate; Zuckerberg 'paid by businesses' printed 10 Dec",
+   "result": "in brief"
+  },
+  {
+   "c": "Airbnb NYE anti-party",
+   "impact": 1,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 1,
+   "total": 7,
+   "result": "in brief"
+  },
+  {
+   "c": "Instinct/Booking/Expedia",
+   "impact": 1,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 1,
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "c": "Vrbo sponsored listings",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 1,
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "c": "Airbnb hotels 35 %",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 2,
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "c": "PriceLabs add-ons",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 1,
+   "total": 6,
+   "result": "in brief"
+  },
+  {
+   "c": "Amex AI hotels",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 1,
+   "depth": 1,
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "c": "RMS x Sojern",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 1,
+   "total": 4,
+   "result": "in brief"
+  },
+  {
+   "c": "Muse/Accor data angle",
+   "impact": 1,
+   "novelty": 1,
+   "origins": 0,
+   "depth": 2,
+   "total": 4,
+   "result": "in brief"
+  },
+  {
+   "c": "Swiss winter ST/SBS",
+   "result": "Märkte und Ausblick"
+  },
+  {
+   "c": "Evolve fees, Ixigo-Yatra, Maui, Copenhagen, Lofoten",
+   "result": "skipped (low relevance or unreadable)"
+  }
+ ],
+ "dossiers": {
+  "p1": [
+   "policy:vwgh-sockelsanierung-keine-wohnbaufoerderung-2026",
+   "policy:wien-bauordnung-129-1a-ausnahmebewilligung",
+   "policy:wkvrg"
+  ],
+  "p2": [
+   "topic:google-ai-search-visibility-guidance",
+   "project:google-ucp-lodging"
+  ],
+  "p3": [
+   "topic:bali-wisman-november-2026",
+   "topic:bali-foreign-arrivals-2026"
+  ]
+ },
+ "desk_check": "Proof: 15 fixes applied: p1 headline softened (no 'lässt zu'), OGH case was private (city not party), 80 % rule = all Nutzflächen, applies since mid-Oct (ORF/DFZ added); Vrbo Rate Match is 16 Dec not 16 Jan (yesterday's radar wrong, correction printed); BFS 14:00/22 Dec dates untraceable, dropped; p3 'Samstag'->'Sonntag', Nugroho sum not independent, untraceable Korea claim dropped, SWA added; p2 'neu seit 31.8.' moved to Hospitality.today; instructions in p5 outlook made descriptive.",
+ "rival_read": "Contra: My read on p1 overstated ('second loss for the city'; 'nothing announced' wrong). Rewritten as a narrow single case; direction of Vienna policy unchanged.",
+ "translation": "Lingua: pages_en.html, bilingual.py OK; spot-checked headlines and correction.",
+ "grounding_refusals": [],
+ "rules_counted": [
+  {
+   "rule": "Agenturmeldungen zählen als ein Ursprung",
+   "count": "helpful"
+  },
+  {
+   "rule": "Unlesbare Treffer: Originalmeldung suchen",
+   "count": "helpful"
+  },
+  {
+   "rule": "Vor dem Publizieren die gespeicherte Live-Version ganz lesen",
+   "count": "helpful"
+  },
+  {
+   "rule": "Seitenbeschriftungen gleich deutsch schreiben",
+   "count": "helpful"
+  },
+  {
+   "rule": "Agenten mit festen Namen einsetzen und in issues/<D>.json als desk vermerken",
+   "count": "helpful"
+  },
+  {
+   "rule": "Jede Ausgabe auch auf Englisch, per site/bilingual.py",
+   "count": "helpful"
+  },
+  {
+   "rule": "Seite Märkte und Ausblick: Termine als Event-Knoten sammeln",
+   "count": "helpful"
+  }
+ ],
+ "signals": "none published; none due",
+ "theses": "no moves",
+ "publish": {
+  "artifact_version": "1797307608-390e",
+  "check_issue": "ok: 7 pages"
+ },
+ "website": null,
+ "audio": null,
+ "problems": [
+  "stadt-nuernberg 403, vrmintel 500, wientourismus-b2b 404 (again)",
+  "Reporters (Tide, Stack) lost facts: several REPORTED edges with same src/rel/dst/valid_from overwrote each other (edge identity), figures kept only in article text",
+  "Atlas edited graph/edges.jsonl by hand to repair invalidations; Echo mis-invalidated an edge and restored it",
+  "Compass stalled waiting on its own background work until nudged",
+  "Yesterday's radar printed Vrbo Rate Match as 16 January (correct: 16 December); corrected today",
+  "Clock in the container stayed near 03:49 UTC for the whole run; start/end times unreliable"
+ ],
+ "engine_issues": [
+  {
+   "issue": "graph.py upsert: several facts with the same src, rel, dst and valid_from but different quotes/figures (e.g. one source REPORTED several numbers on one topic) collapse into one edge, the last write wins silently; reporters lose figures. Either key on quote too or warn on overwrite.",
+   "seen_on": "v0.4.0"
+  }
+ ],
+ "do_differently": "Tell reporters to give each figure its own topic node or distinct props when one source reports several numbers; tell reporters never to edit graph/*.jsonl by hand; give Compass a hard deadline."
+}

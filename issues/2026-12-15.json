@@ -1,0 +1,641 @@
+{
+ "number": 24,
+ "date": "2026-12-15",
+ "stories": [
+  {
+   "kicker": "Regulierung · Wien · Gericht",
+   "headline": "Wien: Verwaltungsgerichtshof nimmt der Stadt ein Argument gegen Kurzzeitvermietung in geförderten Altbauten, laut Die Presse",
+   "deck": "Geld aus einer Sockelsanierung zählt nicht als Wohnbauförderung im Sinn der Bauordnung. Damit fällt ein Grund weg, mit dem Wien Ausnahmebewilligungen für Kurzzeitvermietung verweigert hat. Die Meldung beruht auf einer einzigen Quelle; das Erkenntnis selbst fand die Redaktion nicht.",
+   "stat": {
+    "num": "45 %",
+    "text": "der 1322 Anträge auf Ausnahmebewilligung für Kurzzeitvermietung hat die Wiener Baupolizei 2026 bewilligt, Stand laut profil Ende November (profil, 29. November)"
+   },
+   "paragraphs": [
+    "Der Fall. Eine GmbH beantragte beim Magistrat eine Ausnahmebewilligung, um eine Altbauwohnung kurzzeitig zu vermieten. Die Wohnung war bei einer von der Stadt geförderten Sockelsanierung aus zwei Wohnungen der Kategorie D zu einer der Kategorie A zusammengelegt worden. Magistrat und Verwaltungsgericht Wien sahen darin die «Errichtung» einer Wohnung mit Wohnbaufördermitteln; dann ist eine Bewilligung ausgeschlossen. Der Verwaltungsgerichtshof (VwGH) sieht das laut Die Presse (Benedikt Kommenda, 14. Dezember) anders: Fördermittel für eine Sockelsanierung sind keine Wohnbaufördermittel im Sinn der Wiener Bauordnung. Das Verwaltungsgericht muss den Antrag neu prüfen.",
+    "Was bleibt. In Wohnzonen bleibt eine Bewilligung ausgeschlossen. Ohne Bewilligung darf nur der eigene Wohnsitz vermietet werden, höchstens 90 Tage im Jahr; eine GmbH darf nicht einmal das. Das Urteil öffnet also keine Tür für alle, es nimmt der Stadt nur ein Argument bei sanierten Altbauten.",
+    "Was offen ist. Geschäftszahl, Datum und Begründung des Erkenntnisses fand die Redaktion weder im Rechtsinformationssystem RIS noch beim VwGH. Der Volltext der Presse steht hinter einer Bezahlschranke; gelesen hat die Redaktion eine Kurzfassung und die Zusammenfassung auf Beloud, die sich auf die Presse stützt. Einen zweiten, unabhängigen Bericht gibt es bisher nicht, auch keine Stellungnahme der Stadt."
+   ],
+   "from_memory": "Die Stadt hat im Herbst nachgeschärft: Der Landtag beschloss am 20. Oktober eine Novelle der Bauordnung, nach der bei der Umwidmung in Beherbergungsstätten mindestens 80 Prozent der Nutzflächen im Gebäude Wohnungen bleiben müssen; sie gilt für Anträge seit Mitte Oktober. Ab 1. Jänner 2027 kommt die Registrierungspflicht dazu (ORF Wien, DFZ, Stadt Wien). Ein Gericht entschied 2026 auch anders herum, aber zwischen Privaten: Im März gab der Oberste Gerichtshof im Streit unter Miteigentümern der Triiiple-Türme in Wien-Erdberg den Airbnb-Vermietern recht; profil verweist zudem darauf, dass die Eigentümer beim Kauf zugestimmt hatten (profil, 29. November).",
+   "my_read": "Ein einzelner Rückverweis in einer Detailfrage, aus einer einzigen Quelle: Das Urteil nimmt der Stadt ein Argument bei geförderten Altbausanierungen, mehr nicht. Ob es über den Einzelfall hinaus wirkt, hängt davon ab, wie viele abgelehnte Anträge an der Förderfrage scheiterten; das sagt niemand, und die tiefe Bewilligungsquote kann viele Gründe haben. Der Rahmen bleibt eng: Wohnzonen, 90 Tage, Zustimmung der Miteigentümer. Für Verwalter in Wien zählt mehr, dass ab Jänner jede Einheit eine Registriernummer braucht und die Stadt mit der Novelle vom Oktober die Umwidmung ganzer Häuser erschwert hat. An der Richtung der Wiener Politik ändert dieses Urteil nichts; es zeigt nur, dass ihre Begründungen vor Gericht im Detail halten müssen.",
+   "sources": [
+    "Die Presse (via Kurzfassung)",
+    "Beloud",
+    "profil",
+    "ORF Wien",
+    "DFZ",
+    "Stadt Wien"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 0,
+    "depth": 2
+   },
+   "body": "Der Fall. Eine GmbH beantragte beim Magistrat eine Ausnahmebewilligung, um eine Altbauwohnung kurzzeitig zu vermieten. Die Wohnung war bei einer von der Stadt geförderten Sockelsanierung aus zwei Wohnungen der Kategorie D zu einer der Kategorie A zusammengelegt worden. Magistrat und Verwaltungsgericht Wien sahen darin die «Errichtung» einer Wohnung mit Wohnbaufördermitteln; dann ist eine Bewilligung ausgeschlossen. Der Verwaltungsgerichtshof (VwGH) sieht das laut Die Presse (Benedikt Kommenda, 14. Dezember) anders: Fördermittel für eine Sockelsanierung sind keine Wohnbaufördermittel im Sinn der Wiener Bauordnung. Das Verwaltungsgericht muss den Antrag neu prüfen.\n\nWas bleibt. In Wohnzonen bleibt eine Bewilligung ausgeschlossen. Ohne Bewilligung darf nur der eigene Wohnsitz vermietet werden, höchstens 90 Tage im Jahr; eine GmbH darf nicht einmal das. Das Urteil öffnet also keine Tür für alle, es nimmt der Stadt nur ein Argument bei sanierten Altbauten.\n\nWas offen ist. Geschäftszahl, Datum und Begründung des Erkenntnisses fand die Redaktion weder im Rechtsinformationssystem RIS noch beim VwGH. Der Volltext der Presse steht hinter einer Bezahlschranke; gelesen hat die Redaktion eine Kurzfassung und die Zusammenfassung auf Beloud, die sich auf die Presse stützt. Einen zweiten, unabhängigen Bericht gibt es bisher nicht, auch keine Stellungnahme der Stadt.",
+   "desk": [
+    "Lex"
+   ],
+   "stat_text": "45 % der 1322 Anträge auf Ausnahmebewilligung für Kurzzeitvermietung hat die Wiener Baupolizei 2026 bewilligt, Stand laut profil Ende November (profil, 29. November)"
+  },
+  {
+   "kicker": "Vertrieb · Google · KI-Suche",
+   "headline": "Google schreibt auf, was Websites für KI-Antworten brauchen: kein llms.txt, kein Spezial-Markup, aber die Freigabe in der Search Console",
+   "deck": "Ein offizieller Leitfaden von Google Search Central, laut Hospitality.today zuletzt am 2. Dezember aktualisiert, beantwortet, wie eine Website in den Übersichten mit KI und im KI-Modus erscheint. Die Antwort ist unspektakulär, und genau darin liegt sie: klassische Suche, plus ein Schalter.",
+   "stat": {
+    "num": "0",
+    "text": "neue Dateien, Markups oder Markdown-Versionen braucht es laut Google, um in den KI-Funktionen der Suche zu erscheinen; llms.txt nutzt die Google Suche nicht (Google Search Central)"
+   },
+   "paragraphs": [
+    "Was Google schreibt. Die KI-Funktionen der Suche beruhen auf denselben Ranking-Systemen wie die normale Suche: Sie holen Seiten aus dem Index (Retrieval-Augmented Generation) und stellen dazu parallele Anfragen. Eine Seite muss indexiert und für ein Snippet geeignet sein. Dazu kommt eine Bedingung: Eine Website muss in der Search Console in die generativen KI-Funktionen einbezogen sein, sonst erscheint sie dort nicht. LLMS.txt-Dateien, spezielles Markup oder Markdown sind nicht nötig, und auch strukturierte Daten sind für die KI-Suche nicht erforderlich, bleiben aber für Rich-Ergebnisse sinnvoll. Für Produkte und lokale Unternehmen nennt Google Merchant-Center-Feeds und Unternehmensprofile. Messen lässt sich das mit einem eigenen Leistungsbericht zu generativen KI-Funktionen in der Search Console.",
+    "Was Hospitality.today ergänzt. Laut dem Branchendienst (13. Dezember) heisst die Einstellung «Search generative AI» und ist sie neu, seit dem 31. August; standardmässig sind Websites eingeschlossen, wer sie ausschliesst, verliert den Verkehr aus den KI-Antworten. Charbel Sarkis von Google sagte am Skift-Forum in Abu Dhabi am 9. Dezember, es zählten detaillierte Produkt-Feeds mit guten Bildern und eine schnelle, gut gebaute Website. Für Agenten, die im Auftrag von Nutzern reservieren, verweist Googles Leitfaden auf einen eigenen Leitfaden für agentenfreundliche Websites und auf das Universal Commerce Protocol (UCP), das noch entwickelt wird."
+   ],
+   "from_memory": "Seit dem 27. August können Reisende in den USA im KI-Modus von Google Hotels buchen, über zehn Startpartner, fünf Online-Reisebüros und fünf Ketten. Für alle anderen führt der Weg über UCP; dessen Regeln für Unterkünfte sahen im Entwurf vor, dass der Zahlungsdienstleister des Hotels Googles Tokens akzeptiert und die erste Version nur ein Zimmer bucht (Hospitality.today, 25. November). Hier am 11. Dezember: Laut Google plant mehr als die Hälfte der Europäer Reisen mit KI, gebucht wird dort unter 1 Prozent.",
+   "my_read": "Für Direktbuchungsseiten von Ferienwohnungen heisst das: Wer in Googles KI-Antworten vorkommen will, braucht keine neuen KI-Dateien, sondern indexierbare Seiten und den richtigen Schalter in der Search Console; ob ein Unternehmensprofil auch Ferienwohnungen hilft, sagt der Leitfaden nicht, die Redaktion hält es für naheliegend. Anbieter, die Gastgebern «KI-Sichtbarkeit» über llms.txt verkaufen, haben damit zumindest für Googles Suche Google gegen sich. Buchen lässt Google in der KI aber weiter nur über Partner und UCP, und dort sind bisher Online-Reisebüros und Ketten. Eine Website, die gefunden wird, ist noch kein Kanal, über den ein Agent bucht. Für einen Anbieter von Gastgeber-Websites wie Elev8 liegt der Unterschied zwischen beiden genau in dieser Lücke.",
+   "sources": [
+    "Google Search Central",
+    "Hospitality.today"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 2
+   },
+   "body": "Was Google schreibt. Die KI-Funktionen der Suche beruhen auf denselben Ranking-Systemen wie die normale Suche: Sie holen Seiten aus dem Index (Retrieval-Augmented Generation) und stellen dazu parallele Anfragen. Eine Seite muss indexiert und für ein Snippet geeignet sein. Dazu kommt eine Bedingung: Eine Website muss in der Search Console in die generativen KI-Funktionen einbezogen sein, sonst erscheint sie dort nicht. LLMS.txt-Dateien, spezielles Markup oder Markdown sind nicht nötig, und auch strukturierte Daten sind für die KI-Suche nicht erforderlich, bleiben aber für Rich-Ergebnisse sinnvoll. Für Produkte und lokale Unternehmen nennt Google Merchant-Center-Feeds und Unternehmensprofile. Messen lässt sich das mit einem eigenen Leistungsbericht zu generativen KI-Funktionen in der Search Console.\n\nWas Hospitality.today ergänzt. Laut dem Branchendienst (13. Dezember) heisst die Einstellung «Search generative AI» und ist sie neu, seit dem 31. August; standardmässig sind Websites eingeschlossen, wer sie ausschliesst, verliert den Verkehr aus den KI-Antworten. Charbel Sarkis von Google sagte am Skift-Forum in Abu Dhabi am 9. Dezember, es zählten detaillierte Produkt-Feeds mit guten Bildern und eine schnelle, gut gebaute Website. Für Agenten, die im Auftrag von Nutzern reservieren, verweist Googles Leitfaden auf einen eigenen Leitfaden für agentenfreundliche Websites und auf das Universal Commerce Protocol (UCP), das noch entwickelt wird.",
+   "desk": [
+    "Echo"
+   ],
+   "stat_text": "0 neue Dateien, Markups oder Markdown-Versionen braucht es laut Google, um in den KI-Funktionen der Suche zu erscheinen; llms.txt nutzt die Google Suche nicht (Google Search Central)"
+  },
+  {
+   "kicker": "Märkte · Bali",
+   "headline": "Bali im November: 501 775 Ausländer, fast nur Australier und Russen wachsen",
+   "deck": "Laut dem Bali Tourism Board kamen im November knapp 1 Prozent mehr ausländische Gäste als vor einem Jahr. Acht der zehn grössten Märkte schrumpften. Die Zahl ist vorläufig und beruht auf einer einzigen Quelle; die amtliche Zahl des Statistikamts BPS kommt Anfang Januar.",
+   "stat": {
+    "num": "29,2 %",
+    "text": "aller ausländischen Ankünfte in Bali kamen im November aus Australien, nach 25,1 Prozent im November 2025 (Bali Tourism Board via NusaBali, 15. Dezember)"
+   },
+   "paragraphs": [
+    "Die Zahlen. 501 775 ausländische Ankünfte im November, 4928 oder 0,99 Prozent mehr als im November 2025 (496 847), meldet NusaBali nach Angaben des Bali Tourism Board (BTB). Australien legte um 17,68 Prozent auf 146 571 zu, Russland um 29,48 Prozent auf 22 176 und ist damit viertgrösster Markt. Im Minus: Südkorea 27,91 Prozent (von 26 015 auf 18 754), Malaysia 16,42 Prozent, Frankreich 9,45, Singapur 9,14, die USA 8,34, Indien 7,09, Grossbritannien 5,53 und China 2,25 Prozent. Der BTB-Vorsitzende Ida Bagus Agung Partha Adnyana mahnt, Märkte breiter zu streuen und Erfolg an Aufenthaltsdauer und Ausgaben zu messen, nicht an Köpfen.",
+    "Was die Zahl erklärt. Zählt man die BTB-Zahl zu den 5 845 504 Ankünften, die BPS für Januar bis Oktober meldete, ergibt das 6 347 279. Genau diese Zahl nannte am Sonntag der Beobachter Trisno Nugroho in Bisnis Bali für Januar bis November, hier gestern noch als Zahl ohne Quelle vermerkt; vermutlich hat er dieselbe Rechnung gemacht, seine Zahl ist also keine zweite Quelle. BPS und BTB zählen nicht zwingend gleich, das Tourismusamt sprach am 8. Dezember von rund 6,4 Millionen bis Anfang Dezember. Für die über 7 Millionen, die das Tourismusamt für 2026 erwartet, bräuchte Bali nach dieser Rechnung im Dezember gut 650 000 Ankünfte; das ist die Rechnung der Redaktion, keine Prognose.",
+    "Rund um die Festtage. Badung verzichtet zum zweiten Mal in Folge auf ein offizielles Feuerwerk an Silvester, das Tourismusamt nennt fehlendes Budget; private Feiern bleiben möglich (NusaBali). Der Vizepräsident des Provinzparlaments, Kresna Budi, trägt den um 42 Prozent höheren Mindestlohn ab Januar (hier gestern) mit, verlangt dafür aber tiefere Steuern für Unternehmen (Tirto, 7. Dezember); beschlossen ist das nicht."
+   ],
+   "from_memory": "Von Januar bis Oktober kamen laut BPS 5 845 504 Ausländer, 0,8 Prozent weniger als im Vorjahr; Australien führte mit 1 469 497 Ankünften, 7,8 Prozent mehr (ANTARA, 1. Dezember). Im Oktober allein wuchs Australien laut BPS nur noch um 0,4 Prozent auf 165 763; im November springt es laut BTB auf plus 17,7 Prozent.",
+   "my_read": "Bali wächst nicht, es verschiebt sich. Fast der ganze Zuwachs kommt aus Australien und Russland, während die asiatischen Nachbarmärkte und die USA nachgeben. Für Villenverwalter heisst das: mehr Gäste mit kurzer Anreise und Ferienrhythmus der Südhalbkugel, mehr russischsprachige Anfragen, weniger Nachfrage aus Korea und Singapur. Zusammen mit dem höheren Mindestlohn ab Januar spricht das gegen Wachstum über die Auslastung und für die Linie, die Verwalter wie GenuineHost laut SWA schon ankündigen (hier gestern): Ertrag pro Nacht statt Nächte um jeden Preis. Bestätigt BPS im Januar die Zahl, ist das Jahresziel von 7 Millionen kaum zu halten; die Redaktion hält es schon heute für unwahrscheinlich.",
+   "sources": [
+    "NusaBali (nach Bali Tourism Board)",
+    "Bisnis Bali",
+    "ANTARA Bali",
+    "Tirto",
+    "SWA"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 0,
+    "depth": 3
+   },
+   "body": "Die Zahlen. 501 775 ausländische Ankünfte im November, 4928 oder 0,99 Prozent mehr als im November 2025 (496 847), meldet NusaBali nach Angaben des Bali Tourism Board (BTB). Australien legte um 17,68 Prozent auf 146 571 zu, Russland um 29,48 Prozent auf 22 176 und ist damit viertgrösster Markt. Im Minus: Südkorea 27,91 Prozent (von 26 015 auf 18 754), Malaysia 16,42 Prozent, Frankreich 9,45, Singapur 9,14, die USA 8,34, Indien 7,09, Grossbritannien 5,53 und China 2,25 Prozent. Der BTB-Vorsitzende Ida Bagus Agung Partha Adnyana mahnt, Märkte breiter zu streuen und Erfolg an Aufenthaltsdauer und Ausgaben zu messen, nicht an Köpfen.\n\nWas die Zahl erklärt. Zählt man die BTB-Zahl zu den 5 845 504 Ankünften, die BPS für Januar bis Oktober meldete, ergibt das 6 347 279. Genau diese Zahl nannte am Sonntag der Beobachter Trisno Nugroho in Bisnis Bali für Januar bis November, hier gestern noch als Zahl ohne Quelle vermerkt; vermutlich hat er dieselbe Rechnung gemacht, seine Zahl ist also keine zweite Quelle. BPS und BTB zählen nicht zwingend gleich, das Tourismusamt sprach am 8. Dezember von rund 6,4 Millionen bis Anfang Dezember. Für die über 7 Millionen, die das Tourismusamt für 2026 erwartet, bräuchte Bali nach dieser Rechnung im Dezember gut 650 000 Ankünfte; das ist die Rechnung der Redaktion, keine Prognose.\n\nRund um die Festtage. Badung verzichtet zum zweiten Mal in Folge auf ein offizielles Feuerwerk an Silvester, das Tourismusamt nennt fehlendes Budget; private Feiern bleiben möglich (NusaBali). Der Vizepräsident des Provinzparlaments, Kresna Budi, trägt den um 42 Prozent höheren Mindestlohn ab Januar (hier gestern) mit, verlangt dafür aber tiefere Steuern für Unternehmen (Tirto, 7. Dezember); beschlossen ist das nicht.",
+   "desk": [
+    "Tide"
+   ],
+   "stat_text": "29,2 % aller ausländischen Ankünfte in Bali kamen im November aus Australien, nach 25,1 Prozent im November 2025 (Bali Tourism Board via NusaBali, 15. Dezember)"
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Plattformen · KI-Agenten",
+   "headline": "KI-Agenten buchen bei den Online-Reisebüros, bezahlt wird dafür noch nichts",
+   "text": "Metas Muse und Googles KI-Modus buchen Zimmer aus dem Angebot von Booking.com und Expedia, ohne dass der Reisende deren Seiten sieht. Gebühren an die Plattformen fallen dafür laut Bernstein derzeit keine an. Zuckerberg will einen Prozentsatz, Expedia-Chefin Ariane Gorin sagt, die Bedingungen würden «worked out», Booking-Chef Glenn Fogel erwartet «some sort of economic relationship». KI-Verweise machen bei Booking.com unter 1 Prozent der Zimmernächte aus. Muse bucht nur vorausbezahlte Zimmer und kann nicht ändern oder stornieren; der Kundendienst bleibt beim Reisebüro.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Plattformen · KI-Agenten",
+   "headline": "Der Assistent Instinct bucht Hotels von Booking.com und Expedia per Textnachricht",
+   "text": "Nutzer in den USA können über den KI-Assistenten Hotels weltweit buchen, auch in Gruppenchats; die Anbindungen entstanden gemeinsam mit beiden Reisebüros. Werkzeuge für andere Entwickler gibt es noch keine.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Meta",
+   "headline": "Muse: Accor bekommt nur die Reservierung, das Gespräch bleibt bei Meta",
+   "text": "Meta gibt Accor laut Skift weder den Gesprächsverlauf noch weitere Vorlieben des Gastes weiter. Bezahlung im Chat und Anmeldung für Treueprogramme sind im Bau. Trivago dehnt seinen Preisvergleich in Muse auf Frankreich, Deutschland und Spanien aus; das PMS Cloudbeds soll unabhängige Hotels im ersten Quartal 2027 in den USA anbinden. Muse selbst war hier am 9. Dezember.",
+   "sources": [
+    "Hospitality.today (nach Skift)"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Vrbo, Airbnb",
+   "headline": "Vrbo verkauft die ersten zwei Plätze der Suche an Gastgeber, Airbnb sieht darin eine Milliarde",
+   "text": "Seit 1. September verkauft Vrbo weltweit die zwei obersten Plätze in der Suche als gesponserte Inserate. Airbnb-Chef Brian Chesky hat gesponserte Inserate als Weg zu einer Milliarde Dollar Umsatz bezeichnet. Für Verwalter wird Sichtbarkeit damit zu einem Posten, den man bezahlen kann.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Airbnb",
+   "headline": "Airbnb: 35 Prozent der Hotelgäste buchten innert eines Jahres auch eine Wohnung",
+   "text": "Die Zahl stammt aus Airbnbs Quartalsmitteilung vom November; wie viele davon ohnehin gebucht hätten, sagt Airbnb nicht. Ein ungenannter Hotelbetreiber zahlt Airbnb laut Skift rund 13 Prozent Provision; Hotelgäste erhalten bis zu 15 Prozent als Guthaben für einen späteren Airbnb-Aufenthalt. Die Provision beruht auf einer einzigen, anonymen Quelle.",
+   "sources": [
+    "Skift"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Airbnb",
+   "headline": "Airbnb prüft Silvesterbuchungen in sechs Ländern auf Partys, DACH ist nicht dabei",
+   "text": "In den USA, Kanada, Grossbritannien, Frankreich, Italien und Australien blockiert Airbnb über Silvester riskante Buchungen ganzer Unterkünfte oder lenkt Gäste auf Privatzimmer und Hotels. Vor einem Jahr habe das fast 49 500 Personen abgehalten; 2025 habe 0,03 Prozent der Reservierungen zu einer Partymeldung geführt. Die ganzjährige Prüfung läuft weltweit.",
+   "sources": [
+    "Airbnb Newsroom"
+   ]
+  },
+  {
+   "kicker": "Dynamic Pricing · PriceLabs",
+   "headline": "PriceLabs verkauft zwei neue Zusatzfunktionen für je 1 Dollar pro Inserat und Monat",
+   "text": "Laut dem Preis-Tracker PricingSaaS kamen am 14. Dezember «Booking Surge Protection» und Last-Minute-Preise nach Tageszeit dazu; der Zusatz für weitere Synchronisationen pro Tag fiel weg. Auf der Seite von PriceLabs selbst hat die Redaktion das nicht geprüft.",
+   "sources": [
+    "PricingSaaS"
+   ]
+  },
+  {
+   "kicker": "KI im Vertrieb · Amex",
+   "headline": "American Express empfiehlt Hotels per KI aus den Ausgaben seiner Karteninhaber",
+   "text": "Wishlist Builder (für alle erwachsenen Karteninhaber) und Trip Explorer (für Platinum in den USA) empfehlen Häuser aus über 3400 Hotels der eigenen Programme in 116 Ländern, gestützt auf Kartendaten, die Hotels nicht sehen. Die Kartenausgaben in den Fine-Hotels-Häusern stiegen laut Amex im dritten Quartal um fast 50 Prozent. Ferienwohnungen sind nicht dabei.",
+   "sources": [
+    "Skift",
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "PMS · RMS Cloud",
+   "headline": "RMS verbindet PMS und Buchungsmaschine mit den Werbekampagnen von Sojern",
+   "text": "Klicks aus Anzeigen und E-Mails landen auf der eigenen Buchungsseite des Betriebs, Buchungen werden in RMS der Kampagne zugeordnet; das Angebot gilt für RMS-Kunden weltweit (Mitteilung vom 9. Dezember). Direktbuchung mit gemessener Werbewirkung wird damit Teil des PMS.",
+   "sources": [
+    "Sojern"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.75,
+   "move": "→",
+   "moved": false
+  },
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.6,
+   "move": "→",
+   "moved": false
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.6,
+   "move": "→",
+   "moved": false
+  }
+ ],
+ "heard": [],
+ "letter": "Ein dünner Tag, und wir sagen es offen: Zwei der drei Geschichten beruhen auf je einer einzigen Quelle. Das Wiener Urteil kennt die Redaktion nur aus der Presse, die Bali-Zahl nur vom Tourism Board; beide stehen trotzdem vorn, weil sie für Verwalter in Wien und auf Bali zählen, und beide prüfen wir weiter, sobald das Erkenntnis im RIS steht und BPS im Januar meldet. Googles Leitfaden dagegen ist das Originaldokument. Eine Berichtigung: Vrbo senkt Preise mit Rate Match ab 16. Dezember, also ab morgen, nicht ab 16. Januar, wie hier gestern im Radar stand; heute ist der letzte Tag für den Widerspruch. Fragen und Wünsche bitte ins Antwortfeld.",
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Schweiz: Bergbahnen und Schweiz Tourismus melden eine gute Buchungslage für den Winter, die Ferienwohnungen bleiben das Sorgenkind",
+  "deck": "Dienstag gehört der Schweiz. Neue amtliche Zahlen gibt es seit dem 7. Dezember nicht; die erste Schätzung des BFS für die Hotellerie im November steht noch aus. Neu ist die Wintermitteilung von Schweiz Tourismus und Seilbahnen Schweiz vom 3. Dezember. Was hier am 1. und 8. Dezember stand, wird nur verwiesen.",
+  "stat": {
+   "num": "−9 %",
+   "text": "Logiernächte in Ferienwohnungen im dritten Quartal 2026 auf 2,0 Millionen, während Camping und Gruppenunterkünfte zulegten; Januar bis September minus 8,9 Prozent auf 5,7 Millionen (BFS via AWP/SDA, 24. November)"
+  },
+  "paragraphs": [
+   "Die Zahlen. Die Hotellerie kam im Sommer (Mai bis Oktober) auf 25,2 Millionen Logiernächte, 0,2 Prozent mehr; Inländer plus 1,5 Prozent, Ausländer minus 0,9 Prozent, Asien minus 9,2 Prozent. Graubünden legte um 5,8 Prozent zu, Bern um 1,5 und Genf um 0,9 Prozent; Zürich verlor 1,6, das Wallis 2,6 und Basel 2,9 Prozent. Der Oktober allein: plus 1,6 Prozent auf 3,5 Millionen (BFS via Moneycab, 7. Dezember). Für den Winter erwartet die KOF 18,7 Millionen Logiernächte (minus 0,1 Prozent), BAK Economics 18,9 Millionen (plus 0,9 Prozent), beides nahe am Rekordwinter 2025/26 (hier am 1. Dezember).",
+   "Neu vom 3. Dezember. Laut einer Umfrage von Schweiz Tourismus von Ende Oktober ist die Buchungslage in Bergen und Städten gut, vor allem wo die Schweiz, Europa und Nordamerika die Hauptmärkte sind; die USA sind stark. Bremsen sind die Geopolitik und die Energiepreise bei Gästen aus Asien und den Golfstaaten, und überall die immer kürzeren Buchungsfristen. Tageskarten für Erwachsene kosten diesen Winter im Schnitt 2,3 Prozent mehr, Saisonabos gleich viel wie im Vorjahr. Ein tatsächlich bezahlter Skitag kostete 2025/26 im Schnitt 37.60 Franken (Stichprobe von 39 Bahnen). Technische Beschneiung sichert 54 Prozent der Pisten. Das ist eine Verbandsumfrage, keine Messung. Zahlen zur Kurzzeitvermietung in der Schweiz für Oktober oder November hat die Redaktion keine gefunden."
+  ],
+  "outlook": "Für den Winter zählt als Nächstes die erste Schätzung des BFS für November. Bestätigt sich die gute Buchungslage, profitieren die Berggebiete; die Städte hängen stärker an Gästen aus Asien und den Golfstaaten. Im Januar folgen das Lauberhornrennen in Wengen (15. bis 17. Januar) und das WEF in Davos (18. bis 22. Januar), in Wengen eine bekannte Spitzenwoche, in Davos ein fester Termin im Kalender der Vermieter. Kurze Buchungsfristen verschieben Preisentscheide nach hinten. Bei den Regeln ist die Schweiz ruhig, aber nicht still: Wenn der Zürcher Stadtrat bis 4. Januar seinen Gegenvorschlag zur Airbnb-Initiative (90 Nächte) vorlegt, steht fest, wie streng die grösste Stadt Kurzzeitvermietung und Business-Apartments regeln will. Bern kann seine Lex Airbnb für die Altstadt frühestens Anfang 2027 in Kraft setzen, in Luzern läuft bis 20. Januar die Sammelfrist der SP-Initiative gegen Business-Apartments. Dass die Ferienwohnungen bei der Nachfrage hinterherhinken, während die Regeln in den Städten strenger werden, ist die Spannung, die diesen Markt im Winter prägt.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "15. Dezember · Vrbo · Frist",
+    "headline": "Letzter Tag für den Widerspruch gegen Rate Match",
+    "text": "Ab morgen, 16. Dezember, senkt Vrbo Preise automatisch auf das günstigste Angebot anderswo. Berichtigung: Hier stand gestern fälschlich der 16. Januar.",
+    "sources": [
+     "Skift"
+    ]
+   },
+   {
+    "kicker": "um 16. Dezember · Bali · angedroht",
+    "headline": "Frist der Kommission I des Provinzparlaments für fehlende Bewilligungen",
+    "text": "Aus «14 Tagen» ab 2. Dezember abgeleitet; seither keine neue Meldung gefunden.",
+    "sources": [
+     "atnews"
+    ]
+   },
+   {
+    "kicker": "16. Dezember · Unterschleißheim · Entscheid",
+    "headline": "Stadtrat entscheidet über die Zweckentfremdungssatzung, Bussen bis 500 000 Euro",
+    "text": "Ferienvermietung ab acht Wochen im Jahr würde genehmigungspflichtig.",
+    "sources": [
+     "Merkur"
+    ]
+   },
+   {
+    "kicker": "16. und 17. Dezember · EU · Sitzung",
+    "headline": "EWSA-Plenum zum Affordable Housing Act",
+    "text": "Das 610. Plenum des Ausschusses am 16. und 17. Dezember ist bestätigt; dass die Stellungnahme TEN/890 darauf steht, nennt die Ausschussseite nicht. Beratend, ohne Rechtswirkung für Gastgeber.",
+    "sources": [
+     "EWSA",
+     "Wisevoter"
+    ]
+   },
+   {
+    "kicker": "22. Dezember · Madrid · Abstimmung",
+    "headline": "Haushalt 2027 mit den Anträgen der PSOE zu Touristensteuer und Kontrolleinheit",
+    "text": "Hier am 10. Dezember.",
+    "sources": [
+     "Short Term Rentalz"
+    ]
+   },
+   {
+    "kicker": "vor 25. Dezember · Bali · Entwurf",
+    "headline": "Zieltermin für die Verordnung zur Tourismusbranche",
+    "text": "Verbot von Verlustpreisen vorgeschlagen, Mindesttarif in Prüfung.",
+    "sources": [
+     "ANTARA Bali"
+    ]
+   },
+   {
+    "kicker": "Ende Dezember oder Januar · Polen · beschlossen",
+    "headline": "Register CWTON und ID-Nummer in jedem Inserat",
+    "text": "Unterzeichnet am 11. Dezember, gilt 14 Tage nach Veröffentlichung im Gesetzblatt; die Veröffentlichung ist noch nicht bestätigt (ein Portal nennt abweichend den 1. Januar 2027). Verbote durch Hausgemeinschaften und Gemeinden ab 1. Januar 2028.",
+    "sources": [
+     "Superbiz",
+     "Money.pl",
+     "finwire"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "Channel Manager müssen umgestellt haben; das Reviews-iFrame folgt am 15. Februar.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Wien, Hamburg, Slowakei, Finnland · beschlossen",
+    "headline": "Registrierungsnummer im Inserat (Wien, Slowakei), Acht-Wochen-Grenze für Zimmer (Hamburg), 90-Tage-Grenze (Finnland)",
+    "text": "Wien mit Übergangsfrist für bestehende Inserate bis Ende März; in der Slowakei Eintrag bis 28. Februar.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "AKMV"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Deutschland, Österreich, Willisau, Amsterdam · beschlossen",
+    "headline": "Neue oder höhere Abgaben pro Nacht",
+    "text": "Esslingen, Duisburg, Bielefeld und Neuss 3 Euro, Hürth 2,50 Euro (Registrierung bis 31. Dezember), Niederösterreich 3,10 Euro, Willisau 3 Franken; Kärnten mit neuem Tourismusgesetz; Amsterdam hebt die Touristensteuer von 12 auf 16 Prozent.",
+    "sources": [
+     "Städte, Länder und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kroatien · vorgeschlagen",
+    "headline": "Höhere Pauschalsteuer pro Bett in den beliebtesten Orten",
+    "text": "Das Minimum in den zwei stärksten Ortsgruppen soll von 100 auf 150 und von 70 auf 100 Euro pro Bett steigen; das Parlament hat noch nicht entschieden.",
+    "sources": [
+     "News.at"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bali · beschlossen",
+    "headline": "Provinz-Mindestlohn steigt um 42,15 Prozent",
+    "text": "4 559 287 Rupiah; die Bezirke Badung und Denpasar liegen darüber.",
+    "sources": [
+     "CNBC Indonesia"
+    ]
+   },
+   {
+    "kicker": "Anfang Januar · München · beschlossen · neu",
+    "headline": "Registrierungspflicht für Ferienwohnungen",
+    "text": "Laut Sozialreferat soll sie spätestens Anfang Januar greifen; ein genaues Datum nennt die Stadt nicht.",
+    "sources": [
+     "dpa via Marktspiegel"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Stadt Zürich · Frist",
+    "headline": "Stadtrat legt den Gegenvorschlag zur Airbnb-Initiative (90 Nächte) vor",
+    "text": "Er bestimmt, wie streng Kurzzeitvermietung und Business-Apartments geregelt werden.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Sitzung",
+    "headline": "Wettbewerbskommission berät Zusagen von Booking.com",
+    "text": "Unter anderem zur Preisparität; die Sitzung vom 28. Dezember wurde verschoben.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20. Januar · Stadt Luzern · Frist",
+    "headline": "Sammelfrist der SP-Initiative gegen Business-Apartments",
+    "text": "800 Unterschriften nötig.",
+    "sources": [
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU · Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Erfasst sind auch Verwalter ausserhalb der EU mit Objekten in der EU; Plattformen müssen Gastgebern die gemeldeten Daten bis dahin zustellen.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1. und 2. Februar · Spanien, Irland · Frist",
+    "headline": "Erste Mehrwertsteuer-Erklärung für Ferienvermietung (Spanien), Registrierung bei Fáilte Ireland (Irland)",
+    "text": "In Spanien 10 Prozent Mehrwertsteuer, die Plattformen ziehen sie nicht ein.",
+    "sources": [
+     "Sur in English",
+     "gov.ie"
+    ]
+   },
+   {
+    "kicker": "Februar · Vrbo · beschlossen",
+    "headline": "Aufenthaltsstandards: Check-in bis 16 Uhr, kein WLAN-Zuschlag, weniger Abreise-Pflichten",
+    "text": "Den genauen Tag nennt Vrbo nicht.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "März · Tirol, Bund · vorgeschlagen",
+    "headline": "Tirol plant die Registrierungspflicht, der Bundesrat seine Tourismusstrategie",
+    "text": "Beides ohne festes Datum.",
+    "sources": [
+     "OTS (ÖHV)",
+     "htr.ch"
+    ]
+   }
+  ],
+  "sources": [
+   "BFS via Moneycab, AWP/SDA",
+   "Schweiz Tourismus und Seilbahnen Schweiz via Swiss-Press",
+   "KOF",
+   "Radar: Graph und Quellen wie angegeben"
+  ]
+ },
+ "links": [
+  {
+   "url": "https://at.headtopics.com/news/abfuhr-fur-wien-hochstgericht-macht-mehr-airbnb-moglich-90719295",
+   "title": "Die Presse (Kurzfassung via Headtopics): Abfuhr für Wien, Höchstgericht macht mehr Airbnb möglich"
+  },
+  {
+   "url": "https://www.beloud.com/news/152288594",
+   "title": "Beloud: Abfuhr für Wien (nach Die Presse)"
+  },
+  {
+   "url": "https://www.profil.at/wirtschaft/triiiple-airbnb-wien-wohnraum-du-hast-ein-hotelzimmer-gekauft/403208606",
+   "title": "profil: Wiener Triiiple Türme, Airbnb-Vermieter klagen"
+  },
+  {
+   "url": "https://www.wien.gv.at/kontakt/wohnungen-kurzzeitvermietung-registrierungspflicht",
+   "title": "Stadt Wien: Registrierungspflicht für Kurzzeitvermietungen ab 1. Jänner 2027"
+  },
+  {
+   "url": "https://wien.orf.at/stories/3375904/",
+   "title": "ORF Wien: Landtag beschloss neue Airbnb-Regeln"
+  },
+  {
+   "url": "https://www.dfz21.at/dfz/verschaerftes-regulativ-fuer-kurzzeitvermietung-in-wien/",
+   "title": "DFZ: Verschärftes Regulativ für Kurzzeitvermietung in Wien"
+  },
+  {
+   "url": "https://swa.co.id/read/480689/kelola-60-properti-di-bali-genuinehost-fokus-perkuat-profitabilitas-pada-2027",
+   "title": "SWA: GenuineHost fokus profitabilitas 2027"
+  },
+  {
+   "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+   "title": "Google Search Central: Website für generative KI-Funktionen in der Google Suche optimieren"
+  },
+  {
+   "url": "https://www.hospitality.today/article/google-wrote-down-what-it-takes-to-appear-in-its-ai-answers",
+   "title": "Hospitality.today: Google wrote down what it takes to appear in its AI answers"
+  },
+  {
+   "url": "https://www.hospitality.today/article/googles-ai-booking-rules-for-hotels-are-public",
+   "title": "Hospitality.today: Google's AI booking rules for hotels are public"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/239040/australia-dominan-8-pasar-wisman-turun",
+   "title": "NusaBali: Australia dominan, 8 pasar wisman turun"
+  },
+  {
+   "url": "https://www.bisnisbali.com/2026/12/13/30477/wisman-ke-bali-diproyeksi-tembus-71-juta.html",
+   "title": "Bisnis Bali: Wisman ke Bali diproyeksi tembus 7,1 juta"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/420487/bps-bali-prakirakan-kedatangan-wisman-2026-tak-beda-jauh-dari-2025",
+   "title": "ANTARA Bali: BPS Bali prakirakan kedatangan wisman 2026"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/238614/dua-tahun-berturut-turut-pemkab-badung-tiadakan-pesta-kembang-api-tahun-baru",
+   "title": "NusaBali: Badung tiadakan pesta kembang api tahun baru"
+  },
+  {
+   "url": "https://tirto.id/ump-bali-2027-jadi-rp455-juta-dprd-minta-pajak-pengusaha-turun-iez3",
+   "title": "Tirto: UMP Bali 2027, DPRD minta pajak pengusaha turun"
+  },
+  {
+   "url": "https://skift.com/2026/12/14/ai-agents-are-transforming-how-otas-make-money/",
+   "title": "Skift: AI Agents Are Transforming How OTAs Make Money"
+  },
+  {
+   "url": "https://skift.com/2026/12/14/instinct-adds-booking-com-and-expedia-so-users-can-book-hotels-by-text/",
+   "title": "Skift: Instinct adds Booking.com and Expedia"
+  },
+  {
+   "url": "https://www.hospitality.today/article/accor-gave-metas-ai-agent-a-direct-line-to-its-hotels-meta-keeps-the-conversation",
+   "title": "Hospitality.today: Accor gave Meta's AI agent a direct line to its hotels"
+  },
+  {
+   "url": "https://skift.com/2026/12/14/the-booking-is-no-longer-the-business/",
+   "title": "Skift: The Booking Is No Longer the Business"
+  },
+  {
+   "url": "https://news.airbnb.com/new-years-eve-anti-party-defenses-live-in-countries-across-the-globe",
+   "title": "Airbnb Newsroom: New Year's Eve anti-party defenses"
+  },
+  {
+   "url": "https://pricingsaas.com/companies/pricelabs",
+   "title": "PricingSaaS: PriceLabs pricing history"
+  },
+  {
+   "url": "https://skift.com/2026/12/10/amex-wants-a-say-in-your-hotel-choice-before-the-card-comes-out/",
+   "title": "Skift: Amex wants a say in your hotel choice"
+  },
+  {
+   "url": "https://www.hospitality.today/article/amexs-new-ai-picks-hotels-from-what-its-cardholders-spend-everywhere-else",
+   "title": "Hospitality.today: Amex's new AI picks hotels"
+  },
+  {
+   "url": "https://www.sojern.com/press-release/rms-integrates-with-sojern-to-help-operators-drive-more-direct-bookings",
+   "title": "Sojern: RMS integrates with Sojern"
+  },
+  {
+   "url": "https://www.moneycab.com/schweiz/schweizer-hotels-dank-einheimischer-gaeste-im-sommer-knapp-im-plus/",
+   "title": "Moneycab (AWP): Schweizer Hotels im Sommer knapp im Plus"
+  },
+  {
+   "url": "https://www.nau.ch/news/wirtschaft/schweizer-parahotellerie-im-dritten-quartal-mit-mehr-ubernachtungen-67206039",
+   "title": "Nau (AWP/SDA): Parahotellerie im dritten Quartal"
+  },
+  {
+   "url": "https://www.cash.ch/news/kof-erwartet-erneut-gute-wintersaison-981197",
+   "title": "cash.ch (AWP): KOF erwartet erneut gute Wintersaison"
+  },
+  {
+   "url": "https://www.swiss-press.com/schweiz-tourismus-winter-2026-2027/1831073",
+   "title": "Swiss-Press: Schweiz Tourismus und Seilbahnen Schweiz zum Winter 2026/27"
+  },
+  {
+   "url": "https://www.baublatt.ch/baubranche/stadt-bern-kann-lex-airbnb-nach-langem-rechtsstreit-in-kraft-setzen-39900",
+   "title": "Baublatt (Keystone-SDA): Bern kann Lex Airbnb in Kraft setzen"
+  },
+  {
+   "url": "https://skift.com/2026/12/03/vrbo-will-auto-enroll-hosts-in-new-rate-match-program/",
+   "title": "Radar: Skift – Vrbo Rate Match: Opt-out-Frist"
+  },
+  {
+   "url": "https://atnews.id/portal/news/36122/",
+   "title": "Radar: Google News: Bali Pariwisata, Vila, Akomodasi – 14-Tage-Frist des DPRD für Genehmigungen (aus 2.12. abgeleitet)"
+  },
+  {
+   "url": "https://wisevoter.com/world/2026/12/07/eesc-opinion-eu-affordable-housing-act",
+   "title": "Radar: Wisevoter (via Google News) – EU Affordable Housing Act (COM(2026) 599): Plenarabstimmung zur Stellu"
+  },
+  {
+   "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/unterschleissheim-plant-zweckentfremdungssatzung-bis-zu-500-000-euro-bussgeld-94631323.html",
+   "title": "Radar: Merkur – Zweckentfremdungssatzung: Stadtrat entscheidet final"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/madrid-psoe-tourist-tax-illegal-rental-enforcement-unit/",
+   "title": "Radar: Short Term Rentalz – Haushalt 2027: Ratsabstimmung (PSOE-Vorschlag Touristensteuer, Kontrol"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/420123/dprd-pemprov-bali-godok-muatan-rancangan-perda-pariwisata-berkualitas",
+   "title": "Radar: Antara Bali – Raperda Tata Kelola Usaha Pariwisata Berkualitas: Beschlussziel"
+  },
+  {
+   "url": "https://developers.booking.com/connectivity/docs/deprecation-policy/deprecation-and-sunsetting",
+   "title": "Radar: Booking.com Connectivity Developer Docs – Abschaltung Legacy-Content-API (HDCN, HSN, HDI, House Rules)"
+  },
+  {
+   "url": "https://www.wien.gv.at/kontakt/wohnungen-kurzzeitvermietung-registrierungspflicht",
+   "title": "Radar: Stadt Wien (MA 37) – Wiener Kurzzeitvermietungsregistergesetz (WKVRG): Registrierungspflich"
+  },
+  {
+   "url": "https://www.tourismusreform.at/de",
+   "title": "Radar: Land Kärnten (tourismusreform.at) – Kärntner Tourismusgesetz und Verordnungen"
+  },
+  {
+   "url": "https://noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Naechtigungstaxensaetze_2027.pdf",
+   "title": "Radar: Landesgesetzblatt NÖ (RIS) – Höhere Nächtigungstaxe 2027 (3,10 / 2,70 Euro)"
+  },
+  {
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/aktuelles/pressemeldungen/neue-regeln-fuer-die-kurzzeit-und-ferienvermietung-1172596",
+   "title": "Radar: Freie und Hansestadt Hamburg – Wohnraumschutzgesetz: 50-Prozent-Ausnahme entfällt"
+  },
+  {
+   "url": "https://www.esslingen.de/site/Esslingen_Layout_2022/get/documents_E1622484018/es/Datenquelle-Esslingen-2022/Amtliche%20Bekanntmachungen/%C3%96ffentliche%20Bekanntmachungen/23-26_%C3%B6ffentl.Bekanntmachung%20Beherbergungssteuersatzung.pdf",
+   "title": "Radar: Stadt Esslingen (Amtliche Bekanntmachung) – Beherbergungssteuersatzung: 3 Euro pro Gast und Nacht"
+  },
+  {
+   "url": "https://www.tageskarte.io/politik/detail/kritik-an-geplanter-bettensteuer-in-duisburg.html",
+   "title": "Radar: Tageskarte – Beherbergungssteuer 3 Euro pro Gast und Nacht"
+  },
+  {
+   "url": "https://www.bielefeld.de/node/37861",
+   "title": "Radar: Stadt Bielefeld – Beherbergungssteuer 3 Euro pro Person und Nacht"
+  },
+  {
+   "url": "https://www.neusserblatt.de/beherbergungssteuer-kommt-17997/",
+   "title": "Radar: Neusser Blatt (via Google News) – Beherbergungssteuer 3 Euro"
+  },
+  {
+   "url": "https://www.rheinische-anzeigenblaetter.de/huerth/c-nachrichten/huerth-fuehrt-beherbergungssteuer-ein_a382049",
+   "title": "Radar: Rheinische Anzeigenblätter (via Google News) – Beherbergungssteuer 2,50 Euro; Registrierung bis 31.12.2026"
+  },
+  {
+   "url": "https://www.willisau-tourismus.ch/de/informieren/nuetzliche-infos-1/kurtaxen-und-beherbergungsabgaben",
+   "title": "Radar: Willisau Tourismus – Kurtaxen und Beherbergungsabgabe steigen auf CHF 3.00 pro Nacht"
+  },
+  {
+   "url": "https://www.akmv.sk/en/register-of-units-for-the-provision-of-short-term-accommodation-rental-services-from-1-january-2027",
+   "title": "Radar: AKMV Slovakia (via Google News) – Register für Kurzzeitvermietung (Umsetzung EU-VO 2024/1028)"
+  },
+  {
+   "url": "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/03/volksinitiative-wohnraum-schuetzen-airbnb-und-business-apartments-regulieren-ist-gueltig.html",
+   "title": "Radar: Stadt Zürich – Airbnb-Initiative (90 Nächte): Gegenvorschlag an den Gemeinderat"
+  },
+  {
+   "url": "https://www.rv-news.de/uebernachtungssteuer-in-weingarten-startet-zum-1-januar-2027/",
+   "title": "Radar: RV News – Übernachtungssteuer 2 Euro; Anmeldung bis 15.1.2027"
+  },
+  {
+   "url": "https://www.ot.gr/2026/11/23/tourismos/booking-com-dyo-krisima-metopa-to-2027-gia-18-135-eyropaious-kai-ellines-ksenodoxous/",
+   "title": "Radar: OT.gr – Wettbewerbskommission: Plenarsitzung zu Booking.com (Zusagenverfahren)"
+  },
+  {
+   "url": "https://www.bote.ch/nachrichten/zentralschweiz/stadt-luzern-sp-lanciert-initiative-gegen-business-apartments-art-1733308",
+   "title": "Radar: Bote der Urschweiz – SP-Initiative gegen Business-Apartments: Sammelfrist"
+  },
+  {
+   "url": "https://www.bdo.nl/en-gb/insights/dac7-deadline-31-january-2026-key-actions-for-eu-and-noneu-platform-operators-tale-intsco-itls",
+   "title": "Radar: BDO Netherlands – DAC7: jährliche Meldung der Plattformen (Berichtsjahr 2026)"
+  },
+  {
+   "url": "https://enterprise.gov.ie/en/news-and-events/department-news/2026/november/20261127.html",
+   "title": "Radar: gov.ie – Erstregistrierung der Gastgeber bei Fáilte Ireland"
+  },
+  {
+   "url": "https://partner.expediagroup.com/en-us/resources/blog/vrbo-host-guide",
+   "title": "Radar: Expedia Group Partner Blog – Vrbo Stay Standards (Checkout-Aufgaben, WLAN-Gebühren, Check-in/-out-Z"
+  },
+  {
+   "url": "https://www.ots.at/presseaussendung/OTS_20261117_OTS0076/oehv-begruesst-registrierungspflicht-fuer-kurzzeitvermieter-wien-ist-vorreiter",
+   "title": "Radar: OTS Presseaussendung (ÖHV) – Registrierungspflicht für Kurzzeitvermietung (Umsetzung EU-VO)"
+  },
+  {
+   "url": "https://www.htr.ch/story/tourismus/bund-will-die-touristische-nachfrage-gezielter-lenken-47225",
+   "title": "Radar: htr.ch – Tourismusstrategie des Bundesrats"
+  },
+  {
+   "url": "https://www.eesc.europa.eu/en/agenda/our-events/events/610th-plenary-session-16-17-december-2026",
+   "title": "Radar: EWSA – 610. Plenartagung, 16. und 17. Dezember 2026"
+  },
+  {
+   "url": "https://www.marktspiegel.de/nuernberg/c-lokales/nuernberg-fuehrt-registrierung-ein_a139535",
+   "title": "Radar: Marktspiegel (dpa) – Registrierungspflicht Nürnberg, München bis spätestens Anfang Januar"
+  },
+  {
+   "url": "https://de.euronews.com/2026/11/30/urlaub-in-europa-2027-neue-einreiseregeln-und-hohere-touristensteuern",
+   "title": "Radar: Euronews – Touristensteuern 2027 (Amsterdam)"
+  },
+  {
+   "url": "https://www.dailynorthern.com/41211/norway-proposes-letting-municipalities-ban-short-term-rentals/",
+   "title": "Radar: Daily Northern – Finnland, 90-Tage-Grenze"
+  },
+  {
+   "url": "https://www.money.pl/gospodarka/najem-krotkoterminowy-prezydent-wzial-dlugopis-do-reki-7360491870218272a.html",
+   "title": "Radar: Money.pl – Polen, Inkrafttreten 14 Tage nach Veröffentlichung"
+  }
+ ],
+ "cover_date": "Dienstag, 15. Dezember 2026",
+ "lang": "de"
+}
