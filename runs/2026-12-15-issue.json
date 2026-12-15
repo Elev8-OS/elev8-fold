@@ -2,7 +2,7 @@
  "kind": "issue",
  "date": "2026-12-15",
  "start": "2026-12-15T03:47:11Z",
- "end": null,
+ "end": "2026-12-15T04:08:44Z",
  "engine": "submodule (already initialised)",
  "engine_version": "v0.4.0",
  "session_start": {
@@ -240,8 +240,17 @@
   "artifact_version": "1797307608-390e",
   "check_issue": "ok: 7 pages"
  },
- "website": null,
- "audio": null,
+ "website": "connect-service-source triggered build after push; version.json shows latest 2026-12-15",
+ "audio": {
+  "seconds": 239.0,
+  "words": 546,
+  "took_s": 102.7,
+  "hints_applied": 13,
+  "pronunciations_applied": 0,
+  "remembered": 7,
+  "asset_id": "a74ba23a7cb3b46473508cac531236b0",
+  "skipped_reason": null
+ },
  "problems": [
   "stadt-nuernberg 403, vrmintel 500, wientourismus-b2b 404 (again)",
   "Reporters (Tide, Stack) lost facts: several REPORTED edges with same src/rel/dst/valid_from overwrote each other (edge identity), figures kept only in article text",
@@ -256,5 +265,17 @@
    "seen_on": "v0.4.0"
   }
  ],
- "do_differently": "Tell reporters to give each figure its own topic node or distinct props when one source reports several numbers; tell reporters never to edit graph/*.jsonl by hand; give Compass a hard deadline."
+ "do_differently": "Tell reporters to give each figure its own topic node or distinct props when one source reports several numbers; tell reporters never to edit graph/*.jsonl by hand; give Compass a hard deadline.",
+ "audio_retention": {
+  "docs": 3,
+  "deleted": 0,
+  "orphan_assets": []
+ },
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y (remote hung up)"
+ }
 }
