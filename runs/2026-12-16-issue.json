@@ -2,7 +2,7 @@
  "kind": "issue",
  "date": "2026-12-16",
  "start": "2026-12-16T03:45:00Z",
- "end": null,
+ "end": "2026-12-16T04:12:00Z",
  "engine": "submodule present (git)",
  "engine_version": "v0.4.0",
  "session_start": {
@@ -178,8 +178,17 @@
   "check_issue": "ok: 7 pages",
   "capabilities": "carried forward; no pending file"
  },
- "website": null,
- "audio": null,
+ "website": "pushed, connect-service-source triggered build; version.json shows latest 2026-12-16",
+ "audio": {
+  "seconds": 255.3,
+  "words": 562,
+  "took_s": 125.6,
+  "hints_applied": 13,
+  "pronunciations_applied": 7,
+  "remembered": 9,
+  "asset_id": "9270abd8552f5482861ad5c87f7ea088",
+  "skipped_reason": null
+ },
  "problems": [
   "Same 3 sources failed again (stadt-nuernberg 403, vrmintel 500, wientourismus-b2b 404)",
   "Lingua copied the reaction-bar lines into the English file; check_issue refused the first build",
@@ -190,5 +199,13 @@
  "do_differently": [
   "Tell Lingua explicitly to drop <div class=\"react\"> lines in the English file",
   "Treat paywalled teasers with unclear publication dates as undated until the date is verified"
- ]
+ ],
+ "audio_retention": "3 older docs (13.-15.12.), none older than 14 days; nothing deleted",
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y (remote hung up)"
+ }
 }
