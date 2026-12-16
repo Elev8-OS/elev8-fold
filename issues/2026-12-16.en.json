@@ -1,0 +1,363 @@
+{
+ "stories": [
+  {
+   "kicker": "Platforms · Airbnb · Loyalty programs",
+   "headline": "Miles & More on Airbnb: one mile per euro, and according to the terms also on the cleaning fee",
+   "deck": "Since yesterday, members of the Lufthansa Group frequent-flyer program have been earning miles on Airbnb stays, worldwide and also from Switzerland. Neither side says who pays for the miles; what changes is where the booking starts.",
+   "stat": {
+    "num": "39 million",
+    "text": "members has Miles & More according to Airbnb, spread across 13 airlines, including Lufthansa, SWISS and Austrian (Airbnb Newsroom, 15 December)"
+   },
+   "paragraphs": [
+    "What applies. According to Airbnb's announcement from Berlin on 15 December, there is one mile per euro spent, on accommodation and selected experiences and services, «ab heute»; the announcement names no end date. The booking has to start from the Airbnb page on miles-and-more.com, and both accounts must be linked; the miles appear at checkout and are credited about two weeks after the stay. Airbnb names no list of countries, the partnership is called «global». As target groups Airbnb names families and Generation Z.",
+    "What the terms say. According to the terms of participation, as reisetopia and La Revue des Hôtels report them, the base price, the Airbnb service fee and the cleaning fee count, but not taxes, government fees and third-party offers; discounts and vouchers lower the basis, cancellations earn nothing. The booking must be made within ten days of entering via Miles & More. Paying with miles, a sign-up bonus or status points are not announced by anyone. La Revue compares: TAP has been giving two miles per euro since August, Delta has worked with Airbnb since 2016, and according to La Revue Airbnb rewards only one partner airline at a time. That Miles & More is ending its partnership with Amazon at the same time is reported only by reisetopia.",
+    "What is not in it. Whether Airbnb pays for the miles and how much, neither Airbnb nor Miles & More says; the announcement makes no mention of costs for hosts. The editors found no separate announcement from the Lufthansa Group; the quotes from Juan David Borrero (Airbnb) and Gerald Schlögl (Miles & More) are in the Airbnb announcement."
+   ],
+   "from_memory": "For months Airbnb has been looking for new reasons to book on Airbnb: on 2 December it extended its partnership with ResortPass to over 100 destinations, bookable even without an Airbnb stay (Airbnb Newsroom). In May came a price guarantee for hotels (NerdWallet, 20 May), and according to Airbnb's quarterly announcement from November, around 35 percent of guests who first booked a hotel also booked an apartment within a year (here yesterday).",
+   "my_read": "For hosts in DACH this could become a demand boost at no cost of their own, but it is not proven: how many members take the detour via miles-and-more.com, linked accounts and the ten-day window, nobody says, and one mile per euro is less than TAP gives. If it works, it will be with frequent flyers from Germany, Switzerland and Austria, who have one more reason to choose Airbnb for the apartment instead of Booking.com or a direct booking. That is the point for direct-booking sites, as Elev8 builds them for property managers: miles are available only through Airbnb, not from the host directly. The editors read the partnership, together with hotels and ResortPass in North America, as part of one line: more reasons to start the trip on Airbnb. Whether this turns into measurably more bookings will be shown at the earliest by Airbnb's next quarterly report.",
+   "sources": [
+    "Airbnb Newsroom",
+    "reisetopia",
+    "La Revue des Hôtels"
+   ]
+  },
+  {
+   "kicker": "PMS · Security · Channel manager",
+   "headline": "Data leak at the channel manager: at Lighthouse, bookings from up to 1,200 hotels were copied, regardless of channel according to Lighthouse",
+   "deck": "The series of data incidents at booking software, here most recently on 14 December, has reached a channel manager, that is, the layer through which all channels run. The attack was nine days ago; the figures come from Lighthouse itself, via the Belgian newspaper De Tijd.",
+   "stat": {
+    "num": "1,200",
+    "text": "hotels, mostly in the Benelux and Scandinavia, are affected at most according to Lighthouse; co-founder Matthias Geeroms told De Tijd 750 to 1,000 in Belgium and the Netherlands (ITdaily, 10 December; Hospitality.today, 15 December)"
+   },
+   "paragraphs": [
+    "What happened. On 7 December, according to Lighthouse, an unauthorized person gained access to Channel Manager and Reservation Manager of the Ghent-based provider, formerly Cubilis (ITdaily). Copied were names, phone numbers, email addresses and stay data of all reservations with arrival from 7 December, including cancelled ones, according to Lighthouse «regardless of the channel through which they came in». Not affected are bookings that were only in the hotel's PMS. Card data had not leaked, Geeroms said. On 9 December Lighthouse switched off functions; some hotels were temporarily unable to enter reservations or check in guests. According to Hospitality.today, the open login of a single hacked hotel was enough. According to Hospitality.today, Lighthouse has not published a statement of its own; both reports rely on Lighthouse via De Tijd.",
+    "What is new. Besides Lighthouse, Hospitality.today names ReviewPro (until 8 December, according to reports of warnings from the Peninsula to its guests) and a guest's lawsuit against Cendyn and Rosewood in a federal court in Florida, filed on 3 December. According to the trade outlet, Booking.com has stopped passing guests' phone numbers on to hotel systems since 28 September. ITdaily also reports Tommy Booking Support from the Netherlands: around 90,000 reservations from 81,000 guests at 864 campsites and holiday parks. Under the GDPR the hotels are responsible themselves and had to decide within 72 hours of the notice of 9 December whether to inform the Belgian data protection authority.",
+    "What is open. How many guests are affected, Lighthouse does not say. Whether the data was used for the WhatsApp fraud waves is not proven according to Lighthouse; Hospitality.today puts that forward as a thesis. Whether the attack is connected to the phishing wave of late May, after which the Luxembourg CERT suspected the data at myLighthouse and Lighthouse made two-factor login mandatory from 1 June, Lighthouse likewise does not say."
+   ],
+   "from_memory": "The series has been running since September: Short Term Rentalz counted 13 providers with incidents on 2 December (here on 3, 11 and 14 December). What is new is the layer: until now it hit software for individual properties or add-on services such as the price comparison of Viato, which closed its access on 21 November (here on 11 December).",
+   "my_read": "Lighthouse moves the risk one layer down. Whoever compromises a channel manager has the bookings of several platforms at once, and the guest cannot tell where a message with their real booking number comes from. For providers like Elev8, two-factor login, per-customer permissions and logs thus become a selling point and a liability issue: the duty to report lies with the hotel or property manager, the damage to reputation with the provider. Booking.com stopped passing phone numbers on to hotel systems as early as September. If this continues, PMS and channel managers will get less guest data, precisely because the industry could not protect it.",
+   "sources": [
+    "ITdaily (after Lighthouse and De Tijd)",
+    "Hospitality.today",
+    "Short Term Rentalz"
+   ]
+  },
+  {
+   "kicker": "Regulation · Austria · Tyrol",
+   "headline": "Tyrol wants to be the second federal state with a registration number for holiday apartments, the state parliament is due to deliberate this week",
+   "deck": "After Vienna, Tyrol is implementing the EU regulation on short-term rental data, through an amendment to the Aufenthaltsabgabegesetz (stay levy act). No penalties are planned for now. Only one source names the session date.",
+   "stat": {
+    "num": "1,324",
+    "text": "active listings on Airbnb and Vrbo were counted by bnbcalc in May 2026 in Innsbruck, Hall and Seefeld, only 17 percent of them from independent hosts (top.tirol, 15 December)"
+   },
+   "paragraphs": [
+    "What is coming. Anyone in Tyrol who rents out apartments to tourists via platforms is to register digitally; the platforms must show the number in the listing. The tourism associations keep the register, and enforcement is by the municipalities. According to top.tirol, the state parliament is to deal with the amendment to the Tyrolean Aufenthaltsabgabegesetz in its session of 16 to 18 December; the consultation ran until 20 October. Sanctions are «vorerst» not planned. Alois Rainer of the Tyrol Chamber of Commerce expects a transition period and sees mainly the cities affected.",
+    "The pressure behind it. In Innsbruck, according to the Tiroler Tageszeitung, 226 proceedings for illegal rental were opened in two years; the newspaper names penalties of up to 4,000 euros in its headline, the legal basis for which is behind the paywall. A date from which the number becomes mandatory is not named by top.tirol. The editors found the state parliament date in no second source; that Tyrol was planning registration had already been reported by the hoteliers' association ÖHV in November.",
+    "Alongside, in Carinthia. From 1 January the Zweitwohnungsabgabegesetz (second-home levy act) applies there: municipalities can levy a charge on every apartment without a main residence for more than twelve weeks, up to 130 euros a month from 90 square meters; apartments for commercial guest accommodation are exempt (news.at, 14 December)."
+   ],
+   "from_memory": "On 20 October Vienna became the first federal state to adopt a register, which applies from 1 January 2027: platforms must remove listings without a number and share data with the city, with penalties of up to 50,000 euros per violation (state parliament minutes, City of Vienna). The ÖHV welcomed this on 17 November and named the first quarter of 2027 for Tyrol (OTS).",
+   "my_read": "Austria is so far getting not a national register but state registers with their own rules, although the ÖHV demands a nationwide implementation: Vienna with penalties and building code, Tyrol via the tourism levy and without penalties. For property managers with properties in several states this means several numbers, several offices and several deadlines, just as in Germany with cities such as Nuremberg, Munich and Bielefeld. That the tourism associations keep the register in Tyrol is the pragmatic way, because they know the businesses for the levy anyway. For a PMS the registration number per property and state thus becomes a mandatory field that must be passed through to the platform. If the state parliament decides this week, the topic is no longer a Viennese exception in Austria.",
+   "sources": [
+    "top.tirol",
+    "Tiroler Tageszeitung",
+    "news.at",
+    "OTS (ÖHV)",
+    "City of Vienna"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Platforms · Booking.com · AI agents",
+   "headline": "Paid placement reaches into the answers of AI agents",
+   "text": "Booking.com's Demand API returns results by default in the order «top picks»; according to Booking.com, Genius, Deals, Preferred and the Visibility Booster, for which hotels pay higher commission, feed into the ranking. Whether API and website ranking are the same is not documented. According to its partner page, Expedia's Accelerator also works in the B2B network. Agents that book through these interfaces therefore see the paid order. One analysis, one source.",
+   "sources": [
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "Platforms · Airbnb",
+   "headline": "Truvi expects an auction for visibility in Airbnb search in 2027",
+   "text": "Humphrey Bowles, head of the guest-screening provider Truvi, expects hosts to bid for places in search in 2027 and then still pay the commission; property managers could then give up more than 20 percent of revenue to platforms. Airbnb has announced nothing; Chesky said on 5 November that AI agents could come before paid visibility. A forecast from a provider with a vested interest.",
+   "sources": [
+    "Travolution"
+   ]
+  },
+  {
+   "kicker": "Regulation · Switzerland · Court",
+   "headline": "Federal Supreme Court: condominium owners may ban Airbnb with a double majority",
+   "text": "In the canton of Lucerne an owner rented out two apartments for 285 days a year. The community changed its regulations; unanimity was not necessary according to ruling 5A_102/2026 of 11 September, the majority of owners and of value shares sufficed. He bears costs of 6,000 francs. Not a general ban, what counts is the building and the individual case.",
+   "sources": [
+    "Beobachter"
+   ]
+  },
+  {
+   "kicker": "Regulation · Germany · Munich",
+   "headline": "Munich starts registration on 20 January, Bielefeld on 1 January",
+   "text": "According to the Bundesnetzagentur, which has been the central digital access point for the EU regulation since 1 July, the new registration procedures begin in Bielefeld on 1 January and in Munich on 20 January 2027. The radar had so far given «Anfang Januar» for Munich.",
+   "sources": [
+    "Bundesnetzagentur"
+   ]
+  },
+  {
+   "kicker": "Politics · Switzerland",
+   "headline": "Additional cuts at Switzerland Tourism are off the table",
+   "text": "The National Council adopted the 2027 budget on 14 December by 108 votes to 52. The cut of 5.6 million francs at Switzerland Tourism and the lower contribution to the regional development fund are dropped, the austerity measures of Relief Package 27 remain. The last differences lie with the Council of States.",
+   "sources": [
+    "htr.ch"
+   ]
+  },
+  {
+   "kicker": "Distribution · Google Hotels",
+   "headline": "Four seconds: that is how long Google waits for a live price",
+   "text": "When Google queries a price live, the booking engine typically has up to 4,000 milliseconds according to the Google status page; if it answers later, the price is missing from that search. Hotel Center reports this as «Live pricing timeout». According to the analysis, AI mode generates more such queries; how many, Google does not say.",
+   "sources": [
+    "Hospitality.today"
+   ]
+  },
+  {
+   "kicker": "Channel manager · Booking.com",
+   "headline": "HotelRunner remains a Premier Plus partner of Booking.com for 2027",
+   "text": "The channel manager reports the status at Premier level for the 13th time in a row; Rıza Kaynak sits on the advisory board for connectivity until 2028. The benefits, such as priority in search, are described by HotelRunner itself, not by Booking.com.",
+   "sources": [
+    "HotelRunner"
+   ]
+  },
+  {
+   "kicker": "Platforms · Airbnb · Early signal",
+   "headline": "Airbnb is looking in Berlin for a lead for growth in DACH and Eastern Europe",
+   "text": "The position «Business Operations and Growth Lead, DACH & CEE» works with the country manager and is to adapt the market strategy also to the changing regulatory environment. Here on 8 December: a position for hotel distribution in DACH.",
+   "sources": [
+    "Job posting (Mind the Product Jobs)"
+   ]
+  },
+  {
+   "kicker": "Regulation · Bali",
+   "headline": "Villa association BVRMA wants platforms to check legality",
+   "text": "The association of villa renters demands clear classes for types of accommodation, growth only after spatial planning, and platforms that check identity and permits and pass data to the authorities. It cites the OECD: short-term rental listings on Bali up 162 percent from 2022 to 2025, legal villas under 30 percent occupancy. Demands, not a decision.",
+   "sources": [
+    "atnews"
+   ]
+  },
+  {
+   "kicker": "Operations · Bali",
+   "headline": "Freight traffic restricted from 18 December to 5 January",
+   "text": "Over the holidays a restriction on trucks applies, according to a joint regulation of four authorities; basic necessities are exempt, and there are alternative routes for the Ketapang-Gilimanuk ferry. The trade association advises filling warehouses early.",
+   "sources": [
+    "NusaBali"
+   ]
+  },
+  {
+   "kicker": "Markets · Greece",
+   "headline": "Greece in November: 12.7 percent fewer nights in holiday apartments",
+   "text": "According to AirDNA data, nights fell to 654,000, occupancy to 43.7 percent, RevPAR by 4.8 percent to 40.9 euros; Corfu minus 35, the Cyclades minus 28 percent. January to November, revenue is still 7.4 percent up. For Athens over Christmas, 16.4 percent fewer nights are booked, at 13.1 percent higher prices.",
+   "sources": [
+    "Capital.gr via Dimokratiki",
+    "To Vima"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Germany and Austria: overnight stays on record pace, holiday apartments without growth, ski winter booked at higher prices",
+  "deck": "Wednesday belongs to Germany and Austria. New are the October figures from Destatis of 11 December and the Europe report from AirDNA for November of 9 December. The Tyrol registration is in the third story and is only referenced here.",
+  "stat": {
+   "num": "435.6 million",
+   "text": "overnight stays in Germany from January to October 2026, 0.5 percent above the previous record of 433.3 million (Destatis, 11 December, provisional)"
+  },
+  "paragraphs": [
+   "Germany. In October Destatis counted 45.8 million overnight stays in businesses with ten or more beds, 0.1 percent more than a year ago; domestic guests unchanged at 38.5 million, foreign guests up 0.8 percent to 7.3 million. The announcement does not report holiday apartments separately; the detailed results come at the end of December. For holiday apartments on platforms, AirDNA reports unchanged demand in November (plus 1.5 percent on a like-for-like weekday basis, because a Saturday was missing) and 0.7 percent fewer listings. Europe-wide, nights fell by 5.4 percent, the daily rate rose by 5.2 percent to 115.40 euros, RevPAR by 0.7 percent; the number of listings fell by 0.3 percent, for the first time since March 2022.",
+   "Austria. There have been no new monthly figures since October: 9.3 million overnight stays, plus 0.7 percent, the summer season with 85.7 million plus 2.8 percent (Statistik Austria, final figures of 4 December, here on 9 December). For the ski winter, AirDNA reports for Austrian ski resorts as of 6 December 2.1 percent fewer booked nights than a year ago, in Switzerland minus 1.0 percent, in all 419 ski resorts in Europe plus 1.6 percent. Booked prices are 15.5 to 22 percent higher in all five major countries. AirDNA itself warns: a year ago the booking level was plus 13.7 percent and ended at plus 3.0. According to the Tyrol Chamber of Commerce, the booking situation in the tourist resorts is good also over Christmas and New Year's Eve (top.tirol); it gives no figures."
+  ],
+  "outlook": "The high season from 23 December to 6 January decides whether the higher prices in the ski resorts hold. Fewer booked nights at clearly higher prices means: if last-minute demand fails to materialize, prices will have to fall in January, because the booking level does not close the gap. At the end of December the detailed figures from Destatis follow, in January the platform figures from Eurostat for the third quarter. On the rules, January gets crowded: on 1 January the Vienna register, Bielefeld's registration, the second-home levy in Carinthia and new bed taxes in several German cities start, on 20 January Munich's registration. If the Tyrol state parliament agrees this week, the second Austrian register comes on top. For property managers in both countries this means in the first quarter above all administrative work, not less demand.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "16 December · Unterschleißheim · Decision",
+    "headline": "City council decides on the misuse-of-housing bylaw, fines up to 500,000 euros",
+    "text": "Holiday rentals from eight weeks a year would require a permit.",
+    "sources": [
+     "Merkur"
+    ]
+   },
+   {
+    "kicker": "16 to 18 December · Tyrol · proposed · new",
+    "headline": "State parliament deliberates the amendment to the Aufenthaltsabgabegesetz with registration obligation",
+    "text": "Number in the listing, register at the tourism associations, no penalties for now. See page 3.",
+    "sources": [
+     "top.tirol"
+    ]
+   },
+   {
+    "kicker": "16 and 17 December · EU · Session",
+    "headline": "EESC plenary, opinion on the Affordable Housing Act",
+    "text": "Advisory, without legal effect for hosts; whether TEN/890 is on the agenda is not confirmed.",
+    "sources": [
+     "EESC"
+    ]
+   },
+   {
+    "kicker": "22 December · Madrid · Vote",
+    "headline": "2027 budget with the PSOE's motions on tourist tax and enforcement unit",
+    "text": "Here on 10 December.",
+    "sources": [
+     "Short Term Rentalz"
+    ]
+   },
+   {
+    "kicker": "before 25 December · Bali · Draft",
+    "headline": "Target date for the regulation on the tourism industry",
+    "text": "Ban on loss-making prices proposed, minimum rate under review.",
+    "sources": [
+     "ANTARA Bali"
+    ]
+   },
+   {
+    "kicker": "End of December or later · Poland · adopted",
+    "headline": "CWTON register and ID number in every listing",
+    "text": "Signed on 11 December, applies 14 days after publication in the law gazette; the editors found no publication today either. Ban zones from 1 January 2028.",
+    "sources": [
+     "finwire",
+     "Money.pl"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · adopted",
+    "headline": "Old Content API endpoints are switched off",
+    "text": "Channel managers must have migrated; the Reviews iFrame follows on 15 February. The trade press has not reported on it so far.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna, Hamburg, Slovakia, Finland · adopted",
+    "headline": "Registration number in the listing (Vienna, Slovakia), eight-week limit for rooms (Hamburg), 90-day limit (Finland)",
+    "text": "Vienna with a transition period for existing listings until the end of March.",
+    "sources": [
+     "City of Vienna",
+     "City of Hamburg",
+     "AKMV"
+    ]
+   },
+   {
+    "kicker": "1 January · Bielefeld · adopted · new",
+    "headline": "Registration procedure for short-term rentals starts",
+    "text": "Via the central office of the Bundesnetzagentur.",
+    "sources": [
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "1 January · Carinthia · adopted · new",
+    "headline": "Second-home levy comes into force",
+    "text": "Up to 130 euros a month depending on area, municipalities set the amount; commercial guest accommodation exempt, first due date 15 March 2028.",
+    "sources": [
+     "news.at"
+    ]
+   },
+   {
+    "kicker": "1 January · Germany, Austria, Willisau, Amsterdam · adopted",
+    "headline": "New or higher levies per night",
+    "text": "Esslingen, Duisburg, Bielefeld and Neuss 3 euros, Hürth 2.50 euros, Lower Austria 3.10 euros, Willisau 3 francs; Amsterdam from 12 to 16 percent.",
+    "sources": [
+     "Cities, states and local press"
+    ]
+   },
+   {
+    "kicker": "1 January · Croatia · proposed",
+    "headline": "Higher flat-rate tax per bed in the most popular places",
+    "text": "Parliament has not yet decided.",
+    "sources": [
+     "News.at"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · adopted",
+    "headline": "Provincial minimum wage rises by 42.15 percent",
+    "text": "4,559,287 rupiah.",
+    "sources": [
+     "CNBC Indonesia"
+    ]
+   },
+   {
+    "kicker": "4 January · City of Zurich · Deadline",
+    "headline": "City council presents the counter-proposal to the Airbnb initiative (90 nights)",
+    "text": "It determines how strictly short-term rentals and business apartments are regulated.",
+    "sources": [
+     "City of Zurich"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · Session",
+    "headline": "Competition commission deliberates Booking.com's commitments",
+    "text": "Among other things on price parity.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20 January · Munich · adopted · changed",
+    "headline": "Registration obligation for holiday apartments starts",
+    "text": "Previously here: «spätestens Anfang Januar».",
+    "sources": [
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "20 January · City of Lucerne · Deadline",
+    "headline": "Collection deadline of the SP initiative against business apartments",
+    "text": "800 signatures needed.",
+    "sources": [
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · Deadline",
+    "headline": "DAC7 reporting by platforms for 2026",
+    "text": "Also property managers outside the EU with properties in the EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1 and 2 February · Spain, Ireland · Deadline",
+    "headline": "First VAT return for holiday rentals (Spain), registration with Fáilte Ireland (Ireland)",
+    "text": "In Spain 10 percent, the platforms do not collect it.",
+    "sources": [
+     "Sur in English",
+     "gov.ie"
+    ]
+   },
+   {
+    "kicker": "February · Vrbo · adopted",
+    "headline": "Stay standards: check-in by 4 p.m., no Wi-Fi surcharge, fewer check-out obligations",
+    "text": "Vrbo does not name the exact day.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "March · Switzerland, federal · proposed",
+    "headline": "Federal Council's tourism strategy, revision of the hotel credit company SGH in the spring session",
+    "text": "No fixed date.",
+    "sources": [
+     "htr.ch"
+    ]
+   }
+  ],
+  "sources": [
+   "Destatis",
+   "AirDNA",
+   "Statistik Austria",
+   "top.tirol",
+   "Radar: graph and sources as stated"
+  ]
+ },
+ "theses": [],
+ "letter": "Three stories today, all with at least two sources for the main claim; only the Tyrol session date rests on a single one. For Lighthouse, both reports rely on the same statements from Lighthouse to De Tijd; the editors found no announcement of the provider's own. One correction in the radar: according to the Bundesnetzagentur, Munich starts registration on 20 January, not «spätestens Anfang Januar», as was last stated here. Questions and wishes, please use the reply field.",
+ "links": [],
+ "cover_date": "Wednesday, 16 December 2026",
+ "date": "2026-12-16",
+ "lang": "en"
+}

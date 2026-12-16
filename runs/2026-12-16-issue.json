@@ -1,0 +1,194 @@
+{
+ "kind": "issue",
+ "date": "2026-12-16",
+ "start": "2026-12-16T03:45:00Z",
+ "end": null,
+ "engine": "submodule present (git)",
+ "engine_version": "v0.4.0",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "present",
+  "audio_extra": "present",
+  "seconds": 8,
+  "hook_ran": true
+ },
+ "environment_cached": true,
+ "headless_browser": "not needed/not noted",
+ "sync": {
+  "switched": {
+   "from": "claude/eager-volta-upyhql",
+   "to": "main"
+  },
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 29,
+  "ok": 26,
+  "failed": [
+   {
+    "id": "source:stadt-nuernberg",
+    "error": "HTTP 403"
+   },
+   {
+    "id": "source:vrmintel",
+    "error": "HTTP 500"
+   },
+   {
+    "id": "source:wientourismus-b2b",
+    "error": "HTTP 404"
+   }
+  ],
+  "new_items": 355,
+  "after_folding": 353,
+  "undated_backlog_dropped": 311,
+  "podcasts": 0
+ },
+ "items_assigned": 35,
+ "reporters": {
+  "Atlas": "Airbnb x Miles & More (Airbnb newsroom primary + reisetopia + La Revue + ad-hoc-news relay); Truvi forecast of Airbnb visibility auction (travolution); hospitality.today paid OTA ranking reaches agents; HotelRunner Premier Plus 2027. 2 extended searches: nothing new.",
+  "Lex": "Der Standard Wien (paywall teaser, date unclear, likely pre-20.10. draft: dropped after desk check); top.tirol Tirol registration via Aufenthaltsabgabegesetz, Landtag 16-18.12.; TT Innsbruck teaser (226 proceedings); Beobachter BGer 5A_102/2026; news.at Kärnten Zweitwohnungsabgabe; atnews BVRMA. anwalt.de skipped (no text).",
+  "Stack": "hospitality.today booking scam in hotel software (Lighthouse, ReviewPro, Rosewood lawsuit); Travelsoft/FairMoove; hospitalitynet PMS piece skipped (gnews, no original). Signal booking-connectivity-sunsets checked: not confirmed, last_checked 2026-12-16. 3 vendor searches: nothing in 72h.",
+  "Echo": "Dextr AI case study, Canary/Royal Garden, Google live pricing timeout (hospitality.today). Two hospitalitynet editorials 403, skipped.",
+  "Tide": "Destatis Oct 2026 (PM 434), AirDNA European Review Nov 2026, Greece AirDNA Nov via capital.gr/To Vima, Tirol Advent, Bali goods transport restriction 18.12.-5.1. Statistik Austria no new month.",
+  "Compass": "htr: Nationalrat budget 2027 (old NR edge invalidated), HotellerieSuisse polit lunch (MWST Sondersatz to 2031, SGH event), Babey Japan. Radar: Poland publication still unconfirmed; Bundesnetzagentur: Munich 20.1.2027, Bielefeld 1.1.2027 (correction). Early-signal candidates: Airbnb Business Operations and Growth Lead DACH & CEE (read in full)."
+ },
+ "editor_added": [
+  "article:itdaily-lighthouse-breach-2026-12-10 (corroboration for Lighthouse; adds Tommy Booking Support breach)"
+ ],
+ "web_searches": [
+  "Lighthouse breach corroboration (found ITdaily)",
+  "Tirol Landtag Aufenthaltsabgabegesetz Dec 2026 (no second source for the session date)"
+ ],
+ "name_search": "not a name-search day (Wed)",
+ "candidates": [
+  {
+   "story": "Airbnb x Miles & More",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 2,
+   "total": 10,
+   "result": "story (lead)"
+  },
+  {
+   "story": "Lighthouse channel-manager breach",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 1,
+   "depth": 3,
+   "total": 9,
+   "result": "story",
+   "corroboration": "WebSearch -> ITdaily (relays Lighthouse via De Tijd; same underlying account as hospitality.today)"
+  },
+  {
+   "story": "Tirol registration (Aufenthaltsabgabegesetz)",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 1,
+   "depth": 2,
+   "total": 9,
+   "result": "story",
+   "corroboration": "plan: top.tirol + ÖHV OTS 17.11.; Landtag date single source (search found nothing)"
+  },
+  {
+   "story": "Paid OTA ranking reaches AI agents",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 2,
+   "total": 7,
+   "result": "in brief (single analysis)"
+  },
+  {
+   "story": "Truvi expects Airbnb visibility auction",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 2,
+   "result": "in brief (forecast, vendor interest)"
+  },
+  {
+   "story": "BGer Luzern STWEG Airbnb ban",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 1,
+   "result": "in brief"
+  },
+  {
+   "story": "Munich registration 20.1. (BNetzA)",
+   "result": "in brief + radar correction"
+  },
+  {
+   "story": "Destatis/AirDNA DE-AT figures",
+   "result": "markets page"
+  },
+  {
+   "story": "Greece AirDNA Nov",
+   "result": "in brief"
+  }
+ ],
+ "dossiers": {
+  "p1": [
+   "company:miles-and-more",
+   "company:airbnb"
+  ],
+  "p2": [
+   "company:lighthouse",
+   "topic:booking-software-breaches-2026"
+  ],
+  "p3": [
+   "event:tirol-registrierung-q1-2027",
+   "policy:wkvrg"
+  ]
+ },
+ "desk_check": "Proof: p1 untraced cost claim and 'ohne Enddatum' attribution fixed, cleaning fee attributed to terms (one origin); p2 'aus allen Kanälen' toned to Lighthouse's wording, lawsuit 'eines Gastes', 72h in past tense, Airbnb motive swapped for Booking.com 28.9. stop, memory paragraph de-duplicated (series printed 3., 11., 14.12.); p3 'soll beraten', 'bisher kein nationales Register', Der Standard April claim removed everywhere (undated draft teaser); p5 Statistik Austria date fixed (final 4.12.), unverified 23.12. date removed, headline 'Rekordjahr' softened.",
+ "rival_read": "Contra: My read of p1 overstated demand effect and cleaning-fee pricing effect; rewritten as possible effect with friction (10-day window, linked accounts, TAP 2 miles), pricing sentence cut, ResortPass labelled North America.",
+ "translation": "Lingua (Sonnet) wrote pages_en.html; editor removed duplicated reaction bars in EN (check_issue refused) and fixed one headline; spot-checked My read and letter.",
+ "grounding_refusals": [],
+ "rules_counted": [
+  "Seitenbeschriftungen gleich deutsch schreiben: helpful",
+  "Agenturmeldungen zählen als ein Ursprung: helpful",
+  "Jede Ausgabe auch auf Englisch: helpful",
+  "Agenten mit festen Namen: helpful",
+  "Seite Märkte und Ausblick: helpful",
+  "Vor dem Publizieren die Live-Version ganz lesen: helpful",
+  "Unlesbare Treffer: Originalmeldung suchen: helpful"
+ ],
+ "signals": {
+  "published": [
+   "signal:airbnb-dach-cee-growth-lead-2026-12"
+  ],
+  "checked": [
+   {
+    "id": "signal:booking-connectivity-sunsets-2026-12",
+    "outcome": "not confirmed by trade press"
+   }
+  ]
+ },
+ "theses": "no moves",
+ "publish": {
+  "artifact_version": 27,
+  "check_issue": "ok: 7 pages",
+  "capabilities": "carried forward; no pending file"
+ },
+ "website": null,
+ "audio": null,
+ "problems": [
+  "Same 3 sources failed again (stadt-nuernberg 403, vrmintel 500, wientourismus-b2b 404)",
+  "Lingua copied the reaction-bar lines into the English file; check_issue refused the first build",
+  "Container clock looked frozen near 03:45-04:05 UTC again; start/end times unreliable",
+  "Der Standard teaser carried a feed date (15.12.) but text from the October draft stage; nearly printed as new"
+ ],
+ "engine_issues": [],
+ "do_differently": [
+  "Tell Lingua explicitly to drop <div class=\"react\"> lines in the English file",
+  "Treat paywalled teasers with unclear publication dates as undated until the date is verified"
+ ]
+}
