@@ -1,0 +1,351 @@
+{
+ "stories": [
+  {
+   "kicker": "Regulation · Switzerland · Second homes",
+   "headline": "Despite the ban, over seven percent more second homes since 2016: the Federal Council does not change the law and wants only to accompany the municipalities",
+   "deck": "A federal impact analysis shows that the number of second homes in municipalities with a share above 20 percent keeps growing, mainly through converted older apartments. The Federal Council took note of it on 11 December and leaves the law as it is.",
+   "stat": {
+    "num": "+7%",
+    "text": "and more: this is how much the number of second homes grew since 2016 in the municipalities covered by the Second Homes Act (federal analysis, according to AWP and SRF; SRF cites 7.4 percent and over 19,000 new ones)"
+   },
+   "paragraphs": [
+    "What the analysis shows. According to the AWP agency, it was prepared by the Federal Office for Spatial Development and the State Secretariat for Economic Affairs. Since 2016 the number of second homes in municipalities with more than 20 percent share has risen by more than seven percent; SRF cites 7.4 percent and over 19,000 new units. The main reason is the conversion of so-called older-law apartments, which existed or were approved before 11 March 2012 and may be used freely as a primary or second home unless the canton or municipality rules otherwise. Added to this are exceptions, such as apartments operated for tourism. The analysis found no negative effect on the economy and tourism; according to SRF, overnight stays and jobs are rising in many places.",
+    "What the Federal Council decides. It sees no need to change the Second Homes Act or the economic promotion. Instead, the Environment and Economic Affairs departments are to support the cantons and municipalities concerned, for example through an exchange of experience between mountain municipalities; the Economic Affairs department is examining how funding instruments for affordable housing can be directed more specifically to the mountain region. The reason given is the housing shortage: according to the analysis it partly displaces the local population, and tourism businesses find it harder to recruit staff because employees cannot find affordable housing.",
+    "The sources. SRF reports on 16 December, the AWP agency (via Moneycab) on 11 December, and imTicker reproduces the Federal Council's statement. The editors have not read the analysis itself; the figures 7.4 percent and 19,000 appear only at SRF; AWP and imTicker write «more than seven percent». None of the reports says how many of the second homes are rented out short-term."
+   ],
+   "from_memory": "The municipalities are already acting: on 29 November Davos approved the «Wohnungskompromiss» with 52.51 percent yes; in conversions of buildings with at least four older-law apartments, half of the floor area remains primary housing, partly redeemable for 4,500 Swiss francs per square metre (Keystone-SDA via swissinfo). According to the Davos voting booklet of 14 October, the second-home share there rose from 56.0 to 58.9 percent since 2017, and each year around 55 older-law primary homes became second homes. The Davos rule is not yet in force: the Graubünden government must approve it, and an appeal is pending at the Obergericht.",
+   "my_read": "For property managers in the mountains this means: Bern stays with the framework, and stricter rules will come, if at all, from cantons and municipalities. The federal government offers them exchange of experience and more targeted housing subsidies, not new requirements for conversions. Davos is so far the only major resort to intervene on older-law buildings, narrowly approved and not yet in force; whether other resorts follow will only be shown by their own votes. A patchwork is likely, with neighbouring municipalities applying different levels of strictness. For software like Elev8, which serves managers in several places, it then becomes important whether it can record for each property which municipal rule applies; today that is mostly done by hand.",
+   "sources": [
+    "SRF",
+    "AWP (Moneycab)",
+    "imTicker"
+   ]
+  },
+  {
+   "kicker": "Regulation · Austria · Tyrol",
+   "headline": "Tyrol has passed the registration requirement: from March 2027, holiday apartments need a number, platforms can be obliged to block listings",
+   "deck": "Yesterday here as a plan, now passed: the Tyrolean Landtag has adopted the amendment to the Aufenthaltsabgabegesetz (stay levy act). New compared with yesterday are the decision, the date and the power to have listings blocked. ORF and top.tirol reported it; top.tirol refers to a press release from the province.",
+   "stat": {
+    "num": "March 2027",
+    "text": "is when the amendment to the Tyrolean Aufenthaltsabgabegesetz takes effect; the report names no day (tirol.ORF.at, 16 December)"
+   },
+   "paragraphs": [
+    "What has been decided. According to ORF Tirol, the Landtag approved it in its Wednesday session; the governing parties ÖVP and SPÖ voted in favour, as did FPÖ, Liste Fritz and NEOS, with only the Greens against. Anyone renting through platforms such as Airbnb or Booking.com receives their own registration number. The province sets up an electronic register with an interface; it is run by the tourism association of the respective area, which is bound by instructions from the provincial government. The province can oblige booking platforms to detect and remove or block listings that are unregistered or wrongly registered. With this Tyrol implements the EU regulation on short-term rentals.",
+    "What is open. The ORF report names no penalties for landlords; in the draft put out for consultation they were, according to top.tirol, «vorerst nicht vorgesehen», and whether that stays so in the decision, none of the reports says. The municipalities are to carry out checks. What the interface looks like and whether managers can apply for numbers in bulk for many properties is stated nowhere. Tourism councillor Mario Gerber (ÖVP) said: «Tirol geht voran.» Tyrol is one of the first federal states to implement the regulation, even though this is not mandatory. Provincial parliament vice-president Dominik Mainusch (ÖVP) said, according to top.tirol: «Wohnungen sind zum Wohnen da.» The editors did not find the province's press release itself."
+   ],
+   "from_memory": "On 17 November the Austrian Hoteliers' Association wrote that Tyrol planned the implementation «im ersten Quartal 2027» (OTS); this has now become March. Vienna starts its register on 1 January, with a transition period for existing listings until the end of March (City of Vienna, here on 16 December). In Innsbruck, according to the Tiroler Tageszeitung, 226 proceedings for illegal rentals were already under way, with fines of up to 4,000 euros (here yesterday).",
+   "my_read": "By April 2027, a number requirement applies in two major Austrian markets for holiday apartments, Vienna and Tyrol, but with two registers and two procedures. The weight lies with the platforms: anyone without a valid number risks in Tyrol that the listing is blocked, even without a fine. For managers with properties in both federal states, the number thus becomes a field that must be right in the listing, otherwise the channel is missing. Whether a PMS keeps the number per property and passes it on to Airbnb and Booking.com becomes a basic function; Tyrol's interface, if it is open, could automate the reconciliation.",
+   "sources": [
+    "tirol.ORF.at",
+    "top.tirol"
+   ]
+  },
+  {
+   "kicker": "Platforms · Booking.com · Tourist tax",
+   "headline": "Oléron: appeal court raises the fine against Booking.com for unremitted tourist tax to 900,000 euros",
+   "deck": "The Cour d'appel de Poitiers has raised the first-instance penalty by around 60 percent and accused Booking.com of conduct that goes beyond negligence. All reports trace back to one AFP dispatch; the editors did not find the ruling itself.",
+   "stat": {
+    "num": "€2,000",
+    "text": "per night without tourist tax collected, instead of 1,200 euros at first instance, for 420 nights (AFP via ici and La Gazette France, 16 December)"
+   },
+   "paragraphs": [
+    "What the court decided. On 16 December the appeal court in Poitiers raised the civil fines against the operator of Booking.com from 564,000 euros, imposed in December 2025 by the Tribunal judiciaire in La Rochelle, to 900,000 euros; with legal costs, Booking.com pays 935,000 euros to the Communauté de communes de l'Île d'Oléron. It concerns missing declarations and remittances of the Taxe de séjour for 2020 and 2021 and 420 nights for which Booking.com did not collect the levy. According to AFP the court wrote «l'attitude de la société Booking dépasse la simple négligence»; the platform had kept amounts collected from guests for years, and the municipality had to demand the booking data through the courts. According to AFP, the same court had already sentenced Airbnb to 8.6 million euros; in July the Conseil constitutionnel confirmed the range of the fines.",
+    "What Booking.com says. «Nous sommes déçus par la décision rendue aujourd'hui et allons examiner les suites possibles», the company told AFP. The municipalities' lawyer, Jonathan Bellaiche, said: «plus une plateforme résiste, plus la sanction est élevée»."
+   ],
+   "from_memory": "It is the third tourist-tax ruling against Booking.com in France within two months. At the end of November the Tribunal judiciaire du Havre sentenced the platform, according to AFP, to over 5.4 million euros to the Agglomeration Fécamp. On 20 October the Tribunal judiciaire of Nancy sentenced the platform to 863,000 euros, of which 780,000 euros for 390 nights not collected (Métropole du Grand Nancy via La Gazette France and L'Écho touristique). Booking.com announced at the time: «Nous avons pris connaissance de cette décision et avons l'intention de faire appel».",
+   "my_read": "French courts treat collecting the tourist tax as the platform's duty, not the host's, and they make resistance more expensive: the fine per night rose on appeal instead of falling. This strengthens the municipalities suing after Nancy, Fécamp and Oléron, and will probably make a settlement or clean collection cheaper for Booking.com than further trials. The editors also expect booking data to end up with the municipalities more often, because courts order their release; whether liability moves from the host to the platform, none of the rulings says. The ruling does not apply to the DACH markets; but it shows where liability is moving once platforms collect levies for municipalities.",
+   "sources": [
+    "AFP via ici (Radio France), La Gazette France, Nachrichten.fr"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulation · Spain · Canary Islands",
+   "headline": "Canary Islands: tourism director-general resigns in protest against the holiday rental decree",
+   "text": "Miguel Ángel Rodríguez, responsible for the regulation and promotion of tourism, left on 16 December. He criticises that the decree confirmed by parliament on 10 December lets tens of thousands of holiday apartments operate until the end of 2032 without any check of safety, habitability and hygiene; it was written by the presidency ministry, bypassing his directorate. Minister Jéssica de León stays. The registration deadline until the end of 2027 is in the decree.",
+   "sources": [
+    "Teneriffa News (after EFE/RNE)"
+   ]
+  },
+  {
+   "kicker": "Regulation · Denmark · Copenhagen",
+   "headline": "Copenhagen launches a task force against illegal short-term rentals on 1 January",
+   "text": "It is to remove illegal key boxes, take complaints and use the population register to check whether owners really live in their apartment; the targets are illegal rentals and «shadow hotels». Size and penalties are behind the paywall.",
+   "sources": [
+    "Politiken (teaser)"
+   ]
+  },
+  {
+   "kicker": "Regulation · Estonia",
+   "headline": "Lawyer: homeowners' associations mostly fine Airbnb hosts without a legal basis",
+   "text": "According to real estate lawyer Karlis Kolk, extra fees and majority bans are largely inadmissible in Estonia; a ban needs the consent of all owners or a court. The country counts around 10,000 short-term rentals, and the economy ministry is working on guest registration, with no date. An opinion piece. By comparison: in Switzerland, according to the Federal Supreme Court, the double majority is enough (here yesterday).",
+   "sources": [
+    "ERR"
+   ]
+  },
+  {
+   "kicker": "PMS · Guesty · AI",
+   "headline": "Guesty: ReplyAI is part of the entry plan, according to the Lite page",
+   "text": "According to Guesty's page on Lite, the self-service plan for one to three listings from 9 dollars per listing and month, Unified Inbox, ReplyAI and automated messages are included. In the pricing table ReplyAI is marked «Freemium», so a volume limit is possible; the date of the page is unclear. For the thesis on AI guest service, a point in favour, no more.",
+   "sources": [
+    "Guesty"
+   ]
+  },
+  {
+   "kicker": "AI · Direct booking · Hotels",
+   "headline": "GuestCentric: bookings via the chatbot 26 percent more expensive than via Booking.com",
+   "text": "At 237 independent hotels, the average price from September to November was 226 euros via the chatbot «Melissa» versus 180 euros via Booking.com, the cancellation rate 6.8 instead of 20.2 percent. But the chatbot brought only 0.84 percent of all nights. The provider's own evaluation, without controlling for room type, length of stay or lead time.",
+   "sources": [
+    "GuestCentric"
+   ]
+  },
+  {
+   "kicker": "Platforms · Airbnb",
+   "headline": "Chesky sells shares worth around 73 million dollars in December, as planned",
+   "text": "According to Form 144 of 14 December, Airbnb's chief reported the sale of 153,321 shares for around 28.7 million dollars, after 242,310 shares at the start of the month; both run under a trading plan from 28 August. Measured against around 425 million Class A shares, that is little.",
+   "sources": [
+    "AktienCheck.de"
+   ]
+  },
+  {
+   "kicker": "Operations · Bali",
+   "headline": "Accommodations are to record their guests' identity over the holidays",
+   "text": "The disaster management agency BPBD Bali requires tourist destinations and «tempat penginapan» to register visitors with identity and to have emergency precautions; the occasion is the landslide at a glamping site in Badung at the start of November, after which victims were hard to count. It names no legal basis, start date or penalties.",
+   "sources": [
+    "MetroTV (after ANTARA)"
+   ]
+  },
+  {
+   "kicker": "Markets · Bali",
+   "headline": "Bali: domestic guests in December 2025 27 percent below 2023, five-star hotels hold up",
+   "text": "An evaluation of BPS data shows for December 2025 (there are no figures for December 2026 yet) 879,181 domestic arrivals, 27 percent fewer than in December 2023, and 60.88 percent occupancy in star-rated hotels. Through October 2026, five-star hotels stood at 71.39 percent, three-star hotels at 56.17; domestic travel is growing in Karangasem and shrinking in Badung. Foreigners January to October: 5.85 million, minus 0.8 percent.",
+   "sources": [
+    "CNBC Indonesia Research (BPS)"
+   ]
+  },
+  {
+   "kicker": "Wildcard · Indonesia",
+   "headline": "Bank Indonesia raises its policy rate for the second time in a row, to 6.25 percent",
+   "text": "The 25 basis point step on 16 December is meant, according to Governor Destry Damayanti, to support the rupiah and forestall inflation in 2027; in November it went to 6 percent. More expensive credit hits villa projects that rely on financing.",
+   "sources": [
+    "ANTARA Bali"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Southern Europe: Spain loses listings and nights, prices rise almost everywhere, Venice almost doubles the maximum tourist tax",
+  "deck": "Thursday belongs to the EU markets that Elev8 customers touch. There have been hardly any new monthly figures since the start of December; the latest are AirDNA for November and the statistics offices for October and the third quarter respectively. Greece was in In brief yesterday.",
+  "stat": {
+   "num": "−5.2%",
+   "text": "available holiday apartment listings in Spain in November versus the previous year, around 18,000 fewer (AirDNA, Europe report of 9 December)"
+  },
+  "paragraphs": [
+   "Spain. According to AirDNA, booked nights fell by 10.7 percent in November, occupancy by 2.4 points; the decline in listings follows the removals since mid-2025 and was still at minus 14.0 percent in April. Prices are rising nonetheless: the INE's price index for tourist apartments was 13.8 percent above the previous year in October (provisional, via EFE); 38.4 percent of beds were occupied, 77.6 percent of nights went to guests from abroad, the British alone accounting for 34.6 percent.",
+   "Italy and Portugal. In Italy, listings fell by 1.1 percent in November; the daily rate rose by only 0.7 percent, but by 6.5 percent for like-for-like properties, because more cheap apartments were booked (AirDNA). In the third quarter ISTAT counted 130.5 million nights outside hotels, 4.2 percent more, foreigners plus 7.3 percent; hotels grew by 1.7 percent (release of 23 November). For the ski resorts, booked nights December to February as of 6 December are 15.8 percent above the previous year (AirDNA). Portugal reports for October a room rate of 128.80 euros, plus 5.5 percent, and a RevPAR of 82 euros, plus 5.7 percent, at 63.7 percent room occupancy (INE, provisional, hotels including Alojamento Local from ten beds); there are no separate figures for Alojamento Local.",
+   "The rules. Venice's city council approved on 16 December the increase of the maximum tourist tax from 5 to 9.50 euros per night that the city government had decided on 20 November, for «strutture di maggior pregio», according to La Nuova Venezia from March 2027; whether holiday apartments pay the maximum rate, no source says (Comune di Venezia, Adnkronos). In Ibiza the hotel association Fehif demands its own short-term rental register from the Balearic government, because the Supreme Court annulled the national registration number in May; the digital reporting point for the EU data obligations remains (Diario de Ibiza). In Portugal, municipalities with more than 1,000 Alojamento Local units must decide by 31 December whether to issue their own rules or extend the pause on new registrations (SAPO, June)."
+  ],
+  "outlook": "In Spain the legal supply is shrinking, and demand does not move entirely to the remaining apartments: fewer nights, but higher prices. If this persists in winter, registered properties earn more per night, while managers with foreign guests must file the first VAT return at 10 percent themselves from 1 February, because the platforms do not collect it. Italy is growing faster outside hotels than hotels do; if Venice's city leadership sets the rates for holiday apartments, that is the yardstick for other cities that use Law 197/2022. In Portugal, 31 December decides whether Lisbon and Porto extend the pause; after that, the supply for 2027 is essentially fixed. For the first quarter this means: more levies and reporting duties, not fewer guests.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "22 December · Madrid · Vote",
+    "headline": "2027 budget with the PSOE's motions on tourist tax and control unit",
+    "text": "Here on 10 December.",
+    "sources": [
+     "Short Term Rentalz"
+    ]
+   },
+   {
+    "kicker": "before 25 December · Bali · Draft",
+    "headline": "Target date for the regulation on the tourism sector",
+    "text": "Ban on loss-leader pricing proposed, minimum rate under review.",
+    "sources": [
+     "ANTARA Bali"
+    ]
+   },
+   {
+    "kicker": "End of December or later · Poland · passed",
+    "headline": "CWTON register and ID number in every listing",
+    "text": "Applies 14 days after publication in the Journal of Laws; ban zones from 1 January 2028.",
+    "sources": [
+     "finwire",
+     "Money.pl"
+    ]
+   },
+   {
+    "kicker": "31 December · Portugal · Deadline · new",
+    "headline": "Municipalities with over 1,000 units decide on their own rules for Alojamento Local",
+    "text": "They can extend the pause on new registrations; existing registrations remain.",
+    "sources": [
+     "SAPO"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · passed",
+    "headline": "Old Content API endpoints are switched off",
+    "text": "Channel managers must have migrated; the Reviews iFrame follows on 15 February.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna, Hamburg, Slovakia, Finland · passed",
+    "headline": "Registration number in the listing (Vienna, Slovakia), eight-week limit for rooms (Hamburg), 90-day limit (Finland)",
+    "text": "Vienna with a transition period for existing listings until the end of March.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "AKMV"
+    ]
+   },
+   {
+    "kicker": "1 January · Bielefeld · passed",
+    "headline": "Registration procedure for short-term rentals starts",
+    "text": "Via the central office of the Bundesnetzagentur.",
+    "sources": [
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "1 January · Carinthia · passed",
+    "headline": "Second-home levy takes effect",
+    "text": "Up to 130 euros a month depending on floor area; commercial guest accommodation excluded.",
+    "sources": [
+     "news.at"
+    ]
+   },
+   {
+    "kicker": "1 January · Germany, Austria, Lucerne, Amsterdam · passed",
+    "headline": "New or higher levies per night",
+    "text": "Esslingen, Duisburg, Bielefeld and Neuss 3 euros, Hürth 2.50 euros, Lower Austria 3.10 euros, Willisau 3 Swiss francs; Amsterdam from 12 to 16 percent. New: Ettiswil (LU) up to 4 Swiss francs tourist tax, hosts on online platforms must report their offer (regulation of 11 May). Proposed: Titisee-Neustadt 4 instead of 3.50 euros, decision not found.",
+    "sources": [
+     "Cities, states, municipality of Ettiswil, breisgau.live"
+    ]
+   },
+   {
+    "kicker": "1 January · Copenhagen · passed · new",
+    "headline": "Task force against illegal short-term rentals and key boxes",
+    "text": "See In brief.",
+    "sources": [
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "1 January · Croatia · proposed",
+    "headline": "Higher flat-rate tax per bed in the most popular places",
+    "text": "Parliament has not yet decided.",
+    "sources": [
+     "News.at"
+    ]
+   },
+   {
+    "kicker": "4 January · City of Zürich · Deadline",
+    "headline": "City council presents the counter-proposal to the Airbnb initiative (90 nights)",
+    "text": "It determines how strictly short-term rentals and business apartments are regulated.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · Session",
+    "headline": "Competition commission discusses Booking.com's commitments",
+    "text": "Among other things on price parity.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20 January · Munich · passed",
+    "headline": "Registration requirement for holiday apartments starts",
+    "text": "According to the Bundesnetzagentur.",
+    "sources": [
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "20 January · City of Lucerne · Deadline",
+    "headline": "Collection deadline of the SP initiative against business apartments",
+    "text": "800 signatures needed.",
+    "sources": [
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · Deadline",
+    "headline": "Platforms' DAC7 reporting for 2026",
+    "text": "Also managers outside the EU with properties in the EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1 and 2 February · Spain, Ireland · Deadline",
+    "headline": "First VAT return for holiday rentals (Spain), registration with Fáilte Ireland (Ireland)",
+    "text": "In Spain 10 percent, the platforms do not collect it.",
+    "sources": [
+     "Sur in English",
+     "gov.ie"
+    ]
+   },
+   {
+    "kicker": "February · Vrbo · passed",
+    "headline": "Stay standards: check-in by 4 pm, no Wi-Fi surcharge, fewer checkout duties",
+    "text": "Vrbo does not name the exact day.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "March · Tyrol · passed · changed",
+    "headline": "Registration requirement for short-term rentals takes effect",
+    "text": "Passed by the Landtag on 16 December; previously «proposed» here. See page 2.",
+    "sources": [
+     "tirol.ORF.at",
+     "top.tirol"
+    ]
+   },
+   {
+    "kicker": "March · Venice · passed · new on the radar",
+    "headline": "Maximum tourist tax 9.50 instead of 5 euros per night",
+    "text": "For houses «di maggior pregio»; city government 20 November, city council 16 December; rates for holiday apartments open, start according to La Nuova Venezia.",
+    "sources": [
+     "Comune di Venezia",
+     "La Nuova Venezia",
+     "Adnkronos"
+    ]
+   },
+   {
+    "kicker": "March · Switzerland, federal · proposed",
+    "headline": "Federal Council's tourism strategy, revision of the hotel credit company SGH in the spring session",
+    "text": "No fixed date.",
+    "sources": [
+     "htr.ch"
+    ]
+   }
+  ],
+  "sources": [
+   "AirDNA",
+   "INE (ES, PT)",
+   "ISTAT",
+   "Comune di Venezia",
+   "Diario de Ibiza",
+   "Radar: graph and sources as stated"
+  ]
+ },
+ "theses": [
+  {
+   "name": "AI guest service becomes standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Guesty offers ReplyAI in the entry plan Lite as well, according to its own page; scope and date unclear, so no change."
+  }
+ ],
+ "letter": "A thin day for the platforms, a dense one for the rules. The second homes and Tyrol have two independent reports each for the main claim; the exact figures of the second-home analysis (7.4 percent, 19,000) appear only at SRF, and the editors have not read the document itself. The Poitiers ruling rests on a single AFP dispatch that many outlets picked up; it is at the top anyway, because it matters more to platforms and managers than anything that had two sources today. Questions and wishes please in the reply field.",
+ "links": [],
+ "cover_date": "Thursday, 17 December 2026",
+ "date": "2026-12-17",
+ "lang": "en"
+}

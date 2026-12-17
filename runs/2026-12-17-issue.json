@@ -1,0 +1,210 @@
+{
+ "kind": "issue",
+ "date": "2026-12-17",
+ "start": "2026-12-17T03:46Z",
+ "end": "2026-12-17T04:15Z (container clock unreliable)",
+ "engine": "submodule present at start",
+ "engine_version": "v0.4.0",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "present",
+  "audio_extra": "present",
+  "seconds": 7,
+  "hook_ran": true
+ },
+ "environment_cached": true,
+ "headless_browser": "available; used by reporters for CNBC Indonesia, MetroTV",
+ "sync": {
+  "switched": "claude/eager-volta-12cvrn -> main",
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 29,
+  "ok": 27,
+  "failed": [
+   {
+    "id": "source:stadt-nuernberg",
+    "error": "HTTP 403"
+   },
+   {
+    "id": "source:wientourismus-b2b",
+    "error": "HTTP 404"
+   }
+  ],
+  "new_items": 348
+ },
+ "items_assigned": 28,
+ "reporters": {
+  "Atlas": "Booking.com Oléron appeal (AFP via ici, La Gazette France, Nachrichten.fr: one origin); Chesky Form 144; 2 extended searches, nothing new on Booking/Airbnb/Vrbo",
+  "Lex": "Tirol Landtag decision (ORF); SRF Zweitwohnungen; Kanaren resignation; ERR Estonia opinion; Politiken Copenhagen teaser; htr.ch Gemeinden skipped (no text found)",
+  "Stack": "RSU roundup: a16z B2A study (old), Hospitable item already printed; AvantStay Tahoe; Innsbruck startup skipped (not travel); no PMS deal 14-17 Dec",
+  "Echo": "GuestCentric 26% (vendor blog, hospitalitynet 403); Guesty Lite page lists ReplyAI (EVIDENCE_FOR, conf 0.55)",
+  "Tide": "EU focus: AirDNA Nov Spain/Italy, INE ES Oct, ISTAT Q3, INE PT Oct, Venice tax, Ibiza Fehif, UK KeyData; Portugal AL deadline event",
+  "Compass": "Bali CNBC/BPS figures, BPBD identity SOP, BI rate 6.25%; radar check; new events Ettiswil and Titisee-Neustadt; Pos Bali and RRI unreadable"
+ },
+ "editor_added": [
+  "moneycab (AWP) and imTicker as corroboration for Swiss second-home analysis",
+  "top.tirol updated article as second origin for Tirol decision (found by Proof)"
+ ],
+ "web_searches": [
+  "Tirol Landtag Registrierungspflicht (extended)",
+  "Bundesrat Wirkungsanalyse Zweitwohnungsgesetz (extended)",
+  "Booking Oléron Poitiers Sud Ouest (extended)"
+ ],
+ "name_search": "not a name-search day (Thu)",
+ "candidates": [
+  {
+   "headline": "Bundesrat: Zweitwohnungen +7% seit 2016, keine Gesetzesänderung",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 1,
+   "depth": 2,
+   "total": 8,
+   "corroboration": "SRF + AWP/Moneycab + imTicker (Bundesrat release)",
+   "outcome": "story"
+  },
+  {
+   "headline": "Tirol Landtag beschliesst Registrierungspflicht",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 1,
+   "depth": 2,
+   "total": 8,
+   "corroboration": "ORF; top.tirol (updated) citing Land release; TT/meinbezirk only draft",
+   "outcome": "story"
+  },
+  {
+   "headline": "Booking.com Oléron appeal 900k",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 3,
+   "total": 8,
+   "corroboration": "AFP only (ici, Gazette, Boursorama, boursedirect, morandini, nachrichten.fr)",
+   "outcome": "story (thin-day fill, single origin stated)"
+  },
+  {
+   "headline": "Kanaren Generaldirektor tritt zurück",
+   "total": 5,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Kopenhagen Taskforce",
+   "total": 5,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Guesty Lite ReplyAI",
+   "total": 5,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "GuestCentric 26%",
+   "total": 4,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Chesky Form 144",
+   "total": 3,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Bali BPBD identity SOP",
+   "total": 5,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Bali BPS via CNBC",
+   "total": 5,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "BI rate 6.25%",
+   "total": 4,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Estonia lawyer opinion",
+   "total": 3,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Venice tax / Ibiza Fehif / Spain AirDNA",
+   "outcome": "markets page"
+  }
+ ],
+ "dossiers": {
+  "p1": [
+   "policy:ch-zweitwohnungsgesetz",
+   "policy:davos-wohnungskompromiss"
+  ],
+  "p2": [
+   "policy:tirol-registrierungspflicht-kurzzeitvermietung"
+  ],
+  "p3": [
+   "company:booking-com"
+  ]
+ },
+ "desk_check": "Proof: p1 headline/stat overreach (19,000 and 7.4% only SRF) fixed; p2 top.tirol reports the decision (second origin), sanctions statement was about the draft; p3 third ruling (Le Havre/Fécamp per AFP) not second, added Airbnb 8.6M and Conseil constitutionnel, removed unsourced cassation and liability claims; p4 Kanaren minister line removed, Guesty and Bali headlines softened; p5 Venice Giunta 20 Nov, 'fast überall'",
+ "rival_read": "Contra: My read on p1 overstated Davos as direction and price effects; rewritten (patchwork, Davos not in force, Bund offers support not rules)",
+ "translation": "Lingua translated, then updated after desk check; bilingual.py ok",
+ "grounding_refusals": [],
+ "rules_counted": [
+  "Seitenbeschriftungen gleich deutsch schreiben",
+  "Agenturmeldungen zählen als ein Ursprung",
+  "Seite Märkte und Ausblick: Termine als Event-Knoten sammeln",
+  "Agenten mit festen Namen einsetzen und in issues/<D>.json als desk vermerken",
+  "Unlesbare Treffer: Originalmeldung suchen",
+  "Einmal zitierte Medien als citation anlegen",
+  "Umfangreichere Ausgabe: breiter lesen, Kurz notiert füllen"
+ ],
+ "signals": {
+  "published": [],
+  "checked": []
+ },
+ "theses": {
+  "thesis:ki-gasteservice-wird-standard": "EVIDENCE_FOR Guesty Lite ReplyAI (Echo), p unchanged 0.6",
+  "others": "unchanged"
+ },
+ "publish": {
+  "artifact_version": "1797480496-fc3e",
+  "seq": 28,
+  "check_issue": "ok: 7 pages",
+  "capabilities": "carried forward; no pending file",
+  "note": "publish_files refused issue.html without a leading <!DOCTYPE html>; published a copy with the doctype prepended"
+ },
+ "website": null,
+ "audio": {
+  "seconds": 236.6,
+  "words": 512,
+  "took_s": 84.5,
+  "hints_applied": 10,
+  "pronunciations_applied": 4,
+  "remembered": 5,
+  "asset_id": "adcbb6c81a06e66d6598d13d8ef4ff67",
+  "skipped_reason": null
+ },
+ "audio_retention": "no audio doc older than 14 days; nothing deleted",
+ "problems": [
+  "Same 2 sources failed again (stadt-nuernberg 403, wientourismus-b2b 404); vrmintel recovered",
+  "Reporter Tide/Compass Google-News links unreadable for Pos Bali, RRI, italien.news, htr.ch",
+  "site.py output lacks <!DOCTYPE html>; publish_files requires it",
+  "Container clock again looked frozen (~03:46-04:15 UTC)"
+ ],
+ "engine_issues": [
+  {
+   "issue": "site.py template output starts with an HTML comment, not <!DOCTYPE html>; the artifacts publish_files tool refuses it as text/plain",
+   "seen_on": "v0.4.0"
+  }
+ ],
+ "do_differently": [
+  "Ask Lex to re-fetch a known article (top.tirol) when a follow-up decision is expected: the updated article was the second origin",
+  "Start Lingua only after desk check to avoid a second translation pass"
+ ]
+}

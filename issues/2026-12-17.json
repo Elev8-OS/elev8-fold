@@ -1,0 +1,523 @@
+{
+ "number": 26,
+ "date": "2026-12-17",
+ "stories": [
+  {
+   "kicker": "Regulierung · Schweiz · Zweitwohnungen",
+   "headline": "Trotz Verbot über sieben Prozent mehr Zweitwohnungen seit 2016: Der Bundesrat ändert das Gesetz nicht und will die Gemeinden nur begleiten",
+   "deck": "Eine Wirkungsanalyse des Bundes zeigt, dass die Zahl der Zweitwohnungen in den Gemeinden mit über 20 Prozent Anteil weiter wächst, vor allem durch umgenutzte alte Wohnungen. Der Bundesrat nahm sie am 11. Dezember zur Kenntnis und belässt das Gesetz, wie es ist.",
+   "stat": {
+    "num": "+7 %",
+    "text": "und mehr: so stark wuchs die Zahl der Zweitwohnungen seit 2016 in den Gemeinden, die unter das Zweitwohnungsgesetz fallen (Analyse des Bundes, laut AWP und SRF; SRF nennt 7,4 Prozent und über 19 000 neue)"
+   },
+   "paragraphs": [
+    "Was die Analyse zeigt. Erarbeitet haben sie laut der Agentur AWP das Bundesamt für Raumentwicklung und das Staatssekretariat für Wirtschaft. Seit 2016 stieg die Zahl der Zweitwohnungen in den Gemeinden mit mehr als 20 Prozent Anteil um mehr als sieben Prozent; SRF nennt 7,4 Prozent und über 19 000 neue Einheiten. Hauptgrund ist die Umnutzung sogenannter altrechtlicher Wohnungen, die vor dem 11. März 2012 bestanden oder bewilligt waren und frei als Erst- oder Zweitwohnung genutzt werden dürfen, solange Kanton oder Gemeinde nichts anderes regeln. Dazu kommen Ausnahmen, etwa touristisch bewirtschaftete Wohnungen. Eine negative Wirkung auf Wirtschaft und Tourismus fand die Analyse nicht; laut SRF steigen vielerorts Logiernächte und Arbeitsplätze.",
+    "Was der Bundesrat beschliesst. Er sieht keinen Bedarf, das Zweitwohnungsgesetz oder die Wirtschaftsförderung zu ändern. Das Umwelt- und das Wirtschaftsdepartement sollen stattdessen die betroffenen Kantone und Gemeinden begleiten, etwa mit Erfahrungsaustausch zwischen Berggemeinden; das Wirtschaftsdepartement prüft, wie Förderinstrumente für preisgünstige Wohnungen gezielter ins Berggebiet gelenkt werden können. Begründet wird das mit der Wohnungsknappheit: Sie verdrängt laut Analyse teilweise die einheimische Bevölkerung, und Tourismusbetriebe finden schwerer Personal, weil Beschäftigte keine bezahlbare Wohnung finden.",
+    "Die Quellen. SRF berichtet am 16. Dezember, die Agentur AWP (über Moneycab) am 11. Dezember, imTicker gibt die Mitteilung des Bundesrats wieder. Die Analyse selbst hat die Redaktion nicht gelesen; die Zahlen 7,4 Prozent und 19 000 stehen nur bei SRF, AWP und imTicker schreiben «mehr als sieben Prozent». Wie viele der Zweitwohnungen kurzzeitig vermietet werden, sagt keiner der Berichte."
+   ],
+   "from_memory": "Die Gemeinden handeln bereits: Davos nahm am 29. November mit 52,51 Prozent Ja den «Wohnungskompromiss» an; bei Umbauten von Häusern mit mindestens vier altrechtlichen Wohnungen bleibt die Hälfte der Fläche Erstwohnraum, ablösbar zum Teil für 4500 Franken pro Quadratmeter (Keystone-SDA über swissinfo). Laut der Davoser Abstimmungsbotschaft vom 14. Oktober stieg der Zweitwohnungsanteil dort seit 2017 von 56,0 auf 58,9 Prozent, jedes Jahr wurden rund 55 altrechtliche Erstwohnungen zu Zweitwohnungen. In Kraft ist die Davoser Regel noch nicht: Die Bündner Regierung muss sie genehmigen, beim Obergericht ist eine Beschwerde hängig.",
+   "my_read": "Für Verwalter in den Bergen heisst das: Bern bleibt beim Rahmen, schärfere Regeln kommen, wenn überhaupt, von Kantonen und Gemeinden. Der Bund bietet ihnen Erfahrungsaustausch und gezieltere Wohnbauförderung an, keine neuen Vorgaben für Umnutzungen. Davos ist bisher der einzige grosse Ort, der bei altrechtlichen Häusern eingreift, knapp angenommen und noch nicht in Kraft; ob andere Tourismusorte folgen, zeigen erst ihre eigenen Abstimmungen. Wahrscheinlich ist ein Flickenteppich, in dem Nachbargemeinden verschieden streng sind. Für eine Software wie Elev8, die Verwalter in mehreren Orten bedient, wird dann wichtig, ob sie pro Objekt festhalten kann, unter welche kommunale Regel es fällt.",
+   "sources": [
+    "SRF",
+    "AWP (Moneycab)",
+    "imTicker"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 1,
+    "depth": 2,
+    "total": 8
+   },
+   "body": "Was die Analyse zeigt. Erarbeitet haben sie laut der Agentur AWP das Bundesamt für Raumentwicklung und das Staatssekretariat für Wirtschaft. Seit 2016 stieg die Zahl der Zweitwohnungen in den Gemeinden mit mehr als 20 Prozent Anteil um mehr als sieben Prozent; SRF nennt 7,4 Prozent und über 19 000 neue Einheiten. Hauptgrund ist die Umnutzung sogenannter altrechtlicher Wohnungen, die vor dem 11. März 2012 bestanden oder bewilligt waren und frei als Erst- oder Zweitwohnung genutzt werden dürfen, solange Kanton oder Gemeinde nichts anderes regeln. Dazu kommen Ausnahmen, etwa touristisch bewirtschaftete Wohnungen. Eine negative Wirkung auf Wirtschaft und Tourismus fand die Analyse nicht; laut SRF steigen vielerorts Logiernächte und Arbeitsplätze.\n\nWas der Bundesrat beschliesst. Er sieht keinen Bedarf, das Zweitwohnungsgesetz oder die Wirtschaftsförderung zu ändern. Das Umwelt- und das Wirtschaftsdepartement sollen stattdessen die betroffenen Kantone und Gemeinden begleiten, etwa mit Erfahrungsaustausch zwischen Berggemeinden; das Wirtschaftsdepartement prüft, wie Förderinstrumente für preisgünstige Wohnungen gezielter ins Berggebiet gelenkt werden können. Begründet wird das mit der Wohnungsknappheit: Sie verdrängt laut Analyse teilweise die einheimische Bevölkerung, und Tourismusbetriebe finden schwerer Personal, weil Beschäftigte keine bezahlbare Wohnung finden.\n\nDie Quellen. SRF berichtet am 16. Dezember, die Agentur AWP (über Moneycab) am 11. Dezember, imTicker gibt die Mitteilung des Bundesrats wieder. Die Analyse selbst hat die Redaktion nicht gelesen; die Zahlen 7,4 Prozent und 19 000 stehen nur bei SRF, AWP und imTicker schreiben «mehr als sieben Prozent». Wie viele der Zweitwohnungen kurzzeitig vermietet werden, sagt keiner der Berichte.",
+   "page": "p1",
+   "desk": [
+    "Lex"
+   ],
+   "stat_text": "+7 % und mehr: so stark wuchs die Zahl der Zweitwohnungen seit 2016 in den Gemeinden, die unter das Zweitwohnungsgesetz fallen (Analyse des Bundes, laut AWP und SRF; SRF nennt 7,4 Prozent und über 19 000 neue)"
+  },
+  {
+   "kicker": "Regulierung · Österreich · Tirol",
+   "headline": "Tirol hat die Registrierungspflicht beschlossen: Ab März 2027 brauchen Ferienwohnungen eine Nummer, Plattformen können zum Sperren verpflichtet werden",
+   "deck": "Gestern hier als Vorhaben, jetzt beschlossen: Der Tiroler Landtag hat die Novelle des Aufenthaltsabgabegesetzes angenommen. Neu gegenüber gestern sind der Beschluss, der Termin und die Befugnis, Inserate sperren zu lassen. Berichtet haben der ORF und top.tirol, das sich auf eine Aussendung des Landes beruft.",
+   "stat": {
+    "num": "März 2027",
+    "text": "tritt die Novelle des Tiroler Aufenthaltsabgabegesetzes in Kraft; einen Tag nennt der Bericht nicht (tirol.ORF.at, 16. Dezember)"
+   },
+   "paragraphs": [
+    "Was beschlossen ist. Laut ORF Tirol stimmte der Landtag in seiner Sitzung vom Mittwoch zu; dafür waren die Regierungsparteien ÖVP und SPÖ sowie FPÖ, Liste Fritz und NEOS, dagegen nur die Grünen. Wer über Plattformen wie Airbnb oder Booking.com vermietet, erhält eine eigene Registrierungsnummer. Das Land richtet ein elektronisches Register mit einer Schnittstelle ein; geführt wird es vom Tourismusverband des jeweiligen Gebiets, der an Weisungen der Landesregierung gebunden ist. Das Land kann Buchungsplattformen verpflichten, nicht oder falsch registrierte Angebote zu erkennen und zu entfernen oder zu sperren. Damit setzt Tirol die EU-Verordnung zur Kurzzeitvermietung um.",
+    "Was offen ist. Strafen für Vermieter nennt der ORF-Bericht nicht; im Begutachtungsentwurf waren sie laut top.tirol «vorerst nicht vorgesehen», ob das im Beschluss so bleibt, sagt keiner der Berichte. Kontrollieren sollen die Gemeinden. Wie die Schnittstelle aussieht und ob Verwalter Nummern gesammelt für viele Objekte beantragen können, steht nirgends. Tourismuslandesrat Mario Gerber (ÖVP) sagte: «Tirol geht voran.» Tirol sei eines der ersten Bundesländer, die die Verordnung umsetzen, obwohl dies nicht verpflichtend sei. Landtagsvizepräsident Dominik Mainusch (ÖVP) sagte laut top.tirol: «Wohnungen sind zum Wohnen da.» Die Aussendung des Landes selbst fand die Redaktion nicht."
+   ],
+   "from_memory": "Am 17. November schrieb die Österreichische Hoteliervereinigung, Tirol plane die Umsetzung «im ersten Quartal 2027» (OTS); daraus ist jetzt März geworden. Wien startet sein Register am 1. Jänner, mit Übergangsfrist für bestehende Inserate bis Ende März (Stadt Wien, hier am 16. Dezember). In Innsbruck liefen laut Tiroler Tageszeitung bereits 226 Verfahren wegen illegaler Vermietung, mit Strafen bis 4000 Euro (hier gestern).",
+   "my_read": "Bis April 2027 gilt in zwei grossen österreichischen Märkten für Ferienwohnungen, Wien und Tirol, eine Nummernpflicht, aber mit zwei Registern und zwei Verfahren. Das Gewicht liegt bei den Plattformen: Wer keine gültige Nummer hat, riskiert in Tirol, dass das Inserat gesperrt wird, auch ohne Busse. Für Verwalter mit Objekten in beiden Ländern wird die Nummer damit zu einem Feld, das im Inserat stimmen muss, sonst fehlt der Kanal. Ob ein PMS die Nummer pro Objekt führt und an Airbnb und Booking.com weitergibt, wird zur Grundfunktion; Tirols Schnittstelle könnte, wenn sie offen ist, den Abgleich automatisieren.",
+   "sources": [
+    "tirol.ORF.at",
+    "top.tirol"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 0,
+    "depth": 2,
+    "total": 7
+   },
+   "body": "Was beschlossen ist. Laut ORF Tirol stimmte der Landtag in seiner Sitzung vom Mittwoch zu; dafür waren die Regierungsparteien ÖVP und SPÖ sowie FPÖ, Liste Fritz und NEOS, dagegen nur die Grünen. Wer über Plattformen wie Airbnb oder Booking.com vermietet, erhält eine eigene Registrierungsnummer. Das Land richtet ein elektronisches Register mit einer Schnittstelle ein; geführt wird es vom Tourismusverband des jeweiligen Gebiets, der an Weisungen der Landesregierung gebunden ist. Das Land kann Buchungsplattformen verpflichten, nicht oder falsch registrierte Angebote zu erkennen und zu entfernen oder zu sperren. Damit setzt Tirol die EU-Verordnung zur Kurzzeitvermietung um.\n\nWas offen ist. Strafen für Vermieter nennt der ORF-Bericht nicht; im Begutachtungsentwurf waren sie laut top.tirol «vorerst nicht vorgesehen», ob das im Beschluss so bleibt, sagt keiner der Berichte. Kontrollieren sollen die Gemeinden. Wie die Schnittstelle aussieht und ob Verwalter Nummern gesammelt für viele Objekte beantragen können, steht nirgends. Tourismuslandesrat Mario Gerber (ÖVP) sagte: «Tirol geht voran.» Tirol sei eines der ersten Bundesländer, die die Verordnung umsetzen, obwohl dies nicht verpflichtend sei. Landtagsvizepräsident Dominik Mainusch (ÖVP) sagte laut top.tirol: «Wohnungen sind zum Wohnen da.» Die Aussendung des Landes selbst fand die Redaktion nicht.",
+   "page": "p2",
+   "desk": [
+    "Lex",
+    "Compass"
+   ],
+   "stat_text": "März 2027 tritt die Novelle des Tiroler Aufenthaltsabgabegesetzes in Kraft; einen Tag nennt der Bericht nicht (tirol.ORF.at, 16. Dezember)"
+  },
+  {
+   "kicker": "Plattformen · Booking.com · Kurtaxe",
+   "headline": "Oléron: Berufungsgericht erhöht die Busse gegen Booking.com wegen nicht abgelieferter Kurtaxe auf 900 000 Euro",
+   "deck": "Die Cour d'appel de Poitiers hat die Strafe der ersten Instanz um rund 60 Prozent erhöht und Booking.com ein Verhalten vorgeworfen, das über Nachlässigkeit hinausgeht. Alle Berichte gehen auf eine Meldung der Agentur AFP zurück; das Urteil selbst fand die Redaktion nicht.",
+   "stat": {
+    "num": "2000 €",
+    "text": "pro Nacht ohne eingezogene Kurtaxe statt 1200 Euro in erster Instanz, für 420 Nächte (AFP über ici und La Gazette France, 16. Dezember)"
+   },
+   "paragraphs": [
+    "Was das Gericht entschied. Am 16. Dezember erhöhte das Berufungsgericht in Poitiers die zivilrechtlichen Bussen gegen die Betreiberin von Booking.com von 564 000 Euro, verhängt im Dezember 2025 vom Tribunal judiciaire in La Rochelle, auf 900 000 Euro; mit den Anwaltskosten zahlt Booking.com 935 000 Euro an die Communauté de communes de l'Île d'Oléron. Es geht um fehlende Erklärungen und Ablieferungen der Taxe de séjour für 2020 und 2021 und um 420 Nächte, für die Booking.com die Abgabe nicht eingezogen hat. Laut AFP schrieb das Gericht, «l'attitude de la société Booking dépasse la simple négligence»; die Plattform habe bei Gästen eingezogene Beträge jahrelang behalten, die Gemeinde musste die Buchungsdaten gerichtlich herausverlangen. Laut AFP verurteilte dasselbe Gericht bereits Airbnb zu 8,6 Millionen Euro; im Juli bestätigte der Conseil constitutionnel die Spanne der Bussen.",
+    "Was Booking.com sagt. «Nous sommes déçus par la décision rendue aujourd'hui et allons examiner les suites possibles», erklärte das Unternehmen gegenüber AFP. Der Anwalt der Gemeinden, Jonathan Bellaiche, sagte: «plus une plateforme résiste, plus la sanction est élevée»."
+   ],
+   "from_memory": "Es ist das dritte Kurtaxen-Urteil gegen Booking.com in Frankreich innert zwei Monaten. Ende November verurteilte das Tribunal judiciaire du Havre die Plattform laut AFP zu über 5,4 Millionen Euro an die Agglomeration Fécamp. Am 20. Oktober verurteilte das Tribunal judiciaire von Nancy die Plattform zu 863 000 Euro, davon 780 000 Euro für 390 nicht eingezogene Nächte (Métropole du Grand Nancy über La Gazette France und L'Écho touristique). Booking.com kündigte damals an: «Nous avons pris connaissance de cette décision et avons l'intention de faire appel».",
+   "my_read": "Französische Gerichte behandeln das Einziehen der Kurtaxe als Pflicht der Plattform, nicht des Gastgebers, und sie verteuern den Widerstand: Die Busse pro Nacht stieg in der Berufung, statt zu sinken. Das stärkt die Gemeinden, die nach Nancy, Fécamp und Oléron klagen, und macht für Booking.com einen Vergleich oder sauberes Einziehen voraussichtlich billiger als weitere Prozesse. Die Redaktion erwartet zudem, dass Buchungsdaten öfter bei den Gemeinden landen, weil Gerichte ihre Herausgabe anordnen; ob die Haftung vom Gastgeber auf die Plattform wandert, sagt keines der Urteile. Für die DACH-Märkte gilt das Urteil nicht; es zeigt aber, wohin die Haftung wandert, sobald Plattformen Abgaben für Gemeinden einziehen.",
+   "sources": [
+    "AFP über ici (Radio France), La Gazette France, Nachrichten.fr"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 0,
+    "depth": 3,
+    "total": 8
+   },
+   "body": "Was das Gericht entschied. Am 16. Dezember erhöhte das Berufungsgericht in Poitiers die zivilrechtlichen Bussen gegen die Betreiberin von Booking.com von 564 000 Euro, verhängt im Dezember 2025 vom Tribunal judiciaire in La Rochelle, auf 900 000 Euro; mit den Anwaltskosten zahlt Booking.com 935 000 Euro an die Communauté de communes de l'Île d'Oléron. Es geht um fehlende Erklärungen und Ablieferungen der Taxe de séjour für 2020 und 2021 und um 420 Nächte, für die Booking.com die Abgabe nicht eingezogen hat. Laut AFP schrieb das Gericht, «l'attitude de la société Booking dépasse la simple négligence»; die Plattform habe bei Gästen eingezogene Beträge jahrelang behalten, die Gemeinde musste die Buchungsdaten gerichtlich herausverlangen. Laut AFP verurteilte dasselbe Gericht bereits Airbnb zu 8,6 Millionen Euro; im Juli bestätigte der Conseil constitutionnel die Spanne der Bussen.\n\nWas Booking.com sagt. «Nous sommes déçus par la décision rendue aujourd'hui et allons examiner les suites possibles», erklärte das Unternehmen gegenüber AFP. Der Anwalt der Gemeinden, Jonathan Bellaiche, sagte: «plus une plateforme résiste, plus la sanction est élevée».",
+   "page": "p3",
+   "desk": [
+    "Atlas"
+   ],
+   "stat_text": "2000 € pro Nacht ohne eingezogene Kurtaxe statt 1200 Euro in erster Instanz, für 420 Nächte (AFP über ici und La Gazette France, 16. Dezember)"
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulierung · Spanien · Kanaren",
+   "headline": "Kanaren: Der Tourismus-Generaldirektor tritt aus Protest gegen das Ferienwohnungsdekret zurück",
+   "text": "Miguel Ángel Rodríguez, zuständig für Ordnung und Förderung des Tourismus, ging am 16. Dezember. Er kritisiert, dass das am 10. Dezember vom Parlament bestätigte Dekret Zehntausende Ferienwohnungen bis Ende 2032 ohne Prüfung von Sicherheit, Bewohnbarkeit und Hygiene betreiben lasse; geschrieben habe es das Präsidialministerium an seiner Direktion vorbei. Die Meldefrist bis Ende 2027 steht im Dekret.",
+   "sources": [
+    "Teneriffa News (nach EFE/RNE)"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Dänemark · Kopenhagen",
+   "headline": "Kopenhagen startet am 1. Januar eine Taskforce gegen illegale Kurzzeitvermietung",
+   "text": "Sie soll illegale Schlüsselboxen entfernen, Beschwerden aufnehmen und über das Melderegister prüfen, ob Eigentümer wirklich in ihrer Wohnung wohnen; Ziel sind illegale Vermietung und «Schattenhotels». Grösse und Strafen stehen hinter der Paywall.",
+   "sources": [
+    "Politiken (Anriss)"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Estland",
+   "headline": "Anwalt: Hausgemeinschaften büssen Airbnb-Gastgeber meist ohne Rechtsgrundlage",
+   "text": "Laut dem Immobilienanwalt Karlis Kolk sind Zusatzgebühren und Mehrheitsverbote in Estland grösstenteils unzulässig; ein Verbot brauche die Zustimmung aller Eigentümer oder ein Gericht. Das Land zählt rund 10 000 Kurzzeitvermietungen, das Wirtschaftsministerium arbeitet an einer Gästeregistrierung, ohne Termin. Ein Meinungsbeitrag. Zum Vergleich: In der Schweiz genügt laut Bundesgericht das doppelte Mehr (hier gestern).",
+   "sources": [
+    "ERR"
+   ]
+  },
+  {
+   "kicker": "PMS · Guesty · KI",
+   "headline": "Guesty: ReplyAI gehört laut Lite-Seite zum Einstiegsplan",
+   "text": "Laut Guestys Seite zu Lite, dem Selbstbedienungsplan für ein bis drei Inserate ab 9 Dollar pro Inserat und Monat, gehören Unified Inbox, ReplyAI und automatische Nachrichten dazu. In der Preistabelle ist ReplyAI als «Freemium» markiert, ein Volumenlimit ist also möglich; das Datum der Seite ist unklar. Für die These zum KI-Gästeservice ein Punkt dafür, mehr nicht.",
+   "sources": [
+    "Guesty"
+   ]
+  },
+  {
+   "kicker": "KI · Direktbuchung · Hotels",
+   "headline": "GuestCentric: Buchungen über den Chatbot 26 Prozent teurer als über Booking.com",
+   "text": "Bei 237 unabhängigen Hotels lag der Durchschnittspreis von September bis November bei 226 Euro über den Chatbot «Melissa» gegenüber 180 Euro über Booking.com, die Stornoquote bei 6,8 statt 20,2 Prozent. Der Chatbot brachte aber nur 0,84 Prozent aller Nächte. Eigene Auswertung des Anbieters, ohne Kontrolle für Zimmertyp, Aufenthaltsdauer oder Vorlauf.",
+   "sources": [
+    "GuestCentric"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Airbnb",
+   "headline": "Chesky verkauft im Dezember Aktien für rund 73 Millionen Dollar, nach Plan",
+   "text": "Laut Form 144 vom 14. Dezember meldete Airbnbs Chef den Verkauf von 153 321 Aktien für rund 28,7 Millionen Dollar, nach 242 310 Aktien Anfang Monat; beide laufen über einen Handelsplan vom 28. August. Gemessen an rund 425 Millionen A-Aktien ist das wenig.",
+   "sources": [
+    "AktienCheck.de"
+   ]
+  },
+  {
+   "kicker": "Betrieb · Bali",
+   "headline": "Unterkünfte sollen über die Festtage die Identität ihrer Gäste erfassen",
+   "text": "Die Katastrophenschutzbehörde BPBD Bali verlangt von Ausflugszielen und «tempat penginapan», Besucher mit Identität zu registrieren und Notfallvorkehrungen zu haben; Anlass ist der Erdrutsch auf einem Glamping-Platz in Badung Anfang November, nach dem Opfer schwer zu zählen waren. Eine Rechtsgrundlage, ein Startdatum oder Strafen nennt sie nicht.",
+   "sources": [
+    "MetroTV (nach ANTARA)"
+   ]
+  },
+  {
+   "kicker": "Märkte · Bali",
+   "headline": "Bali: Inlandsgäste im Dezember 2025 27 Prozent unter 2023, Fünf-Sterne-Häuser halten sich",
+   "text": "Eine Auswertung von BPS-Daten zeigt für Dezember 2025 (Zahlen für Dezember 2026 gibt es noch nicht) 879 181 inländische Ankünfte, 27 Prozent weniger als im Dezember 2023, und 60,88 Prozent Auslastung in Sternehotels. Bis Oktober 2026 lagen Fünf-Sterne-Häuser bei 71,39 Prozent, Drei-Sterne-Häuser bei 56,17; die Inlandsreisen wachsen in Karangasem, in Badung schrumpfen sie. Ausländer Januar bis Oktober: 5,85 Millionen, minus 0,8 Prozent.",
+   "sources": [
+    "CNBC Indonesia Research (BPS)"
+   ]
+  },
+  {
+   "kicker": "Wildcard · Indonesien",
+   "headline": "Bank Indonesia erhöht den Leitzins zum zweiten Mal in Folge, auf 6,25 Prozent",
+   "text": "Der Schritt vom 16. Dezember um 25 Basispunkte soll laut Gouverneurin Destry Damayanti die Rupiah stützen und der Inflation 2027 vorbeugen; im November ging es auf 6 Prozent. Teurere Kredite treffen Villenprojekte, die auf Finanzierung bauen.",
+   "sources": [
+    "ANTARA Bali"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.6,
+   "move": "→",
+   "why": "Guesty führt ReplyAI laut eigener Seite auch im Einstiegsplan Lite; Umfang und Datum unklar, darum keine Änderung.",
+   "moved": true
+  }
+ ],
+ "heard": [],
+ "letter": "Ein dünner Tag für die Plattformen, ein dichter für die Regeln. Die Zweitwohnungen und Tirol haben je zwei unabhängige Berichte für die Hauptaussage; die genauen Zahlen der Zweitwohnungs-Analyse (7,4 Prozent, 19 000) stehen nur bei SRF, das Dokument selbst hat die Redaktion nicht gelesen. Das Urteil von Poitiers stützt sich auf eine einzige AFP-Meldung, die viele Medien übernommen haben; es steht trotzdem oben, weil es für Plattformen und Verwalter mehr zählt als alles, was heute zwei Quellen hatte. Fragen und Wünsche bitte ins Antwortfeld.",
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Südeuropa: Spanien verliert Inserate und Nächte, Preise steigen fast überall, Venedig verdoppelt fast die Höchst-Kurtaxe",
+  "deck": "Donnerstag gehört den EU-Märkten, die Elev8-Kunden berühren. Neue Monatszahlen gibt es seit Anfang Dezember kaum; die jüngsten sind AirDNA für November und die Statistikämter für Oktober beziehungsweise das dritte Quartal. Griechenland stand gestern in Kurz notiert.",
+  "stat": {
+   "num": "−5,2 %",
+   "text": "verfügbare Ferienwohnungs-Inserate in Spanien im November gegenüber Vorjahr, rund 18 000 weniger (AirDNA, Europa-Bericht vom 9. Dezember)"
+  },
+  "paragraphs": [
+   "Spanien. Laut AirDNA fielen im November die gebuchten Nächte um 10,7 Prozent, die Auslastung um 2,4 Punkte; der Rückgang der Inserate folgt auf die Löschungen seit Mitte 2025 und lag im April noch bei minus 14,0 Prozent. Die Preise ziehen trotzdem an: Der Preisindex für touristische Apartments des INE lag im Oktober 13,8 Prozent über dem Vorjahr (vorläufig, über EFE); 38,4 Prozent der Betten waren belegt, 77,6 Prozent der Nächte entfielen auf Gäste aus dem Ausland, die Briten allein auf 34,6 Prozent.",
+   "Italien und Portugal. In Italien sanken die Inserate im November um 1,1 Prozent; der Tagespreis stieg nur um 0,7 Prozent, bei gleichen Objekten aber um 6,5 Prozent, weil mehr günstige Wohnungen gebucht wurden (AirDNA). Im dritten Quartal zählte ISTAT 130,5 Millionen Nächte ausserhalb der Hotels, 4,2 Prozent mehr, Ausländer plus 7,3 Prozent; Hotels wuchsen um 1,7 Prozent (Mitteilung vom 23. November). Für die Skiorte liegen die gebuchten Nächte Dezember bis Februar per 6. Dezember 15,8 Prozent über Vorjahr (AirDNA). Portugal meldet für Oktober einen Zimmerpreis von 128,80 Euro, plus 5,5 Prozent, und einen RevPAR von 82 Euro, plus 5,7 Prozent, bei 63,7 Prozent Zimmerauslastung (INE, vorläufig, Hotels samt Alojamento Local ab zehn Betten); eigene Zahlen für das Alojamento Local gibt es nicht.",
+   "Die Regeln. Venedigs Gemeinderat hat am 16. Dezember die Erhöhung der Höchst-Kurtaxe von 5 auf 9,50 Euro pro Nacht gebilligt, die die Stadtregierung am 20. November beschlossen hatte, für «strutture di maggior pregio», laut La Nuova Venezia ab März 2027; ob Ferienwohnungen den Höchstsatz zahlen, sagt keine Quelle (Comune di Venezia, Adnkronos). Auf Ibiza verlangt der Hotelverband Fehif von der Balearen-Regierung ein eigenes Register für Kurzzeitvermietung, weil das Oberste Gericht im Mai die nationale Registrierungsnummer aufgehoben hat; die digitale Meldestelle für die EU-Datenpflichten bleibt (Diario de Ibiza). In Portugal müssen Gemeinden mit mehr als 1000 Einheiten Alojamento Local bis 31. Dezember entscheiden, ob sie eigene Regeln erlassen oder die Pause für neue Registrierungen verlängern (SAPO, Juni)."
+  ],
+  "outlook": "In Spanien schrumpft das legale Angebot, und die Nachfrage wandert nicht vollständig zu den verbliebenen Wohnungen: weniger Nächte, aber höhere Preise. Wenn das im Winter anhält, verdienen die registrierten Objekte pro Nacht mehr, während Verwalter mit ausländischen Gästen vom 1. Februar an die erste Mehrwertsteuer-Erklärung zu 10 Prozent selbst abgeben müssen, weil die Plattformen sie nicht einziehen. Italien wächst ausserhalb der Hotels schneller als die Hotels; wenn Venedigs Gemeindeführung die Sätze für Ferienwohnungen festlegt, ist das der Massstab für andere Städte, die das Gesetz 197/2022 nutzen. In Portugal entscheidet der 31. Dezember, ob Lissabon und Porto die Pause verlängern; danach ist das Angebot für 2027 im Wesentlichen fix. Fürs erste Quartal heisst das: mehr Abgaben und Meldepflichten, nicht weniger Gäste.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "22. Dezember · Madrid · Abstimmung",
+    "headline": "Haushalt 2027 mit den Anträgen der PSOE zu Touristensteuer und Kontrolleinheit",
+    "text": "Hier am 10. Dezember.",
+    "sources": [
+     "Short Term Rentalz"
+    ]
+   },
+   {
+    "kicker": "vor 25. Dezember · Bali · Entwurf",
+    "headline": "Zieltermin für die Verordnung zur Tourismusbranche",
+    "text": "Verbot von Verlustpreisen vorgeschlagen, Mindesttarif in Prüfung.",
+    "sources": [
+     "ANTARA Bali"
+    ]
+   },
+   {
+    "kicker": "Ende Dezember oder später · Polen · beschlossen",
+    "headline": "Register CWTON und ID-Nummer in jedem Inserat",
+    "text": "Gilt 14 Tage nach Veröffentlichung im Gesetzblatt; Verbotszonen ab 1. Januar 2028.",
+    "sources": [
+     "finwire",
+     "Money.pl"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Portugal · Frist · neu",
+    "headline": "Gemeinden mit über 1000 Einheiten entscheiden über eigene Regeln für Alojamento Local",
+    "text": "Sie können die Pause für neue Registrierungen verlängern; bestehende Registrierungen bleiben.",
+    "sources": [
+     "SAPO"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "Channel Manager müssen umgestellt haben; das Reviews-iFrame folgt am 15. Februar.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Wien, Hamburg, Slowakei, Finnland · beschlossen",
+    "headline": "Registrierungsnummer im Inserat (Wien, Slowakei), Acht-Wochen-Grenze für Zimmer (Hamburg), 90-Tage-Grenze (Finnland)",
+    "text": "Wien mit Übergangsfrist für bestehende Inserate bis Ende März.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "AKMV"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bielefeld · beschlossen",
+    "headline": "Registrierungsverfahren für Kurzzeitvermietung startet",
+    "text": "Über die zentrale Stelle der Bundesnetzagentur.",
+    "sources": [
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kärnten · beschlossen",
+    "headline": "Zweitwohnungsabgabe tritt in Kraft",
+    "text": "Bis 130 Euro im Monat je nach Fläche; gewerbliche Gästebeherbergung ausgenommen.",
+    "sources": [
+     "news.at"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Deutschland, Österreich, Luzern, Amsterdam · beschlossen",
+    "headline": "Neue oder höhere Abgaben pro Nacht",
+    "text": "Esslingen, Duisburg, Bielefeld und Neuss 3 Euro, Hürth 2,50 Euro, Niederösterreich 3,10 Euro, Willisau 3 Franken; Amsterdam von 12 auf 16 Prozent. Neu: Ettiswil (LU) bis 4 Franken Kurtaxe, Gastgeber auf Online-Plattformen müssen ihr Angebot melden (Reglement vom 11. Mai). Vorgeschlagen: Titisee-Neustadt 4 statt 3,50 Euro, Entscheid nicht gefunden.",
+    "sources": [
+     "Städte, Länder, Gemeinde Ettiswil, breisgau.live"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kopenhagen · beschlossen · neu",
+    "headline": "Taskforce gegen illegale Kurzzeitvermietung und Schlüsselboxen",
+    "text": "Siehe Kurz notiert.",
+    "sources": [
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kroatien · vorgeschlagen",
+    "headline": "Höhere Pauschalsteuer pro Bett in den beliebtesten Orten",
+    "text": "Das Parlament hat noch nicht entschieden.",
+    "sources": [
+     "News.at"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Stadt Zürich · Frist",
+    "headline": "Stadtrat legt den Gegenvorschlag zur Airbnb-Initiative (90 Nächte) vor",
+    "text": "Er bestimmt, wie streng Kurzzeitvermietung und Business-Apartments geregelt werden.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Sitzung",
+    "headline": "Wettbewerbskommission berät Zusagen von Booking.com",
+    "text": "Unter anderem zur Preisparität.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20. Januar · München · beschlossen",
+    "headline": "Registrierungspflicht für Ferienwohnungen startet",
+    "text": "Laut Bundesnetzagentur.",
+    "sources": [
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "20. Januar · Stadt Luzern · Frist",
+    "headline": "Sammelfrist der SP-Initiative gegen Business-Apartments",
+    "text": "800 Unterschriften nötig.",
+    "sources": [
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU · Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Auch Verwalter ausserhalb der EU mit Objekten in der EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1. und 2. Februar · Spanien, Irland · Frist",
+    "headline": "Erste Mehrwertsteuer-Erklärung für Ferienvermietung (Spanien), Registrierung bei Fáilte Ireland (Irland)",
+    "text": "In Spanien 10 Prozent, die Plattformen ziehen sie nicht ein.",
+    "sources": [
+     "Sur in English",
+     "gov.ie"
+    ]
+   },
+   {
+    "kicker": "Februar · Vrbo · beschlossen",
+    "headline": "Aufenthaltsstandards: Check-in bis 16 Uhr, kein WLAN-Zuschlag, weniger Abreise-Pflichten",
+    "text": "Den genauen Tag nennt Vrbo nicht.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "März · Tirol · beschlossen · geändert",
+    "headline": "Registrierungspflicht für Kurzzeitvermietung tritt in Kraft",
+    "text": "Am 16. Dezember vom Landtag beschlossen; bisher hier «vorgeschlagen». Siehe Seite 2.",
+    "sources": [
+     "tirol.ORF.at",
+     "top.tirol"
+    ]
+   },
+   {
+    "kicker": "März · Venedig · beschlossen · neu im Radar",
+    "headline": "Höchst-Kurtaxe 9,50 statt 5 Euro pro Nacht",
+    "text": "Für Häuser «di maggior pregio»; Stadtregierung 20. November, Gemeinderat 16. Dezember; Sätze für Ferienwohnungen offen, Start laut La Nuova Venezia.",
+    "sources": [
+     "Comune di Venezia",
+     "La Nuova Venezia",
+     "Adnkronos"
+    ]
+   },
+   {
+    "kicker": "März · Schweiz, Bund · vorgeschlagen",
+    "headline": "Tourismusstrategie des Bundesrats, Revision der Hotelkredit-Gesellschaft SGH in der Frühjahrssession",
+    "text": "Ohne festes Datum.",
+    "sources": [
+     "htr.ch"
+    ]
+   }
+  ],
+  "sources": [
+   "AirDNA",
+   "INE (ES, PT)",
+   "ISTAT",
+   "Comune di Venezia",
+   "Diario de Ibiza",
+   "Radar: Graph und Quellen wie angegeben"
+  ]
+ },
+ "links": [
+  {
+   "url": "https://www.srf.ch/news/schweiz/zweitwohnungsgesetz-trotz-grundsaetzlichem-verbot-steigt-die-zahl-der-zweitwohnungen",
+   "title": "SRF: Trotz grundsätzlichem Verbot steigt die Zahl der Zweitwohnungen"
+  },
+  {
+   "url": "https://www.moneycab.com/dossiers/wohnungsknappheit-in-tourismusgebieten-haelt-trotz-massnahme-an/",
+   "title": "Moneycab (AWP): Wohnungsknappheit in Tourismusgebieten hält trotz Massnahme an"
+  },
+  {
+   "url": "https://imticker.ch/bundesrat-will-berggebiete-bei-knappem-wohnraum-unterstuetzen/",
+   "title": "imTicker: Bundesrat will Berggebiete bei knappem Wohnraum unterstützen"
+  },
+  {
+   "url": "https://www.swissinfo.ch/ger/davos-schr%C3%A4nkt-zweitwohnungs-umwandlung-st%C3%A4rker-ein/92456195",
+   "title": "swissinfo (Keystone-SDA): Davos schränkt Zweitwohnungs-Umwandlung stärker ein"
+  },
+  {
+   "url": "https://www.gr.ch/DE/publikationen/abstimmungenwahlen/abstimmungen/Lists/GemeindeVorlagenUpload/Attachments/89/Abstimmungsbotschaft_Gemeinde_Davos_zur_Volksabstimmung_vom_29112026.pdf",
+   "title": "Gemeinde Davos: Abstimmungsbotschaft vom 29. November 2026"
+  },
+  {
+   "url": "https://tirol.orf.at/stories/3384019/",
+   "title": "tirol.ORF.at: Landtag beschloss Registrierungspflicht"
+  },
+  {
+   "url": "https://www.top.tirol/news/registrierungspflicht-fuer-airbnb-co-was-sich-aendert",
+   "title": "top.tirol: Registrierungspflicht für Airbnb & Co."
+  },
+  {
+   "url": "https://www.ots.at/presseaussendung/OTS_20261117_OTS0076/oehv-begruesst-registrierungspflicht-fuer-kurzzeitvermieter-wien-ist-vorreiter",
+   "title": "OTS (ÖHV): Registrierungspflicht für Kurzzeitvermieter"
+  },
+  {
+   "url": "https://www.ici.fr/nouvelle-aquitaine/charente-maritime-17/saint-pierre-d-oleron/ile-d-oleron-booking-condamne-en-appel-a-900-000-euros-d-amende-pour-des-taxes-de-sejour-non-reversees-8088719",
+   "title": "ici (Radio France, AFP): Booking condamné en appel à 900.000 euros"
+  },
+  {
+   "url": "https://www.lagazettefrance.fr/article/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel",
+   "title": "La Gazette France (AFP): L'amende de Booking alourdie en appel"
+  },
+  {
+   "url": "https://nachrichten.fr/touristensteuer-auf-oleron-berufungsgericht-erhoeht-geldbusse-gegen-booking-auf-900-000-euro/",
+   "title": "Nachrichten.fr: Berufungsgericht erhöht Geldbusse gegen Booking"
+  },
+  {
+   "url": "https://www.lagazettefrance.fr/article/la-metropole-du-grand-nancy-fait-condamner-la-plateforme-booking-com",
+   "title": "La Gazette France: Grand Nancy fait condamner Booking.com"
+  },
+  {
+   "url": "https://www.teneriffa-news.com/news/kanaren/kanaren-tourismuschef-trat-aus-protest-gegen-ferienwohnungsreform-ab_1507381.html",
+   "title": "Teneriffa News: Kanaren-Tourismuschef tritt ab"
+  },
+  {
+   "url": "https://politiken.dk/edition/news/art11097704/Copenhagen%E2%80%99s-new-housing-task-force-will-go-after-illegal-Airbnb-hosts-and-shadow-hotels",
+   "title": "Politiken: Copenhagen's new housing task force (Anriss)"
+  },
+  {
+   "url": "https://news.err.ee/1610225959/lawyer-apartment-associations-trying-to-illegally-fine-airbnb-hosts",
+   "title": "ERR: Apartment associations trying to illegally fine Airbnb hosts"
+  },
+  {
+   "url": "https://www.guesty.com/guestylite/",
+   "title": "Guesty: Guesty Lite"
+  },
+  {
+   "url": "https://blog.guestcentric.com/guestcentrics-ai-sales-assistant-for-hotels-drives-26-higher-room-rates-than-booking/",
+   "title": "GuestCentric: AI Sales Assistant drives 26% higher room rates"
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/airbnb-aktie-insiderverkauf-chesky",
+   "title": "AktienCheck.de: Chesky verkauft für 28,7 Mio. Dollar"
+  },
+  {
+   "url": "https://www.metrotvnews.com/read/b3JC9yea-pengelola-wisata-di-bali-wajib-catat-identitas-pengunjung-selama-libur-nataru",
+   "title": "MetroTV: Pengelola Wisata di Bali Wajib Catat Identitas Pengunjung"
+  },
+  {
+   "url": "https://www.cnbcindonesia.com/research/20261216131101-128-794722/dulu-macet-kini-lengang-benarkah-bali-sepi-turis-jelang-tahun-baru",
+   "title": "CNBC Indonesia: Benarkah Bali sepi turis jelang tahun baru?"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/421877/suku-bunga-acuan-bi-kembali-naik-jadi-625-persen-per-desember-2026",
+   "title": "ANTARA Bali: BI-Rate naik jadi 6,25 persen"
+  },
+  {
+   "url": "https://www.airdna.co/blog/european-review-november-2026",
+   "title": "AirDNA: European Review November 2026"
+  },
+  {
+   "url": "https://www.infobae.com/espana/agencias/2026/12/01/las-pernoctaciones-extrahoteleras-crecen-un-44-en-octubre-impulsadas-por-casas-rurales/",
+   "title": "Infobae (EFE, INE): Pernoctaciones extrahoteleras octubre"
+  },
+  {
+   "url": "https://www.istat.it/comunicato-stampa/flussi-turistici-iii-trimestre-2026/",
+   "title": "ISTAT: Flussi turistici III trimestre 2026"
+  },
+  {
+   "url": "https://www.dn.pt/economia/turismo-mantm-dinamismo-em-outubro-e-dormidas-de-residentes-do-o-maior-salto-em-18-meses",
+   "title": "DN (INE): Turismo mantém dinamismo em outubro"
+  },
+  {
+   "url": "https://live.comune.venezia.it/it/2026/11/imposta-di-soggiorno-la-giunta-adegua-le-tariffe-i-pernottamenti",
+   "title": "Comune di Venezia: Imposta di soggiorno"
+  },
+  {
+   "url": "https://www.nuovavenezia.it/regione/venezia-tassa-soggiorno-aumento-quanto-costa-basfbupt",
+   "title": "La Nuova Venezia: Tassa di soggiorno da 5 a 9,50 euro"
+  },
+  {
+   "url": "https://www.adnkronos.com/cronaca/venezia-aumento-tassa-soggiorno_4CSymKxcQqqZVtrm7oR4lv",
+   "title": "Adnkronos: Venezia aumenta la tassa di soggiorno"
+  },
+  {
+   "url": "https://www.diariodeibiza.com/news/ibiza-formentera-hoteliers-short-term-rental-register/",
+   "title": "Diario de Ibiza: Hoteliers call for short-term rental register"
+  },
+  {
+   "url": "https://sapo.pt/artigo/governo-prolonga-prazo-para-municipios-decidirem-sobre-regulamento-para-alojamento-local-6a2ebc3fcf250e36949ffd24",
+   "title": "SAPO: Prazo para municípios sobre alojamento local"
+  },
+  {
+   "url": "https://ettiswil.ch/wp-content/uploads/2026/05/Kurtaxen-und-Beherbergungsabgabereglement-2027.pdf",
+   "title": "Gemeinde Ettiswil: Reglement Beherbergungsabgabe und Kurtaxe"
+  },
+  {
+   "url": "https://breisgau.live/breisgaunews/titisee-neustadt-kurtaxe-soll-2027-erhoeht-werden/",
+   "title": "breisgau.live: Titisee-Neustadt Kurtaxe 2027"
+  }
+ ],
+ "cover_date": "Donnerstag, 17. Dezember 2026",
+ "lang": "de"
+}
