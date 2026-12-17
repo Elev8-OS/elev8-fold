@@ -179,7 +179,7 @@
   "capabilities": "carried forward; no pending file",
   "note": "publish_files refused issue.html without a leading <!DOCTYPE html>; published a copy with the doctype prepended"
  },
- "website": null,
+ "website": "pushed, connect-service-source triggered build; version.json shows latest 2026-12-17",
  "audio": {
   "seconds": 236.6,
   "words": 512,
@@ -206,5 +206,12 @@
  "do_differently": [
   "Ask Lex to re-fetch a known article (top.tirol) when a follow-up decision is expected: the updated article was the second origin",
   "Start Lingua only after desk check to avoid a second translation pass"
- ]
+ ],
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y (remote hung up)"
+ }
 }
