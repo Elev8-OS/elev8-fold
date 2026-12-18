@@ -1,0 +1,216 @@
+{
+ "kind": "issue",
+ "date": "2026-12-18",
+ "start": "2026-12-18T03:46Z",
+ "end": "2026-12-18T04:12Z (container clock unreliable)",
+ "engine": "submodule present at start",
+ "engine_version": "v0.4.0",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "installed",
+  "audio_extra": "installed",
+  "seconds": 43,
+  "hook_ran": true
+ },
+ "environment_cached": false,
+ "headless_browser": "available; hospitalitynet still 403, diksimerdeka bot-check",
+ "sync": {
+  "switched": "claude/eager-volta-eftk83 -> main",
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 29,
+  "ok": 27,
+  "failed": [
+   {
+    "id": "source:stadt-nuernberg",
+    "error": "HTTP 403"
+   },
+   {
+    "id": "source:wientourismus-b2b",
+    "error": "HTTP 404"
+   }
+  ],
+  "new_items": 365,
+  "undated_backlog_dropped": 312
+ },
+ "podcasts": "none due",
+ "items_assigned": 34,
+ "reporters": {
+  "Atlas": "Airbnb Presseportal Winterziele, Koddi/Google Search campaigns for Travel, GDS/Sabre, Greece INSETE (tourworld); hospitalitynet OTA moat 403; 2 extended searches: nothing new 16-18 Dec on Airbnb/Booking/Vrbo",
+  "Lex": "Bundestag Mietrechtsreform (hib primary, dpa via Handelsblatt/Fränkischer Tag, Denkstrom aggregator), policy + 2 undated events; Heute on VwGH (relay of Presse, added as also); htr Gemeinden not found; Budapest BBJ 403 (snippets only, not graphed)",
+  "Stack": "RSU 403; Avari 54 homes (STRZ); extended searches: no PMS/pricing/smart-lock news 14-18 Dec; no thesis edges",
+  "Echo": "Canary Crowne Plaza Perth (vendor page); six ChatGPT hotel apps (hospitality.today, 8 edges); Planhotel, AIHA, Google pool: hospitalitynet 403",
+  "Tide": "Bali sepi debate: CNBC/BPS, Bali Tribune Kresna Budi, Antara airport caption, OWRITE; follow-up wrote quote-checked facts; UK KeyData already in graph; Swiss BFS Nov not found",
+  "Compass": "signal airbnb-hotels-dach checked (open, last_checked 2026-12-18); DJP Bali tax (Warta Bali, Jarrak Pos); radar: 1 new event (PSA deadline 2027-06, outside window)"
+ },
+ "web_searches": [
+  "Google Search campaigns for Travel Koddi (extended, corroboration: no second outlet)"
+ ],
+ "name_search": "not a name-search day (Fri)",
+ "patterns": "topic:ai-agent-access-hotel-booking (5 origins, not printed recently) not chosen: no new fact today",
+ "candidates": [
+  {
+   "headline": "Bundestag Mietrechtsreform Kurzzeitmiete/Möblierung",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 1,
+   "total": 8,
+   "corroboration": "hib (primary, committee) + dpa; plenum vote dpa only",
+   "outcome": "story"
+  },
+  {
+   "headline": "Bali vor Nataru: Ankünfte, PHRI, Flugpreise",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 3,
+   "total": 9,
+   "corroboration": "BPS via CNBC and OWRITE; PHRI Denpasar (Warta Bali), PHRI Bali release (Diksimerdeka/Balinetizen)",
+   "outcome": "story"
+  },
+  {
+   "headline": "Wien VwGH Sockelsanierung details (Heute)",
+   "impact": 2,
+   "novelty": 1,
+   "origins": 0,
+   "depth": 3,
+   "total": 6,
+   "corroboration": "Heute relays Presse; RIS no hit",
+   "outcome": "story (thin-day fill, single origin stated)"
+  },
+  {
+   "headline": "Koddi Google Search campaigns Q1 2027",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 2,
+   "total": 5,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Six hotel groups ChatGPT apps",
+   "impact": 1,
+   "novelty": 2,
+   "origins": 0,
+   "depth": 2,
+   "total": 5,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Canary Crowne Plaza 40%",
+   "total": 3,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Avari 54 homes / Vacasa",
+   "total": 3,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Airbnb Winterziele DE",
+   "total": 3,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Sabre hotels",
+   "total": 3,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "DJP Bali tax",
+   "total": 4,
+   "outcome": "in brief"
+  },
+  {
+   "headline": "Airbnb DACH hotels signal check",
+   "outcome": "in brief"
+  },
+  {
+   "headline": "UK KeyData / Greece INSETE",
+   "outcome": "markets page"
+  },
+  {
+   "headline": "Budapest rents after ban",
+   "outcome": "dropped: no readable text"
+  }
+ ],
+ "dossiers": {
+  "p1": [
+   "policy:de-mietrechtsreform-wohn-geschaeftsraummiete-2026"
+  ],
+  "p2": [
+   "topic:bali-nataru-2026-27-outlook",
+   "topic:bali-hotel-occupancy-2026",
+   "regulator:bps-bali"
+  ],
+  "p3": [
+   "policy:vwgh-sockelsanierung-keine-wohnbaufoerderung-2026",
+   "regulator:stadt-wien"
+  ]
+ },
+ "desk_check": "Proof: p1 removed false quote marks, Art. 1 Nr. 2/5/7 attribution marked as editors' reading, plenum vote dpa-only disclosed; p2 removed unsupported September plus, 'mahal banget' quote, target-miss claim and unsourced Koster rebuttal, fixed 80% comparison, headline softened; p3 headline: Verwaltungsgericht (not city) decides again, 'laut Die Presse'; p4 'mindestens 40%', Sandals marked as printed, second Airbnb job signal; p5 headline and outlook rewritten (Greece discounts)",
+ "rival_read": "Contra: p1 My read overstated relevance to Elev8 customers and timing; rewritten (municipal rules bigger risk, no licence regime, no data on Elev8 customers in DE, not in force)",
+ "translation": "Lingua; react bars removed from EN file (check_issue flagged duplicates); bilingual.py ok",
+ "grounding_refusals": [
+  "Stack: REPORTED_SIZE Avari->Avari refused (self-edge)"
+ ],
+ "rules_counted": [
+  "Seitenbeschriftungen gleich deutsch schreiben",
+  "Agenturmeldungen zählen als ein Ursprung",
+  "Seite Märkte und Ausblick: Termine als Event-Knoten sammeln",
+  "Agenten mit festen Namen einsetzen und in issues/<D>.json als desk vermerken",
+  "Unlesbare Treffer: Originalmeldung suchen",
+  "Umfangreichere Ausgabe: breiter lesen, Kurz notiert füllen",
+  "Vor dem Publizieren die gespeicherte Live-Version ganz lesen",
+  "Jede Ausgabe auch auf Englisch, per site/bilingual.py"
+ ],
+ "signals": {
+  "published": [],
+  "checked": [
+   "signal:airbnb-hotels-dach-market-manager-2026-12 (open)"
+  ]
+ },
+ "theses": "all unchanged (no new evidence edges)",
+ "publish": {
+  "artifact_version": "1797566960-fe27",
+  "seq": 29,
+  "check_issue": "ok: 7 pages",
+  "capabilities": "carried forward (assets, db, user); no pending file",
+  "note": "published copy with <!DOCTYPE html> prepended, as yesterday"
+ },
+ "audio": {
+  "seconds": 242.6,
+  "words": 538,
+  "took_s": 84.2,
+  "hints_applied": 7,
+  "pronunciations_applied": 1,
+  "remembered": 6,
+  "asset_id": "b2fc67904f9228ba3395caac7be32c9f",
+  "skipped_reason": null
+ },
+ "audio_retention": "no audio doc older than 14 days; nothing deleted",
+ "problems": [
+  "session_start: core_installed 'installed' (cached environment lacked packages; took 43 s); TTS model downloaded again (326 MB)",
+  "Same 2 sources failed again (stadt-nuernberg 403, wientourismus-b2b 404) - third+ day: candidates for 'dead' at dreaming run",
+  "hospitalitynet 403 blocked 5 items; RSU and BBJ 403",
+  "Lingua copied react bars into EN pages; check_issue caught it"
+ ],
+ "engine_issues": [
+  {
+   "issue": "site.py template output starts with an HTML comment, not <!DOCTYPE html>; publish_files refuses it",
+   "seen_on": "v0.4.0"
+  }
+ ],
+ "do_differently": [
+  "Tell Lingua explicitly to drop <div class=\"react\"> lines in the EN file",
+  "Tide should write facts in the first pass, not only Article nodes"
+ ]
+}
