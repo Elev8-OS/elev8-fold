@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-19",
+ "kind": "dreaming",
+ "start": "2026-12-19T03:46:30Z",
+ "end": "2026-12-19T03:51:30Z",
+ "engine": "git submodule update --init worked; pinned v0.4.0; instance.py update: up to date",
+ "engine_version": "v0.4.0",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "present",
+  "audio_extra": "present",
+  "seconds": 8,
+  "hook_ran": true
+ },
+ "environment_cached": true,
+ "sync": {
+  "switched": "claude/eager-volta-phspod -> main",
+  "merged": [],
+  "conflicts": []
+ },
+ "replies": "none new (db_query status==new: replies 0, answers 0, reactions 0)",
+ "reading": "no reading docs at all in the artifact DB: no questions asked",
+ "weak_facts": {
+  "listed": 60,
+  "verified": 55,
+  "corrected": [
+   "e:178d24be32e87022 BPS star-hotel occupancy: note says 'hingga Oktober 2026', unclear whether monthly or cumulative",
+   "e:7ba5ba17ef7ac59c Airbnb 20% discount: quote replaced (old one was Chesky on AI agents), conf 0.6",
+   "e:80b113af2be83355 note: article dated 2025-05-02, vendor self-claim",
+   "e:8337fd67b58060fb note: sponsored CasitaTax article, thematic link only",
+   "e:850a384a6eb97535 organiser VRM Intel not named in source: conf 0.6->0.45, not verified",
+   "e:88da0f0341d92aa6 PriceLabs webinar: date no longer visible on page",
+   "e:9181eb85d219c16a WienTourismus: verbatim ADR quote (Oct 2026 154.03 EUR)",
+   "e:92482d44935e3dee Muse: quote now the launch sentence; France only",
+   "e:936a4d4d3fc9fe7a quote supports only the KAYAK AI stat: conf 0.6->0.5"
+  ],
+  "deleted": [
+   "e:0007853ae64e79c2 Google REPORTED (quote is Koddi's statement) -> re-stored as company:koddi SAID e:0227d4dd4c6cd091",
+   "e:00df5111cbeec436 Google LAUNCHED 2026-12 (quote is Koddi's plan) -> re-stored as company:koddi SAID e:e51b939909f2d959"
+  ],
+  "left": [
+   "e:0e338f7509afc6da, e:1c46e7636359f2f8 Brixfox Spain occupancy: Olive Press 403, no archive (second week); do not print without a second source"
+  ],
+  "flagged_for_later": [
+   "e:936a4d4d3fc9fe7a LAUNCHED relation",
+   "e:8337fd67b58060fb thematic link",
+   "e:8b32a2cbc7b835d0 2027 date derived",
+   "e:92482d44935e3dee SAID from trade press",
+   "e:9024f2988e24c3ac reader blog"
+  ],
+  "weak_count": "259 -> 252",
+  "by": "Mnemo (2 Sonnet agents, 30 each)"
+ },
+ "conflicts": "Omri Morgenshtern CEO of Agoda and of Booking Partner Division (from 2027-01): both true, kept",
+ "stale_roles": "Sandra Babey HEAD_OF Schweiz Tourismus (APAC market group): current per htr 11.12., current_on set",
+ "links_added": [
+  "company:booking-com NOT_SAME_AS company:tommy-booking-support",
+  "company:booking-holdings NOT_SAME_AS company:tommy-booking-support"
+ ],
+ "merges": [],
+ "deleted_nodes": [
+  "company:abtot (orphan, UK package-travel body, off-beat)"
+ ],
+ "orphans_kept": [
+  "company:elev8 (reader's company)",
+  "company:guestway, company:redawning, company:uplisting (beat 3/4 vendors)"
+ ],
+ "summaries": "42 entities rewritten in German (40 that gained facts this week + 2 without summary), Mnemo (Sonnet)",
+ "event_checked": "event:muenchen-registrierung-start-2027-01 (doubt from 14.12.): Bundesnetzagentur page says 20.1.2027, Sozialreferat 'Anfang Januar'; kept, verified 16.12.",
+ "rules": {
+  "added": [
+   "rule:reporter-auftrag-graph-disziplin (no WebFetch 14.12., no hand edits of graph/*.jsonl 15.12., one figure per topic/valid_from 15.12., facts in first pass 18.12.)"
+  ],
+  "sharpened": [
+   "rule:zweisprachige-ausgabe: tell Lingua to drop <div class=\"react\"> lines (copied 16.12. and 18.12.)"
+  ],
+  "retired": [],
+  "counted": "all 9 rules helpful in the week, none harmful; no retirement"
+ },
+ "sources_review": {
+  "dead": [
+   "source:stadt-nuernberg (11 failures, 403)",
+   "source:wientourismus-b2b (7 failures, 404)"
+  ],
+  "promoted_active": [
+   "source:gnews-plattformen (4 articles/30d, beat 1)",
+   "source:travolution (5 articles/30d; added to sources.json)"
+  ],
+  "note": "Story counts per source still 0 everywhere (Story CITES not counted to sources); judged by articles. hospitalitynet 403 persists, kept candidate (rule 'Unlesbare Treffer')"
+ },
+ "podcasts": "no podcast sources registered",
+ "theses": "all three reviewed: well-formed, no change. KI-Gästeservice: Guesty ReplyAI in entry plan (17.12.) counts as one of three needed; probability left to the issue run",
+ "signals": "3 open (Airbnb DACH/CEE growth lead 3 days, Airbnb DACH hotels job 11 days checked 18.12., Booking legacy endpoints 18 days checked 16.12.), none due",
+ "instance_edits": [
+  "sources.json: gnews-plattformen candidate -> active; travolution added as active"
+ ],
+ "website": "no edition today",
+ "engine_issues": [
+  {
+   "issue": "site.py template output starts with an HTML comment, not <!DOCTYPE html>; the artifacts publish_files tool refuses it as text/plain (17.12., 18.12.)",
+   "seen_on": "v0.4.0"
+  },
+  {
+   "issue": "graph.py upsert: facts with the same src, rel, dst and valid_from but different quotes collapse into one edge, last write wins silently (15.12.)",
+   "seen_on": "v0.4.0"
+  },
+  {
+   "issue": "speak.py check counts the digit in a masthead such as 'Elev8' as a number to spell out (13.12.)",
+   "seen_on": "v0.4.0"
+  },
+  {
+   "issue": "fetch.py sources: headless-browser fallback raises 'Playwright Sync API inside the asyncio loop' (9.12.)",
+   "seen_on": "v0.3.2"
+  }
+ ],
+ "engine_feedback": "off: not sent",
+ "do_differently": "Tomorrow's week-ahead: still no calendar Sources; consider BFS/BPS release calendars as candidates."
+}
