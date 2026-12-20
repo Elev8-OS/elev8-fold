@@ -2,16 +2,33 @@
  "date": "2026-12-20",
  "kind": "week-ahead",
  "start": "2026-12-20T03:46:00Z",
- "end": "2026-12-20T04:02:00Z",
+ "end": "2026-12-20T03:56:00Z",
  "engine": "submodule already initialised (session hook)",
  "engine_version": "v0.4.0",
- "session_start": {"python": "3.13.18", "engine_initialised": true, "core_installed": "present", "audio_extra": "present", "seconds": 6, "hook_ran": true},
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "present",
+  "audio_extra": "present",
+  "seconds": 6,
+  "hook_ran": true
+ },
  "environment_cached": true,
- "sync": {"switched": "claude/eager-volta-el1a4r -> main", "merged": [], "conflicts": []},
+ "sync": {
+  "switched": "claude/eager-volta-el1a4r -> main",
+  "merged": [],
+  "conflicts": []
+ },
  "replies": "none new (db_query status==new: replies 0, answers 0, reactions 0)",
  "podcasts": "no podcast sources; nothing transcribed",
  "calendar_sources": "none (no Source with kind calendar)",
- "graph_events_window": ["madrid-budget-2027-council-vote-2026-12-22", "hometogo-bondholder-vote-2026-12-23", "bali-raperda-pariwisata-berkualitas-ziel-2026-12-25 (target)", "nataru peak 27.12.-5.1. (PHRI Badung fact)", "later: booking content api sunset 31.12, PT AL deadline 31.12, 1.1 cluster (WKVRG, Hamburg, Slovakia register, DE bed taxes, Bali UMP), PL law in force 14 days after publication, ZH Gegenvorschlag 4.1."],
+ "graph_events_window": [
+  "madrid-budget-2027-council-vote-2026-12-22",
+  "hometogo-bondholder-vote-2026-12-23",
+  "bali-raperda-pariwisata-berkualitas-ziel-2026-12-25 (target)",
+  "nataru peak 27.12.-5.1. (PHRI Badung fact)",
+  "later: booking content api sunset 31.12, PT AL deadline 31.12, 1.1 cluster (WKVRG, Hamburg, Slovakia register, DE bed taxes, Bali UMP), PL law in force 14 days after publication, ZH Gegenvorschlag 4.1."
+ ],
  "searches": [
   "Bundesrat Plenarsitzung Mietrechtsreform -> no date found; listed as 'offen' in later",
   "Raperda Pariwisata Berkualitas paripurna Desember -> no plenary announced; last news 27.11. target before 25.12.; kept confirmed:false",
@@ -20,16 +37,49 @@
   "Airbnb/Booking/Vrbo policy changes 1.1.2027 -> none; Vrbo standards February 2027 (already known)",
   "Swiss/AT municipal STR decisions 22./23.12. -> none found"
  ],
- "events_stored": ["event:id-natal-cuti-bersama-2026-12-24", "event:id-tahun-baru-2027-01-01"],
+ "events_stored": [
+  "event:id-natal-cuti-bersama-2026-12-24",
+  "event:id-tahun-baru-2027-01-01"
+ ],
  "writes_refused": [],
- "theses_week": {"Bali-Registrierung greift": "0.75 -> 0.75", "KI-Gästeservice wird Standard": "0.6 -> 0.6 (Guesty Lite ReplyAI evidence for, 17.12.)", "PMS-Konsolidierung": "0.6 -> 0.6"},
- "rules": {"Vor dem Publizieren die gespeicherte Live-Version ganz lesen": "helpful (read_file index.html before publish_files; accepted)"},
- "publish": {"artifact_version": "1797738576-8c9b", "seq": 30, "check_issue": "ok: week page", "capabilities": "carried forward (assets, db, user); no pending file", "note": "published copy with <!DOCTYPE html> prepended"},
+ "theses_week": {
+  "Bali-Registrierung greift": "0.75 -> 0.75",
+  "KI-Gästeservice wird Standard": "0.6 -> 0.6 (Guesty Lite ReplyAI evidence for, 17.12.)",
+  "PMS-Konsolidierung": "0.6 -> 0.6"
+ },
+ "rules": {
+  "Vor dem Publizieren die gespeicherte Live-Version ganz lesen": "helpful (read_file index.html before publish_files; accepted)"
+ },
+ "publish": {
+  "artifact_version": "1797738576-8c9b",
+  "seq": 30,
+  "check_issue": "ok: week page",
+  "capabilities": "carried forward (assets, db, user); no pending file",
+  "note": "published copy with <!DOCTYPE html> prepended"
+ },
  "issue_json": "issues/2026-12-20-week.json",
- "audio": {"seconds": 81.9, "words": 179, "took_s": 36.4, "hints_applied": 4, "pronunciations_applied": 0, "remembered": 0, "asset_id": "149a8b891519cf4a85154db1ab6c24a8", "skipped_reason": null},
+ "audio": {
+  "seconds": 81.9,
+  "words": 179,
+  "took_s": 36.4,
+  "hints_applied": 4,
+  "pronunciations_applied": 0,
+  "remembered": 0,
+  "asset_id": "149a8b891519cf4a85154db1ab6c24a8",
+  "skipped_reason": null
+ },
  "audio_retention": "7 docs, oldest 2026-12-13, none older than 14 days; nothing deleted",
- "problems": ["Kokoro voice 'martin' downloaded again (326 MB) at synth: not cached in the environment"],
+ "problems": [
+  "Kokoro voice 'martin' downloaded again (326 MB) at synth: not cached in the environment"
+ ],
  "engine_issues": [],
  "do_differently": "Still no calendar Sources; the week rests on graph events and search. Christmas week is thin by nature.",
- "website": "node web/build.js ok (4 week-ahead)"
+ "website": "node web/build.js ok (4 week-ahead); after sync --push triggered Railway connect-service-source; version.json rebuilt 2026-12-20T03:51:51Z (latest daily stays 2026-12-18, week via issues/2026-12-20-week.json)",
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y: remote end hung up"
+ }
 }
