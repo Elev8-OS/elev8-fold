@@ -1,0 +1,61 @@
+{
+ "title": "Elev8 Fold",
+ "place": "Zürich",
+ "kind": "Wochenvorschau",
+ "issued": "Sonntag, 20. Dezember 2026",
+ "week_label": "21. – 27. Dezember",
+ "lede": "Eine stille Festtagswoche mit zwei offenen Fragen: Beschliesst Balis Provinzparlament die Raperda «Pariwisata Berkualitas» noch vor seinem Zieltermin am 25. Dezember, und wie voll wird Bali ab dem 27. Dezember, wenn die Spitze der Festtagssaison beginnt?",
+ "days": [
+  {"date": "2026-12-21", "items": []},
+  {"date": "2026-12-22", "items": [
+   {"title": "Madrid: Stadtrat stimmt über den Haushalt 2027 ab", "kind": "regulatory", "why": "Die Sozialisten wollen über Änderungsanträge eine Touristensteuer und eine Kontrolleinheit gegen illegale Ferienwohnungen in den Haushalt bringen. Die Abstimmung zeigt, ob Madrid nach Barcelona die nächste spanische Grossstadt mit eigener Abgabe wird."}
+  ]},
+  {"date": "2026-12-23", "items": [
+   {"title": "HomeToGo: letzter Tag der Abstimmung der Anleihegläubiger", "kind": "deadline", "why": "Die Gläubiger der nordischen Anleihe stimmen im schriftlichen Verfahren ab; daran hängt die Finanzierung der vollständigen Übernahme von GetAway. HomeToGo nennt das Geschäft mit Profi-Gastgebern als Ziel, also das Feld der PMS-Anbieter."}
+  ]},
+  {"date": "2026-12-24", "items": [
+   {"title": "Indonesien: Cuti bersama, am 25. Dezember Feiertag; langes Wochenende bis 27. Dezember", "kind": "other", "why": "Vier freie Tage in Folge bringen Inlandsgäste nach Bali, gerade als PHRI Denpasar Lücken meldet. Behörden und Parlament arbeiten in diesen Tagen kaum."},
+   {"title": "Bali: Zieltermin für den Beschluss der Raperda «Pariwisata Berkualitas» (vor dem 25. Dezember)", "kind": "regulatory", "confirmed": false, "why": "Der Entwurf regelt Standards, Tarife und eine Erfassung der Betriebe. Eine Plenarsitzung zum Beschluss war bis heute nicht angekündigt; rutscht er ins neue Jahr, bleibt die Frage nach Registrierung und Zählung der Villen offen."}
+  ]},
+  {"date": "2026-12-25", "items": []},
+  {"date": "2026-12-26", "items": []},
+  {"date": "2026-12-27", "items": [
+   {"title": "Bali: Beginn der Spitze der Festtagssaison (27. Dezember bis 5. Januar)", "kind": "other", "why": "PHRI Badung hofft für diese Tage auf 95 bis 100 Prozent Auslastung, PHRI Denpasar erwartet nur 40 bis 50 Prozent. Die ersten Zahlen danach zeigen, welche Seite recht hatte, und damit, wie stark Preise in Bali in der Hochsaison noch tragen."}
+  ]}
+ ],
+ "later": [
+  {"date": "31. Dez.", "title": "Booking.com schaltet die alten Content-Endpunkte der Connectivity-API ab (Beschreibungen, Hausregeln); wer als PMS noch darauf liefert, verliert die Synchronisierung dieser Inhalte"},
+  {"date": "31. Dez.", "title": "Portugal: Frist für Gemeinden mit über 1000 Ferienwohnungen, über ein eigenes Reglement oder einen Registrierungsstopp zu entscheiden"},
+  {"date": "1. Jan.", "title": "Wien: Registrierungspflicht für Kurzzeitvermietungen (WKVRG) tritt in Kraft"},
+  {"date": "1. Jan.", "title": "Hamburg: Die 50-Prozent-Ausnahme fällt, die Acht-Wochen-Regel gilt für alle; dazu Beherbergungssteuern in mehreren deutschen Städten und das Register der Slowakei"},
+  {"date": "1. Jan.", "title": "Indonesien: Neujahr; neue Mindestlöhne in Bali und Badung gelten"},
+  {"date": "Anfang Jan.", "title": "Polen: Das Gesetz zur Kurzzeitvermietung gilt 14 Tage nach Veröffentlichung im Gesetzblatt; das Datum der Veröffentlichung ist nicht bestätigt"},
+  {"date": "4. Jan.", "title": "Zürich: Frist für den Gegenvorschlag des Stadtrats zur Airbnb-Initiative (90-Nächte-Limite)"},
+  {"date": "offen", "title": "Deutschland: Der Bundesrat muss die Mietrechtsreform mit der Sechs-Monats-Grenze für Kurzzeitmiete noch behandeln; ein Termin ist nicht bekannt"}
+ ],
+ "watch": [
+  {"what": "Bali, Provinzparlament und Satpol PP", "signal": "Die Raperda wird mit Registrierungs- oder Zählpflicht für Villen beschlossen, oder Satpol PP schliesst Villen ohne Bewilligung. Eine erneute Ankündigung ohne Beschluss zählt nicht.", "theses": ["Bali-Registrierung greift"]},
+  {"what": "Planseiten der PMS-Anbieter", "signal": "Nach Guesty nennt ein zweiter der fünf (Hostaway, Hospitable, Lodgify, Smoobu) KI-Antworten für Gäste auf der Preisseite als Teil eines Standardplans.", "theses": ["KI-Gästeservice wird Standard"]},
+  {"what": "Übernahmen zum Jahresende", "signal": "Ein PMS- oder Channel-Manager-Anbieter für Kurzzeitvermietung meldet eine Übernahme oder wird übernommen. HomeToGo und GetAway zählen nicht, GetAway ist kein PMS.", "theses": ["PMS-Konsolidierung"]}
+ ],
+ "theses": [
+  {"name": "Bali-Registrierung greift", "claim": "Zwischen dem 18.11.2026 und dem 30.06.2027 verkündet eine indonesische Behörde (national oder Provinz Bali) eine neue Frist oder Durchsetzungsmassnahme für Registrierung, Lizenz oder Steuer bei Villa- und Kurzzeitvermietungen in Bali, die ausdrücklich Online-Plattformen oder Betreiber betrifft.", "p": 0.75, "history": [0.4, 0.7, 0.75], "resolves": "2027-06-30", "why": "Unverändert. Seit der 14-Tage-Frist des Provinzparlaments (3.12.) ist kein Vollzug gemeldet; die Raperda ist nicht beschlossen."},
+  {"name": "KI-Gästeservice wird Standard", "claim": "Bis zum 31.03.2027 bieten mindestens drei der grossen PMS-Anbieter (Hostaway, Guesty, Hospitable, Lodgify, Smoobu) eine allgemein verfügbare KI-Funktion für Gästenachrichten in ihren Standardplänen an, offiziell angekündigt auf der Produktseite oder im Newsroom.", "p": 0.6, "history": [0.7, 0.6], "resolves": "2027-03-31", "why": "Unverändert. Guesty nennt ReplyAI auf der Lite-Seite als Teil des Einstiegsplans (17.12.); Nutzungsgrenzen unklar, es wäre der erste von drei nötigen Treffern."},
+  {"name": "PMS-Konsolidierung", "claim": "Bis zum 30.06.2027 gibt mindestens ein grosser PMS- oder Channel-Manager-Anbieter für Kurzzeitvermietung (Hostaway, Guesty, Hospitable, Lodgify, Smoobu o.ä.) eine Übernahme eines anderen PMS-Anbieters oder eine Übernahme durch einen grösseren Käufer öffentlich bekannt.", "p": 0.6, "history": [0.45, 0.6], "resolves": "2027-06-30", "why": "Unverändert. HomeToGo will GetAway ganz übernehmen und nennt mehr Spielraum für Zukäufe; ein PMS-Deal ist das noch nicht."}
+ ],
+ "record": {"theses_resolved": 0, "signals_published": 3, "signals_confirmed": 0},
+ "sources": [
+  {"title": "Short Term Rentalz: Madrid PSOE proposes tourist tax and illegal rental enforcement unit", "url": "https://shorttermrentalz.com/news/madrid-psoe-tourist-tax-illegal-rental-enforcement-unit/"},
+  {"title": "EQS / HomeToGo: Preliminary agreement to acquire remaining 49% stake in GetAway, written procedure", "url": "https://live.deutsche-boerse.com/news/EQS-Adhoc-HomeToGo-SE-HomeToGo-reaches-preliminary-agreement-to-acquire-remaining-49-minority-stake-in-GetAway-Group-GmbH-explores-subsequent-Nordic-bond-issue-and-initiates-a-written-procedure-1488b9ee-7a47-4153-b80f-26c8a3c8c746"},
+  {"title": "Katadata: Jadwal Libur Natal 2026 dan Tahun Baru 2027", "url": "https://katadata.co.id/lifestyle/varia/6b0d0d626b15e/jadwal-libur-natal-2026-dan-tahun-baru-2027-lengkap"},
+  {"title": "Antara Bali: DPRD-Pemprov Bali godok muatan rancangan perda pariwisata berkualitas", "url": "https://bali.antaranews.com/berita/420123/dprd-pemprov-bali-godok-muatan-rancangan-perda-pariwisata-berkualitas"},
+  {"title": "Balinetizen: Okupansi Hotel di Badung diprediksi capai 100 persen", "url": "https://www.balinetizen.com/libur-akhir-tahun-2026-okupansi-hotel-di-badung-diprediksi-capai-100-persen"},
+  {"title": "Warta Bali: Okupansi Hotel Denpasar saat Nataru diprediksi hanya 40-50 persen", "url": "https://wartabalionline.com/2026/12/09/okupansi-hotel-denpasar-saat-nataru-diprediksi-hanya-40-50-persen-phri-soroti-tiket-pesawat"},
+  {"title": "Booking.com Connectivity: Deprecation and sunsetting", "url": "https://developers.booking.com/connectivity/docs/deprecation-policy/deprecation-and-sunsetting"},
+  {"title": "Stadt Wien: Registrierungspflicht für Kurzzeitvermietungen", "url": "https://www.wien.gv.at/kontakt/wohnungen-kurzzeitvermietung-registrierungspflicht"},
+  {"title": "money.pl: Najem krótkoterminowy po nowemu. Prezydent dopełnił formalności", "url": "https://www.money.pl/gospodarka/najem-krotkoterminowy-prezydent-wzial-dlugopis-do-reki-7360491870218272a.html"},
+  {"title": "Stadt Zürich: Volksinitiative «Wohnraum schützen» ist gültig", "url": "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/03/volksinitiative-wohnraum-schuetzen-airbnb-und-business-apartments-regulieren-ist-gueltig.html"},
+  {"title": "Denkstrom: Bundestag billigt Reform des Mietrechts", "url": "https://denkstrom.org/artikel/bundestag-billigt-reform-des-mietrechts/"},
+  {"title": "Guesty Lite", "url": "https://www.guesty.com/guestylite/"}
+ ]
+}
