@@ -2,7 +2,7 @@
  "kind": "issue",
  "date": "2026-12-21",
  "start": "2026-12-21T03:46Z",
- "end": "2026-12-21T04:15Z",
+ "end": "2026-12-21T04:20Z",
  "engine": "submodule (git submodule update --init)",
  "engine_version": "v0.4.0",
  "session_start": {
@@ -267,5 +267,13 @@
    "seen_on": "v0.4.0"
   }
  ],
- "do_differently": "Prepend doctype before publishing until the template has it; give Compass the WebFetch rule in bold at the top."
+ "do_differently": "Prepend doctype before publishing until the template has it; give Compass the WebFetch rule in bold at the top.",
+ "website": "pushed, connect-service-source triggered build; version.json shows latest 2026-12-21",
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y (remote hung up)"
+ }
 }
