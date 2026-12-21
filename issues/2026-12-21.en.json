@@ -1,0 +1,389 @@
+{
+ "stories": [
+  {
+   "kicker": "Platforms · Booking.com · Data security",
+   "headline": "Booking.com: IDs and selfies possibly viewed at a verification provider",
+   "deck": "Since 16 December, Booking.com has been notifying users who have been verified. According to Booking.com, an external identity verification provider is affected, not its own systems. Booking.com does not say who the provider is or how many people are affected.",
+   "stat": {
+    "num": "16.12.",
+    "text": "From this day the notifications went out to affected users, including in Germany and France (BreachNews)"
+   },
+   "paragraphs": [
+    "What Booking.com says. According to the notification, there was a security incident at an “independent identity verification service provider” that Booking.com uses. An unauthorised person may have seen details from ID documents, the images submitted during verification and the verification result there. This means copies of passports or ID cards and the selfie used for matching. Booking.com confirmed the incident on 17 December to Cyberattaque.org, 01net and the Dutch agency ANP (BreachNews; BleepingComputer). The notification is addressed to people who have gone through an identity check. Booking.com does not say whether guests, partners or both are affected (BleepingComputer). All reports rest on Booking.com's own statement; it is the primary source of this story.",
+    "What is open. Booking.com names neither the provider nor the number of those affected nor the time of the access. Several media outlets suspect AU10TIX, an Israeli identity verification provider. On 5 December, AU10TIX reported unauthorised access since 25 November via a vulnerability in its platform. The attacker had accessed data of “a limited number of other customer organizations”. According to Cyberattaque.org, the Booking.com Android app contains components from AU10TIX. Neither Booking.com nor AU10TIX confirms a connection (BreachNews). According to Fox News, citing Bleeping Computer, Coinbase parted ways with the provider after a leak at AU10TIX; the report does not say when this leak was.",
+    "How to place it. It is the second reported incident at Booking.com this year. In April, reservation data was affected, at that time in its own systems (BreachNews; Verbraucherzentrale NRW). Unlike a password, copies of IDs with a matching selfie cannot be replaced. They can be used to pass identity checks at other services. Booking.com warns of phishing and fraud (BleepingComputer). By its own account, Booking.com blocked 14 million fraudulent transaction attempts in 2025, 22 percent more than the year before (hospitality.today)."
+   ],
+   "from_memory": "Leaks at suppliers have been the rule, not the exception, since November. On 12 November, the Expedia Group confirmed that attackers had got into its systems via a compromised third-party provider, a data platform (Borncity, 13 December). At the channel manager Lighthouse, bookings from up to 1,200 hotels were copied, according to Lighthouse (here on 16 December). The EU Commission has been examining Booking.com since 21 October in a DSA proceeding, among other things over phishing with booking data (here on 18 November).",
+   "my_read": "This time the leak is not in a PMS or a channel manager, but where a platform has identity checked. The platform does not hold the data itself, but its name is on the notification. All that is established so far is that data may have been viewed; whether it is in circulation, how many people are affected and whether partners are among them alongside guests is open. For Elev8 and its customers, one thing matters most: where managers have IDs checked at check-in, they pass the data to a further provider. Whether that provider reports a leak and how quickly is governed by the contract, not by the technology. A first sign that the data is being used would be messages to guests that invoke Booking.com and demand a new ID. So far nobody reports such a rise.",
+   "sources": [
+    "BreachNews",
+    "BleepingComputer",
+    "Fox News",
+    "hospitality.today",
+    "Borncity"
+   ]
+  },
+  {
+   "kicker": "PMS · Hostaway · Damage protection",
+   "headline": "Hostaway sells damage protection instead of deposits, including for properties in Germany",
+   "deck": "On 16 December, Hostaway presented its own add-on with guest screening and damage protection, built with Truvi. According to Hostaway, it applies to properties in the United Kingdom, France, Germany and Spain. Hospitable announced something similar six days earlier, so far only as a pilot in the US.",
+   "stat": {
+    "num": "£50,000",
+    "text": "Protection per booking for screened guests, 1,000 pounds for flagged ones, none for rejected ones (Hostaway)"
+   },
+   "paragraphs": [
+    "What Hostaway offers. The add-on is called Hostaway Damage Protection, “Powered by Truvi”, and runs directly in the PMS. Every new booking is checked automatically, against a list of earlier damage cases and via email and phone. It is then treated as approved, flagged or rejected. Approved bookings are protected up to 50,000 pounds, flagged ones up to 1,000 pounds, rejected ones not at all. According to Hostaway, about one in a hundred bookings needs a re-check. The protection applies to bookings via OTAs and direct bookings, but only to new bookings after activation. Damage must be reported within 30 days after check-out.",
+    "What it costs. Hostaway bills per booking for stays of up to 30 nights, or per night, monthly and only for approved and flagged bookings. Hostaway does not name amounts. By its own account, Truvi has screened over 800,000 guests. All details come from Hostaway's announcement. The editors found no second source or customer voices; the story rests on this one primary document.",
+    "Where to place it. On 10 December, Hospitable announced “Hospitable Protect”. It bundles damage insurance of up to 25,000 dollars for inventory, liability cover of up to one million dollars, damage waivers paid by the guest, deposits and guest screening. Hospitable's help page, however, still calls Protect a private pilot in the US (Travel And Tour World). Hostaway is thus earlier in Europe, including in Germany."
+   ],
+   "from_memory": "Truvi, now a partner of Hostaway, expects an auction for visibility in Airbnb search in 2027 (Travolution, 14 December; here on 16 December). Guest-screening providers are thus looking for new routes to hosts, whether via platform search or via the PMS.",
+   "my_read": "Damage protection becomes a function in the PMS, billed per booking through the PMS. Whether and how much of it stays with Hostaway is not in the announcement. For Elev8, the point is Germany: a DACH manager can now drop the deposit at Hostaway without buying another tool. Anyone competing with Hostaway will be asked about this tick box. The price is open. If it is, per booking, below what hosts lose today in time on deposits and damage, the model will catch on quickly. If Hostaway names first damage figures or prices after the holidays, this can be checked.",
+   "sources": [
+    "Hostaway",
+    "Travel And Tour World",
+    "Travolution"
+   ]
+  },
+  {
+   "kicker": "AI in guest service · Guesty · Figures",
+   "headline": "Guesty presents figures on its AI agents, measured on over 900 early users",
+   "deck": "Guesty has evaluated the impact of its AI agents among over 900 early, active users, for the period from 24 August to 10 December. It is a study by the vendor about its own product, and Guesty itself says: this is not proof of cause and effect.",
+   "stat": {
+    "num": "111,077",
+    "text": "Guest messages answered automatically in about 15 weeks, among over 900 users (Guesty)"
+   },
+   "paragraphs": [
+    "What Guesty measures. The agents are estimated to have saved 34,614 hours of routine work. After a prompt from the agents, outstanding guest balances of 12.1 million dollars were paid. Open inquiries and unblocked nights produced 4.6 million dollars in payouts for hosts. Hosts who set stricter cancellation terms on the agents' advice had around 40 percent fewer cancellations, 8.4 instead of 14.2 percent. According to Guesty, the automatically answered messages correspond to about 7,400 hours.",
+    "What the figures do not show. The sample consists of the earliest and most active users, not of all customers. What is measured is what happened after a prompt, not what would have happened without it. Guesty has not measured the effect of changes to listings on revenue. A further figure of plus 14.2 percent revenue for users of the revenue agent names no period. There is no independent origin for these figures. The story rests on Guesty's publication as its primary source.",
+    "How it fits with other figures. The following figures concern hotels, not holiday rentals. In the 2026 study by the consultancy h2c among 113 hotel chains, 91 percent use AI. 28 percent have a company-wide strategy, only 13 percent report a measurable return. The figures are relayed by the vendor Sirma, which co-funded the study. The vendor Dextr reports from a hotel chain with over 50 properties that AI on the phone answered 3.5 to 3.9 times as many calls as the staff did before. This too is a statement by the vendor, for two disclosed properties."
+   ],
+   "from_memory": "Guesty names the automatic reply function ReplyAI on the product page of Guesty Lite, the entry plan for a few listings; usage limits and the date of the page are unclear (here on 17 December). This counts for the thesis “AI guest service becomes standard”. It requires three of five large PMS with AI replies in the standard plan by 31 March 2027; such an indication exists so far only at Guesty.",
+   "my_read": "Guesty no longer sells AI with features but with money: paid balances, saved hours, fewer cancellations. Other PMS will have to answer with similar figures, and customers will ask for them. For Elev8, the cancellation figure is the most interesting. It shows that an agent does not just reply but proposes rules that move money. It also shows the weakness of such studies: whoever sets stricter terms has fewer cancellations, whether an agent advises it or not. Anyone who wants to check the figure needs the comparison group: listings that changed nothing stood, according to Guesty itself, at 14.2 percent cancellations. The thesis stays at 60 percent. The study proves usage, not the standard plan.",
+   "sources": [
+    "Guesty",
+    "Sirma (h2c)",
+    "Dextr AI"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulation · Croatia · Correction",
+   "headline": "Croatia passed the hospitality act on 1 December, the registration number applies from 1 May 2027",
+   "text": "The Sabor voted in favour by 79 to 15, with 44 abstentions. Every accommodation unit needs its own number, which must appear in the listing. The platforms exchange data with the authorities. Customs and municipalities may now also carry out checks, and inspectors may observe listings undercover. Provisional permits, used by around 15,000 hosts at the end of 2024, remain valid until the end of 2030. Until today our radar listed the act as “not yet passed”; that is corrected.",
+   "sources": [
+    "HRT (Hina)",
+    "ICV.hr"
+   ]
+  },
+  {
+   "kicker": "Platforms · Booking.com · AI agents",
+   "headline": "Booking.com confirms the partnership with the assistant Instinct and keeps the transaction for instant payment",
+   "text": "New compared with our report of 15 December: for now there are only hotels, only in the US and only by invitation. For instant payment, the money runs via a Stripe link and Booking.com's payment technology. Booking.com thus remains the owner of the transaction and looks after the booking. For pay-later, the guest has to switch to Booking.com. To partners, Booking.com says only that it is early.",
+   "sources": [
+    "Booking.com"
+   ]
+  },
+  {
+   "kicker": "Platforms · Booking.com · Personnel",
+   "headline": "Booking.com hires Airbnb's former lobbyist for the United Kingdom and Ireland",
+   "text": "Carl Thomson is the new head of public policy and government relations for the United Kingdom and Ireland at Booking.com. At Airbnb he led the talks on the British registration requirement and the overnight levy for four years. He succeeds Fiona MacConnacher, who left in May.",
+   "sources": [
+    "Short Term Rentalz"
+   ]
+  },
+  {
+   "kicker": "Regulation · Austria · Court",
+   "headline": "Attersee: Court upholds the ban on a “hotel” for long-stay guests",
+   "text": "A business in Weyregg had been renting rooms for up to 75 days at a stretch for over ten years, with its own key and no reception. The state administrative court upheld the ban: anyone who occupies the same room for a whole season uses it like a holiday apartment. Under the Upper Austrian spatial planning act, tourist establishments must be equipped like hotels. The report does not give the date of the ruling.",
+   "sources": [
+    "Focus (Yahoo), after Kronen Zeitung and ORF"
+   ]
+  },
+  {
+   "kicker": "Regulation · Germany · Tax",
+   "headline": "Cottbus plans an overnight tax of around five percent from 2028, including for holiday apartments",
+   "text": "The 2027 budget, passed on 16 December, provides 800,000 euros a year from 2028; in 2027 the tax still brings in nothing. The model is open; as a flat amount it would be around 2.70 euros per guest and night. A concept is due before the finance committee in the first quarter of 2027, with the adoption of the bylaw to follow in the second or third quarter.",
+   "sources": [
+    "Niederlausitz aktuell"
+   ]
+  },
+  {
+   "kicker": "Regulation · Norway · Levy",
+   "headline": "Lofoten: Levy of three percent of the overnight price from 1 January, expressly including Airbnb accommodation",
+   "text": "The Ministry of Trade approved the plan of the six municipalities on 10 December. The levy applies to stays of under 30 days. It is collected by the provider or, in certain cases, by the booking platform. The municipalities still have to issue their own rules.",
+   "sources": [
+    "web.de"
+   ]
+  },
+  {
+   "kicker": "Regulation · Switzerland · St. Gallen",
+   "headline": "St. Gallen: Only six tourism municipalities may levy a tax on second properties based on the imputed rental value",
+   "text": "The government is sending the implementation of the abolition of the imputed rental value from 2029 to consultation, until 1 March 2027. There is to be no cantonal tax on second properties. Only Wildhaus-Alt St. Johann, Amden, Flums, Quarten, Pfäfers and Nesslau may levy it as a municipal tax.",
+   "sources": [
+    "nau.ch (Keystone-SDA)"
+   ]
+  },
+  {
+   "kicker": "Platforms · Airbnb · Dubai",
+   "headline": "Dubai: Fewer Airbnb hosts after stricter registration, but more bookings",
+   "text": "According to a study by Skift Advisory co-commissioned by Airbnb, the number of active hosts fell from 7,100 (2023) to over 4,500 (2025). Bookings rose by 84 percent in two years. As the reason for fewer supported listings, the study names new rules and professionalisation; this is an estimate commissioned by Airbnb, not an official figure.",
+   "sources": [
+    "Khaleej Times"
+   ]
+  },
+  {
+   "kicker": "AI · Hotels · Guest communication",
+   "headline": "Bookboost: The agent Bee writes drafts for existing customers at no extra charge, autonomous it costs per room",
+   "text": "Bee answers guests via WhatsApp, SMS, email, Booking.com and Expedia, linked to the guest profile. Hotels choose between draft with approval and autonomous mode. Available since 25 November for customers of the Unified Inbox. Bookboost does not name prices or customer numbers.",
+   "sources": [
+    "Travolution"
+   ]
+  },
+  {
+   "kicker": "Platforms · Marriott · Payment",
+   "headline": "Homes & Villas by Marriott Bonvoy offers instalment payment at checkout",
+   "text": "For bookings in the US via the financial service Upgrade, with an annual interest rate of 0 to 36 percent. For bookings from 17 December to 15 January from 1,000 dollars, with a stay by the end of 2027, 0 percent applies. The platform lists over 215,000 managed homes.",
+   "sources": [
+    "Short Term Rentalz"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Bali before the peak: The governor speaks of a campaign, Karangasem reports 20 percent bookings",
+  "deck": "Monday is Bali day. There are no new official figures for November yet; according to a search, BPS Bali will publish at the earliest in early January. Since our story of 18 December, the government, the airport and associations have spoken up. Their figures measure different things and can only partly be compared.",
+  "stat": {
+   "num": "66,237",
+   "text": "Passengers, arrivals and departures combined, counted at Ngurah Rai airport on 19 December, of which 40,058 international (Angkasa Pura Indonesia, according to BeritaSatu)"
+  },
+  "paragraphs": [
+   "What the government says. Governor Wayan Koster calls the talk of an empty Bali a “negative campaign”. According to airport data, 19,000 to 24,000 foreign guests arrive per day; he expects 7.1 to 7.2 million for 2026. The districts' hotel and restaurant tax had risen by around 700 billion rupiah by November (Tribun Bali, statement of 17 December). Deputy Minister Ni Luh Puspa says the peak only begins on 26 or 27 December (CNN Indonesia, after Antara). She points to a 9 percent increase according to the tourism office, with no period given. Around 20,000 international arrivals a day, as the airport figure of 19 December suggests, would be consistent with Koster's daily figure; it says nothing yet about the holidays.",
+   "What associations and operators say. The hotel association PHRI in Karangasem reported on 18 December 20 percent of rooms booked for the holidays, against 30 to 35 percent at the same point last year; the chairman considers more than 40 percent unrealistic. He cites the tourism office Dispar Bali: from January to October, 0.80 percent fewer foreigners came than the year before (BaliPost). This matches the official statistics. The hotel managers' association IHGMA counts 6.15 million direct foreign visitors for the same months and gives 7.1 million for 2025 (NusaBali); both are above the BPS Bali figures. At the villa summit of 17 December in Ubud, the message was: November sluggish, December better, year-end weaker than last year, because more guests come from Asia and Australia and fewer from Europe (BaliPost). There, SympleHost co-founder Upasna Bhandari warned that too much dependence on OTAs limits what villas know about their guests (NusaBali).",
+   "Airport. For the period from 18 December to 5 January, Angkasa Pura Indonesia gives 1.38 million passengers at Ngurah Rai (BeritaSatu), its parent company InJourney around 1.5 million (Antara). It is the same operator with two forecasts, not a confirmation."
+  ],
+  "outlook": "The editors' assessment: whether Bali is empty will be decided by the days from 26 December to 5 January. If the bookings then come as the government and Badung expect, the debate was about the cut-off date. If Karangasem stays near 20 percent, the weakness hits mainly properties outside the south and guests from Europe. For managers this means: filling short-term gaps in the last days before arrival matters more than the rate. On 1 January the minimum wages rise; in Tabanan to 4,589,011.78 rupiah a month, and a villa company with foreign capital has lodged an objection because of fewer guests (Bisnis Bali). The BPS figures for November and December, in January and February, will show who was right.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "22 December · Madrid · Vote",
+    "headline": "2027 budget with the PSOE's motions on a tourist tax and a control unit",
+    "text": "Here on 10 December.",
+    "sources": [
+     "Short Term Rentalz"
+    ]
+   },
+   {
+    "kicker": "before 25 December · Bali · Draft",
+    "headline": "Target date for the regulation on the tourism sector (Raperda Pariwisata Berkualitas)",
+    "text": "Ban on loss-making prices proposed, minimum rate under review.",
+    "sources": [
+     "ANTARA Bali"
+    ]
+   },
+   {
+    "kicker": "End of December or later · Poland · passed",
+    "headline": "CWTON register and ID number in every listing",
+    "text": "Applies 14 days after publication in the Journal of Laws; the editors have not yet seen the publication. Ban zones from 1 January 2028.",
+    "sources": [
+     "finwire",
+     "Money.pl"
+    ]
+   },
+   {
+    "kicker": "31 December · Portugal · Deadline",
+    "headline": "Municipalities with over 1,000 units decide on their own rules for Alojamento Local",
+    "text": "They can extend the pause on new registrations.",
+    "sources": [
+     "SAPO"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · passed",
+    "headline": "Old Content API endpoints are switched off",
+    "text": "The reviews iFrame follows on 15 February, messaging endpoints on 31 March.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna, Hamburg, Slovakia, Finland · passed",
+    "headline": "Registration number in the listing (Vienna, Slovakia), eight-week limit (Hamburg), 90-day limit (Finland)",
+    "text": "Vienna with a transition period for existing listings until the end of March; Slovakia requires existing hosts to be registered by 28 February.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "oe24 (APA)"
+    ]
+   },
+   {
+    "kicker": "1 January · Germany, Austria, Switzerland, Netherlands · passed · partly new",
+    "headline": "New or higher levies per night, including for holiday apartments",
+    "text": "New: Brandenburg an der Havel 5 percent excluding VAT, bylaw passed on 16 December; city of Salzburg 3.50 instead of 3 euros, according to the city's page, retrieved on 21 December. Already reported: Esslingen, Duisburg, Bielefeld and Neuss 3 euros, Hürth 2.50 euros, Lower Austria higher tax, Willisau 3 francs, Ettiswil with a reporting obligation for online providers, Amsterdam 16 percent.",
+    "sources": [
+     "Stadt Brandenburg an der Havel",
+     "Stadt Salzburg",
+     "SOL.DE"
+    ]
+   },
+   {
+    "kicker": "1 January · Bielefeld · passed",
+    "headline": "Registration procedure for short-term rentals starts",
+    "text": "Via the central office of the Bundesnetzagentur.",
+    "sources": [
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "1 January · Croatia · proposed",
+    "headline": "Higher flat-rate tax per bed in the most popular places",
+    "text": "Parliament has not yet decided on this; the hospitality act is a different bill (see In brief).",
+    "sources": [
+     "News.at"
+    ]
+   },
+   {
+    "kicker": "1 January · Carinthia · passed",
+    "headline": "Second-home levy and tourism act come into force",
+    "text": "Commercial guest accommodation is exempt from the second-home levy.",
+    "sources": [
+     "news.at"
+    ]
+   },
+   {
+    "kicker": "1 January · Lofoten, Norway · approved · new",
+    "headline": "Levy of three percent of the overnight price excluding VAT, including for Airbnb accommodation",
+    "text": "See In brief.",
+    "sources": [
+     "web.de"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · passed",
+    "headline": "New minimum wages, in Tabanan 4,589,011.78 rupiah a month",
+    "text": "Objection only via the province's labour office.",
+    "sources": [
+     "Bisnis Bali"
+    ]
+   },
+   {
+    "kicker": "1 January · Copenhagen · passed",
+    "headline": "Taskforce against illegal short-term rentals",
+    "text": "Here on 17 December.",
+    "sources": [
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "4 January · City of Zürich · Deadline",
+    "headline": "City council presents the counter-proposal to the Airbnb initiative (90 nights)",
+    "text": "It determines how strictly short-term rentals and business apartments are regulated.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "January · Bern · passed",
+    "headline": "Lex Airbnb for the old town comes into force at the earliest",
+    "text": "No fixed date.",
+    "sources": [
+     "Baublatt"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · Session",
+    "headline": "Competition commission discusses Booking.com's commitments",
+    "text": "Among other things on price parity.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20 January · Munich, Lucerne · passed and deadline",
+    "headline": "Registration requirement starts in Munich; collection deadline of the SP initiative against business apartments in Lucerne",
+    "text": "Munich according to the Bundesnetzagentur; in Lucerne 800 signatures are needed.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · Deadline",
+    "headline": "DAC7 reporting by platforms for 2026",
+    "text": "Also managers outside the EU with properties in the EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1 and 2 February · Spain, Ireland · Deadline",
+    "headline": "First VAT return for holiday rentals (Spain), registration with Fáilte Ireland (Ireland)",
+    "text": "In Spain 10 percent, the platforms do not collect it.",
+    "sources": [
+     "Sur in English",
+     "gov.ie"
+    ]
+   },
+   {
+    "kicker": "February · Vrbo · passed",
+    "headline": "Stay standards: check-in by 4 pm, no Wi-Fi surcharge, fewer departure duties",
+    "text": "Vrbo does not name the exact day.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "1 March · St. Gallen · Consultation · new",
+    "headline": "End of the consultation on the abolition of the imputed rental value",
+    "text": "Tax on second properties only in six municipalities; see In brief.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "March · Tyrol, Venice, federal government · passed and proposed",
+    "headline": "Registration requirement in Tyrol, maximum tourist tax of 9.50 euros in Venice, tourism strategy of the Federal Council",
+    "text": "Tyrol and Venice passed; the tourism strategy has no fixed date.",
+    "sources": [
+     "tirol.ORF.at",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "Spring or later · Germany · passed by the Bundestag",
+    "headline": "Tenancy law: short-term rentals at most six months (up to ten), furnishing surcharge must be itemised",
+    "text": "The Bundesrat still has to deliberate; the editors still found no date.",
+    "sources": [
+     "Bundestag (hib)",
+     "dpa"
+    ]
+   },
+   {
+    "kicker": "After the window · Croatia · passed · corrected",
+    "headline": "Registration number and data exchange with platforms from 1 May 2027",
+    "text": "Act passed on 1 December, not only planned as previously listed here; see In brief.",
+    "sources": [
+     "HRT",
+     "ICV.hr"
+    ]
+   }
+  ],
+  "sources": [
+   "Tribun Bali",
+   "CNN Indonesia",
+   "BaliPost",
+   "NusaBali",
+   "BeritaSatu",
+   "ANTARA",
+   "Bisnis Bali"
+  ]
+ },
+ "theses": [],
+ "letter": "Monday's search by name found little new at Airbnb, Booking.com, PriceLabs, Hostaway, Guesty and Elev8. At the top is therefore the leak at Booking.com's verification provider. Those affected are people who have been verified at Booking.com; how many, and whether partners are among them, Booking.com does not say. The second and third stories each rest on a primary document from the vendor; this is stated in the text of both. One correction: Croatia passed its hospitality act as early as 1 December; the radar listed it as planned until yesterday. Please send questions and wishes to the reply field.",
+ "links": [],
+ "cover_date": "Monday, 21 December 2026",
+ "date": "2026-12-21",
+ "lang": "en"
+}

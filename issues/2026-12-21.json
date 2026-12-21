@@ -1,0 +1,577 @@
+{
+ "number": 29,
+ "date": "2026-12-21",
+ "heard": [],
+ "stories": [
+  {
+   "kicker": "Plattformen · Booking.com · Datensicherheit",
+   "headline": "Booking.com: Ausweise und Selfies bei einem Prüfdienstleister womöglich eingesehen",
+   "deck": "Seit dem 16. Dezember benachrichtigt Booking.com Nutzer, die sich verifiziert haben. Betroffen ist laut Booking.com ein externer Dienstleister für Identitätsprüfung, nicht die eigenen Systeme. Wer der Dienstleister ist und wie viele Menschen betroffen sind, sagt Booking.com nicht.",
+   "stat": {
+    "num": "16.12.",
+    "text": "Ab diesem Tag gingen die Benachrichtigungen an betroffene Nutzer, auch in Deutschland und Frankreich (BreachNews)"
+   },
+   "paragraphs": [
+    "Was Booking.com mitteilt. Laut der Benachrichtigung gab es einen Sicherheitsvorfall bei einem «independent identity verification service provider», den Booking.com nutzt. Ein Unbefugter könnte dort Angaben aus Ausweisdokumenten, die bei der Prüfung eingereichten Bilder und das Prüfergebnis gesehen haben. Gemeint sind Pass- oder Ausweiskopien und das Selfie zum Abgleich. Booking.com bestätigte den Vorfall am 17. Dezember gegenüber Cyberattaque.org, 01net und der niederländischen Agentur ANP (BreachNews; BleepingComputer). Die Benachrichtigung richtet sich an Menschen, die eine Identitätsprüfung durchlaufen haben. Ob Gäste, Partner oder beide betroffen sind, sagt Booking.com nicht (BleepingComputer). Alle Berichte beruhen auf der Mitteilung von Booking.com selbst; sie ist die Primärquelle dieser Geschichte.",
+    "Was offen ist. Booking.com nennt weder den Dienstleister noch die Zahl der Betroffenen noch den Zeitpunkt des Zugriffs. Mehrere Medien vermuten AU10TIX, einen israelischen Anbieter für Identitätsprüfung. AU10TIX meldete am 5. Dezember einen unbefugten Zugriff seit dem 25. November über eine Schwachstelle seiner Plattform. Der Angreifer habe auf Daten von «a limited number of other customer organizations» zugegriffen. Laut Cyberattaque.org enthält die Android-App von Booking.com Bausteine von AU10TIX. Weder Booking.com noch AU10TIX bestätigen einen Zusammenhang (BreachNews). Coinbase hat sich laut Fox News, mit Verweis auf Bleeping Computer, nach einem Leck bei AU10TIX von dem Anbieter getrennt; wann dieses Leck war, sagt der Bericht nicht.",
+    "Wie es einzuordnen ist. Es ist der zweite gemeldete Vorfall bei Booking.com in diesem Jahr. Im April waren Reservierungsdaten betroffen, damals in den eigenen Systemen (BreachNews; Verbraucherzentrale NRW). Ausweiskopien mit passendem Selfie lassen sich anders als ein Passwort nicht austauschen. Sie taugen dazu, Identitätsprüfungen bei anderen Diensten zu bestehen. Booking.com warnt vor Phishing und Betrug (BleepingComputer). Nach eigenen Angaben blockierte Booking.com 2025 14 Millionen betrügerische Transaktionsversuche, 22 Prozent mehr als im Vorjahr (hospitality.today)."
+   ],
+   "from_memory": "Lecks bei Zulieferern sind seit November die Regel, nicht die Ausnahme. Am 12. November bestätigte die Expedia Group, dass Angreifer über einen kompromittierten Drittanbieter, eine Datenplattform, in ihre Systeme gelangten (Borncity, 13. Dezember). Beim Channel Manager Lighthouse wurden laut Lighthouse Buchungen von bis zu 1200 Hotels kopiert (hier am 16. Dezember). Die EU-Kommission prüft Booking.com seit dem 21. Oktober in einem DSA-Verfahren unter anderem wegen Phishing mit Buchungsdaten (hier am 18. November).",
+   "my_read": "Diesmal liegt das Leck nicht in einem PMS oder Channel Manager, sondern dort, wo eine Plattform Identität prüfen lässt. Die Plattform hält die Daten nicht selbst, steht aber im Namen der Benachrichtigung. Belegt ist bisher nur, dass Daten eingesehen worden sein könnten; ob sie im Umlauf sind, wie viele Menschen betroffen sind und ob neben Gästen auch Partner darunter sind, ist offen. Für Elev8 und seine Kunden zählt vor allem eines: Wo Verwalter beim Check-in Ausweise prüfen lassen, geben sie die Daten an einen weiteren Dienstleister. Ob dieser ein Leck meldet und wie schnell, regelt der Vertrag, nicht die Technik. Ein erstes Zeichen, dass die Daten genutzt werden, wären Nachrichten an Gäste, die sich auf Booking.com berufen und einen neuen Ausweis verlangen. Einen solchen Anstieg meldet bisher niemand.",
+   "sources": [
+    "BreachNews",
+    "BleepingComputer",
+    "Fox News",
+    "hospitality.today",
+    "Borncity"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 10
+   },
+   "body": "Was Booking.com mitteilt. Laut der Benachrichtigung gab es einen Sicherheitsvorfall bei einem «independent identity verification service provider», den Booking.com nutzt. Ein Unbefugter könnte dort Angaben aus Ausweisdokumenten, die bei der Prüfung eingereichten Bilder und das Prüfergebnis gesehen haben. Gemeint sind Pass- oder Ausweiskopien und das Selfie zum Abgleich. Booking.com bestätigte den Vorfall am 17. Dezember gegenüber Cyberattaque.org, 01net und der niederländischen Agentur ANP (BreachNews; BleepingComputer). Die Benachrichtigung richtet sich an Menschen, die eine Identitätsprüfung durchlaufen haben. Ob Gäste, Partner oder beide betroffen sind, sagt Booking.com nicht (BleepingComputer). Alle Berichte beruhen auf der Mitteilung von Booking.com selbst; sie ist die Primärquelle dieser Geschichte.\n\nWas offen ist. Booking.com nennt weder den Dienstleister noch die Zahl der Betroffenen noch den Zeitpunkt des Zugriffs. Mehrere Medien vermuten AU10TIX, einen israelischen Anbieter für Identitätsprüfung. AU10TIX meldete am 5. Dezember einen unbefugten Zugriff seit dem 25. November über eine Schwachstelle seiner Plattform. Der Angreifer habe auf Daten von «a limited number of other customer organizations» zugegriffen. Laut Cyberattaque.org enthält die Android-App von Booking.com Bausteine von AU10TIX. Weder Booking.com noch AU10TIX bestätigen einen Zusammenhang (BreachNews). Coinbase hat sich laut Fox News, mit Verweis auf Bleeping Computer, nach einem Leck bei AU10TIX von dem Anbieter getrennt; wann dieses Leck war, sagt der Bericht nicht.\n\nWie es einzuordnen ist. Es ist der zweite gemeldete Vorfall bei Booking.com in diesem Jahr. Im April waren Reservierungsdaten betroffen, damals in den eigenen Systemen (BreachNews; Verbraucherzentrale NRW). Ausweiskopien mit passendem Selfie lassen sich anders als ein Passwort nicht austauschen. Sie taugen dazu, Identitätsprüfungen bei anderen Diensten zu bestehen. Booking.com warnt vor Phishing und Betrug (BleepingComputer). Nach eigenen Angaben blockierte Booking.com 2025 14 Millionen betrügerische Transaktionsversuche, 22 Prozent mehr als im Vorjahr (hospitality.today).",
+   "desk": [
+    "Echo",
+    "Atlas"
+   ],
+   "stat_text": "16.12. Ab diesem Tag gingen die Benachrichtigungen an betroffene Nutzer, auch in Deutschland und Frankreich (BreachNews)"
+  },
+  {
+   "kicker": "PMS · Hostaway · Schadenschutz",
+   "headline": "Hostaway verkauft Schadenschutz statt Kaution, auch für Objekte in Deutschland",
+   "deck": "Am 16. Dezember stellte Hostaway ein eigenes Add-on mit Gäste-Prüfung und Schadenschutz vor, gebaut mit Truvi. Es gilt laut Hostaway für Objekte in Grossbritannien, Frankreich, Deutschland und Spanien. Hospitable kündigte sechs Tage vorher Ähnliches an, bisher nur als Pilot in den USA.",
+   "stat": {
+    "num": "50 000 £",
+    "text": "Schutz pro Buchung für geprüfte Gäste, 1000 Pfund für markierte, keiner für abgelehnte (Hostaway)"
+   },
+   "paragraphs": [
+    "Was Hostaway anbietet. Das Add-on heisst Hostaway Damage Protection, «Powered by Truvi», und läuft direkt im PMS. Jede neue Buchung wird automatisch geprüft, gegen eine Liste früherer Schadensfälle sowie über E-Mail und Telefon. Danach gilt sie als genehmigt, markiert oder abgelehnt. Genehmigte Buchungen sind bis 50 000 Pfund geschützt, markierte bis 1000 Pfund, abgelehnte gar nicht. Etwa eine von hundert Buchungen braucht laut Hostaway eine Nachprüfung. Der Schutz gilt für Buchungen über OTAs und direkt, aber nur für neue Buchungen nach der Aktivierung. Schäden sind innert 30 Tagen nach dem Check-out zu melden.",
+    "Was es kostet. Hostaway rechnet pro Buchung bei Aufenthalten bis 30 Nächte oder pro Nacht ab, monatlich und nur für genehmigte und markierte Buchungen. Beträge nennt Hostaway nicht. Truvi hat nach eigenen Angaben über 800 000 Gäste geprüft. Alle Angaben stammen aus der Mitteilung von Hostaway. Eine zweite Quelle oder Kundenstimmen fand die Redaktion nicht; die Geschichte beruht auf diesem einen Primärdokument.",
+    "Wo es einzuordnen ist. Hospitable kündigte am 10. Dezember «Hospitable Protect» an. Es bündelt eine Schadenversicherung bis 25 000 Dollar für Inventar, eine Haftpflicht bis eine Million Dollar, Schadenverzichte, die der Gast bezahlt, Kautionen und Gäste-Prüfung. Die Hilfeseite von Hospitable nennt Protect allerdings noch einen privaten Pilot in den USA (Travel And Tour World). Hostaway ist damit in Europa früher, auch in Deutschland."
+   ],
+   "from_memory": "Truvi, jetzt Partner von Hostaway, erwartet für 2027 eine Auktion um Sichtbarkeit in der Airbnb-Suche (Travolution, 14. Dezember; hier am 16. Dezember). Die Anbieter von Gäste-Prüfung suchen also neue Wege zu den Gastgebern, ob über die Suche der Plattform oder über das PMS.",
+   "my_read": "Schadenschutz wird zur Funktion im PMS, abgerechnet pro Buchung über das PMS. Ob und wie viel davon bei Hostaway bleibt, steht nicht in der Mitteilung. Für Elev8 ist der Punkt Deutschland: Ein DACH-Verwalter kann bei Hostaway jetzt die Kaution weglassen, ohne ein weiteres Werkzeug zu kaufen. Wer im Vergleich mit Hostaway steht, wird nach diesem Häkchen gefragt werden. Offen ist der Preis. Liegt er pro Buchung unter dem, was Gastgeber heute für Kautionen und Schäden an Zeit verlieren, setzt sich das Modell schnell durch. Nennt Hostaway nach den Festtagen erste Schadenzahlen oder Preise, lässt sich das prüfen.",
+   "sources": [
+    "Hostaway",
+    "Travel And Tour World",
+    "Travolution"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 9
+   },
+   "body": "Was Hostaway anbietet. Das Add-on heisst Hostaway Damage Protection, «Powered by Truvi», und läuft direkt im PMS. Jede neue Buchung wird automatisch geprüft, gegen eine Liste früherer Schadensfälle sowie über E-Mail und Telefon. Danach gilt sie als genehmigt, markiert oder abgelehnt. Genehmigte Buchungen sind bis 50 000 Pfund geschützt, markierte bis 1000 Pfund, abgelehnte gar nicht. Etwa eine von hundert Buchungen braucht laut Hostaway eine Nachprüfung. Der Schutz gilt für Buchungen über OTAs und direkt, aber nur für neue Buchungen nach der Aktivierung. Schäden sind innert 30 Tagen nach dem Check-out zu melden.\n\nWas es kostet. Hostaway rechnet pro Buchung bei Aufenthalten bis 30 Nächte oder pro Nacht ab, monatlich und nur für genehmigte und markierte Buchungen. Beträge nennt Hostaway nicht. Truvi hat nach eigenen Angaben über 800 000 Gäste geprüft. Alle Angaben stammen aus der Mitteilung von Hostaway. Eine zweite Quelle oder Kundenstimmen fand die Redaktion nicht; die Geschichte beruht auf diesem einen Primärdokument.\n\nWo es einzuordnen ist. Hospitable kündigte am 10. Dezember «Hospitable Protect» an. Es bündelt eine Schadenversicherung bis 25 000 Dollar für Inventar, eine Haftpflicht bis eine Million Dollar, Schadenverzichte, die der Gast bezahlt, Kautionen und Gäste-Prüfung. Die Hilfeseite von Hospitable nennt Protect allerdings noch einen privaten Pilot in den USA (Travel And Tour World). Hostaway ist damit in Europa früher, auch in Deutschland.",
+   "desk": [
+    "Stack"
+   ],
+   "stat_text": "50 000 £ Schutz pro Buchung für geprüfte Gäste, 1000 Pfund für markierte, keiner für abgelehnte (Hostaway)"
+  },
+  {
+   "kicker": "KI im Gästeservice · Guesty · Zahlen",
+   "headline": "Guesty legt Zahlen zu seinen KI-Agenten vor, gemessen an über 900 frühen Nutzern",
+   "deck": "Guesty hat die Wirkung seiner KI-Agenten bei über 900 frühen, aktiven Nutzern ausgewertet, für den Zeitraum vom 24. August bis 10. Dezember. Es ist eine Studie des Anbieters über sein eigenes Produkt, und Guesty sagt selbst: Das ist kein Beweis für Ursache und Wirkung.",
+   "stat": {
+    "num": "111 077",
+    "text": "Gästenachrichten in rund 15 Wochen automatisch beantwortet, bei über 900 Nutzern (Guesty)"
+   },
+   "paragraphs": [
+    "Was Guesty misst. Die Agenten sollen geschätzt 34 614 Stunden Routinearbeit gespart haben. Nach einem Hinweis der Agenten wurden ausstehende Gästesalden von 12,1 Millionen Dollar bezahlt. Aus offenen Anfragen und entsperrten Nächten kamen 4,6 Millionen Dollar an Auszahlungen für Gastgeber. Gastgeber, die auf Rat der Agenten strengere Stornobedingungen setzten, hatten rund 40 Prozent weniger Stornierungen, 8,4 statt 14,2 Prozent. Die automatisch beantworteten Nachrichten entsprechen laut Guesty rund 7400 Stunden.",
+    "Was die Zahlen nicht zeigen. Die Stichprobe besteht aus den frühesten und aktivsten Nutzern, nicht aus allen Kunden. Gemessen ist, was nach einem Hinweis geschah, nicht was ohne ihn geschehen wäre. Die Wirkung von Änderungen an Inseraten auf den Umsatz hat Guesty nicht gemessen. Eine weitere Angabe von plus 14,2 Prozent Umsatz für Nutzer des Revenue-Agenten nennt keinen Zeitraum. Einen unabhängigen Ursprung für diese Zahlen gibt es nicht. Die Geschichte beruht auf der Veröffentlichung von Guesty als Primärquelle.",
+    "Wie es zu anderen Zahlen passt. Die folgenden Zahlen betreffen Hotels, nicht Ferienwohnungen. In der Studie 2026 der Beratung h2c unter 113 Hotelketten nutzen 91 Prozent KI. 28 Prozent haben eine unternehmensweite Strategie, nur 13 Prozent melden einen messbaren Ertrag. Die Zahlen gibt der Anbieter Sirma wieder, der die Studie mitfinanziert hat. Der Anbieter Dextr meldet aus einer Hotelkette mit über 50 Häusern, dass KI am Telefon 3,5- bis 3,9-mal so viele Anrufe beantwortete wie zuvor die Mitarbeitenden. Auch das ist eine Angabe des Anbieters, für zwei offengelegte Häuser."
+   ],
+   "from_memory": "Guesty nennt die automatische Antwortfunktion ReplyAI auf der Produktseite von Guesty Lite, dem Einstiegsplan für wenige Inserate; Nutzungsgrenzen und Datum der Seite sind unklar (hier am 17. Dezember). Das zählt für die These «KI-Gästeservice wird Standard». Sie verlangt bis 31. März 2027 drei von fünf grossen PMS mit KI-Antworten im Standardplan; einen solchen Hinweis gibt es bisher nur bei Guesty.",
+   "my_read": "Guesty verkauft KI nicht mehr mit Funktionen, sondern mit Geld: bezahlte Salden, gesparte Stunden, weniger Stornos. Andere PMS werden mit ähnlichen Zahlen antworten müssen, und Kunden werden danach fragen. Für Elev8 ist die Stornozahl die interessanteste. Sie zeigt, dass ein Agent nicht nur antwortet, sondern Regeln vorschlägt, die Geld bewegen. Sie zeigt auch die Schwäche solcher Studien: Wer strengere Bedingungen setzt, hat weniger Stornos, ob ein Agent dazu rät oder nicht. Wer die Zahl prüfen will, braucht die Vergleichsgruppe: Inserate, die nichts änderten, lagen laut Guesty selbst bei 14,2 Prozent Storno. Die These bleibt bei 60 Prozent. Die Studie belegt Nutzung, nicht den Standardplan.",
+   "sources": [
+    "Guesty",
+    "Sirma (h2c)",
+    "Dextr AI"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 9
+   },
+   "body": "Was Guesty misst. Die Agenten sollen geschätzt 34 614 Stunden Routinearbeit gespart haben. Nach einem Hinweis der Agenten wurden ausstehende Gästesalden von 12,1 Millionen Dollar bezahlt. Aus offenen Anfragen und entsperrten Nächten kamen 4,6 Millionen Dollar an Auszahlungen für Gastgeber. Gastgeber, die auf Rat der Agenten strengere Stornobedingungen setzten, hatten rund 40 Prozent weniger Stornierungen, 8,4 statt 14,2 Prozent. Die automatisch beantworteten Nachrichten entsprechen laut Guesty rund 7400 Stunden.\n\nWas die Zahlen nicht zeigen. Die Stichprobe besteht aus den frühesten und aktivsten Nutzern, nicht aus allen Kunden. Gemessen ist, was nach einem Hinweis geschah, nicht was ohne ihn geschehen wäre. Die Wirkung von Änderungen an Inseraten auf den Umsatz hat Guesty nicht gemessen. Eine weitere Angabe von plus 14,2 Prozent Umsatz für Nutzer des Revenue-Agenten nennt keinen Zeitraum. Einen unabhängigen Ursprung für diese Zahlen gibt es nicht. Die Geschichte beruht auf der Veröffentlichung von Guesty als Primärquelle.\n\nWie es zu anderen Zahlen passt. Die folgenden Zahlen betreffen Hotels, nicht Ferienwohnungen. In der Studie 2026 der Beratung h2c unter 113 Hotelketten nutzen 91 Prozent KI. 28 Prozent haben eine unternehmensweite Strategie, nur 13 Prozent melden einen messbaren Ertrag. Die Zahlen gibt der Anbieter Sirma wieder, der die Studie mitfinanziert hat. Der Anbieter Dextr meldet aus einer Hotelkette mit über 50 Häusern, dass KI am Telefon 3,5- bis 3,9-mal so viele Anrufe beantwortete wie zuvor die Mitarbeitenden. Auch das ist eine Angabe des Anbieters, für zwei offengelegte Häuser.",
+   "desk": [
+    "Stack",
+    "Echo"
+   ],
+   "stat_text": "111 077 Gästenachrichten in rund 15 Wochen automatisch beantwortet, bei über 900 Nutzern (Guesty)"
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.75,
+   "move": "→",
+   "moved": false
+  },
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.6,
+   "move": "→",
+   "moved": false
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.6,
+   "move": "→",
+   "moved": false
+  }
+ ],
+ "letter": "Die Namenssuche vom Montag fand bei Airbnb, Booking.com, PriceLabs, Hostaway, Guesty und Elev8 wenig Neues. Oben steht darum das Leck beim Prüfdienstleister von Booking.com. Betroffen sind Menschen, die sich bei Booking.com verifiziert haben; wie viele und ob auch Partner darunter sind, sagt Booking.com nicht. Die zweite und dritte Geschichte beruhen je auf einem Primärdokument des Anbieters; das steht in beiden im Text. Eine Korrektur: Kroatien hat sein Gastgewerbegesetz schon am 1. Dezember beschlossen, das Radar führte es bis gestern als geplant. Fragen und Wünsche bitte ins Antwortfeld.",
+ "in_brief": [
+  {
+   "kicker": "Regulierung · Kroatien · Korrektur",
+   "headline": "Kroatien hat das Gastgewerbegesetz am 1. Dezember beschlossen, die Registrierungsnummer gilt ab 1. Mai 2027",
+   "text": "Der Sabor stimmte mit 79 zu 15 Stimmen bei 44 Enthaltungen zu. Jede Unterkunftseinheit braucht eine eigene Nummer, die im Inserat stehen muss. Die Plattformen tauschen Daten mit den Behörden aus. Kontrollieren dürfen neu auch Zoll und Gemeinden, Inspektoren dürfen Inserate verdeckt beobachten. Provisorische Bewilligungen, Ende 2024 von rund 15 000 Vermietern genutzt, gelten bis Ende 2030. Unser Radar führte das Gesetz bis heute als «noch nicht verabschiedet»; das ist korrigiert.",
+   "sources": [
+    "HRT (Hina)",
+    "ICV.hr"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Booking.com · KI-Agenten",
+   "headline": "Booking.com bestätigt die Partnerschaft mit dem Assistenten Instinct und behält bei Sofort-Zahlung die Transaktion",
+   "text": "Neu gegenüber unserer Meldung vom 15. Dezember: Es gibt vorerst nur Hotels, nur in den USA und nur auf Einladung. Bei Sofort-Zahlung läuft das Geld über einen Stripe-Link und die Zahlungstechnik von Booking.com. Booking.com bleibt so Eigentümer der Transaktion und betreut die Buchung. Für Später-Zahlung muss der Gast zu Booking.com wechseln. Partnern sagt Booking.com nur, es sei früh.",
+   "sources": [
+    "Booking.com"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Booking.com · Personal",
+   "headline": "Booking.com holt Airbnbs früheren Lobbyisten für Grossbritannien und Irland",
+   "text": "Carl Thomson leitet bei Booking.com neu Public Policy und Regierungsbeziehungen für Grossbritannien und Irland. Bei Airbnb führte er vier Jahre die Gespräche zur britischen Registrierungspflicht und zur Übernachtungsabgabe. Er folgt auf Fiona MacConnacher, die im Mai ging.",
+   "sources": [
+    "Short Term Rentalz"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Österreich · Gericht",
+   "headline": "Attersee: Gericht bestätigt das Verbot eines «Hotels» für Dauergäste",
+   "text": "Ein Betrieb in Weyregg vermietete seit über zehn Jahren Zimmer bis zu 75 Tage am Stück, mit eigenem Schlüssel und ohne Rezeption. Das Landesverwaltungsgericht bestätigte das Verbot: Wer eine Saison lang dasselbe Zimmer bewohne, nutze es wie eine Ferienwohnung. Nach dem oberösterreichischen Raumordnungsgesetz müssen touristische Häuser hotelmässig ausgestattet sein. Das Datum des Urteils nennt der Bericht nicht.",
+   "sources": [
+    "Focus (Yahoo), nach Kronen Zeitung und ORF"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Deutschland · Steuer",
+   "headline": "Cottbus plant ab 2028 eine Übernachtungssteuer von rund fünf Prozent, auch für Ferienwohnungen",
+   "text": "Im Haushalt 2027, beschlossen am 16. Dezember, sind ab 2028 jährlich 800 000 Euro eingeplant; 2027 bringt die Steuer noch nichts. Das Modell ist offen; als Festbetrag wären es rund 2,70 Euro pro Gast und Nacht. Ein Konzept soll im ersten Quartal 2027 in den Finanzausschuss, der Beschluss der Satzung im zweiten oder dritten Quartal folgen.",
+   "sources": [
+    "Niederlausitz aktuell"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Norwegen · Abgabe",
+   "headline": "Lofoten: Abgabe von drei Prozent des Übernachtungspreises ab 1. Januar, ausdrücklich auch für Airbnb-Unterkünfte",
+   "text": "Das Wirtschaftsministerium genehmigte am 10. Dezember den Plan der sechs Gemeinden. Die Abgabe gilt für Aufenthalte unter 30 Tagen. Erhoben wird sie vom Anbieter oder in bestimmten Fällen von der Buchungsplattform. Die Gemeinden müssen noch eigene Regeln erlassen.",
+   "sources": [
+    "web.de"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Schweiz · St. Gallen",
+   "headline": "St. Gallen: Nur sechs Tourismusgemeinden dürfen nach dem Eigenmietwert eine Steuer auf Zweitliegenschaften erheben",
+   "text": "Die Regierung schickt die Umsetzung der Abschaffung des Eigenmietwerts per 2029 in die Vernehmlassung, bis 1. März 2027. Eine kantonale Steuer auf Zweitliegenschaften soll es nicht geben. Nur Wildhaus-Alt St. Johann, Amden, Flums, Quarten, Pfäfers und Nesslau dürfen sie als Gemeindesteuer erheben.",
+   "sources": [
+    "nau.ch (Keystone-SDA)"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Airbnb · Dubai",
+   "headline": "Dubai: Weniger Airbnb-Gastgeber nach strengerer Registrierung, aber mehr Buchungen",
+   "text": "Laut einer von Airbnb mitbeauftragten Studie von Skift Advisory sank die Zahl aktiver Gastgeber von 7100 (2023) auf über 4500 (2025). Die Buchungen stiegen in zwei Jahren um 84 Prozent. Als Grund für weniger gestützte Stellen nennt die Studie neue Regeln und Professionalisierung; das ist eine Schätzung im Auftrag von Airbnb, keine amtliche Zahl.",
+   "sources": [
+    "Khaleej Times"
+   ]
+  },
+  {
+   "kicker": "KI · Hotels · Gästekommunikation",
+   "headline": "Bookboost: Der Agent Bee schreibt für bestehende Kunden Entwürfe ohne Aufpreis, autonom kostet er pro Zimmer",
+   "text": "Bee beantwortet Gäste über WhatsApp, SMS, E-Mail, Booking.com und Expedia, verknüpft mit dem Gästeprofil. Hotels wählen zwischen Entwurf mit Freigabe und autonomem Modus. Seit 25. November für Kunden der Unified Inbox verfügbar. Preise und Kundenzahlen nennt Bookboost nicht.",
+   "sources": [
+    "Travolution"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Marriott · Zahlung",
+   "headline": "Homes & Villas by Marriott Bonvoy bietet Ratenzahlung beim Checkout an",
+   "text": "Für Buchungen in den USA über den Finanzdienst Upgrade, mit Jahreszins von 0 bis 36 Prozent. Für Buchungen vom 17. Dezember bis 15. Januar ab 1000 Dollar, mit Aufenthalt bis Ende 2027, gilt 0 Prozent. Die Plattform listet über 215 000 verwaltete Häuser.",
+   "sources": [
+    "Short Term Rentalz"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Bali vor dem Höhepunkt: Der Gouverneur spricht von einer Kampagne, Karangasem meldet 20 Prozent Buchungen",
+  "deck": "Montag ist Bali-Tag. Neue amtliche Zahlen für November gibt es noch nicht; BPS Bali veröffentlicht laut Suche frühestens Anfang Januar. Seit unserer Geschichte vom 18. Dezember haben sich Regierung, Flughafen und Verbände geäussert. Ihre Zahlen messen Verschiedenes und lassen sich nur zum Teil vergleichen.",
+  "stat": {
+   "num": "66 237",
+   "text": "Passagiere, Ankunft und Abflug zusammen, zählte der Flughafen Ngurah Rai am 19. Dezember, davon 40 058 international (Angkasa Pura Indonesia, laut BeritaSatu)"
+  },
+  "paragraphs": [
+   "Was die Regierung sagt. Gouverneur Wayan Koster nennt die Rede vom leeren Bali eine «negative Kampagne». Laut Flughafendaten kämen 19 000 bis 24 000 ausländische Gäste pro Tag; er erwartet für 2026 7,1 bis 7,2 Millionen. Die Hotel- und Restaurantsteuer der Bezirke sei bis November um rund 700 Milliarden Rupiah gestiegen (Tribun Bali, Aussage vom 17. Dezember). Vizeministerin Ni Luh Puspa sagt, der Höhepunkt beginne erst am 26. oder 27. Dezember (CNN Indonesia nach Antara). Sie verweist auf ein Plus von 9 Prozent laut Tourismusamt, ohne Zeitraum. Rund 20 000 internationale Ankünfte am Tag, wie sie die Flughafenzahl vom 19. Dezember nahelegt, wären mit Kosters Tageswert vereinbar; über die Festtage sagt das noch nichts.",
+   "Was Verbände und Betreiber sagen. Der Hotelverband PHRI in Karangasem meldete am 18. Dezember 20 Prozent gebuchte Zimmer für die Festtage, im Vorjahr waren es zum gleichen Zeitpunkt 30 bis 35 Prozent; mehr als 40 Prozent hält der Vorsitzende für unrealistisch. Er beruft sich auf das Tourismusamt Dispar Bali: Von Januar bis Oktober kamen 0,80 Prozent weniger Ausländer als im Vorjahr (BaliPost). Das deckt sich mit der amtlichen Statistik. Der Hotelmanager-Verband IHGMA zählt für dieselben Monate 6,15 Millionen ausländische Direktbesucher und nennt für 2025 7,1 Millionen (NusaBali); beides liegt über den Zahlen von BPS Bali. Am Villen-Gipfel vom 17. Dezember in Ubud hiess es: November lahm, Dezember besser, Jahresende schwächer als im Vorjahr, weil mehr Gäste aus Asien und Australien und weniger aus Europa kommen (BaliPost). Dort warnte die Mitgründerin von SympleHost, Upasna Bhandari, zu starke Abhängigkeit von OTAs begrenze, was Villen über ihre Gäste wissen (NusaBali).",
+   "Flughafen. Für den Zeitraum vom 18. Dezember bis 5. Januar nennt Angkasa Pura Indonesia 1,38 Millionen Passagiere in Ngurah Rai (BeritaSatu), die Muttergesellschaft InJourney rund 1,5 Millionen (Antara). Es ist derselbe Betreiber mit zwei Prognosen, keine Bestätigung."
+  ],
+  "outlook": "Einschätzung der Redaktion: Ob Bali leer ist, entscheiden die Tage vom 26. Dezember bis 5. Januar. Kommen die Buchungen dann wie von Regierung und Badung erwartet, war die Debatte eine über den Stichtag. Bleibt Karangasem nahe 20 Prozent, trifft die Schwäche vor allem Häuser ausserhalb des Südens und Gäste aus Europa. Für Verwalter heisst das: Kurzfristige Lücken in den letzten Tagen vor Anreise füllen entscheidet mehr als die Rate. Zum 1. Januar steigen die Mindestlöhne; in Tabanan auf 4 589 011,78 Rupiah im Monat, und eine Villenfirma mit ausländischem Kapital hat wegen weniger Gästen Einspruch eingelegt (Bisnis Bali). Die Zahlen von BPS für November und Dezember im Januar und Februar zeigen, wer recht hatte.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "22. Dezember · Madrid · Abstimmung",
+    "headline": "Haushalt 2027 mit den Anträgen der PSOE zu Touristensteuer und Kontrolleinheit",
+    "text": "Hier am 10. Dezember.",
+    "sources": [
+     "Short Term Rentalz"
+    ]
+   },
+   {
+    "kicker": "vor 25. Dezember · Bali · Entwurf",
+    "headline": "Zieltermin für die Verordnung zur Tourismusbranche (Raperda Pariwisata Berkualitas)",
+    "text": "Verbot von Verlustpreisen vorgeschlagen, Mindesttarif in Prüfung.",
+    "sources": [
+     "ANTARA Bali"
+    ]
+   },
+   {
+    "kicker": "Ende Dezember oder später · Polen · beschlossen",
+    "headline": "Register CWTON und ID-Nummer in jedem Inserat",
+    "text": "Gilt 14 Tage nach Veröffentlichung im Gesetzblatt; die Veröffentlichung hat die Redaktion noch nicht gesehen. Verbotszonen ab 1. Januar 2028.",
+    "sources": [
+     "finwire",
+     "Money.pl"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Portugal · Frist",
+    "headline": "Gemeinden mit über 1000 Einheiten entscheiden über eigene Regeln für Alojamento Local",
+    "text": "Sie können die Pause für neue Registrierungen verlängern.",
+    "sources": [
+     "SAPO"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "Das Reviews-iFrame folgt am 15. Februar, Messaging-Endpunkte am 31. März.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Wien, Hamburg, Slowakei, Finnland · beschlossen",
+    "headline": "Registrierungsnummer im Inserat (Wien, Slowakei), Acht-Wochen-Grenze (Hamburg), 90-Tage-Grenze (Finnland)",
+    "text": "Wien mit Übergangsfrist für bestehende Inserate bis Ende März; die Slowakei verlangt die Eintragung bestehender Gastgeber bis 28. Februar.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "oe24 (APA)"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Deutschland, Österreich, Schweiz, Niederlande · beschlossen · teils neu",
+    "headline": "Neue oder höhere Abgaben pro Nacht, auch für Ferienwohnungen",
+    "text": "Neu: Brandenburg an der Havel 5 Prozent ohne Mehrwertsteuer, Satzung am 16. Dezember beschlossen; Stadt Salzburg 3,50 statt 3 Euro, laut Seite der Stadt, abgerufen am 21. Dezember. Schon gemeldet: Esslingen, Duisburg, Bielefeld und Neuss 3 Euro, Hürth 2,50 Euro, Niederösterreich höhere Taxe, Willisau 3 Franken, Ettiswil mit Meldepflicht für Online-Anbieter, Amsterdam 16 Prozent.",
+    "sources": [
+     "Stadt Brandenburg an der Havel",
+     "Stadt Salzburg",
+     "SOL.DE"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bielefeld · beschlossen",
+    "headline": "Registrierungsverfahren für Kurzzeitvermietung startet",
+    "text": "Über die zentrale Stelle der Bundesnetzagentur.",
+    "sources": [
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kroatien · vorgeschlagen",
+    "headline": "Höhere Pauschalsteuer pro Bett in den beliebtesten Orten",
+    "text": "Das Parlament hat darüber noch nicht entschieden; das Gastgewerbegesetz ist eine andere Vorlage (siehe Kurz notiert).",
+    "sources": [
+     "News.at"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kärnten · beschlossen",
+    "headline": "Zweitwohnungsabgabe und Tourismusgesetz treten in Kraft",
+    "text": "Gewerbliche Gästebeherbergung ist von der Zweitwohnungsabgabe ausgenommen.",
+    "sources": [
+     "news.at"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Lofoten, Norwegen · genehmigt · neu",
+    "headline": "Abgabe von drei Prozent des Übernachtungspreises ohne Mehrwertsteuer, auch für Airbnb-Unterkünfte",
+    "text": "Siehe Kurz notiert.",
+    "sources": [
+     "web.de"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bali · beschlossen",
+    "headline": "Neue Mindestlöhne, in Tabanan 4 589 011,78 Rupiah im Monat",
+    "text": "Einspruch nur über das Arbeitsamt der Provinz.",
+    "sources": [
+     "Bisnis Bali"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kopenhagen · beschlossen",
+    "headline": "Taskforce gegen illegale Kurzzeitvermietung",
+    "text": "Hier am 17. Dezember.",
+    "sources": [
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Stadt Zürich · Frist",
+    "headline": "Stadtrat legt den Gegenvorschlag zur Airbnb-Initiative (90 Nächte) vor",
+    "text": "Er bestimmt, wie streng Kurzzeitvermietung und Business-Apartments geregelt werden.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "Januar · Bern · beschlossen",
+    "headline": "Lex Airbnb für die Altstadt frühestens in Kraft",
+    "text": "Ohne festes Datum.",
+    "sources": [
+     "Baublatt"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Sitzung",
+    "headline": "Wettbewerbskommission berät Zusagen von Booking.com",
+    "text": "Unter anderem zur Preisparität.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20. Januar · München, Luzern · beschlossen und Frist",
+    "headline": "Registrierungspflicht in München startet; Sammelfrist der SP-Initiative gegen Business-Apartments in Luzern",
+    "text": "München laut Bundesnetzagentur; in Luzern sind 800 Unterschriften nötig.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU · Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Auch Verwalter ausserhalb der EU mit Objekten in der EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1. und 2. Februar · Spanien, Irland · Frist",
+    "headline": "Erste Mehrwertsteuer-Erklärung für Ferienvermietung (Spanien), Registrierung bei Fáilte Ireland (Irland)",
+    "text": "In Spanien 10 Prozent, die Plattformen ziehen sie nicht ein.",
+    "sources": [
+     "Sur in English",
+     "gov.ie"
+    ]
+   },
+   {
+    "kicker": "Februar · Vrbo · beschlossen",
+    "headline": "Aufenthaltsstandards: Check-in bis 16 Uhr, kein WLAN-Zuschlag, weniger Abreise-Pflichten",
+    "text": "Den genauen Tag nennt Vrbo nicht.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "1. März · St. Gallen · Vernehmlassung · neu",
+    "headline": "Ende der Vernehmlassung zur Abschaffung des Eigenmietwerts",
+    "text": "Steuer auf Zweitliegenschaften nur in sechs Gemeinden; siehe Kurz notiert.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "März · Tirol, Venedig, Bund · beschlossen und vorgeschlagen",
+    "headline": "Registrierungspflicht in Tirol, Höchst-Kurtaxe 9,50 Euro in Venedig, Tourismusstrategie des Bundesrats",
+    "text": "Tirol und Venedig beschlossen; die Tourismusstrategie ohne festes Datum.",
+    "sources": [
+     "tirol.ORF.at",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "Frühjahr oder später · Deutschland · vom Bundestag beschlossen",
+    "headline": "Mietrecht: Kurzzeitmiete höchstens sechs Monate (bis zehn), Möblierungszuschlag muss beziffert werden",
+    "text": "Der Bundesrat muss noch beraten, einen Termin fand die Redaktion weiterhin nicht.",
+    "sources": [
+     "Bundestag (hib)",
+     "dpa"
+    ]
+   },
+   {
+    "kicker": "Nach dem Fenster · Kroatien · beschlossen · korrigiert",
+    "headline": "Registrierungsnummer und Datenaustausch mit Plattformen ab 1. Mai 2027",
+    "text": "Gesetz am 1. Dezember beschlossen, nicht wie bisher hier geführt nur geplant; siehe Kurz notiert.",
+    "sources": [
+     "HRT",
+     "ICV.hr"
+    ]
+   }
+  ],
+  "sources": [
+   "Tribun Bali",
+   "CNN Indonesia",
+   "BaliPost",
+   "NusaBali",
+   "BeritaSatu",
+   "ANTARA",
+   "Bisnis Bali"
+  ]
+ },
+ "links": [
+  {
+   "url": "https://breachnews.com/breaches/booking-com-identity-verification-provider-data-breach/",
+   "title": "BreachNews: Booking.com warns passport, ID and selfie data may have been accessed"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "title": "BleepingComputer: Booking.com warns of third-party breach exposing ID verification data"
+  },
+  {
+   "url": "https://www.foxnews.com/travel/major-online-travel-agency-warns-holiday-travelers-third-party-breach-exposing-passport-id-data",
+   "title": "Fox News: Third-party breach, passport and ID data"
+  },
+  {
+   "url": "https://www.hospitality.today/article/a-cyberattack-every-week-in-2027-hotel-software-is-already-on-the-list",
+   "title": "hospitality.today: A cyberattack every week in 2027"
+  },
+  {
+   "url": "https://borncity.com/blog/2026/12/13/sicherheitsvorfaelle-reisebuchungen-jugendherbergen-fewo-premier-inn/",
+   "title": "Borncity: Sicherheitsvorfälle Reisebuchungen"
+  },
+  {
+   "url": "https://www.hostaway.com/blog/vacation-rental-damage-protection/",
+   "title": "Hostaway: Damage Protection"
+  },
+  {
+   "url": "https://www.travelandtourworld.com/news/article/christmas-damage-fears-spark-hospitables-new-protection-for-holiday-rental-hosts/",
+   "title": "Travel And Tour World: Hospitable Protect"
+  },
+  {
+   "url": "https://www.guesty.com/blog/the-proof-behind-the-ai-hype-seven-claims-checked-against-real-data/",
+   "title": "Guesty: The proof behind the AI hype"
+  },
+  {
+   "url": "https://sirma.com/insights/what-hospitality-will-ask-of-ai-in-2027.html",
+   "title": "Sirma: What hospitality will ask of AI in 2027 (h2c-Studie)"
+  },
+  {
+   "url": "https://www.dextr.ai/case-studies/reservation-contact-centers/",
+   "title": "Dextr AI: Reservation contact centers"
+  },
+  {
+   "url": "https://vijesti.hrt.hr/hrvatska/sabor-donio-izmjene-zakona-o-ugostiteljskoj-djelatnosti-13038140",
+   "title": "HRT: Sabor donio izmjene Zakona o ugostiteljskoj djelatnosti"
+  },
+  {
+   "url": "https://www.icv.hr/2026/12/sabor-donio-novi-zakon-o-ugostiteljskoj-djelatnosti-evo-sto-se-mijenja-za-privatne-iznajmljivace/",
+   "title": "ICV.hr: Novi Zakon o ugostiteljskoj djelatnosti"
+  },
+  {
+   "url": "https://news.booking.com/bookingcom-and-instinct-partner-to-offer-bookings-by-text/",
+   "title": "Booking.com: Partnership with Instinct"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/booking-com-appoints-carl-thomson-policy-lead/",
+   "title": "Short Term Rentalz: Carl Thomson"
+  },
+  {
+   "url": "https://de.nachrichten.yahoo.com/gesetz-gegen-ferienwohnungen-75-tage-190000945.html",
+   "title": "Focus (Yahoo): Gericht verbietet Dauergast-Hotel am Attersee"
+  },
+  {
+   "url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/cottbus/336765/uebernachtungssteuer-in-cottbus-fuenf-prozent-2028.html",
+   "title": "Niederlausitz aktuell: Übernachtungssteuer Cottbus"
+  },
+  {
+   "url": "https://web.de/magazine/reise/lofoten-fuehren-naechstem-jahr-touristensteuer-43050020",
+   "title": "web.de: Lofoten Touristensteuer"
+  },
+  {
+   "url": "https://www.nau.ch/politik/regional/st-galler-regierung-plant-steuerliche-vorteile-fur-hauseigentumer-67217001",
+   "title": "nau.ch (SDA): St. Galler Regierung, Eigenmietwert"
+  },
+  {
+   "url": "https://www.khaleejtimes.com/jobs/dubai-jobs-15000-supported-airbnb-activity",
+   "title": "Khaleej Times: Airbnb Dubai"
+  },
+  {
+   "url": "https://www.travolution.com/en/hospitality/bookboost-s-bee-aims-to-handle-hotel-guest-conversations-from-start-to-finish",
+   "title": "Travolution: Bookboost Bee"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/homes-villas-marriott-bonvoy-launches-flex-pay/",
+   "title": "Short Term Rentalz: Homes & Villas Flex Pay"
+  },
+  {
+   "url": "https://bali.tribunnews.com/bali/611549/koster-sebut-kabar-bali-sepi-sebagai-kampanye-negatif-ini-data-kunjungan-turis-2026",
+   "title": "Tribun Bali: Koster, Bali sepi"
+  },
+  {
+   "url": "https://www.cnnindonesia.com/gaya-hidup/20261221063956-269-1441205/bali-sepi-wamenpar-sebut-karena-belum-puncak-liburan-akhir-tahun",
+   "title": "CNN Indonesia: Wamenpar, Puncak"
+  },
+  {
+   "url": "https://www.balipost.com/news/2026/12/20/606822/Libur-Nataru,Wisdom-Diharapkan-Dongkrak...html",
+   "title": "BaliPost: Karangasem 20 Prozent"
+  },
+  {
+   "url": "https://www.balipost.com/news/2026/12/18/606243/Tren-Akomodasi-Mewah-di-Bali...html",
+   "title": "BaliPost: Bali Luxury Villa Summit"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/239565/ketergantungan-ota-jadi-tantangan-industri-vila-mewah-dituntut-kuasai-data-tamu",
+   "title": "NusaBali: OTA-Abhängigkeit der Luxusvillen"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/239504/bali-masuk-no-list-fodors-2027-ihgma-pertumbuhan-wisman-jangan-tutupi-persoalan",
+   "title": "NusaBali: IHGMA, Fodor's No List"
+  },
+  {
+   "url": "https://www.beritasatu.com/bali/3049850/bandara-ngurah-rai-bakal-layani-138-juta-penumpang-saat-nataru-2026",
+   "title": "BeritaSatu: Ngurah Rai 1,38 Millionen"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/422111/bandara-ngurah-rai-bali-tersibuk-kedua-saat-musim-natal-2026-dan-tahun-baru-2027",
+   "title": "ANTARA: Ngurah Rai zweitverkehrsreichster Flughafen"
+  },
+  {
+   "url": "https://www.bisnisbali.com/2026/12/20/30714/tamu-vila-sepi-perusahaan-pma-di-tabanan-keberatan-terapkan-umk-rp45-juta.html",
+   "title": "Bisnis Bali: UMK Tabanan"
+  },
+  {
+   "url": "https://www.stadt-brandenburg.de/presse/stadtverordnetenversammlung-beschliesst-einfuehrung-einer-uebernachtungssteuer-zum-1-januar-2027",
+   "title": "Stadt Brandenburg an der Havel: Übernachtungssteuer"
+  },
+  {
+   "url": "https://www.stadt-salzburg.at/naechtigungsabgabeerklaerung",
+   "title": "Stadt Salzburg: Nächtigungsabgabe"
+  }
+ ],
+ "cover_date": "Montag, 21. Dezember 2026",
+ "lang": "de"
+}

@@ -1,0 +1,271 @@
+{
+ "kind": "issue",
+ "date": "2026-12-21",
+ "start": "2026-12-21T03:46Z",
+ "end": "2026-12-21T04:15Z",
+ "engine": "submodule (git submodule update --init)",
+ "engine_version": "v0.4.0",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "installed",
+  "audio_extra": "installed",
+  "seconds": 32,
+  "hook_ran": true
+ },
+ "environment_cached": false,
+ "headless_browser": "not needed; no source rescued",
+ "sync": {
+  "switched": {
+   "from": "claude/eager-volta-dffnf5",
+   "to": "main"
+  },
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 41,
+  "ok": 41,
+  "failed": [],
+  "new_items": 376,
+  "undated_backlog_dropped": 648
+ },
+ "podcasts": {
+  "episodes": 0
+ },
+ "items_assigned": 41,
+ "reporters": {
+  "Atlas": "Booking x Instinct (official newsroom), Carl Thomson to Booking UK/IE, Marriott H&V Flex Pay, Korea 60+ hosts, Dubai jobs study, BleepingComputer Booking IDV breach (search find); name search Airbnb 2, Booking.com 1, Expedia/Vrbo 0",
+  "Lex": "Attersee LVwG Dauergast-Hotel, Lofoten 3% (web.de), Cottbus 2028, St. Gallen Eigenmietwert (nau/SDA), oe24 Wien, Amsterdam 16%; search find: Croatia Hospitality Act adopted 1.12. (ICV) contradicting graph",
+  "Stack": "Hostaway Damage Protection (UK/FR/DE/ES, Truvi), Guesty AI study (5 topics), HotelRunner-OTS; 2 skips; name search PriceLabs 0, Hostaway 1, Guesty 1, Hospitable 0, Wheelhouse 0, AirROI 0, Elev8 0",
+  "Echo": "Canary-Neobookings (HNR), Dextr case study, hospitality.today cyberattack (Booking IDV breach), Bookboost Bee, Civitatis MCP, Sirma/h2c; Skift megatrends skipped",
+  "Tide": "Bali: Koster denial, Wamenpar peak, InJourney 1.5M vs AP 1.38M, BeritaSatu 66,237 pax 19.12., Tabanan UMK, BaliNews Q3, Gianyar, BaliPost Karangasem 20%; IDN Times 9.4M unreadable; merged topic:bali-hotel-tax-2026 into topic:bali-phr-2026",
+  "Compass": "Bali Luxury Villa Summit (NusaBali OTA dependence, BaliPost), IHGMA Fodor's, IJTI desa adat, hotelleriesuisse Stellenmeldepflicht; radar new: Salzburg 3.50 EUR, Brandenburg/Havel 5%; signals not verifiable (careers.airbnb.com blocks bots), last_checked not set; used WebFetch once against the house rule"
+ },
+ "web_searches": [
+  "Booking.com IDV breach corroboration (extended): Fox, BreachNews, others",
+  "Croatia Sabor law (extended): HRT confirms 79:15:44"
+ ],
+ "name_search": [
+  {
+   "entity": "Airbnb",
+   "hits": 2,
+   "outcome": "Dubai study written, CAO share sale dropped"
+  },
+  {
+   "entity": "Booking.com",
+   "hits": 1,
+   "outcome": "IDV vendor breach -> lead story"
+  },
+  {
+   "entity": "Expedia/Vrbo",
+   "hits": 0,
+   "outcome": "all in graph"
+  },
+  {
+   "entity": "PriceLabs",
+   "hits": 0,
+   "outcome": "nothing new"
+  },
+  {
+   "entity": "Hostaway",
+   "hits": 1,
+   "outcome": "Damage Protection -> story"
+  },
+  {
+   "entity": "Guesty",
+   "hits": 1,
+   "outcome": "AI study -> story"
+  },
+  {
+   "entity": "Hospitable",
+   "hits": 0,
+   "outcome": "Protect already in graph"
+  },
+  {
+   "entity": "Wheelhouse",
+   "hits": 0,
+   "outcome": ""
+  },
+  {
+   "entity": "AirROI",
+   "hits": 0,
+   "outcome": ""
+  },
+  {
+   "entity": "Elev8",
+   "hits": 0,
+   "outcome": "own pages only"
+  }
+ ],
+ "patterns": "Vrbo, Meta etc.: all already printed; none used",
+ "candidates": [
+  {
+   "c": "Booking.com IDV vendor breach",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 10,
+   "note": "all outlets rest on Booking's notice = primary (2); Bleeping, BreachNews, Fox, hospitality.today",
+   "result": "story 1"
+  },
+  {
+   "c": "Hostaway Damage Protection incl. DE",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 9,
+   "note": "primary only",
+   "result": "story 2"
+  },
+  {
+   "c": "Guesty AI agent study",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 9,
+   "note": "primary only, vendor study",
+   "result": "story 3"
+  },
+  {
+   "c": "Croatia Hospitality Act adopted 1.12.",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 1,
+   "depth": 2,
+   "total": 7,
+   "note": "HRT/Hina + ICV; stale (3 weeks)",
+   "result": "in brief + radar correction"
+  },
+  {
+   "c": "Bali sepi follow-up",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 3,
+   "depth": 3,
+   "total": 11,
+   "result": "Markets page (Monday = Bali), printed as story 18.12."
+  },
+  {
+   "c": "Attersee LVwG",
+   "total": 6,
+   "result": "in brief"
+  },
+  {
+   "c": "Cottbus 2028",
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "c": "Lofoten",
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "c": "St. Gallen",
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "c": "Booking x Instinct official",
+   "total": 6,
+   "result": "in brief (update of 15.12.)"
+  },
+  {
+   "c": "Carl Thomson",
+   "total": 5,
+   "result": "in brief"
+  },
+  {
+   "c": "Dubai Airbnb study",
+   "total": 4,
+   "result": "in brief"
+  },
+  {
+   "c": "Bookboost Bee",
+   "total": 4,
+   "result": "in brief"
+  },
+  {
+   "c": "Marriott Flex Pay",
+   "total": 4,
+   "result": "in brief"
+  },
+  {
+   "c": "Dextr",
+   "result": "inside story 3 (removed from in brief after desk check)"
+  }
+ ],
+ "dossiers": {
+  "story1": [
+   "topic:booking-idv-vendor-breach-2026-12",
+   "company:booking-com"
+  ],
+  "story2": [
+   "product:hostaway-damage-protection",
+   "company:truvi"
+  ],
+  "story3": [
+   "thesis:ki-gasteservice-wird-standard",
+   "article:guesty-ai-proof-seven-claims-2026-12-16"
+  ]
+ },
+ "desk_check": "Proof: p1 removed unsupported warning wording and 'passwords not named', added single-primary-origin note and 'guests/partners unclear'; p2 'stellte vor' not 'bietet an', Hospitable only US pilot, removed unsupported revenue-share claim; p3 headline 'frühe Nutzer', hotel caveat, softened Guesty Lite memory; in brief: Cottbus, Lofoten, Croatia, Dubai, Bookboost, Marriott, Instinct precision, Dextr duplicate removed; p5: BPS official figures added as memory, passenger count arrival+departure, radar restored Poland, Bielefeld, Croatia flat tax. Flagged Guesty 14.2% twice: checked archive, both genuine.",
+ "rival_read": "Contra: My read on p1 stated a possibility as fact; rewritten to say only possible access is established, guests/partners unclear, no rise in phishing reported yet. Letter sentence toned down likewise.",
+ "translation": "Lingua, bilingual.py ok, one follow-up message for the letter change",
+ "grounding_refusals": [],
+ "rules_counted": [
+  "Agenturmeldungen",
+  "Seitenbeschriftungen",
+  "Märkte/Event-Knoten",
+  "Agenten-Namen",
+  "Unlesbare Treffer",
+  "Umfangreichere Ausgabe",
+  "citation",
+  "Reporter-Auftrag"
+ ],
+ "signals": {
+  "published": 0,
+  "checked": "none due; Compass could not verify Airbnb postings"
+ },
+ "theses": "no moves; KI-Gästeservice 0.6 kept (Guesty study shows usage, not standard plan)",
+ "graph_fixes": [
+  "merged topic:booking-idvendor-breach-2026-12 into topic:booking-idv-vendor-breach-2026-12",
+  "Croatia event names corrected (law adopted 1.12.)",
+  "HRT article + Sabor APPROVED fact"
+ ],
+ "publish": {
+  "tool": "claude-artifacts publish_files",
+  "version": "1797826218-e1fb",
+  "note": "first attempt refused: built issue.html has no <!DOCTYPE html>; prepended it to the staged copy, check_issue ok; capabilities kept (assets, db)"
+ },
+ "audio": {
+  "seconds": 264.4,
+  "words": 580,
+  "took_s": 94.5,
+  "hints_applied": 24,
+  "pronunciations_applied": 3,
+  "remembered": 6,
+  "asset_id": "879f61abd7add5d547c5bdf1d9bb8d5c",
+  "skipped_reason": null
+ },
+ "audio_retention": "8 docs, none older than 14 days",
+ "problems": [
+  "publish_files requires a leading <!DOCTYPE html>; the issue template output has none (week template has one)",
+  "Compass used WebFetch once"
+ ],
+ "engine_issues": [
+  {
+   "issue": "site.py template issue output does not start with <!DOCTYPE html>; the artifacts publish_files tool refuses it as text/plain",
+   "seen_on": "v0.4.0"
+  }
+ ],
+ "do_differently": "Prepend doctype before publishing until the template has it; give Compass the WebFetch rule in bold at the top."
+}
