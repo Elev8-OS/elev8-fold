@@ -2,7 +2,7 @@
  "kind": "issue",
  "date": "2026-12-22",
  "start": "2026-12-22T03:46Z",
- "end": "2026-12-22T04:08Z",
+ "end": "2026-12-22T04:10Z",
  "engine": "submodule (git submodule update --init)",
  "engine_version": "v0.4.0",
  "session_start": {
@@ -188,5 +188,23 @@
    "seen_on": "v0.4.0"
   }
  ],
- "do_differently": "Tell Lingua to write the question as a plain paragraph in the English file; check plan pages of all five PMS vendors incl. Hostaway monthly."
+ "do_differently": "Tell Lingua to write the question as a plain paragraph in the English file; check plan pages of all five PMS vendors incl. Hostaway monthly.",
+ "audio": {
+  "seconds": 283.1,
+  "words": 619,
+  "took_s": 126.3,
+  "hints_applied": 8,
+  "pronunciations_applied": 10,
+  "remembered": 7,
+  "asset_id": "dee09fb3f99135bba9f398399c6cbdc5",
+  "skipped_reason": null
+ },
+ "website": "pushed, connect-service-source triggered; version.json shows latest 2026-12-22",
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y (remote hung up), same as 21.12."
+ }
 }
