@@ -1,0 +1,192 @@
+{
+ "kind": "issue",
+ "date": "2026-12-22",
+ "start": "2026-12-22T03:46Z",
+ "end": "2026-12-22T04:08Z",
+ "engine": "submodule (git submodule update --init)",
+ "engine_version": "v0.4.0",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "installed",
+  "audio_extra": "installed",
+  "seconds": 35,
+  "hook_ran": true
+ },
+ "environment_cached": false,
+ "headless_browser": "used for page rendering; no source rescue noted",
+ "sync": {
+  "switched": {
+   "from": "claude/eager-volta-fhynzg",
+   "to": "main"
+  },
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 32,
+  "ok": 32,
+  "failed": [],
+  "new_items": 476,
+  "undated_backlog_dropped": 385
+ },
+ "podcasts": {
+  "episodes": 0
+ },
+ "reporters": {
+  "Atlas": "Skift tickets, vendor breaches, Lighthouse trends; Priceline skipped",
+  "Lex": "EESC, England, Unterschleissheim, Greece, Maur (weak), Flims (teaser), Venice, Slovenia, Dresden",
+  "Stack": "Chrome P-256, CRA, Great Re-Key; Hostaway/Truvi nothing new; KeyData, Yanolja low",
+  "Echo": "Lodgify, Hospitable, Smoobu plan pages; OpenAI voice price; Canary, Travolution; hospitalitynet items 403",
+  "Tide": "Swiss HESTA flash, ZRH, snow, franc, AirROI; Bali airport, ASITA, tram, BPSK",
+  "Compass": "radar a-j, Titisee decided, Poland not in Dziennik Ustaw up to 1756, Nyepi/Idulfitri; Booking sunset signal re-checked"
+ },
+ "web_searches": [
+  "Slovenia ZGos-1 limits (extended, 3x): municipality values, referendum",
+  "Chrome P-256 / Cloudflare deadlines (extended, 4x): Nanosek, ChillSSL, tin.computer",
+  "England register (extended): Hansard date confirmed"
+ ],
+ "patterns": "Vrbo, HomeToGo etc.: already printed or old; none used",
+ "candidates": [
+  {
+   "c": "Slowenien begrenzt Kurzzeitvermietung ab 1. Januar in 14 Gemeinden, in Ljubljana auf 60 Tage im Jahr",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 2,
+   "total": 10,
+   "result": "story 1"
+  },
+  {
+   "c": "KI-Entwürfe für Gästenachrichten stehen bei Lodgify, Hospitable und laut eigener Seite auch bei Guesty schon in günstigen Plänen",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 3,
+   "total": 10,
+   "result": "story 2"
+  },
+  {
+   "c": "Ab 15. März zeigt Chrome bei manchen Website-Zertifikaten eine Warnseite, wer eigene hochlädt, muss selbst handeln",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 1,
+   "total": 9,
+   "result": "story 3"
+  },
+  {
+   "c": "EU-Wohnungsgesetz: Der Wirtschafts- und Sozialausschuss verlangt den Rückzug, weil es Städte bei der Kurzzeitvermietung einenge",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 3,
+   "total": 9,
+   "result": "story 4"
+  },
+  {
+   "c": "Airbnb sucht laut Stellenanzeigen Verträge mit Ticketverkäufern und Zweitmarkt-Börsen",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 1,
+   "depth": 2,
+   "total": 8,
+   "result": "story 5",
+   "note": "Skift und PhocusWire, dieselben Stellenanzeigen; zwei Outlets, Anzeigen selbst nicht lesbar"
+  },
+  {
+   "c": "England-Register 23.3.",
+   "impact": 1,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 1,
+   "total": 7,
+   "result": "in brief"
+  },
+  {
+   "c": "Unterschleissheim beschliesst die Acht-Wochen-Grenze für Ferienvermietung",
+   "result": "in brief"
+  },
+  {
+   "c": "Dresden lehnt eine Grenze von zwölf Wochen ab",
+   "result": "in brief"
+  },
+  {
+   "c": "Griechenland verbietet die bettenweise Vermietung von Wohnungen als Schlaflager, registrierte Kurzzeitvermietung ist ausgenommen",
+   "result": "in brief"
+  },
+  {
+   "c": "Venedig dürfte von Tagesgästen künftig bis zu 20 Euro verlangen",
+   "result": "in brief"
+  },
+  {
+   "c": "Nach dem Leck beim Prüfdienstleister: eine Sammelklage gegen Booking.com in den USA eingereicht",
+   "result": "in brief"
+  },
+  {
+   "c": "OpenAI verrechnet für GPT-Live 5 Cent pro Gesprächsminute",
+   "result": "in brief"
+  },
+  {
+   "c": "Nur 17 Prozent der kleinen Unternehmen in Europa setzen KI ein, bei den grossen sind es 55 Prozent",
+   "result": "in brief"
+  },
+  {
+   "c": "Unabhängige Hotels: Buchungen über Reiseportale werden doppelt so oft storniert wie direkte",
+   "result": "in brief"
+  },
+  {
+   "c": "Cyber Resilience Act: Smart Locks fallen darunter, reine Websoftware in der Regel nicht",
+   "result": "in brief"
+  },
+  {
+   "c": "Bali: Zum Auftakt der Festtage 0,9 Prozent mehr Passagiere als im Vorjahr",
+   "result": "in brief"
+  },
+  {
+   "c": "Verband: Usbekische Airline will ab März 2027 direkt nach Bali fliegen",
+   "result": "in brief"
+  }
+ ],
+ "dossiers": {
+  "story1": "policy:si-zgos-1-str-day-limits",
+  "story2": "thesis:ki-gasteservice-wird-standard",
+  "story3": "policy:chrome-p256-ca-distrust-2027",
+  "story4": "policy:eu-affordable-housing-act-com-2026-599",
+  "story5": "company:airbnb, project:airbnb-tickets"
+ },
+ "desk_check": "Proof: 24 findings, all applied. Main ones: yellow-card threshold is disputed (BSZ vs Irish presidency), Airbnb memory claim was not in the graph before today, 'erste' class action unsupported, Interhome date 18.11., Windows drops P-256 roots only, German tenancy entry restored to radar",
+ "rival_read": "Contra: day limits need a counter per host as well as per unit, 210-day gap holds for companies only, bookings above 60 days already taken. My read rewritten, bookings and Smartflats added to the story. Story 1 not re-checked by Proof after this (lead and headline claim unchanged)",
+ "translation": "Lingua, bilingual.py ok; duplicate question id fixed by turning the English question into a plain paragraph",
+ "grounding_refusals": [
+  "Stack: one quote fixed"
+ ],
+ "rules_counted": 10,
+ "theses": "KI-Gästeservice wird Standard 0.60 -> 0.85 (Lodgify, Hospitable, Guesty Lite; drafts vs automatic asked in letter, qid ki-entwurf-zaehlt); others unchanged",
+ "signals": {
+  "published": 0,
+  "checked": "signal:booking-connectivity-sunsets-2026-12 still open"
+ },
+ "publish": {
+  "tool": "claude-artifacts publish_files",
+  "version": "1797912494-0209",
+  "note": "doctype prepended; tool wrapped the page in a base style"
+ },
+ "audio_retention": "8 docs, none older than 14 days",
+ "problems": [
+  "check_issue/site.py reject the same data-qid in both languages: ask list only in the German block",
+  "regulator:comune-venezia text mixes overnight tax and day-visitor fee, fix on dreaming day",
+  "Zürich Stadtrat site reset the connection"
+ ],
+ "engine_issues": [
+  {
+   "issue": "site.py template issue output does not start with <!DOCTYPE html>; publish_files refuses it as text/plain",
+   "seen_on": "v0.4.0"
+  }
+ ],
+ "do_differently": "Tell Lingua to write the question as a plain paragraph in the English file; check plan pages of all five PMS vendors incl. Hostaway monthly."
+}

@@ -1,0 +1,756 @@
+{
+ "number": 30,
+ "date": "2026-12-22",
+ "heard": [],
+ "stories": [
+  {
+   "kicker": "Regulierung · Slowenien",
+   "headline": "Slowenien begrenzt Kurzzeitvermietung ab 1. Januar in 14 Gemeinden, in Ljubljana auf 60 Tage im Jahr",
+   "deck": "Ein Gesetz hätte die Tageslimits für 2027 aufgeschoben. Es fiel am 6. Dezember im Referendum durch. Das Wirtschaftsministerium bestätigt: Die Limits gelten. Das Register, das die Tage zählen soll, ist aber noch nicht umgerüstet.",
+   "stat": {
+    "num": "60 Tage",
+    "text": "im Jahr pro Wohnung gelten 2027 und 2028 in den 14 Risikogemeinden, wenn die Gemeinde nichts anderes beschlossen hat (ZGos-1, laut mladipodjetnik.si und Telegraf.si)"
+   },
+   "paragraphs": [
+    "Was gilt. Das Gastgewerbegesetz ZGos-1 nennt für 2027 und 2028 14 Gemeinden mit hohem Risiko: Ankaran, Bled, Bohinj, Bovec, Cerklje na Gorenjskem, Gorje, Izola, Koper, Kranjska Gora, Ljubljana, Piran, Preddvor, Radovljica und Žirovnica. Dort darf eine Wohnung 60 Tage im Jahr an Gäste vermietet werden. Gemeinden konnten bis 31. Oktober einen eigenen Wert zwischen 30 und 270 Tagen festlegen (mladipodjetnik.si). Privatpersonen dürfen im ganzen Land höchstens 180 Tage vermieten; wer mehr will, braucht eine Firma.",
+    "Was die Gemeinden beschlossen haben. Ljubljana wollte laut Telegraf.si keine eigene Verordnung und bleibt bei 60 Tagen. Ankaran erlaubt laut Amtsblatt 180 Tage. Koper, Izola, Piran, Bovec und Radovljica lassen laut dem Softwareanbieter ReceptionGo 270 Tage zu. Bled und Bohinj senken das Limit für bestimmte Mehrfamilienhäuser oder Blockzonen auf 30 Tage und erlauben sonst bis 270. Kranjska Gora teilt in Zonen mit 60, 180 und 270 Tagen. Für Cerklje, Gorje, Preddvor und Žirovnica fand ReceptionGo keine Verordnung; ohne sie gelten 60 Tage.",
+    "Was fehlt. Nach dem Gesetz zählt die Registerbehörde AJPES die Tage aus den Gästemeldungen. Ist das Limit erreicht, sperrt sie die Identifikationsnummer der Unterkunft bis Jahresende (ReceptionGo). Diese Nummer muss in jedem Inserat stehen. AJPES wartet laut Večer noch auf Vorgaben des Ministeriums, und einen Termin für die Umrüstung nennt das Ministerium nicht. Der Verband der Privatvermieter sagt, die meisten Anbieter hätten im Vertrauen auf den Aufschub schon im Sommer mehr als 60 Tage für 2027 verkauft und könnten das ohne Schaden nicht absagen. Er hält die Limits zudem mit Verweis auf ein Urteil des EU-Gerichtshofs vom Oktober (Smartflats) für angreifbar; Gesetzesänderungen plant das Ministerium nicht (Večer). Privatpersonen riskieren bei zu vielen Tagen 1000 bis 4500 Euro Busse, Firmen mehr (ReceptionGo)."
+   ],
+   "from_memory": "Slowenien reiht sich in eine Reihe neuer Regeln für 2027 ein. In Hamburg fällt am 1. Januar die 50-Prozent-Ausnahme, dann gilt die Acht-Wochen-Regel auch für einzelne Zimmer (Beschluss vom 6. Mai, im Gedächtnis seit 7. Dezember). Finnland setzt ab 2027 eine Schwelle von 90 Tagen (hier am 4. Dezember). Tirol koppelt ab März 2027 Registrierungsnummer und Sperrung von Inseraten (hier am 17. Dezember).",
+   "my_read": "Das Limit hängt an der Wohnung, nicht am Kanal. Eine Firma hat in Ljubljana 60 und in Koper 270 Tage je Wohnung. Eine Privatperson bleibt bei höchstens 180 Tagen, laut ReceptionGo über alle ihre Wohnungen zusammen. Ein Kalender, der nur frei und belegt kennt, bildet das nicht ab; dafür braucht es einen Zähler pro Einheit und einen pro Vermieter, über alle Kanäle. Wo die Nachfrage für mehr als 60 Nächte reicht, verschiebt sich auch die Preislogik: Eine verkaufte Nacht in der Nebensaison kann eine in der Hochsaison kosten. Offen ist, wie streng 2027 kontrolliert wird, solange das Register nicht bereit ist. Darauf zu bauen wäre riskant, denn die Bussen hängen am Gesetz, nicht am Register.",
+   "sources": [
+    "Večer",
+    "Telegraf.si",
+    "mladipodjetnik.si",
+    "Uradni list",
+    "ReceptionGo"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 3,
+    "depth": 2,
+    "total": 10
+   },
+   "body": "Was gilt. Das Gastgewerbegesetz ZGos-1 nennt für 2027 und 2028 14 Gemeinden mit hohem Risiko: Ankaran, Bled, Bohinj, Bovec, Cerklje na Gorenjskem, Gorje, Izola, Koper, Kranjska Gora, Ljubljana, Piran, Preddvor, Radovljica und Žirovnica. Dort darf eine Wohnung 60 Tage im Jahr an Gäste vermietet werden. Gemeinden konnten bis 31. Oktober einen eigenen Wert zwischen 30 und 270 Tagen festlegen (mladipodjetnik.si). Privatpersonen dürfen im ganzen Land höchstens 180 Tage vermieten; wer mehr will, braucht eine Firma.\n\nWas die Gemeinden beschlossen haben. Ljubljana wollte laut Telegraf.si keine eigene Verordnung und bleibt bei 60 Tagen. Ankaran erlaubt laut Amtsblatt 180 Tage. Koper, Izola, Piran, Bovec und Radovljica lassen laut dem Softwareanbieter ReceptionGo 270 Tage zu. Bled und Bohinj senken das Limit für bestimmte Mehrfamilienhäuser oder Blockzonen auf 30 Tage und erlauben sonst bis 270. Kranjska Gora teilt in Zonen mit 60, 180 und 270 Tagen. Für Cerklje, Gorje, Preddvor und Žirovnica fand ReceptionGo keine Verordnung; ohne sie gelten 60 Tage.\n\nWas fehlt. Nach dem Gesetz zählt die Registerbehörde AJPES die Tage aus den Gästemeldungen. Ist das Limit erreicht, sperrt sie die Identifikationsnummer der Unterkunft bis Jahresende (ReceptionGo). Diese Nummer muss in jedem Inserat stehen. AJPES wartet laut Večer noch auf Vorgaben des Ministeriums, und einen Termin für die Umrüstung nennt das Ministerium nicht. Der Verband der Privatvermieter sagt, die meisten Anbieter hätten im Vertrauen auf den Aufschub schon im Sommer mehr als 60 Tage für 2027 verkauft und könnten das ohne Schaden nicht absagen. Er hält die Limits zudem mit Verweis auf ein Urteil des EU-Gerichtshofs vom Oktober (Smartflats) für angreifbar; Gesetzesänderungen plant das Ministerium nicht (Večer). Privatpersonen riskieren bei zu vielen Tagen 1000 bis 4500 Euro Busse, Firmen mehr (ReceptionGo).",
+   "desk": [
+    "Lex"
+   ],
+   "stat_text": "60 Tage im Jahr pro Wohnung gelten 2027 und 2028 in den 14 Risikogemeinden, wenn die Gemeinde nichts anderes beschlossen hat (ZGos-1, laut mladipodjetnik.si und Telegraf.si)"
+  },
+  {
+   "kicker": "KI im Gästeservice · These",
+   "headline": "KI-Entwürfe für Gästenachrichten stehen bei Lodgify, Hospitable und laut eigener Seite auch bei Guesty schon in günstigen Plänen",
+   "deck": "Die Redaktion hat heute die Preisseiten von Lodgify, Hospitable und Smoobu gelesen. Das Bild von Mitte November war zu eng: Entwürfe, die der Gastgeber freigibt, sind breit verfügbar. Bei Hospitable bleibt die volle Automatik im teuersten Plan. Unsere These steigt von 60 auf 85 Prozent.",
+   "stat": {
+    "num": "3 von 5",
+    "text": "beobachteten PMS-Anbietern nennen eine KI-Funktion für Gästenachrichten in einem günstigen Plan: Lodgify, Hospitable, Guesty (Anbieterseiten, Lodgify und Hospitable gelesen am 22. Dezember)"
+   },
+   "paragraphs": [
+    "Lodgify. Der KI-Schreibassistent gehört laut Produktseite schon zum Einstiegsplan Basic ab 12 Euro im Monat mit der Abrechnungsart «Bi-Yearly». In der Preistabelle ist er in allen vier Plänen angehakt. Er hilft beim Formulieren, er verschickt nichts allein. Eigene automatische Nachrichten gibt es erst ab Professional.",
+    "Hospitable. Der Gratisplan Essentials enthält zehn KI-Vorschläge pro Woche. Ab dem Plan Host sind sie ohne diese Grenze ausgewiesen: «AI drafts replies and sets the prices, you approve.» Ab Host antwortet die KI zudem selbst auf Standardfragen. Die vollautomatische Inbox AI bleibt dem teuersten Plan Mogul vorbehalten.",
+    "Guesty, Smoobu, Hostaway. Guesty nennt ReplyAI auf der Seite zum Einstiegsplan Lite (hier am 17. Dezember); die Preistabelle nennt es «Freemium», ein Limit ist also möglich. Smoobu baut KI-Antworten in die Inbox ein, sie sind aber laut Smoobu «still rolling out» und noch nicht in jedem Konto. Für Hostaway hat die Redaktion heute keinen Plan geprüft. Alle Angaben stammen von den Anbietern selbst; wie gut die Entwürfe sind, sagen sie nicht."
+   ],
+   "from_memory": "Am 18. November schrieb die Redaktion in die These, keiner der fünf Anbieter biete KI-Antworten nachweislich im Standardplan; Hospitable habe sie nur im obersten Plan. Für die Vollautomatik stimmt das bei Hospitable noch, für Entwürfe nicht. Hostfully ging am 9. Dezember den anderen Weg und verkauft KI-Gästekommunikation als Zusatzmodul (hier am 10. Dezember).",
+   "my_read": "Die Grenze verläuft nicht mehr zwischen Anbietern mit und ohne KI, sondern zwischen Entwurf und Autopilot. Der Entwurf ist im Einstiegsplan angekommen und taugt damit kaum noch als Grund für einen Aufpreis. Bei Hospitable kostet erst die volle Automatik den obersten Plan. Für Elev8 heisst das: Verglichen wird künftig, was die KI ohne Freigabe erledigt, wie oft sie an Menschen übergibt und was das kostet. Ob die These damit schon erfüllt ist, hängt an einem Wort: Zählt ein Entwurf als KI-Funktion? Der Wortlaut spricht dafür; die Frage steht im Brief.",
+   "sources": [
+    "Lodgify",
+    "Hospitable",
+    "Smoobu",
+    "Guesty"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 3,
+    "total": 10
+   },
+   "body": "Lodgify. Der KI-Schreibassistent gehört laut Produktseite schon zum Einstiegsplan Basic ab 12 Euro im Monat mit der Abrechnungsart «Bi-Yearly». In der Preistabelle ist er in allen vier Plänen angehakt. Er hilft beim Formulieren, er verschickt nichts allein. Eigene automatische Nachrichten gibt es erst ab Professional.\n\nHospitable. Der Gratisplan Essentials enthält zehn KI-Vorschläge pro Woche. Ab dem Plan Host sind sie ohne diese Grenze ausgewiesen: «AI drafts replies and sets the prices, you approve.» Ab Host antwortet die KI zudem selbst auf Standardfragen. Die vollautomatische Inbox AI bleibt dem teuersten Plan Mogul vorbehalten.\n\nGuesty, Smoobu, Hostaway. Guesty nennt ReplyAI auf der Seite zum Einstiegsplan Lite (hier am 17. Dezember); die Preistabelle nennt es «Freemium», ein Limit ist also möglich. Smoobu baut KI-Antworten in die Inbox ein, sie sind aber laut Smoobu «still rolling out» und noch nicht in jedem Konto. Für Hostaway hat die Redaktion heute keinen Plan geprüft. Alle Angaben stammen von den Anbietern selbst; wie gut die Entwürfe sind, sagen sie nicht.",
+   "desk": [
+    "Echo"
+   ],
+   "stat_text": "3 von 5 beobachteten PMS-Anbietern nennen eine KI-Funktion für Gästenachrichten in einem günstigen Plan: Lodgify, Hospitable, Guesty (Anbieterseiten, Lodgify und Hospitable gelesen am 22. Dezember)"
+  },
+  {
+   "kicker": "Technik · Direktbuchung · Frist",
+   "headline": "Ab 15. März zeigt Chrome bei manchen Website-Zertifikaten eine Warnseite, wer eigene hochlädt, muss selbst handeln",
+   "deck": "Google vertraut ab diesem Tag keinen Zertifizierungsstellen mehr, die Schlüssel vom Typ ECDSA P-256 nutzen. Betroffene Websites zeigen dann statt der Buchungsseite eine ganzseitige Warnung. Viele Anbieter stellen selbst um, aber nicht alle Zertifikate.",
+   "stat": {
+    "num": "15. März",
+    "text": "2027: Von da an will Chrome P-256-Schlüsseln von Zertifizierungsstellen nicht mehr vertrauen (Google, 3. Dezember, präzisiert am 11. Dezember)"
+   },
+   "paragraphs": [
+    "Was sich ändert. Jedes Website-Zertifikat hängt an einer Kette von Ausstellern. Nutzt einer davon einen P-256-Schlüssel, warnt Chrome ab 15. März. Google behält sich laut Nanosek vor, den Termin vorzuziehen. Der eigene Schlüssel der Website ist nicht das Problem. Betroffene brauchen laut Google ein neues Zertifikat von einem anderen Aussteller. Laut der Zusammenstellung von Nanosek ziehen Edge, Firefox und Apple zum selben Datum nach; Windows entfernt P-256-Wurzelzertifikate schon am 23. Februar.",
+    "Wer handeln muss. Cloudflare tauscht die Zertifikate, die es selbst verwaltet, laut ChillSSL und Nanosek bis 15. Januar aus. Kunden müssen dort nichts tun. Wer ein eigenes Zertifikat hochgeladen hat, soll es bis 23. Februar ersetzen. Eigene Domains von Kunden auf einer Softwareplattform («Cloudflare for SaaS») nennt Cloudflare nicht ausdrücklich; laut Nanosek sind sie wahrscheinlich erfasst, sicher zeigt es erst eine Prüfung nach dem 15. Januar. Let's Encrypt ist laut Keytos nicht betroffen. Eine normale Verlängerung hilft nur, wenn der neue Aussteller keinen P-256-Schlüssel nutzt.",
+    "Wie verbreitet es ist. In einer Stichprobe von tin.computer vom 5. Dezember hatten 27 von 100 geprüften Domains von Software- und KI-Firmen eine betroffene Kette, 22 davon hinter Cloudflare. Bei Vercel, Netlify und Amazon CloudFront fand der Test keine. Die Stichprobe ist klein und nicht repräsentativ. Eine Schwachstelle in P-256 hat niemand öffentlich belegt; Google begründet den Schritt mit der gestiegenen Dringlichkeit beim Umstieg auf quantensichere Verfahren."
+   ],
+   "from_memory": "Für Direktbuchungen ist es die zweite technische Hürde aus dem Hause Google in einer Woche: Für Live-Preise wartet Google höchstens vier Sekunden (hier am 16. Dezember). Und am 31. Dezember schaltet Booking.com alte Content-API-Endpunkte ab (hier am 1. Dezember). Die Seite von Booking.com nennt den Termin heute unverändert.",
+   "my_read": "Für einen PMS-Anbieter, der Buchungsseiten auf Kundendomains betreibt, ist das eine Frage der Übersicht: Welche Domain hängt an welchem Aussteller, und wer hat das Zertifikat hochgeladen? Der Ausfall träfe genau den Kanal ohne Provision, und er fiele womöglich erst den Gästen auf, weil die Seite technisch weiterläuft. Wahrscheinlich ist er dort, wo Kunden Domains und Zertifikate selbst verwalten. Aussagekräftig wird eine Prüfung ab Mitte Januar, wenn Cloudflare fertig sein will. Ob Seiten von Elev8 betroffen sind, hat die Redaktion nicht geprüft.",
+   "sources": [
+    "Google",
+    "Nanosek",
+    "ChillSSL",
+    "Keytos",
+    "tin.computer",
+    "Booking.com Developers"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 3,
+    "depth": 1,
+    "total": 9
+   },
+   "body": "Was sich ändert. Jedes Website-Zertifikat hängt an einer Kette von Ausstellern. Nutzt einer davon einen P-256-Schlüssel, warnt Chrome ab 15. März. Google behält sich laut Nanosek vor, den Termin vorzuziehen. Der eigene Schlüssel der Website ist nicht das Problem. Betroffene brauchen laut Google ein neues Zertifikat von einem anderen Aussteller. Laut der Zusammenstellung von Nanosek ziehen Edge, Firefox und Apple zum selben Datum nach; Windows entfernt P-256-Wurzelzertifikate schon am 23. Februar.\n\nWer handeln muss. Cloudflare tauscht die Zertifikate, die es selbst verwaltet, laut ChillSSL und Nanosek bis 15. Januar aus. Kunden müssen dort nichts tun. Wer ein eigenes Zertifikat hochgeladen hat, soll es bis 23. Februar ersetzen. Eigene Domains von Kunden auf einer Softwareplattform («Cloudflare for SaaS») nennt Cloudflare nicht ausdrücklich; laut Nanosek sind sie wahrscheinlich erfasst, sicher zeigt es erst eine Prüfung nach dem 15. Januar. Let's Encrypt ist laut Keytos nicht betroffen. Eine normale Verlängerung hilft nur, wenn der neue Aussteller keinen P-256-Schlüssel nutzt.\n\nWie verbreitet es ist. In einer Stichprobe von tin.computer vom 5. Dezember hatten 27 von 100 geprüften Domains von Software- und KI-Firmen eine betroffene Kette, 22 davon hinter Cloudflare. Bei Vercel, Netlify und Amazon CloudFront fand der Test keine. Die Stichprobe ist klein und nicht repräsentativ. Eine Schwachstelle in P-256 hat niemand öffentlich belegt; Google begründet den Schritt mit der gestiegenen Dringlichkeit beim Umstieg auf quantensichere Verfahren.",
+   "desk": [
+    "Stack",
+    "Compass"
+   ],
+   "stat_text": "15. März 2027: Von da an will Chrome P-256-Schlüsseln von Zertifizierungsstellen nicht mehr vertrauen (Google, 3. Dezember, präzisiert am 11. Dezember)"
+  },
+  {
+   "kicker": "Regulierung · EU · Wohnungsgesetz",
+   "headline": "EU-Wohnungsgesetz: Der Wirtschafts- und Sozialausschuss verlangt den Rückzug, weil es Städte bei der Kurzzeitvermietung einenge",
+   "deck": "Das Plenum hat die Stellungnahme am 16. und 17. Dezember verabschiedet. Als wir am 8. Dezember über die Fachgruppe berichteten, war von einem Rückzug noch nicht die Rede. Jetzt soll die Kommission den Affordable Housing Act zurückziehen und neu vorlegen. Bindend ist das nicht.",
+   "stat": {
+    "num": "5 Jahre",
+    "text": "Nach dieser Frist laufen Beschränkungen laut Vorschlag aus. Der Ausschuss will, dass sie «should not automatically expire after five years» (EWSA, 18. Dezember)"
+   },
+   "paragraphs": [
+    "Was der Ausschuss fordert. Die Kommission soll das Gesetz zurückziehen und durch «a more nuanced European framework» ersetzen: unverbindliche Leitlinien, gezielte Regeln und EU-Geld. Berichterstatter sind die Österreicher Thomas Kattnig und Rudolf Kolbe. Die Abstimmungszahlen des Plenums nennt die Mitteilung nicht.",
+    "Warum. Der Entwurf würde laut Ausschuss «actually restrict the ability of local authorities to regulate vacancies, speculation and short-term rentals». Er drohe, den Binnenmarkt über die Rechte von Städten und Regionen zu stellen. Der Ausschuss will wirksame Grenzen für Kurzzeitvermietung, vorbeugende Eingriffe und keinen festen Schwellenwert aus Hauspreis und Einkommen.",
+    "Wo das Verfahren steht. Rat und Parlament entscheiden, der Ausschuss berät nur. Agence Europe schreibt, der Text werde auch von den Mitgliedstaaten in Frage gestellt; eine Richtlinie statt einer Verordnung sei eine Option, über die der litauische Ratsvorsitz zu entscheiden habe. Einen Termin für eine Abstimmung im Parlamentsausschuss fand die Redaktion nicht."
+   ],
+   "from_memory": "Die Fachgruppe nahm den Text am 7. Dezember mit 69 zu 10 Stimmen bei 9 Enthaltungen an (hier am 8. Dezember). Elf nationale Parlamente, darunter Bundestag und Bundesrat, haben eine Subsidiaritätsrüge erhoben. Ob sie damit die Schwelle für eine «Gelbe Karte» erreichten, ist strittig: Die Bayerische Staatszeitung sagt ja, die irische Ratspräsidentschaft laut Agence Europe nein (hier am 30. November). Hotelverband HOTREC und Gewerkschaft EFFAT stützen das Gesetz dagegen im Grundsatz (25. November).",
+   "my_read": "Die Gegner wollen Verschiedenes: Die Parlamente rügen den Eingriff aus Brüssel, der Ausschuss will mehr Freiheit für strenge Städte. Beides schwächt den Teil, der Vermietern genützt hätte: gleiche Kriterien und ein Ablaufdatum für Verbote. Fällt der Text oder wird er zur Richtlinie, bleibt es länger beim Flickenteppich, wie ihn Slowenien auf Seite 1 zeigt. Für Software heisst das: Regeln pro Gemeinde sind der Normalfall und nicht die Übergangslösung. Die Regeln der Verordnung 2024/1028 zu Registrierung und Datenaustausch gelten unabhängig davon.",
+   "sources": [
+    "EWSA",
+    "Agence Europe",
+    "Bayerische Staatszeitung",
+    "Wisevoter"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 3,
+    "total": 9
+   },
+   "body": "Was der Ausschuss fordert. Die Kommission soll das Gesetz zurückziehen und durch «a more nuanced European framework» ersetzen: unverbindliche Leitlinien, gezielte Regeln und EU-Geld. Berichterstatter sind die Österreicher Thomas Kattnig und Rudolf Kolbe. Die Abstimmungszahlen des Plenums nennt die Mitteilung nicht.\n\nWarum. Der Entwurf würde laut Ausschuss «actually restrict the ability of local authorities to regulate vacancies, speculation and short-term rentals». Er drohe, den Binnenmarkt über die Rechte von Städten und Regionen zu stellen. Der Ausschuss will wirksame Grenzen für Kurzzeitvermietung, vorbeugende Eingriffe und keinen festen Schwellenwert aus Hauspreis und Einkommen.\n\nWo das Verfahren steht. Rat und Parlament entscheiden, der Ausschuss berät nur. Agence Europe schreibt, der Text werde auch von den Mitgliedstaaten in Frage gestellt; eine Richtlinie statt einer Verordnung sei eine Option, über die der litauische Ratsvorsitz zu entscheiden habe. Einen Termin für eine Abstimmung im Parlamentsausschuss fand die Redaktion nicht.",
+   "desk": [
+    "Lex"
+   ],
+   "stat_text": "5 Jahre Nach dieser Frist laufen Beschränkungen laut Vorschlag aus. Der Ausschuss will, dass sie «should not automatically expire after five years» (EWSA, 18. Dezember)"
+  },
+  {
+   "kicker": "Plattformen · Airbnb",
+   "headline": "Airbnb sucht laut Stellenanzeigen Verträge mit Ticketverkäufern und Zweitmarkt-Börsen",
+   "deck": "Zwei Anzeigen vom Dezember zeigen, wie Airbnb ein Geschäft mit Konzert- und Sporttickets aufbauen will. Angekündigt ist nichts. Die Redaktion konnte die Anzeigen nicht selbst lesen; sie stützt sich auf Skift und PhocusWire.",
+   "stat": {
+    "num": "2",
+    "text": "Anzeigen: 15. Dezember für Partnerschaften bei Live-Events, 4. Dezember für die Finanzplanung, mit Tickets als eigener Zeile neben Experiences (Skift, 21. Dezember)"
+   },
+   "paragraphs": [
+    "Was in den Anzeigen steht. Gesucht wird eine Person, die mit Erstverkäufern und mit Wiederverkaufsbörsen verhandelt: welche Tickets Airbnb verkaufen darf, wie der Erlös geteilt wird, welche Daten beide Seiten austauschen und ob es Exklusivrechte gibt. Eine Bindung an einen einzigen Partner soll sie vermeiden, «avoid single-partner lock-in». Die Finanzstelle soll Pilotprojekte mit Live-Events durchrechnen (Skift). PhocusWire berichtete am 17. Dezember über dieselbe Suche: Konzerte, Sport, Festivals.",
+    "Was es schon gibt. Schon im Juli suchte Airbnb laut Skift (30. Juli) Führungskräfte für ein Ticketgeschäft. Airbnb listet Karten fürs Londoner West End über TodayTix, Spiele der Chelsea Women über Hospitality Line und des FC Tokyo über SWIA Travel. Booking.com arbeitet seit Oktober 2025 mit der Börse StubHub zusammen. Verkaufszahlen nennt Airbnb nicht; Chef Brian Chesky sagte, Einheimische nutzten die Angebote langsamer als erhofft (Skift).",
+    "Warum es zählt. Eine Buchung verrät Airbnb Stadt und Datum. Ein Ticket kauft der Fan oft Monate früher, bevor er eine Unterkunft sucht. Wer das Ticket verkauft, kann die Übernachtung als Erster anbieten (Skift)."
+   ],
+   "from_memory": "Airbnb verkauft seit dem 2. Dezember Hotel-Tagespässe von ResortPass in über 100 Reisezielen, auch ohne Übernachtung (hier am 3. Dezember). Das Muster ist dasselbe wie bei den Tickets: Airbnb verkauft zunehmend Dinge, für die niemand bei Airbnb schlafen muss.",
+   "my_read": "Kurzfristig ändert sich für Gastgeber nichts; Stellenanzeigen sind Absichten, keine Produkte. Gelingt der Plan, verschiebt sich bei Events der Moment, in dem die Unterkunft gewählt wird, nach vorn und in die App von Airbnb. Für Verwalter in Städten mit Konzerten und Spielen würden dann früh gesetzte Eventpreise und Mindestaufenthalte wichtiger als Last-Minute-Regeln. Dagegen spricht, dass Airbnb bisher keine Zahlen zeigt und Booking.com mit StubHub einen Vorsprung von über einem Jahr hat. Ein belastbares Zeichen wäre ein Vertrag mit einem grossen Ticketverkäufer in Europa.",
+   "sources": [
+    "Skift",
+    "PhocusWire",
+    "Airbnb Newsroom"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 1,
+    "depth": 2,
+    "total": 8
+   },
+   "body": "Was in den Anzeigen steht. Gesucht wird eine Person, die mit Erstverkäufern und mit Wiederverkaufsbörsen verhandelt: welche Tickets Airbnb verkaufen darf, wie der Erlös geteilt wird, welche Daten beide Seiten austauschen und ob es Exklusivrechte gibt. Eine Bindung an einen einzigen Partner soll sie vermeiden, «avoid single-partner lock-in». Die Finanzstelle soll Pilotprojekte mit Live-Events durchrechnen (Skift). PhocusWire berichtete am 17. Dezember über dieselbe Suche: Konzerte, Sport, Festivals.\n\nWas es schon gibt. Schon im Juli suchte Airbnb laut Skift (30. Juli) Führungskräfte für ein Ticketgeschäft. Airbnb listet Karten fürs Londoner West End über TodayTix, Spiele der Chelsea Women über Hospitality Line und des FC Tokyo über SWIA Travel. Booking.com arbeitet seit Oktober 2025 mit der Börse StubHub zusammen. Verkaufszahlen nennt Airbnb nicht; Chef Brian Chesky sagte, Einheimische nutzten die Angebote langsamer als erhofft (Skift).\n\nWarum es zählt. Eine Buchung verrät Airbnb Stadt und Datum. Ein Ticket kauft der Fan oft Monate früher, bevor er eine Unterkunft sucht. Wer das Ticket verkauft, kann die Übernachtung als Erster anbieten (Skift).",
+   "desk": [
+    "Atlas"
+   ],
+   "stat_text": "2 Anzeigen: 15. Dezember für Partnerschaften bei Live-Events, 4. Dezember für die Finanzplanung, mit Tickets als eigener Zeile neben Experiences (Skift, 21. Dezember)"
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulierung · England",
+   "headline": "England startet sein Register für Kurzzeitvermietung am 23. März 2027",
+   "text": "Das sagte Staatssekretärin Stephanie Peacock am 17. Dezember im Unterhaus. Eine Gebühr, eine Frist für bestehende Unterkünfte und Pflichten für Plattformen sind noch nicht bekannt. Die Regierung will zudem per Gesetz dafür sorgen, dass Londons Bezirke Daten zur Durchsetzung der 90-Tage-Regel erhalten; Form und Termin sind offen.",
+   "sources": [
+    "Hansard",
+    "Short Term Rentalz"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Deutschland · Bayern",
+   "headline": "Unterschleissheim beschliesst die Acht-Wochen-Grenze für Ferienvermietung",
+   "text": "Der Stadtrat stimmte mit 16 zu 13. Ab 2027 braucht eine Genehmigung, wer länger als acht Wochen im Jahr an Feriengäste vermietet. Bussen reichen bis 500 000 Euro, für verweigerte Auskünfte bis 50 000 Euro. Die Satzung gilt fünf Jahre.",
+   "sources": [
+    "Merkur"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Deutschland · Sachsen",
+   "headline": "Dresden lehnt eine Grenze von zwölf Wochen ab",
+   "text": "Der Stadtrat verwarf die Satzung gegen Zweckentfremdung. In Dresden gibt es rund 2200 Ferienwohnungen; die Stadt hatte geschätzt, dass bis zu 700 auf den Mietmarkt zurückkehren könnten.",
+   "sources": [
+    "Radio Dresden"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Griechenland",
+   "headline": "Griechenland verbietet die bettenweise Vermietung von Wohnungen als Schlaflager, registrierte Kurzzeitvermietung ist ausgenommen",
+   "text": "Das Parlament stimmte am 17. Dezember zu. Betreibern drohen 10 000 Euro Busse und bei Verurteilung sechs Monate bis drei Jahre Haft. Die Veröffentlichung im Amtsblatt ist noch nicht gemeldet.",
+   "sources": [
+    "GreekReporter"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Italien",
+   "headline": "Venedig dürfte von Tagesgästen künftig bis zu 20 Euro verlangen",
+   "text": "Der Haushaltsausschuss der Abgeordnetenkammer hat die Obergrenze gebilligt, das Haushaltsgesetz ist noch nicht endgültig. Für 2027 plant die Stadt 72 Tage mit 5 oder 10 Euro. Wer in Venedig übernachtet, bleibt von der Tagesgebühr befreit.",
+   "sources": [
+    "VOL.AT (APA)"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Booking.com · Datenleck",
+   "headline": "Nach dem Leck beim Prüfdienstleister: eine Sammelklage gegen Booking.com in den USA eingereicht",
+   "text": "Die Klage ging am 18. Dezember in Connecticut ein; zugelassen ist sie nicht, es sind Vorwürfe. Wie viele Menschen betroffen sind und ob Partner darunter sind, sagt Booking.com weiterhin nicht. Unsere Geschichte dazu stand gestern hier.",
+   "sources": [
+    "DeepArrival",
+    "Malwarebytes"
+   ]
+  },
+  {
+   "kicker": "KI · Voice-Agents · Kosten",
+   "headline": "OpenAI verrechnet für GPT-Live 5 Cent pro Gesprächsminute",
+   "text": "Reiner Ton kostet laut Preisliste 5 US-Cent pro Minute, Ton mit Video 7 Cent, Bereitschaft 2 Cent. Dazu kommen Kosten für das Sprachmodell im Hintergrund und für Werkzeuge.",
+   "sources": [
+    "OpenAI"
+   ]
+  },
+  {
+   "kicker": "KI · Reisebranche",
+   "headline": "Nur 17 Prozent der kleinen Unternehmen in Europa setzen KI ein, bei den grossen sind es 55 Prozent",
+   "text": "Die Zahlen nannte Travolution in seinem Innovationsbericht 2026. Die Grundlage der Erhebung gibt der Artikel nicht an.",
+   "sources": [
+    "Travolution"
+   ]
+  },
+  {
+   "kicker": "Vertrieb · Stornierungen",
+   "headline": "Unabhängige Hotels: Buchungen über Reiseportale werden doppelt so oft storniert wie direkte",
+   "text": "Laut Cloudbeds wurden 2025 21,8 Prozent der Portalbuchungen storniert, bei Direktbuchungen 10,6 Prozent. Lighthouse zitiert die Zahlen in einem eigenen Beitrag zu Trends im Hotelvertrieb; beide Firmen verkaufen Software für Direktvertrieb.",
+   "sources": [
+    "Hotel News Resource (Lighthouse)"
+   ]
+  },
+  {
+   "kicker": "Smart Locks · EU-Recht",
+   "headline": "Cyber Resilience Act: Smart Locks fallen darunter, reine Websoftware in der Regel nicht",
+   "text": "Die EU-Verordnung gilt ab 11. Dezember 2027 voll, Meldepflichten für Sicherheitslücken laufen seit 11. September 2026. Türschlösser mit Cloud-Anbindung sind erfasst. Software, die nur im Browser genutzt wird, ist laut Leitfaden der Kommission nicht allein deshalb ein erfasstes Produkt. Apps zum Installieren können darunterfallen.",
+   "sources": [
+    "EUR-Lex"
+   ]
+  },
+  {
+   "kicker": "Bali · Flughafen",
+   "headline": "Bali: Zum Auftakt der Festtage 0,9 Prozent mehr Passagiere als im Vorjahr",
+   "text": "Der Flughafen Ngurah Rai zählte vom 18. bis 20. Dezember 202 740 Passagiere, davon 64 320 internationale Ankünfte. Den stärksten Tag erwartet er am 28. Dezember mit 79 700.",
+   "sources": [
+    "ANTARA Bali",
+    "detikBali"
+   ]
+  },
+  {
+   "kicker": "Bali · Flugverbindungen",
+   "headline": "Verband: Usbekische Airline will ab März 2027 direkt nach Bali fliegen",
+   "text": "Das sagt der Reisebüroverband ASITA Bali. Den Namen der Airline nennt er nicht, eine Bestätigung der Fluggesellschaft fehlt.",
+   "sources": [
+    "ANTARA Bali"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.85,
+   "move": "↑",
+   "why": "Lodgify und Hospitable bieten KI-Entwürfe in günstigen Plänen an, Guesty laut Lite-Seite auch. Offen sind Guestys Limit und die Frage, ob Entwürfe zählen.",
+   "moved": true
+  }
+ ],
+ "letter": "Fünf Themen heute, zwei davon mit einem Datum im Kalender: 1. Januar in Slowenien, 23. Februar und 15. März bei den Website-Zertifikaten. Die These zum KI-Gästeservice steigt auf 85 Prozent, weil die Redaktion die Preisseiten neu gelesen hat und ihr Bild vom November zu eng war. Bei Airbnbs Ticketplänen stützt sich alles auf Skift und PhocusWire; das steht so im Text. Der Madrider Rat stimmt heute ab, das Ergebnis folgt morgen. Zur These habe ich eine Frage.",
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Schweiz: Weniger Hotelgäste im November, viel Schnee vor Weihnachten",
+  "deck": "Dienstag gehört der Schweiz. Neu seit letzter Woche ist die erste Schätzung des BFS für November. Die zweite soll heute folgen; sie lag bei Redaktionsschluss nicht vor. Zu Ferienwohnungen gibt es weiterhin keine Zahlen für Oktober oder November.",
+  "stat": {
+   "num": "−0,9 %",
+   "text": "Hotellogiernächte im November 2026 gegenüber November 2025, erste Schätzung; Schweizer Gäste minus 3,2 Prozent, ausländische plus 1,5 Prozent (BFS via AWP/Moneycab, 15. Dezember)"
+  },
+  "paragraphs": [
+   "Hotels und Flughafen. Von Januar bis Oktober zählte die Hotellerie 38,0 Millionen Logiernächte, 0,1 Prozent mehr als im Vorjahr (BFS via AWP). Der Flughafen Zürich meldet für November 2,31 Millionen Passagiere, 1,7 Prozent weniger als im Vorjahr. Von Januar bis November waren es rund 31,1 Millionen, 3,4 Prozent mehr (Flughafen Zürich; AWP).",
+   "Schnee und Franken. Seit dem 18. Dezember fiel im Süden örtlich fast ein Meter Neuschnee, in Maloja 94, in San Bernardino 82 Zentimeter. In Teilen des Tessins und Graubündens galt Lawinengefahr der Stufe 4. Weisse Weihnachten sind oberhalb von 1500 Metern laut SRF praktisch sicher (20. Dezember). Die Nationalbank liess den Leitzins am 10. Dezember bei null. Ein Euro kostete am 21. Dezember abends 0.9267 Franken, ein Dollar 0.8660 (AWP).",
+   "Kurzzeitvermietung, Modellwerte von AirROI für die zwölf Monate bis November 2026. Zermatt: 441 Franken pro Nacht, 47 Prozent Auslastung, 869 aktive Inserate (plus 7 Prozent). Interlaken: 319 Franken, 51 Prozent, 375 Inserate (plus 23 Prozent). Luzern: 277 Franken, 53 Prozent, 340 Inserate (minus 5 Prozent). Zürich: 208 Franken, 45 Prozent, 1652 Inserate (minus 4 Prozent). Der Umsatz pro Inserat stieg in Zürich um 19 und in Luzern um 20 Prozent, in Interlaken um 5 und in Zermatt um 8 Prozent. Es sind Schätzungen eines Anbieters, keine amtlichen Zahlen."
+  ],
+  "outlook": "Einschätzung der Redaktion: In den Bergen stimmt der Schnee, der starke Franken könnte Gäste aus dem Euroraum bremsen. Im November trugen die Gäste aus dem Ausland; für den Winter sagt ein Monat der Zwischensaison wenig. In den Städten zeigen die Modellwerte weniger Inserate und mehr Umsatz pro Inserat. Wenn der Zürcher Stadtrat bis 4. Januar einen strengen Gegenvorschlag zur 90-Nächte-Initiative vorlegt, dürfte sich dieses Muster verstärken; bisher ist nichts veröffentlicht. Feste Spitzen sind das Lauberhornrennen ab 15. Januar und das WEF in Davos ab 18. Januar. Definitive Novemberzahlen des BFS folgen am 15. Januar.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "22. Dezember · Madrid · Abstimmung heute",
+    "headline": "Der Rat stimmt über den Haushalt 2027 ab",
+    "text": "Mindestens 33 Anträge der Opposition sind angenommen, davon 13 der PSOE. Dass die Touristensteuer darunter ist, geht aus den Berichten nicht hervor.",
+    "sources": [
+     "El Distrito"
+    ]
+   },
+   {
+    "kicker": "vor 25. Dezember · Bali · Entwurf",
+    "headline": "Zieltermin für die Verordnung zur Tourismusbranche (Raperda Pariwisata Berkualitas)",
+    "text": "Ein Beschluss ist nicht gemeldet. Auch zur 14-Tage-Frist des Provinzparlaments für Villen ohne Bewilligung (um 16. Dezember) fand die Redaktion keine Folgemeldung.",
+    "sources": [
+     "Bali Post"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Portugal · Frist",
+    "headline": "Gemeinden mit über 1000 Einheiten entscheiden über eigene Regeln für Alojamento Local",
+    "text": "Sie können die Pause für neue Registrierungen verlängern.",
+    "sources": [
+     "SAPO"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "Termin heute auf der Entwicklerseite bestätigt. Das Reviews-iFrame folgt am 15. Februar, Messaging-Endpunkte am 31. März.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Slowenien · in Kraft tretend · neu",
+    "headline": "Tageslimits für Kurzzeitvermietung in 14 Gemeinden",
+    "text": "Siehe Seite 1.",
+    "sources": [
+     "Večer"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Wien, Hamburg, Slowakei, Finnland · beschlossen",
+    "headline": "Registrierungsnummer im Inserat (Wien, Slowakei), Acht-Wochen-Grenze (Hamburg), 90-Tage-Schwelle (Finnland)",
+    "text": "Wien mit Übergangsfrist von drei Monaten, Slowakei für bestehende Gastgeber bis 28. Februar. In Finnland braucht es über 90 Tagen eine Bewilligung; Gemeinden können auf 180 Tage erhöhen.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "Nordisk Post"
+    ]
+   },
+   {
+    "kicker": "ab 2027 · Unterschleissheim · beschlossen · neu",
+    "headline": "Genehmigung nötig ab acht Wochen Ferienvermietung im Jahr",
+    "text": "Siehe Kurz notiert.",
+    "sources": [
+     "Merkur"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Titisee-Neustadt · beschlossen · neu",
+    "headline": "Kurtaxe steigt auf 4 Euro (Kurbezirk I) und 3,40 Euro (Kurbezirk II)",
+    "text": "Ab 16 Jahren; Kinder ab 6 Jahren 1,90 Euro. Bisher war hier nur der Vorschlag bekannt.",
+    "sources": [
+     "Stadt Titisee-Neustadt"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Deutschland, Österreich, Schweiz, Niederlande · beschlossen",
+    "headline": "Neue oder höhere Abgaben pro Nacht, auch für Ferienwohnungen",
+    "text": "Brandenburg an der Havel 5 Prozent, Stadt Salzburg 3,50 Euro, Esslingen, Duisburg, Bielefeld und Neuss 3 Euro, Hürth 2,50 Euro, Niederösterreich höhere Taxe, Willisau 3 Franken, Ettiswil mit Meldepflicht für Online-Anbieter, Amsterdam 16 Prozent.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bielefeld · beschlossen",
+    "headline": "Registrierungsverfahren für Kurzzeitvermietung startet",
+    "text": "Über die zentrale Stelle der Bundesnetzagentur.",
+    "sources": [
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kärnten · beschlossen",
+    "headline": "Zweitwohnungsabgabe und Tourismusgesetz treten in Kraft",
+    "text": "Gewerbliche Gästebeherbergung ist von der Zweitwohnungsabgabe ausgenommen.",
+    "sources": [
+     "news.at"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kroatien · vorgeschlagen",
+    "headline": "Höhere Pauschalsteuer pro Bett in den beliebtesten Orten",
+    "text": "Ein Beschluss des Parlaments ist der Redaktion nicht bekannt.",
+    "sources": [
+     "News.at"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Lofoten, Kopenhagen · beschlossen",
+    "headline": "Abgabe von drei Prozent (Lofoten), Taskforce gegen illegale Kurzzeitvermietung (Kopenhagen)",
+    "text": "Hier am 21. und 17. Dezember.",
+    "sources": [
+     "web.de",
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bali · beschlossen",
+    "headline": "Neue Mindestlöhne",
+    "text": "In Tabanan 4 589 011,78 Rupiah im Monat.",
+    "sources": [
+     "Bisnis Bali"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Stadt Zürich · Frist",
+    "headline": "Stadtrat legt den Gegenvorschlag zur Airbnb-Initiative (90 Nächte) vor",
+    "text": "Bisher nichts veröffentlicht gefunden.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "frühestens 5. Januar · Polen · unterzeichnet",
+    "headline": "Register CWTON und ID-Nummer in jedem Inserat",
+    "text": "Gilt 14 Tage nach Veröffentlichung im Gesetzblatt; bis zur Ausgabe vom 21. Dezember fand die Redaktion den Text dort nicht. Verbotszonen ab 1. Januar 2028.",
+    "sources": [
+     "Dziennik Ustaw",
+     "Business Insider Polska"
+    ]
+   },
+   {
+    "kicker": "Januar · Bern · beschlossen",
+    "headline": "Lex Airbnb für die Altstadt frühestens in Kraft",
+    "text": "Weiterhin ohne festes Datum.",
+    "sources": [
+     "Hauptstadt"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Sitzung",
+    "headline": "Wettbewerbskommission berät Zusagen von Booking.com",
+    "text": "Unter anderem zur Preisparität.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20. Januar · München, Luzern · beschlossen und Frist",
+    "headline": "Registrierungspflicht in München startet; Sammelfrist der SP-Initiative gegen Business-Apartments in Luzern",
+    "text": "In Luzern sind 800 Unterschriften nötig.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU · Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Auch Verwalter ausserhalb der EU mit Objekten in der EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1. und 2. Februar · Spanien, Irland · Frist",
+    "headline": "Erste Mehrwertsteuer-Erklärung für Ferienvermietung (Spanien), Registrierung bei Fáilte Ireland (Irland)",
+    "text": "Zum Stichtag in Irland nennen Quellen auch den 31. Januar.",
+    "sources": [
+     "Sur in English",
+     "gov.ie"
+    ]
+   },
+   {
+    "kicker": "Februar · Vrbo · beschlossen",
+    "headline": "Aufenthaltsstandards: Check-in bis 16 Uhr, kein WLAN-Zuschlag, weniger Abreise-Pflichten",
+    "text": "Den genauen Tag nennt Vrbo nicht.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "23. Februar und 15. März · Browser, weltweit · angekündigt · neu",
+    "headline": "Windows streicht P-256-Wurzelzertifikate, Chrome misstraut ab März allen P-256-Ausstellern",
+    "text": "Kein Gesetz, aber relevant für Buchungsseiten; siehe Seite 3.",
+    "sources": [
+     "Google",
+     "ChillSSL"
+    ]
+   },
+   {
+    "kicker": "1. März · St. Gallen · Vernehmlassung",
+    "headline": "Ende der Vernehmlassung zur Abschaffung des Eigenmietwerts",
+    "text": "Steuer auf Zweitliegenschaften nur in sechs Gemeinden.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "März · Tirol, Venedig, Bund · beschlossen und vorgeschlagen",
+    "headline": "Registrierungspflicht in Tirol, Höchst-Kurtaxe 9,50 Euro in Venedig, Tourismusstrategie des Bundesrats",
+    "text": "Das Tiroler Gesetz steht noch nicht im Landesgesetzblatt, ein genauer Tag fehlt.",
+    "sources": [
+     "tirol.ORF.at",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "8. bis 15. März · Bali · Feiertage · neu",
+    "headline": "Nyepi am 8. März, Idulfitri am 10. und 11. März",
+    "text": "Dazu gemeinsame freie Tage am 9., 12. und 15. März. Zwei Feste in einer Woche, das betrifft Anreisen und Personalplanung.",
+    "sources": [
+     "Setneg"
+    ]
+   },
+   {
+    "kicker": "Frühjahr oder später · Deutschland · vom Bundestag beschlossen",
+    "headline": "Mietrecht: Kurzzeitmiete höchstens sechs Monate (bis zehn), Möblierungszuschlag muss beziffert werden",
+    "text": "Der Bundesrat muss noch beraten, ein Termin ist der Redaktion nicht bekannt.",
+    "sources": [
+     "Bundestag (hib)",
+     "dpa"
+    ]
+   },
+   {
+    "kicker": "Nach dem Fenster · England, Kroatien · beschlossen",
+    "headline": "Register in England ab 23. März, Registrierungsnummer in Kroatien ab 1. Mai",
+    "text": "England neu mit genauem Datum, siehe Kurz notiert.",
+    "sources": [
+     "Hansard",
+     "HRT"
+    ]
+   }
+  ],
+  "sources": [
+   "BFS via AWP/Moneycab",
+   "Flughafen Zürich",
+   "SRF",
+   "finanzen.ch",
+   "AirROI"
+  ]
+ },
+ "links": [
+  {
+   "url": "https://vecer.com/slovenija/turisticno-oddajanje-gostinski-zakon-omejevanje-kratkotrajnega-najema-sobodajalci-10502584",
+   "title": "Večer: Sobodajalci pred letom negotovosti"
+  },
+  {
+   "url": "https://telegraf.si/velik-rez-za-airbnb-in-booking-v-ljubljani-najvec-60-dni-na-bledu-in-v-bohinju-ponekod-le-30/",
+   "title": "Telegraf.si: Velik rez za Airbnb in Booking"
+  },
+  {
+   "url": "https://mladipodjetnik.si/novice-in-dogodki/novice/kratkorocno-oddajanje-stanovanj-omejitve",
+   "title": "mladipodjetnik.si: Omejitve po občinah"
+  },
+  {
+   "url": "https://pisrs.si/api/uradni-list/objava/u20261794.pdf",
+   "title": "Uradni list: Verordnung Ankaran"
+  },
+  {
+   "url": "https://receptiongo.com/blog/sl/kratkorocni-najem-v-bloku/",
+   "title": "ReceptionGo: Kratkoročni najem, pravila za 2027"
+  },
+  {
+   "url": "https://www.lodgify.com/basic-plan/",
+   "title": "Lodgify: Basic Plan"
+  },
+  {
+   "url": "https://www.lodgify.com/pricing/",
+   "title": "Lodgify: Pricing"
+  },
+  {
+   "url": "https://hospitable.com/pricing",
+   "title": "Hospitable: Pricing"
+  },
+  {
+   "url": "https://www.smoobu.com/en/blog/best-ai-tools-for-vacation-rental-messaging/",
+   "title": "Smoobu: AI tools for guest messaging"
+  },
+  {
+   "url": "https://www.guesty.com/guestylite/",
+   "title": "Guesty: Lite"
+  },
+  {
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "title": "Google: Keeping HTTPS Connections Safe in Chrome"
+  },
+  {
+   "url": "https://www.nanosek.com/blog/chrome-p256-certificate-deadline-march-2027",
+   "title": "Nanosek: Chrome P-256 CA distrust"
+  },
+  {
+   "url": "https://www.chillssl.com/blog/cloudflare-p-256-certificates/",
+   "title": "ChillSSL: Cloudflare is reissuing certificates"
+  },
+  {
+   "url": "https://www.keytos.io/blog/pki/chrome-p256-distrust-post-quantum/",
+   "title": "Keytos: Chrome distrusts P-256 CA keys"
+  },
+  {
+   "url": "https://tin.computer/blog/chrome-edge-ecdsa-p256-ca-march-2027",
+   "title": "tin.computer: 27 of 100 sites fail"
+  },
+  {
+   "url": "https://developers.booking.com/connectivity/docs/deprecation-policy/deprecation-and-sunsetting",
+   "title": "Booking.com Developers: Deprecation and sunsetting"
+  },
+  {
+   "url": "https://www.eesc.europa.eu/en/news-media/news/housing-crisis-eesc-asks-commission-withdraw-current-housing-proposal-and-put-forward-more-nuanced-european-framework",
+   "title": "EWSA: EESC asks Commission to withdraw housing proposal"
+  },
+  {
+   "url": "https://agenceurope.eu/en/bulletin/article/14008/14/european-economic-and-social-committee-calls-on-commission-to-withdraw-its-draft-regulation-on-affordable-housing",
+   "title": "Agence Europe: EESC calls on Commission to withdraw"
+  },
+  {
+   "url": "https://www.bayerische-staatszeitung.de/staatszeitung/politik/detailansicht-politik/artikel/gegen-airbnb-und-co-bruessel-will-kompetenzen-im-wohnungsrecht.html",
+   "title": "Bayerische Staatszeitung: Brüssel und das Wohnungsrecht"
+  },
+  {
+   "url": "https://skift.com/2026/12/21/airbnb-is-looking-to-strike-deals-with-ticket-marketplaces/",
+   "title": "Skift: Airbnb and ticket marketplaces"
+  },
+  {
+   "url": "https://www.phocuswire.com/news/online/airbnb-continues-build-ticketing-business",
+   "title": "PhocusWire: Airbnb continues to build out ticketing"
+  },
+  {
+   "url": "https://hansard-api.parliament.uk/debates/debate/74BF4DE5-B5C2-418D-8FBC-592F8F35848B.json",
+   "title": "Hansard: Short-term Lets, 17. Dezember"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/england-short-term-lets-register/",
+   "title": "Short Term Rentalz: England register"
+  },
+  {
+   "url": "https://www.merkur.de/lokales/muenchen-lk/unterschleissheim-ort29622/unterschleissheim-verbietet-ferienvermietung-ab-acht-wochen-bussgeld-bis-500-000-euro-94648848.html",
+   "title": "Merkur: Unterschleissheim"
+  },
+  {
+   "url": "https://www.radiodresden.de/beitrag/kein-verbot-fuer-ferienwohnungen-in-dresden-896867/",
+   "title": "Radio Dresden: Kein Verbot für Ferienwohnungen"
+  },
+  {
+   "url": "https://greekreporter.com/2026/12/21/greece-targets-bed-apartment-rentals-fines/",
+   "title": "GreekReporter: Bed-by-bed rentals"
+  },
+  {
+   "url": "https://www.vol.at/venedig-kann-eintrittsgebuehr-auf-20-euro-erhoehen/11685458",
+   "title": "VOL.AT: Venedig"
+  },
+  {
+   "url": "https://deeparrival.com/news/booking-com-passport-data-breach-lawsuit-dec-2026/",
+   "title": "DeepArrival: Booking.com lawsuit"
+  },
+  {
+   "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+   "title": "Malwarebytes: Booking.com data breach"
+  },
+  {
+   "url": "https://developers.openai.com/api/docs/pricing",
+   "title": "OpenAI: API pricing"
+  },
+  {
+   "url": "https://www.travolution.com/en/events/travel-businesses-slower-to-adopt-ai-says-travolution-innovation-report-2026",
+   "title": "Travolution: Innovation Report 2026"
+  },
+  {
+   "url": "https://www.hotelnewsresource.com/article144222.html",
+   "title": "Hotel News Resource: 6 distribution trends"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+   "title": "EUR-Lex: Cyber Resilience Act"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/eli/C/2026/6013/oj",
+   "title": "EUR-Lex: Leitfaden der Kommission zum CRA"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/422213/bandara-ngurah-rai-layani-202-ribu-penumpang-pada-tiga-hari-awal-operasional-posko-nataru",
+   "title": "ANTARA Bali: Ngurah Rai"
+  },
+  {
+   "url": "https://www.detik.com/bali/berita/d-8808130/64-ribu-penumpang-internasional-tiba-di-bandara-ngurah-rai-awal-nataru-2026",
+   "title": "detikBali: 64 Ribu Penumpang"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/422216/uzbekistan-buka-rute-penerbangan-langsung-ke-bali-pada-maret-2027",
+   "title": "ANTARA Bali: Usbekistan"
+  },
+  {
+   "url": "https://www.moneycab.com/schweiz/schweizer-hotels-im-november-mit-weniger-uebernachtungen-2/",
+   "title": "Moneycab (AWP): Hotels im November"
+  },
+  {
+   "url": "https://newsroom.flughafen-zuerich.ch/verkehrszahlen-november-2026/",
+   "title": "Flughafen Zürich: Verkehrszahlen November"
+  },
+  {
+   "url": "https://www.srf.ch/news/schweiz/schneelage-in-der-schweiz-viel-neuschnee-im-sueden-wo-gibt-es-weisse-weihnachten",
+   "title": "SRF: Schneelage"
+  },
+  {
+   "url": "https://www.finanzen.ch/nachrichten/devisen/schweizer-franken-legt-zu-euro-und-dollar-geraten-unter-druck-1036849711",
+   "title": "finanzen.ch (AWP): Franken"
+  },
+  {
+   "url": "https://www.cash.ch/news/top-news/schweizerische-nationalbank-lasst-leitzins-wie-erwartet-bei-null-prozent-franken-gibt-nach-991875",
+   "title": "cash.ch: SNB"
+  },
+  {
+   "url": "https://www.airroi.com/airbnb-data/switzerland/valais/zermatt",
+   "title": "AirROI: Zermatt"
+  },
+  {
+   "url": "https://www.airroi.com/airbnb-data/switzerland/bern/interlaken",
+   "title": "AirROI: Interlaken"
+  },
+  {
+   "url": "https://www.airroi.com/airbnb-data/switzerland/lucerne/lucerne",
+   "title": "AirROI: Luzern"
+  },
+  {
+   "url": "https://www.airroi.com/airbnb-data/switzerland/zurich/zurich",
+   "title": "AirROI: Zürich"
+  },
+  {
+   "url": "https://eldistrito.es/gobierno-almeida-acepta-33-enmiendas-oposicion-presupuestos-madrid-2027/",
+   "title": "El Distrito: Presupuestos 2027"
+  },
+  {
+   "url": "https://www.titisee-neustadt.de/fileadmin/Dateien/Website/Dateien/Satzungen/Signiert_1._%C3%84nderungssatzung_Kurtaxe_mit_Unterschrift.pdf",
+   "title": "Titisee-Neustadt: Änderungssatzung Kurtaxe"
+  },
+  {
+   "url": "https://www.nordiskpost.com/2026/12/05/nordic-countries-short-term-rentals-rules/",
+   "title": "Nordisk Post: Nordic short-term rental rules"
+  },
+  {
+   "url": "https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027/",
+   "title": "Setneg: Feiertage 2027"
+  }
+ ],
+ "cover_date": "Dienstag, 22. Dezember 2026",
+ "lang": "de"
+}
