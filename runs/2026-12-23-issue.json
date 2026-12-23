@@ -2,7 +2,7 @@
  "kind": "issue",
  "date": "2026-12-23",
  "start": "2026-12-23T03:46:46Z",
- "end": "2026-12-23T04:09Z",
+ "end": "2026-12-23T04:12Z",
  "engine": "submodule (git submodule update --init)",
  "engine_version": "v0.4.0",
  "session_start": {
@@ -186,6 +186,22 @@
   }
  ],
  "do_differently": "Compass: Amtsblätter zuerst. Statistik Austria November (angekündigt für 23.12.) morgen nachlesen.",
- "audio": null,
- "website": "pending"
+ "audio": {
+  "seconds": 266.6,
+  "words": 599,
+  "took_s": 220.5,
+  "hints_applied": 2,
+  "pronunciations_applied": 17,
+  "remembered": 2,
+  "asset_id": "9bee6e1629670109f6cf9cd367f4b61e",
+  "skipped_reason": null
+ },
+ "website": "pushed, connect-service-source triggered; version.json shows latest 2026-12-23",
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y (remote hung up), same as 21. and 22.12."
+ }
 }
