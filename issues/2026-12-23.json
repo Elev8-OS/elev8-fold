@@ -1,0 +1,736 @@
+{
+ "number": 31,
+ "date": "2026-12-23",
+ "heard": [],
+ "stories": [
+  {
+   "kicker": "PMS · Booking.com · Promotionen",
+   "headline": "Hostaway steuert drei Booking.com-Rabatte jetzt direkt, Guesty und Rentals United können mehr",
+   "deck": "Seit dem 15. Dezember setzen Hostaway-Kunden Frühbucher-, Last-Minute- und Mobilrabatte für Booking.com im PMS statt im Extranet. Das ist ein Aufholen, kein Vorsprung. Ein Vergleich der Hilfeseiten zeigt, wie unterschiedlich weit die Anbieter sind.",
+   "stat": {
+    "num": "3 Typen",
+    "text": "von Booking.com-Rabatten steuert Hostaway: Early Bird, Last Minute, Mobile. Die Schnittstelle von Booking.com kennt mehr, darunter Basic, Länderrabatte und sechs Kampagnen (Hostaway Changelog, Booking.com Developers)"
+   },
+   "paragraphs": [
+    "Was neu ist. Early Bird und Last Minute lassen sich pro Inserat zwischen 1 und 99 Prozent setzen, Mobile zwischen 10 und 80 Prozent. Einzelne Nächte kann man ausschliessen. Hostaway verlängert die Rabatte täglich, bis der Nutzer sie abschaltet. Lehnt Booking.com eine Änderung ab, zeigt Hostaway die Fehlermeldung. Short Term Rentalz berichtete am 22. Dezember und stützt sich auf Hostaway; Erfahrungen von Nutzern fand die Redaktion nicht.",
+    "Wo es heikel wird. Der Mobilrabatt gilt für die ganze Unterkunft bei Booking.com. Er erfasst auch Zimmer mit gemeinsamen Ratenplänen, die nicht in Hostaway verwaltet werden. Besteht im Extranet schon ein Mobilrabatt, ist die Karte in Hostaway gesperrt. Early Bird und Last Minute addieren sich laut Hostaway nicht, der Gast erhält den höheren Rabatt. Mit Genius lässt sich Early Bird aber kombinieren. Genius selbst bleibt im Extranet, weil die Schnittstelle es laut Hostaway nicht abdeckt.",
+    "Was andere bieten, laut ihren Hilfeseiten. Rentals United deckt am meisten ab: Basic, Last Minute, Early Bird, Kampagnen, Länder- und Mobilrabatte. Guesty steuert vier Typen: Early Bird, Last Minute, Basic und Mobile. Bei Beds24 lassen sich Promotionen anlegen und verwalten. Hostfully kann nur einen Mobilrabatt von 10 Prozent, Hospitable nur den Rabatt für neue Unterkünfte. Smoobu verweist auf das Extranet."
+   ],
+   "from_memory": "Bei Vrbo geht die Kontrolle in die andere Richtung: Das Portal kündigte an, mit Rate Match ab 16. Dezember Gastgeberpreise automatisch zu senken, wenn dieselbe Unterkunft anderswo günstiger ist (hier am 4. Dezember).",
+   "my_read": "Rabatte im PMS sind auf dem Weg zur Grundausstattung, der Unterschied liegt in der Tiefe. Der schwierige Teil ist nicht der Schalter, sondern die Rechnung: Was bleibt nach Early Bird, Genius und Provision pro Nacht übrig? Hostaways Hilfeseite erklärt, welcher Rabatt gewinnt, aber nicht, was unter dem Strich bleibt. Eine Vorschau dieses Betrags könnte Elev8 stärker abheben als ein weiterer Rabatttyp. Sie hat einen Haken: Genius und Aktionen aus dem Extranet sieht das PMS nicht zuverlässig, ohne sie wäre die Zahl zu hoch. Ob Betreiber eine solche Schätzung wollen, ist nicht belegt. Der Mobilrabatt, der auch fremde Zimmer trifft, ist eine Quelle für Supportfälle. Offen ist, ob ein Booking.com-Rabatt bei Vrbo Rate Match einen Preisabgleich auslöst.",
+   "sources": [
+    "Hostaway",
+    "Booking.com Developers",
+    "Short Term Rentalz",
+    "Guesty",
+    "Rentals United"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 10
+   },
+   "body": "Was neu ist. Early Bird und Last Minute lassen sich pro Inserat zwischen 1 und 99 Prozent setzen, Mobile zwischen 10 und 80 Prozent. Einzelne Nächte kann man ausschliessen. Hostaway verlängert die Rabatte täglich, bis der Nutzer sie abschaltet. Lehnt Booking.com eine Änderung ab, zeigt Hostaway die Fehlermeldung. Short Term Rentalz berichtete am 22. Dezember und stützt sich auf Hostaway; Erfahrungen von Nutzern fand die Redaktion nicht.\n\nWo es heikel wird. Der Mobilrabatt gilt für die ganze Unterkunft bei Booking.com. Er erfasst auch Zimmer mit gemeinsamen Ratenplänen, die nicht in Hostaway verwaltet werden. Besteht im Extranet schon ein Mobilrabatt, ist die Karte in Hostaway gesperrt. Early Bird und Last Minute addieren sich laut Hostaway nicht, der Gast erhält den höheren Rabatt. Mit Genius lässt sich Early Bird aber kombinieren. Genius selbst bleibt im Extranet, weil die Schnittstelle es laut Hostaway nicht abdeckt.\n\nWas andere bieten, laut ihren Hilfeseiten. Rentals United deckt am meisten ab: Basic, Last Minute, Early Bird, Kampagnen, Länder- und Mobilrabatte. Guesty steuert vier Typen: Early Bird, Last Minute, Basic und Mobile. Bei Beds24 lassen sich Promotionen anlegen und verwalten. Hostfully kann nur einen Mobilrabatt von 10 Prozent, Hospitable nur den Rabatt für neue Unterkünfte. Smoobu verweist auf das Extranet.",
+   "desk": [
+    "Stack"
+   ],
+   "stat_text": "3 Typen von Booking.com-Rabatten steuert Hostaway: Early Bird, Last Minute, Mobile. Die Schnittstelle von Booking.com kennt mehr, darunter Basic, Länderrabatte und sechs Kampagnen (Hostaway Changelog, Booking.com Developers)"
+  },
+  {
+   "kicker": "Märkte · Bali · Ankünfte",
+   "headline": "Bali: Gouverneur Koster nennt 7,07 Millionen ausländische Gäste bis November, Statistikamt und Tourismusverband kommen zusammen auf rund 6,35 Millionen",
+   "deck": "Mit neuen Zahlen widersprach Wayan Koster am 22. Dezember dem Eindruck, Bali sei leer. Sie passen weder zum Statistikamt BPS noch zu seiner eigenen Prognose von drei Tagen zuvor. Woher die Differenz kommt, erklärt er in den gelesenen Berichten nicht.",
+   "stat": {
+    "num": "0,73 Mio.",
+    "text": "Unterschied zwischen Kosters Zahl (7 074 000) und der Summe aus BPS bis Oktober und Bali Tourism Board für November (6 347 279), jeweils Auslandsankünfte Januar bis November 2026"
+   },
+   "paragraphs": [
+    "Was Koster sagt. Bis November seien 7 074 000 Ausländer gekommen, nach 6,8 Millionen im Vorjahr. Vom 1. bis 20. Dezember zählt er über 372 000, rund 2000 mehr als 2025. Fürs ganze Jahr erwartet er 7,4 bis 7,5 Millionen, nach 7,05 Millionen im Jahr 2025. Er beruft sich auf tägliche Daten vom Flughafen (ANTARA Bali, CNN Indonesia, beide vom selben Auftritt).",
+    "Was die Statistik sagt. BPS Bali zählte von Januar bis Oktober 5 845 504 direkte Auslandsankünfte, 0,8 Prozent weniger als im Vorjahr. Das Amt hofft, dass 2026 wenigstens die 6,9 Millionen von 2025 erreicht. Damit Kosters Zahl stimmt, hätten im November über 1,2 Millionen Gäste landen müssen. Das Bali Tourism Board meldete 501 775.",
+    "Was nicht aufgeht. Am 19. Dezember nannte Koster als Jahresprognose noch 7,1 bis 7,2 Millionen (Bali Post). Nach seinen Zahlen vom 22. Dezember wäre dieser Wert schon am 20. Dezember übertroffen gewesen. Auch sein Vorjahr passt nicht: 6,8 Millionen bis November plus 370 000 bis 20. Dezember ergeben mehr als die 7,05 Millionen, die er fürs ganze Jahr 2025 nennt. Möglich ist, dass der Flughafen anders zählt als BPS; belegt ist das nicht.",
+    "Was für ihn spricht. Die Hotel- und Restaurantsteuer brachte laut Koster bis Ende November 8 Billionen Rupiah, 800 Milliarden mehr als im Vorjahr. CNN nennt als Vergleich das ganze Jahr 2025; drei Tage zuvor sprach Koster von 700 Milliarden mehr als im selben Zeitraum (Bali Post). Bei den Inlandsgästen räumt er einen leichten Rückgang ein und nennt teure Flugtickets als Grund."
+   ],
+   "from_memory": "Die 501 775 vom November stehen hier seit 15. Dezember, 0,99 Prozent über dem Vorjahr. Der Hotelverband PHRI Denpasar rechnete am 9. Dezember für die Festtage mit 40 bis 50 Prozent Auslastung nach 80 im Vorjahr, PHRI Badung für die Spitze mit 95 bis 100 Prozent (hier am 18. Dezember).",
+   "my_read": "Für Preisentscheide taugt die Zahl des Gouverneurs nicht, solange die Zählweise unklar ist. Die Reihen von BPS und Tourism Board zeigen ein Jahr auf Vorjahresniveau, keinen Boom und keinen Einbruch. Wer für 2027 mit Kosters Wachstum plant, setzt auf eine Quelle, die sich in drei Tagen selbst überholt hat. Die Steuereinnahmen sind das stärkere Signal, sagen aber mehr über Preise und Erfassung als über Gästezahlen. Für Villen auf Elev8 bleibt der eigene Buchungsstand der bessere Kompass. Die amtliche Novemberzahl von BPS kommt Anfang Januar und entscheidet, welche Reihe trägt.",
+   "sources": [
+    "ANTARA Bali",
+    "CNN Indonesia",
+    "BPS via ANTARA",
+    "Bali Post",
+    "NusaBali"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 3,
+    "total": 10
+   },
+   "body": "Was Koster sagt. Bis November seien 7 074 000 Ausländer gekommen, nach 6,8 Millionen im Vorjahr. Vom 1. bis 20. Dezember zählt er über 372 000, rund 2000 mehr als 2025. Fürs ganze Jahr erwartet er 7,4 bis 7,5 Millionen, nach 7,05 Millionen im Jahr 2025. Er beruft sich auf tägliche Daten vom Flughafen (ANTARA Bali, CNN Indonesia, beide vom selben Auftritt).\n\nWas die Statistik sagt. BPS Bali zählte von Januar bis Oktober 5 845 504 direkte Auslandsankünfte, 0,8 Prozent weniger als im Vorjahr. Das Amt hofft, dass 2026 wenigstens die 6,9 Millionen von 2025 erreicht. Damit Kosters Zahl stimmt, hätten im November über 1,2 Millionen Gäste landen müssen. Das Bali Tourism Board meldete 501 775.\n\nWas nicht aufgeht. Am 19. Dezember nannte Koster als Jahresprognose noch 7,1 bis 7,2 Millionen (Bali Post). Nach seinen Zahlen vom 22. Dezember wäre dieser Wert schon am 20. Dezember übertroffen gewesen. Auch sein Vorjahr passt nicht: 6,8 Millionen bis November plus 370 000 bis 20. Dezember ergeben mehr als die 7,05 Millionen, die er fürs ganze Jahr 2025 nennt. Möglich ist, dass der Flughafen anders zählt als BPS; belegt ist das nicht.\n\nWas für ihn spricht. Die Hotel- und Restaurantsteuer brachte laut Koster bis Ende November 8 Billionen Rupiah, 800 Milliarden mehr als im Vorjahr. CNN nennt als Vergleich das ganze Jahr 2025; drei Tage zuvor sprach Koster von 700 Milliarden mehr als im selben Zeitraum (Bali Post). Bei den Inlandsgästen räumt er einen leichten Rückgang ein und nennt teure Flugtickets als Grund.",
+   "desk": [
+    "Tide"
+   ],
+   "stat_text": "0,73 Mio. Unterschied zwischen Kosters Zahl (7 074 000) und der Summe aus BPS bis Oktober und Bali Tourism Board für November (6 347 279), jeweils Auslandsankünfte Januar bis November 2026"
+  },
+  {
+   "kicker": "Regulierung · Kroatien · Steuer",
+   "headline": "Kroatien hat die höhere Bettensteuer beschlossen: ab 1. Januar mindestens 150 Euro pro Bett in den stärksten Tourismusorten",
+   "deck": "Das Gesetz steht seit dem 9. Dezember im Amtsblatt. Wir haben es vom 14. Dezember bis gestern als Vorschlag geführt, das war überholt. Private Vermieter zahlen die Pauschale pro Bett und Jahr, unabhängig davon, wie viel sie einnehmen.",
+   "stat": {
+    "num": "+50 %",
+    "text": "steigt das Minimum in der Kategorie I, von 100 auf 150 Euro pro Bett und Jahr; in Kategorie II von 70 auf 100 Euro (Narodne novine 142/26, IstraIN)"
+   },
+   "paragraphs": [
+    "Die neuen Spannen. Kategorie I, die touristisch stärksten Orte: 150 bis 300 Euro. Kategorie II: 100 bis 200 Euro. Kategorie III: 30 bis 150 Euro. Kategorie IV und 0: 20 bis 100 Euro. Den genauen Betrag legt jede Gemeinde fest. Der Sabor beschloss die Änderung am 1. Dezember, sie gilt ab 1. Januar 2027.",
+    "Die Frist. Liegt der heutige Satz einer Gemeinde ausserhalb der neuen Spanne, muss sie bis 1. März neu entscheiden. Tut sie das nicht, gelten feste Beträge: 225 Euro in Kategorie I, 150 in II, 90 in III und 60 in IV. Säumige Gemeinden werden für Vermieter also teurer als das Minimum.",
+    "Ein Rechenbeispiel der Redaktion. Eine Wohnung mit vier Betten in einem Ort der Kategorie I kostet mindestens 600 statt 400 Euro im Jahr. Entscheidet die Gemeinde nicht rechtzeitig, wären es 900 Euro."
+   ],
+   "from_memory": "Am 1. Dezember beschloss das Parlament auch das neue Gastgewerbegesetz; die Registrierungsnummer für Inserate gilt ab 1. Mai 2027 (hier am 21. Dezember). Im Oktober zählte Kroatien 8,5 Prozent weniger Übernachtungen deutscher Gäste (hier am 11. Dezember).",
+   "my_read": "Pro Nacht ist der Aufschlag klein: Bei vier Betten und 100 vermieteten Nächten sind es 2 Euro mehr, im teuren Fall 5. Er trifft aber alle gleich, auch die schwach gebuchten Objekte. Druck entsteht deshalb bei Betten, die nur im Hochsommer gefüllt sind. Für Verwalter mit kroatischen Privatvermietern wird die Bettenzahl zur Kostengrösse, und bis 1. März steht der Betrag nicht in jedem Ort fest. Zusammen mit der Nummer ab Mai steigt der Aufwand für Kleinvermieter zweimal in einem Halbjahr.",
+   "sources": [
+    "Narodne novine",
+    "IstraIN"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 9
+   },
+   "body": "Die neuen Spannen. Kategorie I, die touristisch stärksten Orte: 150 bis 300 Euro. Kategorie II: 100 bis 200 Euro. Kategorie III: 30 bis 150 Euro. Kategorie IV und 0: 20 bis 100 Euro. Den genauen Betrag legt jede Gemeinde fest. Der Sabor beschloss die Änderung am 1. Dezember, sie gilt ab 1. Januar 2027.\n\nDie Frist. Liegt der heutige Satz einer Gemeinde ausserhalb der neuen Spanne, muss sie bis 1. März neu entscheiden. Tut sie das nicht, gelten feste Beträge: 225 Euro in Kategorie I, 150 in II, 90 in III und 60 in IV. Säumige Gemeinden werden für Vermieter also teurer als das Minimum.\n\nEin Rechenbeispiel der Redaktion. Eine Wohnung mit vier Betten in einem Ort der Kategorie I kostet mindestens 600 statt 400 Euro im Jahr. Entscheidet die Gemeinde nicht rechtzeitig, wären es 900 Euro.",
+   "desk": [
+    "Compass"
+   ],
+   "stat_text": "+50 % steigt das Minimum in der Kategorie I, von 100 auf 150 Euro pro Bett und Jahr; in Kategorie II von 70 auf 100 Euro (Narodne novine 142/26, IstraIN)"
+  },
+  {
+   "kicker": "Regulierung · Deutschland · Bayern",
+   "headline": "Regensburg verlangt ab 1. Januar eine Registrierungsnummer, das Online-Verfahren kommt aber erst im März",
+   "deck": "Der Stadtrat hat am 10. Dezember eine neue Zweckentfremdungssatzung beschlossen, am 21. Dezember informierte die Stadt. Wer eine Ferienwohnung anbietet, braucht die Nummer in jedem Inserat. Bis das Portal läuft, können sich Vermieter per E-Mail melden.",
+   "stat": {
+    "num": "56 Tage",
+    "text": "im Jahr darf eine Wohnung mit der einfachen Nummer ohne Genehmigung an Gäste gehen; für mehr braucht es eine erweiterte Nummer auf Antrag (Stadt Regensburg)"
+   },
+   "paragraphs": [
+    "Was gilt. Die Nummer gehört in alle Inserate, laut Stadt auch in Zeitungsanzeigen. Jedes Objekt und jedes einzeln vermietete Zimmer braucht eine eigene. Die erste Nummer deckt bis zu 56 Kalendertage im Jahr. Die erweiterte Nummer gibt es zum Beispiel für Gewerberäume oder genehmigte Ferienwohnungen. Die Satzung gilt bis Ende 2031.",
+    "Was es kosten kann. Wer sich nicht registriert oder die Nummer nicht angibt, riskiert bis zu 50 000 Euro Busse. Für Zweckentfremdung ohne Genehmigung sind es bis zu 500 000 Euro. Bussen waren bisher selten: Bis Ende 2025 zählte die Stadt 990 Fälle, 700 Kontrollen und zwei Bussgeldverfahren; 59 Wohnungen kehrten auf den Wohnungsmarkt zurück (Beschlussvorlage).",
+    "Wer sonst startet. Bielefeld beginnt ebenfalls am 1. Januar, München am 20. Januar (Bundesnetzagentur). Regensburg steht nicht auf der Liste der Behörde, deren Stand ist aber der 26. Oktober. In Wien brauchen neue Angebote ab 1. Januar eine Nummer, bestehende spätestens ab 1. April; die Busse reicht bis 50 000 Euro. Einen Link zum Wiener Portal oder eine Gebühr nennen Merkblatt und Website der Stadt nicht."
+   ],
+   "from_memory": "In Nürnberg verschob sich der Start vom 1. Oktober wegen Verzögerungen bei der bayernweiten Software (Stadt Nürnberg, 12. Oktober). In Slowenien gelten ab 1. Januar Tageslimits, bevor das Register zählen kann (hier am 22. Dezember). Auch in Regensburg kommt die Pflicht vor der Technik.",
+   "my_read": "Für Software heisst das: Das Feld «Registrierungsnummer» braucht mehr Zustände als leer und ausgefüllt. In Regensburg gibt es ab Januar Objekte, die gemeldet sind, aber noch keine Nummer haben, und später zwei Arten von Nummern mit verschiedenen Tagesgrenzen. Offen ist, was Plattformen mit solchen Inseraten bis März machen; die Stadt sagt dazu nichts. Eine abgelegte Bestätigung der E-Mail wäre in dieser Zeit der einzige Nachweis. Der Aufwand pro Stadt ist klein, die Zahl der Städte wächst.",
+   "sources": [
+    "Stadt Regensburg",
+    "Bundesnetzagentur",
+    "Stadt Wien"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 9
+   },
+   "body": "Was gilt. Die Nummer gehört in alle Inserate, laut Stadt auch in Zeitungsanzeigen. Jedes Objekt und jedes einzeln vermietete Zimmer braucht eine eigene. Die erste Nummer deckt bis zu 56 Kalendertage im Jahr. Die erweiterte Nummer gibt es zum Beispiel für Gewerberäume oder genehmigte Ferienwohnungen. Die Satzung gilt bis Ende 2031.\n\nWas es kosten kann. Wer sich nicht registriert oder die Nummer nicht angibt, riskiert bis zu 50 000 Euro Busse. Für Zweckentfremdung ohne Genehmigung sind es bis zu 500 000 Euro. Bussen waren bisher selten: Bis Ende 2025 zählte die Stadt 990 Fälle, 700 Kontrollen und zwei Bussgeldverfahren; 59 Wohnungen kehrten auf den Wohnungsmarkt zurück (Beschlussvorlage).\n\nWer sonst startet. Bielefeld beginnt ebenfalls am 1. Januar, München am 20. Januar (Bundesnetzagentur). Regensburg steht nicht auf der Liste der Behörde, deren Stand ist aber der 26. Oktober. In Wien brauchen neue Angebote ab 1. Januar eine Nummer, bestehende spätestens ab 1. April; die Busse reicht bis 50 000 Euro. Einen Link zum Wiener Portal oder eine Gebühr nennen Merkblatt und Website der Stadt nicht.",
+   "desk": [
+    "Lex"
+   ],
+   "stat_text": "56 Tage im Jahr darf eine Wohnung mit der einfachen Nummer ohne Genehmigung an Gäste gehen; für mehr braucht es eine erweiterte Nummer auf Antrag (Stadt Regensburg)"
+  },
+  {
+   "kicker": "Plattformen · Airbnb · Hotels",
+   "headline": "Airbnb kündigte den Hotelstart in Deutschland für 2026 an, acht Tage vor Jahresende ist keine Startmeldung zu finden",
+   "deck": "«Wir werden dieses Jahr auch in Deutschland starten», sagte Hotelchef Jesse Stein im März zu Hotel vor9. Am 18. Dezember schrieben wir hier, wir hätten keine Ankündigung gefunden. Es gab eine, wir hatten sie übersehen.",
+   "stat": {
+    "num": "8 Tage",
+    "text": "bleiben Airbnb, um die Ankündigung vom März einzulösen (Hotel vor9, 5. März 2026)"
+   },
+   "paragraphs": [
+    "Was angekündigt ist. Airbnb will mit grossen Städten beginnen und sucht unabhängige Boutique-Hotels, keine standardisierten Ketten. Die Anbindung soll über klassische Channel-Manager laufen. Zu den Provisionen nannte Stein keine Zahl. Im März lief das neue Hotelprodukt in Los Angeles, San Francisco, New York, Madrid und Paris.",
+    "Was seither zu sehen ist. Lodgify erwähnt die Ankündigung im Jahresrückblick vom 21. Dezember, von einem Start steht dort nichts. Eine Suche der Redaktion fand ebenfalls keine Meldung. Gemeint ist das neue Hotelprogramm. Für Österreich und die Schweiz fand die Redaktion keine Ankündigung.",
+    "Einschränkung. Die Aussage stützt sich auf ein einziges Interview, allerdings mit dem zuständigen Manager. Ein Start in wenigen Häusern könnte ohne Mitteilung erfolgt sein."
+   ],
+   "from_memory": "Am 8. Dezember fanden wir eine Airbnb-Stelle für das Hotelgeschäft in Deutschland, Österreich und der Schweiz; genannt waren Berlin, München, Wien und Hamburg. Ein einzelner Hotelier nannte Skift im September rund 13 Prozent Provision (im Gedächtnis seit 15. Dezember).",
+   "my_read": "Die Stellen, die wir im Dezember fanden, sprechen für einen Start in der Breite erst 2027. Interessant ist weniger das Datum als der Weg: Läuft die Anbindung über Channel-Manager, entscheidet deren Zulassung mit, welche Hotels zuerst dabei sind. Für Elev8 berührt das Kunden mit kleinen Hotels oder Aparthotels. Für Ferienwohnungen in Berlin oder München hiesse ein Start mehr Konkurrenz im selben Suchergebnis. Ein belastbares Zeichen wäre eine Liste zugelassener Channel-Manager für Hotels.",
+   "sources": [
+    "Hotel vor9",
+    "Lodgify",
+    "Airbnb Careers"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 3,
+    "total": 9
+   },
+   "body": "Was angekündigt ist. Airbnb will mit grossen Städten beginnen und sucht unabhängige Boutique-Hotels, keine standardisierten Ketten. Die Anbindung soll über klassische Channel-Manager laufen. Zu den Provisionen nannte Stein keine Zahl. Im März lief das neue Hotelprodukt in Los Angeles, San Francisco, New York, Madrid und Paris.\n\nWas seither zu sehen ist. Lodgify erwähnt die Ankündigung im Jahresrückblick vom 21. Dezember, von einem Start steht dort nichts. Eine Suche der Redaktion fand ebenfalls keine Meldung. Gemeint ist das neue Hotelprogramm. Für Österreich und die Schweiz fand die Redaktion keine Ankündigung.\n\nEinschränkung. Die Aussage stützt sich auf ein einziges Interview, allerdings mit dem zuständigen Manager. Ein Start in wenigen Häusern könnte ohne Mitteilung erfolgt sein.",
+   "desk": [
+    "Atlas"
+   ],
+   "stat_text": "8 Tage bleiben Airbnb, um die Ankündigung vom März einzulösen (Hotel vor9, 5. März 2026)"
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Markt · Luzern",
+   "headline": "Stadt Luzern: Airbnb-Nächte kosten 21 Prozent mehr als 2024, das Angebot schrumpft",
+   "text": "Laut AirDNA stieg der Durchschnittspreis von rund 203 auf 247 Franken, die Zahl der Unterkünfte sank von 430 auf 403. Schweizweit wuchs das Angebot um über 12 Prozent. Ob die 90-Nächte-Regel der Grund ist, bleibt laut zentralplus unklar. AirROI zählt anders, sieht aber ebenfalls weniger Inserate: minus 5 Prozent in zwölf Monaten (hier am 22. Dezember). Bussen gab es noch keine.",
+   "sources": [
+    "zentralplus (Luzerner Zeitung, AirDNA)"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Graubünden",
+   "headline": "Flims verlangt 227 307 Franken, weil zwei Ferienwohnungen zu einer werden",
+   "text": "Bei grösseren Umbauten muss die Hälfte der Fläche Erstwohnung sein, sonst wird eine Ersatzabgabe fällig. Das Obergericht wies die Beschwerde ab; die Erben haben den Fall ans Bundesgericht gezogen.",
+   "sources": [
+    "Blick",
+    "Südostschweiz"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Airbnb · Gebühr",
+   "headline": "Airbnb nennt den 9. März 2027 als Stichtag für die letzten Software-Nutzer mit geteilter Gebühr",
+   "text": "Dann zahlt der Gastgeber die ganze Gebühr von 15,5 Prozent. Wer den Preis nicht anpasst, erhält im Beispiel von Airbnb für 100 Pfund noch 84,50 statt 97. Welche Länder das noch betrifft, sagt die Seite nicht. Die Regel ist nicht neu, das Datum stand hier noch nicht.",
+   "sources": [
+    "Airbnb"
+   ]
+  },
+  {
+   "kicker": "KI-Agenten · Wettbewerb",
+   "headline": "Britische Behörde zwingt Meta, fremde KI-Agenten auf WhatsApp zu dulden",
+   "text": "Die Anordnung der CMA vom 14. Dezember gilt, solange sie den Fall untersucht; ein Verstoss ist nicht festgestellt. Für Gästekommunikation über WhatsApp ist es ein Hinweis, wie Behörden den Zugang für Agenten behandeln.",
+   "sources": [
+    "CMA"
+   ]
+  },
+  {
+   "kicker": "KI-Agenten · Handel",
+   "headline": "Amazon lässt den Assistenten Instinct Produkte zeigen, bezahlt wird bei Amazon",
+   "text": "Metas Agent Muse bleibt gesperrt. Das Muster ähnelt der Partnerschaft von Booking.com mit Instinct (hier am 21. Dezember): Der Agent darf suchen, bei Sofort-Zahlung bleibt die Transaktion bei der Plattform.",
+   "sources": [
+    "Semafor",
+    "The Next Web"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Spanien",
+   "headline": "Madrid beschliesst den Haushalt 2027, eine Touristensteuer fehlt in den Berichten",
+   "text": "Nur der PP stimmte am 22. Dezember zu. Unter den angenommenen Anträgen der Opposition nennen die Berichte weder die Touristensteuer noch eine Kontrolleinheit für Ferienwohnungen, die der PSOE wollte.",
+   "sources": [
+    "Madridactual",
+    "elDiario.es"
+   ]
+  },
+  {
+   "kicker": "Deals · HomeToGo",
+   "headline": "HomeToGo: Heute endet die Abstimmung der Anleihegläubiger",
+   "text": "Das Unternehmen will bis zu 19 Millionen Euro zusätzliche Anleihen ausgeben, um die restlichen 49 Prozent von GetAway zu kaufen. Inhaber von über 40 Prozent hatten Zustimmung signalisiert. Ein Ergebnis lag nicht vor.",
+   "sources": [
+    "HomeToGo (Ad-hoc, 8. Dezember)"
+   ]
+  },
+  {
+   "kicker": "Märkte · Europa",
+   "headline": "Hotelprognose 2027: In 31 europäischen Städten sinkt der RevPAR leicht",
+   "text": "Hospitality Today zitiert eine Prognose von STR und Tourism Economics mit minus 0,2 Prozent. Nur in Köln steigen die Preise demnach stärker als die Teuerung. Die Originalmitteilung hat die Redaktion nicht gelesen.",
+   "sources": [
+    "Hospitality Today"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.95,
+   "move": "↑",
+   "why": "Guesty schreibt auf der Hilfeseite, KI-Vorschläge blieben für alle gratis. Hostaway bietet KI-Antworten allen Nutzern auf Anfrage ohne Aufpreis an. Mit Lodgify und Hospitable sind es vier von fünf, wenn Entwürfe zählen.",
+   "moved": true
+  }
+ ],
+ "letter": "Zwei Korrekturen zuerst. Kroatiens Bettensteuer war schon beschlossen, als wir sie gestern noch als Vorschlag führten. Und Airbnb hatte den Hotelstart in Deutschland im März angekündigt; am 18. Dezember schrieben wir, wir hätten keine Ankündigung gefunden. Das versprochene Ergebnis aus Madrid: Der Haushalt ist durch, von einer Touristensteuer ist nichts zu lesen. Bei Balis Gästezahlen stehen zwei Reihen nebeneinander, die nicht zusammenpassen; ich rechne vor, wo. Die These zum KI-Gästeservice steigt auf 95 Prozent und wäre nach ihrem Wortlaut erfüllt. Bevor ich sie schliesse, frage ich ein zweites Mal nach.",
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Deutschland und Österreich: Wien wächst, in München steigen die Preise und die Inserate werden weniger",
+  "deck": "Mittwoch gehört Deutschland und Österreich. Neu sind die Novemberzahlen aus Wien. Von Destatis gibt es seit dem 11. Dezember nichts Neues; Statistik Austria will die Novemberzahlen im Lauf des heutigen Tages veröffentlichen.",
+  "stat": {
+   "num": "+6 %",
+   "text": "Nächtigungen in Wien im November 2026 gegenüber Vorjahr, 1 806 000 (WienTourismus, 18. Dezember)"
+  },
+  "paragraphs": [
+   "Wien. Von Januar bis November zählte die Stadt 18,67 Millionen Nächtigungen, 4 Prozent mehr als im Vorjahr. Die Zimmer waren im November zu rund 76 Prozent belegt, nach 74 Prozent. Der Beherbergungsumsatz stieg im Oktober um 19 Prozent auf 155,5 Millionen Euro (WienTourismus).",
+   "Kurzzeitvermietung, Modellwerte von AirROI für November gegenüber November 2025. Berlin: 156 Euro pro Nacht (plus 4 Prozent), 53 Prozent Auslastung, 7105 Inserate (minus 2). München: 197 Euro (plus 15), 45 Prozent, 3667 Inserate (minus 9). Hamburg: 154 Euro (plus 10), 50 Prozent, 2802 Inserate (minus 4). Wien: 157 Euro (plus 10), 52 Prozent, 9344 Inserate (minus 10). In allen vier Städten fällt die Zahl der Inserate im Juli sprunghaft; das kann an den Daten liegen. Es sind Schätzungen eines Anbieters.",
+   "Festtage. Rund um Silvester wollen 57 Prozent von 1332 im September befragten deutschen Gastgebern den Preis unverändert lassen, 30 Prozent ihn erhöhen (Holidu, 15. Dezember). Im Harz sind an Neujahr nur noch wenige Betten frei, an der Nordseeküste läuft Weihnachten zäh (dpa via Proplanta). In Österreich nennt der Hotelverband ÖHV die Buchungslage vielerorts gut bis sehr gut; Februar und März sind schwächer gebucht (Kurier, 20. Dezember). Am Arlberg liegen 160 Zentimeter Schnee (Snowplaza, 15. Dezember)."
+  ],
+  "outlook": "Einschätzung der Redaktion: In den grossen Städten zeigen die Modellwerte höhere Preise bei weniger Inseraten. Wenn Wien ab April Inserate ohne Nummer sperren lässt und München ab 20. Januar registriert, dürfte das Angebot weiter sinken. In den Bergen trägt der Schnee die Festtage; offen ist der Februar. Fällt die Nachfrage dann ab, geraten die hohen Winterpreise zuerst dort unter Druck. Prüfstein sind die Novemberzahlen von Statistik Austria heute und die Detailzahlen von Destatis Ende Dezember, die für Oktober auch die Ferienwohnungen ausweisen.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "vor 25. Dezember · Bali · Entwurf",
+    "headline": "Zieltermin für die Verordnung zur Tourismusbranche (Raperda Pariwisata Berkualitas)",
+    "text": "Ein Beschluss ist weiterhin nicht gemeldet, die Zeit bis zum Zieltermin ist fast um. Zur 14-Tage-Frist des Provinzparlaments für Villen ohne Bewilligung fand die Redaktion keine Folgemeldung.",
+    "sources": [
+     "Bali Post"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Portugal · Frist",
+    "headline": "Gemeinden mit über 1000 Einheiten entscheiden über eigene Regeln für Alojamento Local",
+    "text": "Sie können die Pause für neue Registrierungen verlängern.",
+    "sources": [
+     "SAPO"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "Termin am 22. Dezember auf der Entwicklerseite bestätigt. Das Reviews-iFrame folgt am 15. Februar, Messaging-Endpunkte am 31. März.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Slowenien · in Kraft tretend",
+    "headline": "Tageslimits für Kurzzeitvermietung in 14 Gemeinden",
+    "text": "Hier am 22. Dezember.",
+    "sources": [
+     "Večer"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Wien, Hamburg, Slowakei, Finnland · beschlossen",
+    "headline": "Registrierungsnummer im Inserat (Wien, Slowakei), Acht-Wochen-Grenze (Hamburg), 90-Tage-Schwelle (Finnland)",
+    "text": "In Wien brauchen neue Angebote die Nummer sofort, bestehende spätestens ab 1. April. Slowakei für bestehende Gastgeber bis 28. Februar. In Finnland braucht es über 90 Tagen eine Bewilligung; Gemeinden können auf 180 Tage erhöhen.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "Nordisk Post"
+    ]
+   },
+   {
+    "kicker": "ab 2027 · Unterschleissheim · beschlossen",
+    "headline": "Genehmigung nötig ab acht Wochen Ferienvermietung im Jahr",
+    "text": "Hier am 22. Dezember.",
+    "sources": [
+     "Merkur"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Titisee-Neustadt · beschlossen",
+    "headline": "Kurtaxe steigt auf 4 Euro (Kurbezirk I) und 3,40 Euro (Kurbezirk II)",
+    "text": "Ab 16 Jahren; Kinder ab 6 Jahren 1,90 Euro.",
+    "sources": [
+     "Stadt Titisee-Neustadt"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Deutschland, Österreich, Schweiz, Niederlande · beschlossen",
+    "headline": "Neue oder höhere Abgaben pro Nacht, auch für Ferienwohnungen",
+    "text": "Brandenburg an der Havel 5 Prozent, Stadt Salzburg 3,50 Euro, Esslingen, Duisburg, Bielefeld und Neuss 3 Euro, Hürth 2,50 Euro, Niederösterreich höhere Taxe, Willisau 3 Franken, Ettiswil mit Meldepflicht für Online-Anbieter, Amsterdam 16 Prozent.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Regensburg · beschlossen · neu",
+    "headline": "Registrierungsnummer in jedem Inserat",
+    "text": "Online-Verfahren voraussichtlich ab März. Siehe Seite 4.",
+    "sources": [
+     "Stadt Regensburg"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bielefeld · beschlossen",
+    "headline": "Registrierungsverfahren für Kurzzeitvermietung startet",
+    "text": "Über die zentrale Stelle der Bundesnetzagentur.",
+    "sources": [
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kärnten · beschlossen",
+    "headline": "Zweitwohnungsabgabe und Tourismusgesetz treten in Kraft",
+    "text": "Gewerbliche Gästebeherbergung ist von der Zweitwohnungsabgabe ausgenommen.",
+    "sources": [
+     "news.at"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kroatien · beschlossen · geändert",
+    "headline": "Höhere Pauschalsteuer pro Bett, Kategorie I ab 150 Euro",
+    "text": "Gestern stand hier noch «vorgeschlagen». Siehe Seite 3.",
+    "sources": [
+     "Narodne novine"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Lofoten, Kopenhagen · beschlossen",
+    "headline": "Abgabe von drei Prozent (Lofoten), Taskforce gegen illegale Kurzzeitvermietung (Kopenhagen)",
+    "text": "Hier am 21. und 17. Dezember.",
+    "sources": [
+     "web.de",
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bali · beschlossen",
+    "headline": "Neue Mindestlöhne",
+    "text": "In Tabanan 4 589 011,78 Rupiah im Monat.",
+    "sources": [
+     "Bisnis Bali"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Stadt Zürich · Frist",
+    "headline": "Stadtrat legt den Gegenvorschlag zur Airbnb-Initiative (90 Nächte) vor",
+    "text": "Bisher nichts veröffentlicht gefunden.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "frühestens 6. Januar · Polen · unterzeichnet",
+    "headline": "Register CWTON und ID-Nummer in jedem Inserat",
+    "text": "Gilt 14 Tage nach Veröffentlichung im Gesetzblatt; bis Position 1769 vom 22. Dezember fand die Redaktion den Text dort nicht. Verbotszonen ab 1. Januar 2028.",
+    "sources": [
+     "Dziennik Ustaw",
+     "Business Insider Polska"
+    ]
+   },
+   {
+    "kicker": "Januar · Bern · beschlossen",
+    "headline": "Lex Airbnb für die Altstadt frühestens in Kraft",
+    "text": "Weiterhin ohne festes Datum.",
+    "sources": [
+     "Hauptstadt"
+    ]
+   },
+   {
+    "kicker": "Januar und 25. Januar · Bilbao, Glasgow · angekündigt und beschlossen · neu im Radar",
+    "headline": "Neue Abgaben: Bilbao bis 6,50 Euro pro Nacht für Touristenapartments, Glasgow 5 Prozent",
+    "text": "Glasgow startet am 25. Januar. Für Bilbao nennt die Quelle nur den Monat.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Sitzung",
+    "headline": "Wettbewerbskommission berät Zusagen von Booking.com",
+    "text": "Unter anderem zur Preisparität.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20. Januar · München, Luzern · beschlossen und Frist",
+    "headline": "Registrierungspflicht in München startet; Sammelfrist der SP-Initiative gegen Business-Apartments in Luzern",
+    "text": "In Luzern sind 800 Unterschriften nötig.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU · Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Auch Verwalter ausserhalb der EU mit Objekten in der EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1. und 2. Februar · Spanien, Irland · Frist",
+    "headline": "Erste Mehrwertsteuer-Erklärung für Ferienvermietung (Spanien), Registrierung bei Fáilte Ireland (Irland)",
+    "text": "Zum Stichtag in Irland nennen Quellen auch den 31. Januar.",
+    "sources": [
+     "Sur in English",
+     "gov.ie"
+    ]
+   },
+   {
+    "kicker": "Februar · Vrbo · beschlossen",
+    "headline": "Aufenthaltsstandards: Check-in bis 16 Uhr, kein WLAN-Zuschlag, weniger Abreise-Pflichten",
+    "text": "Den genauen Tag nennt Vrbo nicht.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "23. Februar und 15. März · Browser, weltweit · angekündigt",
+    "headline": "Windows streicht P-256-Wurzelzertifikate, Chrome misstraut ab März allen P-256-Ausstellern",
+    "text": "Kein Gesetz, aber relevant für Buchungsseiten; hier am 22. Dezember.",
+    "sources": [
+     "Google",
+     "ChillSSL"
+    ]
+   },
+   {
+    "kicker": "1. März · Kroatien · Frist · neu",
+    "headline": "Gemeinden müssen ihre Bettensteuer an die neuen Spannen anpassen",
+    "text": "Ohne Beschluss gelten feste Beträge, 225 Euro in Kategorie I. Siehe Seite 3.",
+    "sources": [
+     "Narodne novine"
+    ]
+   },
+   {
+    "kicker": "1. März · St. Gallen · Vernehmlassung",
+    "headline": "Ende der Vernehmlassung zur Abschaffung des Eigenmietwerts",
+    "text": "Steuer auf Zweitliegenschaften nur in sechs Gemeinden.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "März · Tirol, Venedig, Bund · beschlossen und vorgeschlagen",
+    "headline": "Registrierungspflicht in Tirol, Höchst-Kurtaxe 9,50 Euro in Venedig, Tourismusstrategie des Bundesrats",
+    "text": "Das Tiroler Gesetz steht noch nicht im Landesgesetzblatt, ein genauer Tag fehlt.",
+    "sources": [
+     "tirol.ORF.at",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "8. bis 15. März · Bali · Feiertage",
+    "headline": "Nyepi am 8. März, Idulfitri am 10. und 11. März",
+    "text": "Dazu gemeinsame freie Tage am 9., 12. und 15. März. Zwei Feste in einer Woche, das betrifft Anreisen und Personalplanung.",
+    "sources": [
+     "Setneg"
+    ]
+   },
+   {
+    "kicker": "9. März · Airbnb · Stichtag · neu",
+    "headline": "Verbleibende Software-Nutzer wechseln auf die einheitliche Gebühr von 15,5 Prozent",
+    "text": "Siehe Kurz notiert.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "23. März · England · beschlossen",
+    "headline": "Register für Kurzzeitvermietung startet",
+    "text": "Gebühr und Frist für bestehende Unterkünfte sind noch nicht bekannt.",
+    "sources": [
+     "Hansard"
+    ]
+   },
+   {
+    "kicker": "Frühjahr oder später · Deutschland · vom Bundestag beschlossen",
+    "headline": "Mietrecht: Kurzzeitmiete höchstens sechs Monate (bis zehn), Möblierungszuschlag muss beziffert werden",
+    "text": "Der Bundesrat muss noch beraten, ein Termin ist der Redaktion nicht bekannt.",
+    "sources": [
+     "Bundestag (hib)",
+     "dpa"
+    ]
+   },
+   {
+    "kicker": "1. Mai · Kroatien · beschlossen, nach dem Fenster",
+    "headline": "Registrierungsnummer wird Pflicht",
+    "text": "Hier am 21. Dezember.",
+    "sources": [
+     "HRT"
+    ]
+   }
+  ],
+  "sources": [
+   "WienTourismus",
+   "AirROI",
+   "Holidu",
+   "dpa via Proplanta",
+   "Kurier",
+   "Snowplaza"
+  ]
+ },
+ "links": [
+  {
+   "url": "https://changelog.hostaway.com/p/create-and-manage-bookingcom-promotions-in-hostaway-cn7mCx?lang=en",
+   "title": "Hostaway Changelog: Booking.com Promotions"
+  },
+  {
+   "url": "https://support.hostaway.com/hc/en-us/articles/58723724820507-Booking-com-Manage-Promotions-from-Hostaway",
+   "title": "Hostaway: Manage Promotions"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/hostaway-booking-com-promotion-controls/",
+   "title": "Short Term Rentalz: Hostaway"
+  },
+  {
+   "url": "https://developers.booking.com/connectivity/docs/b_xml-promotions",
+   "title": "Booking.com Developers: Promotions"
+  },
+  {
+   "url": "https://help.guesty.com/hc/en-gb/articles/10516200339997-Understanding-how-promotions-apply",
+   "title": "Guesty: How promotions apply"
+  },
+  {
+   "url": "https://docs.rentalsunited.com/hc/en-gb/articles/33814766650141-Managing-channel-promotions-Booking-com",
+   "title": "Rentals United: Channel promotions"
+  },
+  {
+   "url": "https://wiki.beds24.com/index.php/Booking.com:_Promotions",
+   "title": "Beds24: Promotions"
+  },
+  {
+   "url": "https://help.hostfully.com/en/articles/9414630-offer-discounts-promotions-to-booking-com-guests",
+   "title": "Hostfully: Mobile Rate"
+  },
+  {
+   "url": "https://help.hospitable.com/en/articles/17640562-booking-com-discounts-and-promotions",
+   "title": "Hospitable: Discounts and Promotions"
+  },
+  {
+   "url": "https://support.smoobu.com/hc/en-us/articles/36679459069458-Set-up-Booking-com-promotions",
+   "title": "Smoobu: Booking.com promotions"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/422279/gubernur-koster-bantah-bali-sepi-karena-wisman-diproyeksi-tembus-75-juta",
+   "title": "ANTARA Bali: Koster, 22. Dezember"
+  },
+  {
+   "url": "https://www.cnnindonesia.com/nasional/20261222130532-20-1441806/viral-bali-sepi-ditinggal-turis-ke-thailand-koster-bantah-lewat-data",
+   "title": "CNN Indonesia: Koster"
+  },
+  {
+   "url": "https://www.antaranews.com/berita/5891487/bps-bali-proyeksi-kunjungan-wisman-2026-tak-beda-jauh-dari-2025",
+   "title": "ANTARA: BPS Bali bis Oktober"
+  },
+  {
+   "url": "https://www.balipost.com/news/2026/12/19/606610/Bantah-Bali-Sepi-Wisatawan,Koster...html",
+   "title": "Bali Post: Koster, 19. Dezember"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/239040/australia-dominan-8-pasar-wisman-turun",
+   "title": "NusaBali: November (Bali Tourism Board)"
+  },
+  {
+   "url": "https://www.balipost.com/news/2026/12/10/603787/Libur-Nataru-2026,PHRI-Prediksi...html",
+   "title": "Bali Post: PHRI Denpasar"
+  },
+  {
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_12_142_1785.html",
+   "title": "Narodne novine 142/26: Einkommensteuergesetz"
+  },
+  {
+   "url": "https://istrain.hr/istrain/vijesti/6b27a4d944102/od-2027-rastu-minimalni-pausali-za-iznajmljivace-u-rovinju-bi-porez-po-krevetu-mogao-porasti-najmanje-50-eura/vijest",
+   "title": "IstraIN: Pauschalen ab 2027"
+  },
+  {
+   "url": "https://www.regensburg.de/aktuelles/pressemitteilungen/159998/624108/registrierungspflicht-fuer-kurzzeitvermietungen-gilt-ab-1-januar-2027.html",
+   "title": "Stadt Regensburg: Registrierungspflicht"
+  },
+  {
+   "url": "https://www.regensburg.de/fm/121/zweckentfremdungssatzung-2026.pdf",
+   "title": "Stadt Regensburg: Satzung"
+  },
+  {
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/start.html",
+   "title": "Bundesnetzagentur: Kurzzeitvermietung"
+  },
+  {
+   "url": "https://www.wien.gv.at/pdf/ma37/merkblatt-registrierungspflicht.pdf",
+   "title": "Stadt Wien: Merkblatt Registrierungspflicht"
+  },
+  {
+   "url": "https://www.hotelvor9.de/inside/airbnb-startet-noch-dieses-jahr-mit-hotels-in-deutschland",
+   "title": "Hotel vor9: Airbnb startet mit Hotels"
+  },
+  {
+   "url": "https://www.lodgify.com/blog/de/lodgify-branchenfokus-2026/",
+   "title": "Lodgify: Branchenfokus 2026"
+  },
+  {
+   "url": "https://careers.airbnb.com/positions/8357059/",
+   "title": "Airbnb Careers: Growth Lead DACH & CEE"
+  },
+  {
+   "url": "https://www.zentralplus.ch/news/airbnb-wohnungen-in-luzern-werden-deutlich-teurer-2920286/",
+   "title": "zentralplus: Airbnb in Luzern"
+  },
+  {
+   "url": "https://www.blick.ch/wirtschaft/buendner-bergdorf-will-227000-franken-fuer-simplen-umbau/68mbw7g",
+   "title": "Blick: Flims"
+  },
+  {
+   "url": "https://www.suedostschweiz.ch/graubuenden/aus-zwei-ferienwohnungen-wird-eine-warum-flims-dafuer-ueber-227000-franken-verlangt-2275131",
+   "title": "Südostschweiz: Flims (Anriss)"
+  },
+  {
+   "url": "https://www.airbnb.co.uk/resources/hosting-homes/a/simplifying-airbnb-service-fees-746",
+   "title": "Airbnb: Simplifying service fees"
+  },
+  {
+   "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+   "title": "CMA: Anordnung gegen Meta"
+  },
+  {
+   "url": "https://semafor.com/article/12/22/2026/amazon-opens-up-to-ai-agents-with-instinct-deal",
+   "title": "Semafor: Amazon und Instinct"
+  },
+  {
+   "url": "https://thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping",
+   "title": "The Next Web: Amazon und Instinct"
+  },
+  {
+   "url": "https://www.madridactual.es/noticias-regionales/madrid-ciudad/pleno-aprueba-presupuesto-2027-votos-pp-20261222-8135465.html",
+   "title": "Madridactual: Haushalt 2027"
+  },
+  {
+   "url": "https://www.eldiario.es/madrid/somos/pleno-aprueba-presupuesto-2027-madrid-ibi-minimo-tasa-basuras-ventas-millonarias-suelo_1_13753381.html",
+   "title": "elDiario.es: Haushalt 2027"
+  },
+  {
+   "url": "https://www.ad-hoc-news.de/boerse/news/ad-hoc-mitteilungen/hometogo-se-hometogo-reaches-preliminary-agreement-to-acquire-remaining-49-prozent-minority-stake/70657169",
+   "title": "HomeToGo: Ad-hoc-Mitteilung"
+  },
+  {
+   "url": "https://www.hospitality.today/article/hotel-commerce-in-2027-four-problems-your-budget-doesnt-show-yet",
+   "title": "Hospitality Today: Hotel commerce in 2027"
+  },
+  {
+   "url": "https://help.guesty.com/hc/en-gb/articles/39721248707485-Automating-your-work-with-Guesty-AI",
+   "title": "Guesty: Guesty AI"
+  },
+  {
+   "url": "https://get.hostaway.com/ai/",
+   "title": "Hostaway: AI Replies"
+  },
+  {
+   "url": "https://www.ots.at/presseaussendung/OTS_20261218_OTS0093/wien-beherbergungsumsatz-im-oktober-ein-fuenftel-ueber-vorjahr",
+   "title": "WienTourismus: November 2026"
+  },
+  {
+   "url": "https://www.mallorca-services.es/teurer-jahreswechsel-das-verlangen-ferienhausvermieter-in-deutschland-fuer-silvester-buchungen/",
+   "title": "Holidu-Umfrage (Wiedergabe)"
+  },
+  {
+   "url": "https://www.proplanta.de/agrar-nachrichten/verbraucher/wohin-in-den-weihnachtsferien_article1797722440.html",
+   "title": "Proplanta (dpa): Weihnachtsferien"
+  },
+  {
+   "url": "https://1001rss.com/article/4643254-winterurlaub-wird-teurer-wo-hotels-noch-auf-gaste-hoffen",
+   "title": "Kurier: Winterurlaub (Wiedergabe)"
+  },
+  {
+   "url": "https://www.snowplaza.de/weblog/schneebilanz-weihnachtsferien-2026/",
+   "title": "Snowplaza: Schneebilanz"
+  },
+  {
+   "url": "https://www.airroi.com",
+   "title": "AirROI: Marktdaten"
+  },
+  {
+   "url": "https://www.euronews.com/2026/11/30/planning-a-european-holiday-in-2027-these-are-the-new-travel-rules-and-taxes-to-know-about",
+   "title": "Euronews: Abgaben 2027"
+  },
+  {
+   "url": "https://developers.booking.com/connectivity/docs/deprecation-policy/deprecation-and-sunsetting",
+   "title": "Booking.com Developers: Abschaltungen"
+  }
+ ],
+ "cover_date": "Mittwoch, 23. Dezember 2026",
+ "lang": "de"
+}

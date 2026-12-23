@@ -1,0 +1,191 @@
+{
+ "kind": "issue",
+ "date": "2026-12-23",
+ "start": "2026-12-23T03:46:46Z",
+ "end": "2026-12-23T04:09Z",
+ "engine": "submodule (git submodule update --init)",
+ "engine_version": "v0.4.0",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "present",
+  "audio_extra": "present",
+  "seconds": 8,
+  "hook_ran": true
+ },
+ "environment_cached": true,
+ "headless_browser": "available; no source rescue noted",
+ "sync": {
+  "switched": {
+   "from": "claude/eager-volta-shqoui",
+   "to": "main"
+  },
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 32,
+  "ok": 32,
+  "failed": [],
+  "new_items": 501,
+  "undated_backlog_dropped": 386
+ },
+ "podcasts": {
+  "episodes": 0
+ },
+ "reporters": {
+  "Atlas": "Airbnb-Gebühr 9.3., Hotel vor9, Growth-Lead-Anzeige, Vrbo Sponsored Listings; Skift Teaser, Daily Mail nicht lesbar",
+  "Lex": "Luzern, Regensburg, BNetzA-Liste, Flims, Wien, Polen, Tirol",
+  "Stack": "Hostaway-Promotionen, Vergleich mit neun Anbietern; keine Deals, kein Pricing",
+  "Echo": "OpenAI-Preis bestätigt, CMA/Meta, Amazon/Instinct, Guesty- und Hostaway-KI",
+  "Tide": "AirROI vier Städte, Wien November, Festtage, Bali Koster gegen BPS; 9 Minuten",
+  "Compass": "Madrid, Kroatien beschlossen, HomeToGo, Glasgow/Bilbao, EU AHA"
+ },
+ "corroboration": {
+  "story1": "Booking.com-API-Dokumentation und Hilfeseiten der Konkurrenz; Hostaway-Start nur aus Hostaway-Material (STR ist Relay), Primärquelle",
+  "story2": "BPS via ANTARA, Bali Tourism Board via NusaBali, Bali Post 19.12.",
+  "story3": "Narodne novine (primär) und IstraIN",
+  "story4": "nur Stadt Regensburg (primär: Mitteilung, Satzung, Vorlage); Websuche ohne lokale Presse",
+  "story5": "ein Interview (primär), Lodgify wiederholt; Websuche ohne Startmeldung"
+ },
+ "patterns": "Vrbo (schon gedruckt), KI-Agenten-Zugang (in Kurz notiert), Kanaren (17.12. gedruckt)",
+ "candidates": [
+  {
+   "c": "Hostaway steuert drei Booking.com-Rabatte jetzt direkt, Guesty und Rentals United können mehr",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 10,
+   "result": "story 1"
+  },
+  {
+   "c": "Bali: Gouverneur Koster nennt 7,07 Millionen ausländische Gäste bis November, Statistikamt und Tourismusverband kommen zusammen auf rund 6,35 Millionen",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 3,
+   "total": 10,
+   "result": "story 2"
+  },
+  {
+   "c": "Kroatien hat die höhere Bettensteuer beschlossen: ab 1. Januar mindestens 150 Euro pro Bett in den stärksten Tourismusorten",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 9,
+   "result": "story 3"
+  },
+  {
+   "c": "Regensburg verlangt ab 1. Januar eine Registrierungsnummer, das Online-Verfahren kommt aber erst im März",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 9,
+   "result": "story 4"
+  },
+  {
+   "c": "Airbnb kündigte den Hotelstart in Deutschland für 2026 an, acht Tage vor Jahresende ist keine Startmeldung zu finden",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 3,
+   "total": 9,
+   "result": "story 5"
+  },
+  {
+   "c": "KI-Agenten: CMA gegen Meta, Amazon öffnet für Instinct",
+   "impact": 1,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 3,
+   "total": 10,
+   "result": "in brief (zwei Meldungen); höchstens eine Geschichte ausserhalb der Beats mit hoher Priorität, dieser Platz ging an Bali"
+  },
+  {
+   "c": "Luzern: Preise und Angebot (AirDNA)",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 0,
+   "depth": 3,
+   "total": 8,
+   "result": "in brief, ein Ursprung (Luzerner Zeitung/AirDNA)"
+  },
+  {
+   "c": "Flims Ersatzabgabe",
+   "impact": 1,
+   "novelty": 3,
+   "origins": 1,
+   "depth": 1,
+   "total": 6,
+   "result": "in brief"
+  },
+  {
+   "c": "Airbnb nennt den 9. März 2027 als Stichtag für die letzten Software-Nutzer mit geteilter Gebühr",
+   "result": "in brief"
+  },
+  {
+   "c": "Madrid beschliesst den Haushalt 2027, eine Touristensteuer fehlt in den Berichten",
+   "result": "in brief"
+  },
+  {
+   "c": "HomeToGo: Heute endet die Abstimmung der Anleihegläubiger",
+   "result": "in brief"
+  },
+  {
+   "c": "Hotelprognose 2027: In 31 europäischen Städten sinkt der RevPAR leicht",
+   "result": "in brief"
+  }
+ ],
+ "dossiers": {
+  "story1": "product:hostaway-bookingcom-promotions, company:hostaway",
+  "story2": "topic:bali-foreign-arrivals-2026, person:wayan-koster",
+  "story3": "policy:hr-pauschalsteuer-bett-2027",
+  "story4": "policy:regensburg-..., policy:nuernberg-...",
+  "story5": "project:airbnb-hotels, signal"
+ },
+ "desk_check": "Proof: 18 Befunde, alle übernommen (u.a. Kroatien Nächte statt Gäste, Titisee-Satz, Titel Bali, Vrbo nur angekündigt, Instinct nur Sofort-Zahlung, Holidu-Umfrage vom September)",
+ "rival_read": "Contra: Nettopreis ohne Genius und Extranet-Aktionen wäre irreführend; My read entsprechend eingeschränkt. Schlagzeile unverändert, kein zweiter Desk Check",
+ "translation": "Lingua, bilingual.py ok",
+ "grounding_refusals": [
+  "Tide: ein Zitat korrigiert"
+ ],
+ "rules_counted": 7,
+ "rules_added": [
+  "Radar-Stand «vorgeschlagen» im Amtsblatt nachprüfen"
+ ],
+ "corrections": [
+  "Kroatien Bettensteuer war beschlossen",
+  "Airbnb-Ankündigung Hotels Deutschland vom März am 18.12. übersehen"
+ ],
+ "theses": "KI-Gästeservice wird Standard 0.85 -> 0.95; Auflösung wartet auf Antwort (Frage zum zweiten Mal gestellt); übrige unverändert",
+ "signals": {
+  "published": 0,
+  "checked": "growth-lead und hotels-dach: offen, keine Bestätigung"
+ },
+ "publish": {
+  "tool": "claude-artifacts publish_files",
+  "version": "1797998937-6e5a",
+  "note": "doctype vorangestellt"
+ },
+ "audio_retention": "9 docs, none older than 14 days",
+ "problems": [
+  "rentalscaleup.com, dailymail, Travelbook, RRI nicht lesbar",
+  "ANTARA verbietet laut Seitenhinweis automatisches Crawling und KI-Indexierung ohne schriftliche Erlaubnis; antara-bali ist aktive Quelle, Entscheid des Lesers nötig"
+ ],
+ "engine_issues": [
+  {
+   "issue": "site.py template issue output does not start with <!DOCTYPE html>; publish_files refuses it as text/plain",
+   "seen_on": "v0.4.0"
+  }
+ ],
+ "do_differently": "Compass: Amtsblätter zuerst. Statistik Austria November (angekündigt für 23.12.) morgen nachlesen.",
+ "audio": null,
+ "website": "pending"
+}
