@@ -1,0 +1,797 @@
+{
+ "number": 32,
+ "date": "2026-12-24",
+ "stories": [
+  {
+   "kicker": "Regulierung · EU · KI im Gästeservice",
+   "headline": "Hostaway weist in der EU auf KI-Antworten hin, aber nicht bei Airbnb, Booking.com und Vrbo",
+   "deck": "Seit dem 2. August müssen Menschen in der EU erfahren, wenn sie direkt mit einer KI schreiben. Hostaway hat den Hinweis für EU-Inserate fest eingeschaltet, nimmt aber Nachrichten über die Buchungsportale aus. Die Leitlinien der EU-Kommission nennen in den gelesenen Stellen keine solche Ausnahme.",
+   "stat": {
+    "num": "15 Mio. €",
+    "text": "oder 3 Prozent des weltweiten Jahresumsatzes beträgt die Höchstbusse; für kleinere Firmen gilt Verhältnismässigkeit (EU-Kommission, FAQ vom 24. Juli 2026)"
+   },
+   "paragraphs": [
+    "Was gilt. Artikel 50 des AI Act verlangt den Hinweis ab Beginn der ersten Interaktion, ausser die KI ist offensichtlich. Der Aufschub bis 2. Dezember betraf nur die maschinenlesbare Markierung von KI-Inhalten bei älteren Systemen. Nach den Leitlinien vom 12. November zählen auch E-Mail und Telefon. Ein einziger, deutlicher Hinweis vor der ersten Interaktion genügt meist. Einfache Regelantworten ohne KI fallen nicht darunter.",
+    "Entwurf oder Autopilot. Prüft ein Mensch die Antwort richtig und sendet sie selbst, braucht es keinen Hinweis. Die blosse Möglichkeit einzugreifen reicht dafür aber nicht: Sie darf nicht dazu dienen, die Pflicht zu umgehen. Verantwortlich ist der Anbieter des Systems, also wer es unter eigenem Namen auf den Markt bringt. Ob ein Verwalter zum Anbieter wird, der einen fremden Assistenten unter seiner eigenen Marke antworten lässt, beantworten die gelesenen Stellen nicht.",
+    "Was Hostaway tut. In der EU steht unter der ersten automatischen Antwort standardmässig «Some messages may be sent using AI», abschalten lässt sich das nicht. Es gilt für Direktbuchungen per E-Mail, SMS und WhatsApp. Bei Airbnb, Booking.com und Vrbo fehlt der Hinweis. Begründung: Hostaway kontrolliere dort die Nachrichten an Gäste nicht (Hilfeseite, 18. Dezember).",
+    "Was andere tun. Bei Conduit ist der Hinweis vorhanden, aber ab Werk ausgeschaltet. Aeve schaltet ihn für Kunden mit angegebenem EU-Land automatisch ein. Guesty sagt Hinweise zu, wo das Recht sie verlangt, beschreibt in seinen KI-Regeln aber keine Funktion dafür. Bei Lodgify und Smoobu fand die Redaktion in den Hilfeseiten nichts, bei Hospitable, Hostfully und Hosthub liessen sich diese nicht durchsuchen. Das heisst nicht, dass es dort keinen Hinweis gibt."
+   ],
+   "from_memory": "Am 22. und 23. Dezember verglichen wir KI-Entwürfe bei Lodgify, Hospitable, Guesty und Hostaway. Solche Entwürfe fallen nach den Leitlinien nicht unter die Hinweispflicht, wenn ein Mensch sie richtig prüft und selbst sendet. Betroffen ist erst der Schritt zur automatischen Antwort.",
+   "my_read": "Die Lücke liegt in den Postfächern der Portale; wie viele Nachrichten dort laufen, ist nicht belegt. Hostaways Begründung überzeugt nur halb, denn den Text verfasst und verschickt weiterhin die KI des PMS. Eine Aufsicht könnte das anders sehen als Hostaway; ein Entscheid dazu ist der Redaktion nicht bekannt. Für Elev8 trennt die Regel zwei Produkte: Der Entwurf mit echter Freigabe braucht keinen Hinweis, der Autopilot schon, und als Anbieter unter eigenem Namen stünde Elev8 selbst in der Pflicht. Ganz frei ist auch der Entwurf nicht: Die zweite Pflicht aus Artikel 50, KI-Texte maschinenlesbar zu markieren, nennt in den Leitlinien keine Ausnahme für menschliche Freigabe. Eine Freigabe, die nur ein Klick auf «alle senden» ist, wäre ein schwaches Argument. Das ist eine Einschätzung, keine Rechtsberatung.",
+   "sources": [
+    "EU-Kommission",
+    "EUR-Lex",
+    "Hostaway",
+    "Short Term Rentalz",
+    "Conduit",
+    "Aeve",
+    "Guesty"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 3,
+    "total": 11
+   },
+   "body": "Was gilt. Artikel 50 des AI Act verlangt den Hinweis ab Beginn der ersten Interaktion, ausser die KI ist offensichtlich. Der Aufschub bis 2. Dezember betraf nur die maschinenlesbare Markierung von KI-Inhalten bei älteren Systemen. Nach den Leitlinien vom 12. November zählen auch E-Mail und Telefon. Ein einziger, deutlicher Hinweis vor der ersten Interaktion genügt meist. Einfache Regelantworten ohne KI fallen nicht darunter.\n\nEntwurf oder Autopilot. Prüft ein Mensch die Antwort richtig und sendet sie selbst, braucht es keinen Hinweis. Die blosse Möglichkeit einzugreifen reicht dafür aber nicht: Sie darf nicht dazu dienen, die Pflicht zu umgehen. Verantwortlich ist der Anbieter des Systems, also wer es unter eigenem Namen auf den Markt bringt. Ob ein Verwalter zum Anbieter wird, der einen fremden Assistenten unter seiner eigenen Marke antworten lässt, beantworten die gelesenen Stellen nicht.\n\nWas Hostaway tut. In der EU steht unter der ersten automatischen Antwort standardmässig «Some messages may be sent using AI», abschalten lässt sich das nicht. Es gilt für Direktbuchungen per E-Mail, SMS und WhatsApp. Bei Airbnb, Booking.com und Vrbo fehlt der Hinweis. Begründung: Hostaway kontrolliere dort die Nachrichten an Gäste nicht (Hilfeseite, 18. Dezember).\n\nWas andere tun. Bei Conduit ist der Hinweis vorhanden, aber ab Werk ausgeschaltet. Aeve schaltet ihn für Kunden mit angegebenem EU-Land automatisch ein. Guesty sagt Hinweise zu, wo das Recht sie verlangt, beschreibt in seinen KI-Regeln aber keine Funktion dafür. Bei Lodgify und Smoobu fand die Redaktion in den Hilfeseiten nichts, bei Hospitable, Hostfully und Hosthub liessen sich diese nicht durchsuchen. Das heisst nicht, dass es dort keinen Hinweis gibt.",
+   "desk": [
+    "Echo"
+   ],
+   "stat_text": "15 Mio. € oder 3 Prozent des weltweiten Jahresumsatzes beträgt die Höchstbusse; für kleinere Firmen gilt Verhältnismässigkeit (EU-Kommission, FAQ vom 24. Juli 2026)"
+  },
+  {
+   "kicker": "Regulierung · Deutschland · Nordrhein-Westfalen",
+   "headline": "Nordrhein-Westfalen senkt die Grenze für Kurzzeitvermietung ab 1. Januar von 90 Tagen auf 56 Nächte",
+   "deck": "Der Landtag hat das Faires-Wohnen-Gesetz am 17. Dezember beschlossen. Wer mehr als 56 Nächte im Jahr an Gäste vermieten will, braucht eine Genehmigung. Nach dem Gesetzentwurf gilt das nur in Gemeinden mit eigener Zweckentfremdungssatzung.",
+   "stat": {
+    "num": "56 Nächte",
+    "text": "pro Kalenderjahr bleiben ohne Genehmigung erlaubt, bisher waren es 90 Tage (Bauministerium NRW via Mittelstandsmagazin NRW, Sat.1 NRW, 18. Dezember)"
+   },
+   "paragraphs": [
+    "Was beschlossen ist. Das Gesetz ersetzt das Wohnraumstärkungsgesetz von 2021 und tritt am 1. Januar in Kraft. Den beschlossenen Wortlaut hat die Redaktion nicht gefunden. Die folgenden Einzelheiten stammen aus dem Entwurf der Landesregierung vom 7. Juli (Drucksache 18/20438); der Landtag kann sie geändert haben.",
+    "Wo es gilt. Die Grenze steht im Teil für Gebiete mit einer Zweckentfremdungssatzung. Satzungen, die am 1. Januar schon bestehen, bleiben in Kraft. Eine Nummer, die Wohnraum-ID, ist nur dort Pflicht, wo die Satzung das ausdrücklich bestimmt. Sie soll automatisch und sofort erteilt werden. Registrierung und Genehmigung sind künftig zwei getrennte Verfahren: Wer eine Nummer hat, darf deshalb noch nicht länger als 56 Nächte vermieten.",
+    "Was droht. Die Gemeinde kann Plattformen anweisen, Inserate ohne gültige Nummer zu entfernen. Bussen reichen bis 500 000 Euro. Die Ausnahme für Studierende mit 180 Tagen entfällt. Die Regierung verweist auf ähnliche Fristen in Bayern, Brandenburg und Hamburg."
+   ],
+   "from_memory": "Am 18. Dezember schrieben wir hier noch, das geplante Gesetz «könnte» die Grenze senken. Da war es seit einem Tag beschlossen. Winterberg verlangt seit 1. Dezember in vielen Ortsteilen eine Genehmigung für Ferienwohnungen und ab 1. Mai 2027 die Wohnraum-ID in jedem Inserat (hier am 2. Dezember).",
+   "my_read": "Bayern, Hamburg und nun Nordrhein-Westfalen landen bei acht Wochen. Damit wird 56 in Deutschland zur wichtigsten Zahl für Software, die Nächte zählt. Heikel ist der Jahreswechsel: Wer in einer Stadt mit Satzung mit 90 Tagen geplant hat, hat womöglich schon Buchungen für 2027 im Kalender, die über der neuen Grenze liegen. Eine Übergangsregel für solche Buchungen steht im Entwurf nicht; seine Begründung hält eine für Vermieter mit Wohnraum-ID für nötig, der Paragraf dazu enthält keine. Für Elev8 zählt, dass die Regel an der Gemeinde hängt und nicht am Land; ein Schalter «NRW» wäre zu grob. Offen bleibt, ob Städte mit bestehender Satzung diese erst anpassen müssen.",
+   "sources": [
+    "Landtag NRW",
+    "Mittelstandsmagazin NRW",
+    "Sat.1 NRW"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 10
+   },
+   "body": "Was beschlossen ist. Das Gesetz ersetzt das Wohnraumstärkungsgesetz von 2021 und tritt am 1. Januar in Kraft. Den beschlossenen Wortlaut hat die Redaktion nicht gefunden. Die folgenden Einzelheiten stammen aus dem Entwurf der Landesregierung vom 7. Juli (Drucksache 18/20438); der Landtag kann sie geändert haben.\n\nWo es gilt. Die Grenze steht im Teil für Gebiete mit einer Zweckentfremdungssatzung. Satzungen, die am 1. Januar schon bestehen, bleiben in Kraft. Eine Nummer, die Wohnraum-ID, ist nur dort Pflicht, wo die Satzung das ausdrücklich bestimmt. Sie soll automatisch und sofort erteilt werden. Registrierung und Genehmigung sind künftig zwei getrennte Verfahren: Wer eine Nummer hat, darf deshalb noch nicht länger als 56 Nächte vermieten.\n\nWas droht. Die Gemeinde kann Plattformen anweisen, Inserate ohne gültige Nummer zu entfernen. Bussen reichen bis 500 000 Euro. Die Ausnahme für Studierende mit 180 Tagen entfällt. Die Regierung verweist auf ähnliche Fristen in Bayern, Brandenburg und Hamburg.",
+   "desk": [
+    "Lex"
+   ],
+   "stat_text": "56 Nächte pro Kalenderjahr bleiben ohne Genehmigung erlaubt, bisher waren es 90 Tage (Bauministerium NRW via Mittelstandsmagazin NRW, Sat.1 NRW, 18. Dezember)"
+  },
+  {
+   "kicker": "Plattformen · Hotels · Übernahme",
+   "headline": "IHG kauft Plum Guide und bringt 35 000 Ferienhäuser 2027 in die eigenen Buchungskanäle",
+   "deck": "Der Hotelkonzern hinter InterContinental und Holiday Inn gab die Übernahme gestern bekannt, ohne Preis. Mitglieder des Bonusprogramms sollen in den Häusern Punkte sammeln und einlösen können. Für Verwalter könnte ein neuer Vertriebsweg entstehen; Plum Guide hat bereits Schnittstellen zu mehreren PMS.",
+   "stat": {
+    "num": "35 000",
+    "text": "Häuser sind bei Plum Guide gelistet, die Mehrheit in Europa; im Schnitt bleiben Gäste 7 Nächte und reisen zu viert (IHG, 23. Dezember)"
+   },
+   "paragraphs": [
+    "Was IHG kauft. Plum Guide nimmt nach eigenen Angaben meist nur die besten 3 Prozent der geprüften Häuser auf. 88 Prozent des Umsatzes kommen aus Häusern mit zwei oder mehr Schlafzimmern. Als Beispiele nennt IHG die Toskana, die Cotswolds und Bali. IHG zählt über 160 Millionen Mitglieder im Bonusprogramm. Im Lauf von 2027 sollen Gäste die Häuser über IHG finden; Zeitpunkt und Vorteile für Mitglieder sind offen.",
+    "Wie es um die Firma steht. Bis Ende 2025 hatten sich Verluste von 61,7 Millionen Pfund angesammelt, 2025 war das Ergebnis fast ausgeglichen (Skift, nach britischen Registerunterlagen). Zwei Fonds des Investors Beringea haben ihre direkten Anteile in den sechs Monaten bis August um fast 90 Prozent abgewertet, wie Skift aus gerundeten Angaben ableitet. Insgesamt flossen laut PitchBook 60,4 Millionen Dollar in die Firma.",
+    "Wie Häuser hineinkommen. Plum Guide listet auf seiner Hilfeseite volle Direktanbindungen für Rentals United, SuperControl, BookingPal, NextPax, Avantio, Guesty, Smily und Hostaway. Dazu kommen einfachere Anbindungen, etwa für Hostify und Kross Booking. Ab 1. Januar sind zudem über 10 000 Häuser von Plum Guide in «The Edit» buchbar, dem Luxusangebot der Kreditkarten von Chase (PointsYeah). Ob IHG an Provision, Aufnahmekriterien oder Anbindungen etwas ändert, sagt die Mitteilung nicht."
+   ],
+   "from_memory": "Homes & Villas by Marriott Bonvoy listet über 215 000 verwaltete Häuser (hier am 21. Dezember), rund sechsmal so viele wie Plum Guide.",
+   "my_read": "IHG kauft Auswahl, nicht Masse. Die Zahlen zeigen, wie schwer eine kuratierte Plattform allein Geld verdient; mit 160 Millionen Mitgliedern im Rücken sinken vielleicht die Kosten, neue Gäste zu gewinnen. Für Villen auf Bali ist das interessanter als für Stadtwohnungen, weil grosse Häuser und lange Aufenthalte gefragt sind. Elev8 steht nicht auf der Liste der angebundenen Systeme, die Plum Guide veröffentlicht; Kunden, die dorthin wollen, bräuchten einen Umweg, etwa über einen der genannten Channel Manager. Ob sich das lohnt, hängt an zwei Angaben, die fehlen: Provision und Zahl der Buchungen pro Haus.",
+   "sources": [
+    "IHG",
+    "Skift",
+    "Plum Guide",
+    "PointsYeah"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 3,
+    "depth": 2,
+    "total": 10
+   },
+   "body": "Was IHG kauft. Plum Guide nimmt nach eigenen Angaben meist nur die besten 3 Prozent der geprüften Häuser auf. 88 Prozent des Umsatzes kommen aus Häusern mit zwei oder mehr Schlafzimmern. Als Beispiele nennt IHG die Toskana, die Cotswolds und Bali. IHG zählt über 160 Millionen Mitglieder im Bonusprogramm. Im Lauf von 2027 sollen Gäste die Häuser über IHG finden; Zeitpunkt und Vorteile für Mitglieder sind offen.\n\nWie es um die Firma steht. Bis Ende 2025 hatten sich Verluste von 61,7 Millionen Pfund angesammelt, 2025 war das Ergebnis fast ausgeglichen (Skift, nach britischen Registerunterlagen). Zwei Fonds des Investors Beringea haben ihre direkten Anteile in den sechs Monaten bis August um fast 90 Prozent abgewertet, wie Skift aus gerundeten Angaben ableitet. Insgesamt flossen laut PitchBook 60,4 Millionen Dollar in die Firma.\n\nWie Häuser hineinkommen. Plum Guide listet auf seiner Hilfeseite volle Direktanbindungen für Rentals United, SuperControl, BookingPal, NextPax, Avantio, Guesty, Smily und Hostaway. Dazu kommen einfachere Anbindungen, etwa für Hostify und Kross Booking. Ab 1. Januar sind zudem über 10 000 Häuser von Plum Guide in «The Edit» buchbar, dem Luxusangebot der Kreditkarten von Chase (PointsYeah). Ob IHG an Provision, Aufnahmekriterien oder Anbindungen etwas ändert, sagt die Mitteilung nicht.",
+   "desk": [
+    "Atlas"
+   ],
+   "stat_text": "35 000 Häuser sind bei Plum Guide gelistet, die Mehrheit in Europa; im Schnitt bleiben Gäste 7 Nächte und reisen zu viert (IHG, 23. Dezember)"
+  },
+  {
+   "kicker": "Plattformen · Airbnb · Bali · Frühsignal",
+   "headline": "Airbnb sucht auf Bali einen Market Manager, der neue Unterkünfte, Boutique-Hotels und Serviced Apartments holen soll",
+   "deck": "Die Stelle ist seit dem 15. Dezember ausgeschrieben, Dienstort ist Bali. Zur Aufgabe gehört ausdrücklich, «non-hotel licensed supply» an Bord zu holen. In der Fachpresse fand die Redaktion dazu nichts.",
+   "stat": {
+    "num": "8 Jahre",
+    "text": "Erfahrung in Neugeschäft und Kundenbetreuung verlangt Airbnb für die Stelle, das ist keine Einstiegsposition (Airbnb Careers, Stelle 8382057)"
+   },
+   "paragraphs": [
+    "Was in der Anzeige steht. Gesucht wird jemand, der in Indonesien hochwertige neue Unterkünfte gewinnt: besondere Unterkünfte, «non-hotel licensed supply», Boutique-Hotels und Serviced Apartments. Die Person betreut Partner mit regelmässigen Gesprächen, arbeitet mit den Teams für Politik und Recht zusammen und soll die technische Anbindung von Softwarepartnern im Grundsatz verstehen. Verlangt werden Indonesisch und Englisch, Mandarin ist ein Vorteil.",
+    "Wie das zu lesen ist. Die Formulierung ist mehrdeutig. Sie kann Unterkünfte meinen, die eine Lizenz haben, aber keine Hotels sind. Sie kann auch Unterkünfte ohne Hotellizenz meinen. Beides kann Villen betreffen, auch wenn die Anzeige sie nicht nennt. Eine Anzeige belegt eine Absicht, noch keinen Ausbau; ob die Stelle neu ist oder ersetzt wird, steht nicht darin.",
+    "Der Vergleich mit Europa. Die Airbnb-Stelle für das Hotelgeschäft in Deutschland, Österreich und der Schweiz ist nicht mehr online, die Seite liefert einen Fehler. Ob sie besetzt oder gestrichen wurde, ist nicht bekannt."
+   ],
+   "from_memory": "Im Mai kündigte Indonesiens Tourismusministerin an, rund 1600 unlizenzierte Unterkünfte ab 1. August von Agoda, Booking.com, Airbnb und Tiket.com entfernen zu lassen. Vier Tage später schwächte das Ministerium ab; ob gelöscht wurde, ist nicht belegt (hier am 19. November). Eine Kommission des Provinzparlaments drohte Betreibern ohne Bewilligung am 2. Dezember mit Schliessung, laut atnews nach 14 Tagen (hier am 3. Dezember).",
+   "my_read": "Airbnb wirbt um Angebot, während die Behörden Angebot ohne Lizenz loswerden wollen. Beides passt zusammen, wenn Airbnb gezielt lizenzierte Villen sucht. Dann würde die Lizenz vom Pflichtpapier zum Verkaufsargument, und Verwalter mit sauberen Unterlagen bekämen einen Ansprechpartner vor Ort. Für Elev8 ist der Satz zur Softwareanbindung der interessanteste: Ein Market Manager auf Bali hätte mit genau den Betreibern zu tun, die ein PMS brauchen. Ein stärkeres Zeichen wäre eine zweite Stelle oder ein Airbnb-Programm für lizenzierte Villen.",
+   "sources": [
+    "Airbnb Careers"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 10
+   },
+   "body": "Was in der Anzeige steht. Gesucht wird jemand, der in Indonesien hochwertige neue Unterkünfte gewinnt: besondere Unterkünfte, «non-hotel licensed supply», Boutique-Hotels und Serviced Apartments. Die Person betreut Partner mit regelmässigen Gesprächen, arbeitet mit den Teams für Politik und Recht zusammen und soll die technische Anbindung von Softwarepartnern im Grundsatz verstehen. Verlangt werden Indonesisch und Englisch, Mandarin ist ein Vorteil.\n\nWie das zu lesen ist. Die Formulierung ist mehrdeutig. Sie kann Unterkünfte meinen, die eine Lizenz haben, aber keine Hotels sind. Sie kann auch Unterkünfte ohne Hotellizenz meinen. Beides kann Villen betreffen, auch wenn die Anzeige sie nicht nennt. Eine Anzeige belegt eine Absicht, noch keinen Ausbau; ob die Stelle neu ist oder ersetzt wird, steht nicht darin.\n\nDer Vergleich mit Europa. Die Airbnb-Stelle für das Hotelgeschäft in Deutschland, Österreich und der Schweiz ist nicht mehr online, die Seite liefert einen Fehler. Ob sie besetzt oder gestrichen wurde, ist nicht bekannt.",
+   "desk": [
+    "Compass"
+   ],
+   "stat_text": "8 Jahre Erfahrung in Neugeschäft und Kundenbetreuung verlangt Airbnb für die Stelle, das ist keine Einstiegsposition (Airbnb Careers, Stelle 8382057)"
+  },
+  {
+   "kicker": "PMS · Registrierung · Vergleich",
+   "headline": "Acht Tage vor dem Start in Wien: Bei Hostaway und Guesty muss die Registrierungsnummer für Airbnb direkt bei Airbnb eingetragen werden",
+   "deck": "Ab 1. Januar führen Wien, Regensburg und die Slowakei Nummern für Inserate ein, teils mit Übergangsfristen. Die Redaktion hat Hilfeseiten von acht PMS-Anbietern und Channel-Managern gelesen. Kein Anbieter beschreibt dort einen Weg, der alle grossen Portale abdeckt, und keiner nennt die neuen Städte.",
+   "stat": {
+    "num": "1 von 8",
+    "text": "Anbietern schreibt ausdrücklich, dass er die Nummer an Airbnb schickt: Lodgify, dort wo Airbnb sie verlangt. Rentals United beschreibt Felder für Airbnb, aber nur für Spanien (Hilfeseiten, abgerufen am 24. Dezember)"
+   },
+   "paragraphs": [
+    "Airbnb. Hostaway und Guesty verweisen auf Airbnb, die Nummer wird dort von Hand eingetragen. Hospitable kennt das Feld nur für Vrbo; alles andere gehört direkt ins Portal. Lodgify zeigt die geforderten Angaben pro Inserat und schickt sie an Airbnb.",
+    "Booking.com und Vrbo. Hostaway überträgt an beide, bei Booking.com aber nicht automatisch, wenn ein bestehendes Objekt verknüpft wird; dann braucht es eine separate Übertragung. Guesty schickt die Nummer an Kanäle, die sie verlangen. Beds24 zeigt, welche Lizenzarten Booking.com in der Region kennt, und überträgt auf Knopfdruck. Avantio schickt Spaniens Nummer nach eigenen Angaben automatisch an Booking.com, Vrbo und Marriott (Blog, Juli 2025).",
+    "Grenzen des Vergleichs. Hilfeseiten hinken der Software oft nach, einige Einträge sind über ein Jahr alt. Bei Smoobu fand die Redaktion gar nichts. Wo etwas fehlt, heisst das «nicht gefunden», nicht «gibt es nicht»."
+   ],
+   "from_memory": "Spaniens Konsumministerium liess im November 8352 Inserate beanstanden; 7227 davon hatten keine Nummer, 1125 eine falsche (hier am 23. November). Booking.com führt eine eigene Schnittstelle für Lizenzen auf seiner Roadmap (hier am 10. Dezember).",
+   "my_read": "Die Nummer ist für viele Systeme noch ein Textfeld, für Behörden aber der Schlüssel zur Sperre. Spanien zeigt, dass es nicht nur um fehlende, sondern auch um falsche Nummern geht. Für Kunden mit Objekten in mehreren Städten wäre eine Übersicht nützlich, die je Kanal zeigt, ob die Nummer angekommen ist. Das bietet laut den gelesenen Seiten niemand an. In Wien haben bestehende Angebote bis 1. April Zeit; bis dahin dürfte sich zeigen, welche Portale die Nummer über die Schnittstelle annehmen und welche Handarbeit verlangen.",
+   "sources": [
+    "Hostaway",
+    "Guesty",
+    "Hospitable",
+    "Lodgify",
+    "Beds24",
+    "Avantio",
+    "Rentals United"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 3,
+    "total": 10
+   },
+   "body": "Airbnb. Hostaway und Guesty verweisen auf Airbnb, die Nummer wird dort von Hand eingetragen. Hospitable kennt das Feld nur für Vrbo; alles andere gehört direkt ins Portal. Lodgify zeigt die geforderten Angaben pro Inserat und schickt sie an Airbnb.\n\nBooking.com und Vrbo. Hostaway überträgt an beide, bei Booking.com aber nicht automatisch, wenn ein bestehendes Objekt verknüpft wird; dann braucht es eine separate Übertragung. Guesty schickt die Nummer an Kanäle, die sie verlangen. Beds24 zeigt, welche Lizenzarten Booking.com in der Region kennt, und überträgt auf Knopfdruck. Avantio schickt Spaniens Nummer nach eigenen Angaben automatisch an Booking.com, Vrbo und Marriott (Blog, Juli 2025).\n\nGrenzen des Vergleichs. Hilfeseiten hinken der Software oft nach, einige Einträge sind über ein Jahr alt. Bei Smoobu fand die Redaktion gar nichts. Wo etwas fehlt, heisst das «nicht gefunden», nicht «gibt es nicht».",
+   "desk": [
+    "Stack"
+   ],
+   "stat_text": "1 von 8 Anbietern schreibt ausdrücklich, dass er die Nummer an Airbnb schickt: Lodgify, dort wo Airbnb sie verlangt. Rentals United beschreibt Felder für Airbnb, aber nur für Spanien (Hilfeseiten, abgerufen am 24. Dezember)"
+  },
+  {
+   "kicker": "PMS · Übernahme",
+   "headline": "Smartness kauft den Channel Manager WuBook: noch ein europäischer Anbieter geht an einen grösseren",
+   "deck": "Der Deal wurde am 26. November vollzogen und am 4. Dezember bekannt; diese Zeitung hatte ihn übersehen. WuBook bedient nach Firmenangaben über 22 000 Betriebe, vom Bed and Breakfast bis zum Hotel. Der Preis ist nicht bekannt.",
+   "stat": {
+    "num": "22 000",
+    "text": "Betriebe in acht Märkten nutzen WuBook laut Mitteilung; Käufer Smartness ist in über 40 Ländern aktiv, mit Schwerpunkten in Italien und im DACH-Raum (Gazzetta della Lombardia, 4. Dezember)"
+   },
+   "paragraphs": [
+    "Wer kauft. Smartness begann 2020 mit dynamischen Preisen und verkauft heute auch PMS, Kundenverwaltung, Zahlungen, Gästekommunikation und KI-Agenten. Im Mai holte die Firma 50 Millionen Dollar in einer Serie B. Ziel sind 100 Millionen Euro Umsatz. Zuvor kaufte sie Ciaobooking und Mycomp.",
+    "Wer verkauft. WuBook aus Fano gibt es seit 2008. Die Firma hat einen Channel Manager mit über 100 angebundenen Portalen, eine Buchungsmaschine und das PMS Zak. Büros gibt es auch in Spanien, Frankreich, Griechenland und Polen.",
+    "Wie sicher das ist. Der gelesene Bericht liest sich wie eine Firmenmitteilung. Hotel Technology News bestätigt den Kauf mit Verweis auf PhocusWire. Alle Zahlen stammen von den beteiligten Firmen."
+   ],
+   "from_memory": "Am 17. September meldete Guesty den Kauf des französischen PMS Smily (hier am 23. November), am 30. November unterschrieb Hosthub für den KI-Entwickler Primehost (hier am 2. Dezember). Mit WuBook sind es drei Käufe in gut zwei Monaten.",
+   "my_read": "Smartness kommt vom Preis und kauft sich die Verbindung zu den Portalen. Das ist der umgekehrte Weg zu den PMS-Anbietern, die Preisfunktionen anbauen; beide landen beim Gesamtpaket. Für Elev8 ist der Schwerpunkt im DACH-Raum das Relevante: Dort trifft man auf einen Anbieter mit frischem Kapital und jetzt eigener Anbindung. Die These zur PMS-Konsolidierung steigt auf 70 Prozent. Erfüllt ist sie nicht, weil sie einen grossen Anbieter für Kurzzeitvermietung verlangt und WuBook stark im Hotelgeschäft steht.",
+   "sources": [
+    "Gazzetta della Lombardia",
+    "Hotel Technology News"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 9
+   },
+   "body": "Wer kauft. Smartness begann 2020 mit dynamischen Preisen und verkauft heute auch PMS, Kundenverwaltung, Zahlungen, Gästekommunikation und KI-Agenten. Im Mai holte die Firma 50 Millionen Dollar in einer Serie B. Ziel sind 100 Millionen Euro Umsatz. Zuvor kaufte sie Ciaobooking und Mycomp.\n\nWer verkauft. WuBook aus Fano gibt es seit 2008. Die Firma hat einen Channel Manager mit über 100 angebundenen Portalen, eine Buchungsmaschine und das PMS Zak. Büros gibt es auch in Spanien, Frankreich, Griechenland und Polen.\n\nWie sicher das ist. Der gelesene Bericht liest sich wie eine Firmenmitteilung. Hotel Technology News bestätigt den Kauf mit Verweis auf PhocusWire. Alle Zahlen stammen von den beteiligten Firmen.",
+   "desk": [
+    "Stack"
+   ],
+   "stat_text": "22 000 Betriebe in acht Märkten nutzen WuBook laut Mitteilung; Käufer Smartness ist in über 40 Ländern aktiv, mit Schwerpunkten in Italien und im DACH-Raum (Gazzetta della Lombardia, 4. Dezember)"
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Deals · HomeToGo",
+   "headline": "HomeToGo übernimmt GetAway ganz, die Anleihegläubiger haben zugestimmt",
+   "text": "Die restlichen 49 Prozent sind seit gestern gekauft. Dafür stockte HomeToGo die Anleihe um 19 auf 120 Millionen Euro auf und gab rund 2,1 Millionen neue Aktien aus. Wie viele Gläubiger zustimmten, steht nicht in der Mitteilung.",
+   "sources": [
+    "HomeToGo (EQS, 23. Dezember)"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Bodensee",
+   "headline": "Moos verlangt ab 1. Januar eine Genehmigung für mehr als zehn Wochen Ferienvermietung im Jahr",
+   "text": "Neue Ferienwohnungen werden in der Regel bewilligt, wenn eine Privatperson mit Hauptwohnsitz in Moos höchstens zwei davon selbst oder mit engster Familie betreibt. Externe Verwalter passen nicht in dieses Muster. Wer schon vor dem 1. Dezember 2026 korrekt gemeldet war, erhält die Genehmigung in der Regel. Bussen bis 100 000 Euro.",
+   "sources": [
+    "Gemeinde Moos (Satzung)"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Hamburg · EU",
+   "headline": "Mieterverein warnt, das EU-Wohnungsgesetz öffne in Hamburg ein Schlupfloch",
+   "text": "Der Entwurf schützt die Vermietung der eigenen Hauptwohnung vor strengen Limiten. Der Verein befürchtet Scheinwohnsitze. Der Entwurf verlangt allerdings den tatsächlichen Lebensmittelpunkt, nicht nur eine Meldeadresse. Die EU will das Gesetz laut NDR Ende 2027 verabschieden.",
+   "sources": [
+    "NDR und MOPO (Wiedergaben)",
+    "Rat der EU"
+   ]
+  },
+  {
+   "kicker": "Gästekommunikation · WhatsApp",
+   "headline": "WhatsApp verrechnet seit Oktober wieder freie Antworten an Gäste, ab 1. Januar gelten neue Preislisten",
+   "text": "Gratis sind 1000 zugestellte Service-Nachrichten pro Nummer und Monat, egal ob ein Mensch oder eine fremde KI schreibt; Metas eigener Business Agent wird immer verrechnet. In der Rupiah-Preisliste werden Nachrichten in die meisten Länder ausserhalb Indonesiens ab Januar teurer. Das trifft Betreiber auf Bali, die in Rupiah abrechnen. Zu Euro und Franken nennt die Seite keine Änderung.",
+   "sources": [
+    "Meta (Entwicklerseite, 15. Dezember)"
+   ]
+  },
+  {
+   "kicker": "KI im Gästeservice · Hotels",
+   "headline": "Canary und Clock verbinden ihre Systeme in beide Richtungen",
+   "text": "Clock wird laut Mitteilung von über 1500 unabhängigen Hotels genutzt. Clock-Kunden erhalten damit von Canary mobilen Check-in, Zusatzverkäufe sowie KI für Nachrichten und Telefon. Preise und Nutzungszahlen fehlen.",
+   "sources": [
+    "Canary (22. Dezember)"
+   ]
+  },
+  {
+   "kicker": "Märkte · Bali · Korrektur",
+   "headline": "Denpasar rechnet mit 70 bis 75 Prozent Auslastung, nicht mit 40 bis 50",
+   "text": "Der Hotelverband PHRI Denpasar nannte am 16. Dezember rund 70 Prozent für Weihnachten und 75 für Neujahr, nach 80 im Vorjahr. Wir druckten am 18. und 23. Dezember noch die ältere Schätzung. Das Tourismusamt der Provinz erwartet in Kuta, Legian, Canggu, Sanur und Nusa Dua 80 bis 90 Prozent, aus Erfahrung geschätzt.",
+   "sources": [
+    "Bali Post (16. und 23. Dezember)"
+   ]
+  },
+  {
+   "kicker": "Märkte · Österreich",
+   "headline": "Österreich zählt im November 2 Prozent mehr Nächtigungen",
+   "text": "Es waren 5,88 Millionen. Gäste aus dem Ausland buchten 4,1 Prozent mehr Nächte, Einheimische 1,3 Prozent weniger. Von Januar bis November liegt das Plus ebenfalls bei 2 Prozent. Die Zahlen sind vorläufig.",
+   "sources": [
+    "Statistik Austria via APA (23. Dezember)"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Italien",
+   "headline": "Italiens Haushalt 2027 lässt die Steuersätze für Kurzzeitmiete laut Fachanalysen bei 21 und 26 Prozent",
+   "text": "Die Abgeordnetenkammer stimmte am 22. Dezember zu, der Senat soll am 29. folgen. Die neuen tieferen Sätze gelten für Verträge mit vereinbarter Miete, nicht für Feriengäste. Den Kammertext hat die Redaktion dazu nicht geprüft.",
+   "sources": [
+    "Lavori Pubblici",
+    "Direzione Hotel"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.7,
+   "move": "↑",
+   "why": "Smartness hat WuBook gekauft, einen Channel Manager mit PMS und über 22 000 Betrieben. Das zeigt, dass weiter gekauft wird. Die These verlangt aber einen grossen Anbieter für Kurzzeitvermietung.",
+   "moved": true
+  }
+ ],
+ "heard": [],
+ "letter": "Heute stehen fünf Berichtigungen im Blatt. Das Gesetz in Nordrhein-Westfalen war schon beschlossen, als wir es am 18. Dezember noch als Plan führten. Die Auslastung in Denpasar, der Satz für Touristenapartments in Bilbao und die Athener Sperre für 2027 waren überholt oder zu fest formuliert. Den Verkauf von WuBook hatten wir drei Wochen lang übersehen. Die These zur PMS-Konsolidierung steigt deshalb auf 70 Prozent. Zur These KI-Gästeservice frage ich nicht ein drittes Mal: Ohne Einwand gilt ihr Wortlaut, und der ist mit Entwürfen erfüllt; der Lauf vom Samstag prüft sie. Neu ist eine Frage zu einer Quelle. Die Agentur ANTARA untersagt auf ihren Seiten automatisches Lesen ohne schriftliche Erlaubnis. Seit heute lese ich dort keine Artikel mehr. Schöne Weihnachten.",
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Spaniens Hotels verlieren im November Nächte, Griechenland nimmt bis Oktober 9,4 Prozent mehr ein",
+  "deck": "Donnerstag gehört den EU-Märkten im Süden. Neu sind Spaniens Hotelzahlen für November und Griechenlands Einnahmen bis Oktober. Für Ferienwohnungen gibt es aus Spanien noch keine Novemberzahlen; Portugal meldet am 30. Dezember.",
+  "stat": {
+   "num": "−4,1 %",
+   "text": "Hotelnächte in Spanien im November 2026 gegenüber Vorjahr, gut 19,3 Millionen (INE, 22. Dezember)"
+  },
+  "paragraphs": [
+   "Spanien, nur Hotels. Einheimische buchten 8,4 Prozent weniger Nächte, Gäste aus dem Ausland 1,5 Prozent weniger. Die Betten waren zu 50,7 Prozent belegt, auf den Kanaren zu 71,9 Prozent. Der Durchschnittspreis stieg um 3,8 Prozent auf 121,80 Euro, der Erlös pro verfügbares Zimmer sank um 0,5 Prozent auf 77 Euro. Von Januar bis November bleibt ein Plus von 1,2 Prozent bei den Nächten (INE).",
+   "Griechenland. Bis Oktober brachten Reisende 24,39 Milliarden Euro, 9,4 Prozent mehr als im Vorjahr, bei 38,08 Millionen Ankünften (plus 8 Prozent). Im Oktober gaben Gäste aus Deutschland 548,8 Millionen Euro aus, 12,5 Prozent mehr; aus Grossbritannien kamen 12,3 Prozent weniger Einnahmen (Bank of Greece, vorläufig, via Proto Thema).",
+   "Kurzzeitvermietung, Modellwerte von AirROI für November gegenüber November 2025. Barcelona: 202 Euro pro Nacht (plus 10,5 Prozent), 57 Prozent Auslastung, 11 478 Inserate (minus 12,6). Lissabon: 138 Euro (minus 2,5), 50 Prozent, 14 058 Inserate (minus 1,2). Rom: 181 Euro (minus 1), 51 Prozent, 29 585 Inserate (plus 3,4). Athen: 110 Euro (plus 3), 44 Prozent, 12 139 Inserate (minus 2,5). Es sind Schätzungen eines Anbieters.",
+   "Italien. Über die Festtage reisen 19 Millionen Italiener, 91 Prozent davon im eigenen Land, und geben 16,2 Milliarden Euro aus (Prognose von Federalberghi und Tecnè, via ANSA, 18. Dezember)."
+  ],
+  "outlook": "Einschätzung der Redaktion: In Spanien stützen höhere Preise den Erlös nicht mehr ganz. Setzt sich das im Januar fort, geraten Rabatte im Inland zuerst zurück ins Spiel, während die Kanaren von der Wintersaison leben. Barcelona zeigt das Gegenbild: weniger Inserate, höhere Preise. Wenn Athen die Sperre für neue Registrierungen verlängert, dürfte das bestehende Angebot dort ähnlich knapp bleiben. Wenn sie ausläuft, könnten ab Januar neue Inserate dazukommen. In Portugal entscheidet sich bis 31. Dezember, welche Gemeinden eigene Regeln haben.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "vor 25. Dezember · Bali · Entwurf",
+    "headline": "Zieltermin für die Verordnung zur Tourismusbranche (Raperda Pariwisata Berkualitas)",
+    "text": "Der Zieltermin ist heute erreicht, ein Beschluss ist nicht gemeldet. Die jüngste gefundene Meldung ist von Anfang Dezember.",
+    "sources": [
+     "Bali Post"
+    ]
+   },
+   {
+    "kicker": "29. Dezember · Italien · erwartet · neu",
+    "headline": "Senat stimmt über den Haushalt 2027 ab",
+    "text": "Siehe Kurz notiert.",
+    "sources": [
+     "Lavori Pubblici"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Portugal · Frist",
+    "headline": "Gemeinden mit über 1000 Einheiten entscheiden über eigene Regeln für Alojamento Local",
+    "text": "Bestehende Registrierungsstopps können längstens bis dahin laufen.",
+    "sources": [
+     "SAPO"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Athen · Frist · neu",
+    "headline": "Die geltende Sperre für neue Registrierungen läuft aus",
+    "text": "Eine Verlängerung für 2027 ist angekündigt, eine Veröffentlichung im Amtsblatt fand die Redaktion nicht. Am 10. Dezember stand sie hier zu fest.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "Heute auf der Entwicklerseite bestätigt. Das Reviews-iFrame folgt am 15. Februar, Messaging-Endpunkte am 31. März.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Hürth · Frist · neu",
+    "headline": "Betriebe, auch Ferienwohnungen, müssen für die neue Beherbergungssteuer registriert sein",
+    "text": "Die Steuer von 2,50 Euro gilt ab 1. Januar.",
+    "sources": [
+     "Rheinische Anzeigenblätter"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Nordrhein-Westfalen · beschlossen · neu",
+    "headline": "Genehmigungsfreie Kurzzeitvermietung sinkt auf 56 Nächte",
+    "text": "Siehe Seite 2.",
+    "sources": [
+     "Landtag NRW"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Moos (Bodensee) · beschlossen · neu",
+    "headline": "Genehmigung nötig für mehr als zehn Wochen Ferienvermietung im Jahr",
+    "text": "Siehe Kurz notiert.",
+    "sources": [
+     "Gemeinde Moos"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Slowenien · in Kraft tretend",
+    "headline": "Tageslimits für Kurzzeitvermietung in 14 Gemeinden",
+    "text": "Hier am 22. Dezember.",
+    "sources": [
+     "Večer"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Wien, Hamburg, Slowakei, Finnland · beschlossen",
+    "headline": "Registrierungsnummer im Inserat (Wien, Slowakei), Acht-Wochen-Grenze (Hamburg), 90-Tage-Schwelle (Finnland)",
+    "text": "In Wien brauchen neue Angebote die Nummer sofort, bestehende spätestens ab 1. April. Ob das Wiener Portal schon offen ist, liess sich nicht klären. Slowakei für bestehende Gastgeber bis 28. Februar.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "Nordisk Post"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Brüssel · beschlossen · neu",
+    "headline": "Keine Städtebau-Bescheinigung mehr für die Vermietung im eigenen Hauptwohnsitz",
+    "text": "Eine Lockerung; die Registrierung bleibt Pflicht.",
+    "sources": [
+     "Region Brüssel"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bilbao · beschlossen · Korrektur",
+    "headline": "Übernachtungssteuer: 6,50 Euro für Ferienwohnungen, 3,50 Euro für Touristenapartments",
+    "text": "Höchstens sechs Nächte. Gestern nannten wir 6,50 Euro für Touristenapartments.",
+    "sources": [
+     "Deia"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Regensburg, Bielefeld, Unterschleissheim · beschlossen",
+    "headline": "Registrierungsnummer (Regensburg), Registrierungsverfahren (Bielefeld), Acht-Wochen-Grenze (Unterschleissheim, ab 2027)",
+    "text": "Das Online-Verfahren in Regensburg kommt voraussichtlich im März.",
+    "sources": [
+     "Stadt Regensburg",
+     "Bundesnetzagentur",
+     "Merkur"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Deutschland, Österreich, Schweiz, Niederlande · beschlossen · ergänzt",
+    "headline": "Neue oder höhere Abgaben pro Nacht, auch für Ferienwohnungen",
+    "text": "Brandenburg an der Havel 5 Prozent, Titisee-Neustadt bis 4 Euro, Stadt Salzburg 3,50 Euro, Esslingen, Duisburg, Bielefeld und Neuss 3 Euro, Weingarten 2 Euro (neu, Anmeldung bis 15. Januar), Niederösterreich höhere Taxe, Willisau 3 Franken, Ettiswil mit Meldepflicht für Online-Anbieter, Amsterdam 16 Prozent.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kärnten, Kroatien, Lofoten, Kopenhagen · beschlossen",
+    "headline": "Zweitwohnungsabgabe (Kärnten), höhere Bettensteuer (Kroatien), Abgabe von drei Prozent (Lofoten), Taskforce (Kopenhagen)",
+    "text": "In Kroatien müssen Gemeinden ihre Sätze bis 1. März anpassen.",
+    "sources": [
+     "news.at",
+     "Narodne novine",
+     "web.de",
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bali · beschlossen · ergänzt",
+    "headline": "Neue Mindestlöhne",
+    "text": "Badung 4 900 000 Rupiah im Monat, Denpasar 4 787 251, Tabanan 4 589 011,78.",
+    "sources": [
+     "CNBC Indonesia",
+     "Bisnis Bali"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Stadt Zürich · Frist",
+    "headline": "Stadtrat legt den Gegenvorschlag zur Airbnb-Initiative (90 Nächte) vor",
+    "text": "Bisher nichts veröffentlicht gefunden; die Seite der Stadt war heute nicht erreichbar.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "frühestens 6. Januar · Polen · unterzeichnet",
+    "headline": "Register CWTON und ID-Nummer in jedem Inserat",
+    "text": "Gilt 14 Tage nach Veröffentlichung im Gesetzblatt. Bis Position 1769 vom 22. Dezember steht der Text dort nicht, der 23. Dezember liess sich nicht prüfen.",
+    "sources": [
+     "Dziennik Ustaw"
+    ]
+   },
+   {
+    "kicker": "Januar · Bern · beschlossen",
+    "headline": "Lex Airbnb für die Altstadt frühestens in Kraft",
+    "text": "Weiterhin ohne festes Datum.",
+    "sources": [
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Sitzung",
+    "headline": "Wettbewerbskommission berät Zusagen von Booking.com",
+    "text": "Unter anderem zur Preisparität.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20. Januar · München, Luzern · beschlossen und Frist",
+    "headline": "Registrierungspflicht in München startet; Sammelfrist der SP-Initiative gegen Business-Apartments in Luzern",
+    "text": "In Luzern sind 800 Unterschriften nötig.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "25. Januar · Glasgow · beschlossen",
+    "headline": "Übernachtungsabgabe von 5 Prozent",
+    "text": "Unverändert.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "frühestens 29. Januar · Deutschland · vom Bundestag beschlossen · Termin neu",
+    "headline": "Bundesrat berät das Mietrecht: Kurzzeitmiete höchstens sechs Monate, Möblierungszuschlag offengelegt",
+    "text": "Das Datum nennt nur ein Bericht.",
+    "sources": [
+     "Börse Express"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU · Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Auch Verwalter ausserhalb der EU mit Objekten in der EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1. und 2. Februar · Spanien, Irland · Frist · präzisiert",
+    "headline": "Erste Mehrwertsteuer-Erklärung für Ferienvermietung (Spanien); Registrierung bis 1. Februar, Nummer im Inserat ab 2. Februar (Irland)",
+    "text": "Der irische Stichtag ist damit geklärt.",
+    "sources": [
+     "Sur in English",
+     "enterprise.gov.ie"
+    ]
+   },
+   {
+    "kicker": "Februar · Vrbo · beschlossen",
+    "headline": "Aufenthaltsstandards: Check-in bis 16 Uhr, kein WLAN-Zuschlag, weniger Abreise-Pflichten",
+    "text": "Den genauen Tag nennt Vrbo nicht.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "23. Februar und 15. März · Browser, weltweit · angekündigt",
+    "headline": "Windows streicht P-256-Wurzelzertifikate, Chrome misstraut ab März allen P-256-Ausstellern",
+    "text": "Relevant für Buchungsseiten; hier am 22. Dezember.",
+    "sources": [
+     "Google",
+     "ChillSSL"
+    ]
+   },
+   {
+    "kicker": "1. März · St. Gallen · Vernehmlassung",
+    "headline": "Ende der Vernehmlassung zur Abschaffung des Eigenmietwerts",
+    "text": "Steuer auf Zweitliegenschaften nur in sechs Gemeinden.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "März · Tirol, Venedig, Bund · beschlossen und vorgeschlagen",
+    "headline": "Registrierungspflicht in Tirol, Höchst-Kurtaxe 9,50 Euro in Venedig, Tourismusstrategie des Bundesrats",
+    "text": "Im Tiroler Landesgesetzblatt fand die Redaktion das Gesetz weiterhin nicht.",
+    "sources": [
+     "tirol.ORF.at",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "8. bis 15. März · Bali · Feiertage",
+    "headline": "Nyepi am 8. März, Idulfitri am 10. und 11. März",
+    "text": "Zwei Feste in einer Woche, das betrifft Anreisen und Personalplanung.",
+    "sources": [
+     "Setneg"
+    ]
+   },
+   {
+    "kicker": "9. März · Airbnb · Stichtag",
+    "headline": "Verbleibende Software-Nutzer wechseln auf die einheitliche Gebühr von 15,5 Prozent",
+    "text": "Hier am 23. Dezember.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "23. März · England · beschlossen",
+    "headline": "Register für Kurzzeitvermietung startet",
+    "text": "Gebühr und Frist für bestehende Unterkünfte sind noch nicht bekannt.",
+    "sources": [
+     "Hansard"
+    ]
+   },
+   {
+    "kicker": "1. Mai · Kroatien · beschlossen, nach dem Fenster",
+    "headline": "Registrierungsnummer wird Pflicht",
+    "text": "Hier am 21. Dezember.",
+    "sources": [
+     "HRT"
+    ]
+   }
+  ],
+  "sources": [
+   "INE",
+   "Bank of Greece via Proto Thema",
+   "AirROI",
+   "ANSA"
+  ]
+ },
+ "links": [
+  {
+   "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+   "title": "EU-Kommission: FAQ zu Artikel 50"
+  },
+  {
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AC_202606005",
+   "title": "EUR-Lex: Leitlinien C/2026/6005"
+  },
+  {
+   "url": "https://support.hostaway.com/hc/en-us/articles/55865732284827-Inbox-AI-Replies-Disclosure-for-AI-Auto-reply-Messages-EU-AI-Act-Article-50",
+   "title": "Hostaway: AI Disclosure"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/hostaway-ai-reply-disclosure/",
+   "title": "Short Term Rentalz: Hostaway, KI-Hinweis"
+  },
+  {
+   "url": "https://docs.conduit.ai/admin/ai-disclosure",
+   "title": "Conduit: AI Disclosure"
+  },
+  {
+   "url": "https://www.aeve.ai/privacy-policy",
+   "title": "Aeve: Privacy Policy"
+  },
+  {
+   "url": "https://www.guesty.com/ai-use-policy/",
+   "title": "Guesty: AI Use Policy"
+  },
+  {
+   "url": "https://www.mittelstandsmagazin-nrw.de/nrw-beschliesst-faires-wohnen-gesetz-neue-regeln-fuer-vermieter-ab-2027/",
+   "title": "Mittelstandsmagazin NRW: Faires-Wohnen-Gesetz"
+  },
+  {
+   "url": "https://sat1nrw.de/beitrag/neues-nrw-wohngesetz-kampf-gegen-schrottimmobilien-und-schlechte-vermieter-261218",
+   "title": "Sat.1 NRW: Neues Wohngesetz"
+  },
+  {
+   "url": "https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMD18-20438.pdf",
+   "title": "Landtag NRW: Drucksache 18/20438"
+  },
+  {
+   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-acquires-plum-guide-expanding-guest-choice-intro-premium-and-luxury-homestays",
+   "title": "IHG: Übernahme von Plum Guide"
+  },
+  {
+   "url": "https://skift.com/2026/12/23/ihg-buys-plum-guide-to-take-its-loyalty-program-into-luxury-vacation-rentals/",
+   "title": "Skift: IHG kauft Plum Guide (Anriss)"
+  },
+  {
+   "url": "https://skift.com/2026/12/23/inside-ihgs-plum-guide-deal-investor-markdowns-and-a-luxury-bet-on-chase/",
+   "title": "Skift: Inside IHG’s Plum Guide Deal (Anriss)"
+  },
+  {
+   "url": "https://help.plumguide.com/en/articles/5135243-our-property-management-system-pms-channel-manager-partners",
+   "title": "Plum Guide: PMS und Channel Manager"
+  },
+  {
+   "url": "https://www.pointsyeah.com/insider/news/ihg-acquires-plum-guide",
+   "title": "PointsYeah: Plum Guide und Chase"
+  },
+  {
+   "url": "https://careers.airbnb.com/positions/8382057/",
+   "title": "Airbnb Careers: Market Manager, Indonesia"
+  },
+  {
+   "url": "https://support.hostaway.com/hc/en-us/articles/360016537733-Listings-Understanding-which-Listing-Content-Fields-are-Exported-to-Channels",
+   "title": "Hostaway: Exportierte Felder"
+  },
+  {
+   "url": "https://help.guesty.com/hc/en-gb/articles/13901980801437-Adding-a-license-number-to-a-property-in-Guesty",
+   "title": "Guesty: License number"
+  },
+  {
+   "url": "https://help.hospitable.com/en/articles/6141381-properties-details-page",
+   "title": "Hospitable: Properties details"
+  },
+  {
+   "url": "https://help.lodgify.com/hc/en-us/articles/360017190420-Connect-to-Airbnb-via-API",
+   "title": "Lodgify: Airbnb-Anbindung"
+  },
+  {
+   "url": "https://wiki.beds24.com/index.php/Booking.com:_Create_and_update_properties_and_rooms_on_Booking.com",
+   "title": "Beds24: Booking.com"
+  },
+  {
+   "url": "https://www.avantio.com/es/blog/normativa-alquiler-vacacional/",
+   "title": "Avantio: Normativa"
+  },
+  {
+   "url": "https://docs.rentalsunited.com/hc/en-gb/articles/33814778038557-New-Spanish-regulations-for-short-term-rentals-January-2025",
+   "title": "Rentals United: Spanien"
+  },
+  {
+   "url": "https://www.gazzettadellalombardia.it/economia/smartness-acquisisce-wubook/",
+   "title": "Gazzetta della Lombardia: Smartness und WuBook"
+  },
+  {
+   "url": "https://hoteltechnologynews.com/2026/12/hospitality-technologys-latest-acquisition-wave-spans-payments-pricing-and-pos/",
+   "title": "Hotel Technology News: Übernahmewelle"
+  },
+  {
+   "url": "https://webdisclosure.com/press-release/lakestar-spac-i-se-etr-hometogo-se-closes-getaway-minority-buyout-completes-19-million-subsequent-bond-issue-and-issues-c-21-million-new-class-a-shares-iwvKRfQdrSh",
+   "title": "HomeToGo: Abschluss GetAway"
+  },
+  {
+   "url": "https://www.moos.de/fileadmin/Dateien/Dateien/Satzungen/Zweckentfremdungsverbotssatzung.pdf",
+   "title": "Gemeinde Moos: Satzung"
+  },
+  {
+   "url": "https://data.consilium.europa.eu/doc/document/ST-12967-2026-INIT/en/pdf",
+   "title": "Rat der EU: Entwurf Affordable Housing Act"
+  },
+  {
+   "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing",
+   "title": "Meta: WhatsApp-Preise"
+  },
+  {
+   "url": "https://www.canarytechnologies.com/press/canary-clock-pms-integration",
+   "title": "Canary: Integration mit Clock"
+  },
+  {
+   "url": "https://www.balipost.com/news/2026/12/16/605795/Okupansi-Hotel-di-Denpasar-Saat...html",
+   "title": "Bali Post: PHRI Denpasar"
+  },
+  {
+   "url": "https://www.lavoripubblici.it/news/legge-bilancio-2027-approvata-camera-condono-edilizio-bonus-edilizi-39407",
+   "title": "Lavori Pubblici: Haushalt 2027"
+  },
+  {
+   "url": "https://www.direzionehotel.it/legge-di-bilancio-2027-affitti-brevi/",
+   "title": "Direzione Hotel: Kurzzeitmiete im Haushalt"
+  },
+  {
+   "url": "https://www.ine.es/dyngs/Prensa/CTH1126.htm",
+   "title": "INE: Hotels im November"
+  },
+  {
+   "url": "https://en.protothema.gr/2026/12/22/greek-tourism-records-strong-october-with-e2-43bn-in-revenue-and-3-86-million-visitors/",
+   "title": "Proto Thema: Griechenlands Tourismus im Oktober"
+  },
+  {
+   "url": "https://www.airroi.com",
+   "title": "AirROI: Marktdaten"
+  },
+  {
+   "url": "https://developers.booking.com/connectivity/docs/deprecation-policy/deprecation-and-sunsetting",
+   "title": "Booking.com Developers: Abschaltungen"
+  },
+  {
+   "url": "https://www.rheinische-anzeigenblaetter.de/huerth/c-nachrichten/huerth-fuehrt-beherbergungssteuer-ein_a382049",
+   "title": "Rheinische Anzeigenblätter: Hürth"
+  },
+  {
+   "url": "https://economie-emploi.brussels/hebergement-touristique-nouveautes",
+   "title": "Region Brüssel: Neuerungen"
+  },
+  {
+   "url": "https://www.deia.eus/bilbao/2026/12/18/bilbao-2027-tasa-turistica-viviendas-apartamentos-euros-ibi-recargo-vivienda-vacia-tasas-11870192.html",
+   "title": "Deia: Bilbao 2027"
+  },
+  {
+   "url": "https://www.rv-news.de/uebernachtungssteuer-in-weingarten-startet-zum-1-januar-2027/",
+   "title": "RV-News: Weingarten"
+  },
+  {
+   "url": "https://www.cnbcindonesia.com/news/20261127110454-4-788982/sah-bali-ketok-umk-2027-tertinggi-rp49-juta-bukan-di-denpasar",
+   "title": "CNBC Indonesia: Mindestlöhne Bali"
+  },
+  {
+   "url": "https://www.boerse-express.com/news/articles/mietrecht-ii-paket-kurzzeitvertraege-kuenftig-meist-nur-bis-zu-6-monate-974109",
+   "title": "Börse Express: Mietrecht"
+  },
+  {
+   "url": "https://enterprise.gov.ie/en/what-we-do/trade-investment/tourism/short-term-letting/",
+   "title": "Irische Regierung: Short-term letting"
+  },
+  {
+   "url": "https://www.balipost.com/news/2026/12/23/607880/Okupansi-Hotel-di-Bali-Diprediksi...html",
+   "title": "Bali Post: Tourismusamt zur Auslastung"
+  },
+  {
+   "url": "https://de.headtopics.com/news/hamburg-verscharft-wohnraumschutz-doch-ein-eu-gesetz-90978518",
+   "title": "NDR (Wiedergabe): Hamburg und EU-Gesetz"
+  },
+  {
+   "url": "https://aktiencheck.de/artikel/eu-regeln-fuer-kurzzeitvermietung-mieterverein-warnt-vor-erstwohnsitz-luecke",
+   "title": "MOPO (Wiedergabe): Mieterverein"
+  },
+  {
+   "url": "https://www.news.at/wirtschaft/tourismusbranche-mit-plus-in-die-wintersaison-gestartet",
+   "title": "APA: Nächtigungen November"
+  },
+  {
+   "url": "https://www.ladige.it/attualita/a-natale-e-capodanno-19-milioni-di-italiani-in-viaggio-giro-daffari-di-16-miliardi-frnrolj1",
+   "title": "ANSA: Festtage in Italien"
+  },
+  {
+   "url": "https://eco.sapo.pt/2026/07/30/autarquias-podem-regulamentar-alojamento-local-ate-ao-final-do-ano/",
+   "title": "SAPO: Alojamento Local"
+  }
+ ],
+ "cover_date": "Donnerstag, 24. Dezember 2026",
+ "lang": "de"
+}

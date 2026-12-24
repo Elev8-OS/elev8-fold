@@ -1,0 +1,521 @@
+{
+ "stories": [
+  {
+   "kicker": "Regulation · EU · AI in guest service",
+   "headline": "Hostaway flags AI replies in the EU, but not on Airbnb, Booking.com and Vrbo",
+   "deck": "Since 2 August, people in the EU must be told when they are writing directly with an AI. Hostaway has switched the notice on permanently for EU listings, but leaves out messages sent via the booking platforms. The passages we read in the EU Commission's guidelines name no such exception.",
+   "stat": {
+    "num": "€15m",
+    "text": "or 3 percent of worldwide annual turnover is the maximum fine; for smaller firms, proportionality applies (EU Commission, FAQ of 24 July 2026)"
+   },
+   "paragraphs": [
+    "What applies. Article 50 of the AI Act requires the notice from the start of the first interaction, unless the AI is obvious. The postponement to 2 December covered only the machine-readable marking of AI content for older systems. Under the guidelines of 12 November, email and telephone count too. A single clear notice before the first interaction is usually enough. Simple rule-based replies without AI are not covered.",
+    "Draft or autopilot. If a person properly checks the reply and sends it themselves, no notice is needed. The mere possibility of stepping in is not enough: it must not be used to get round the duty. Responsibility lies with the provider of the system, that is, whoever places it on the market under its own name. Whether a manager becomes a provider by letting a third-party assistant reply under the manager's own brand is not answered in the passages we read.",
+    "What Hostaway does. In the EU, the first automatic reply carries «Some messages may be sent using AI» underneath by default, and it cannot be switched off. This applies to direct bookings by email, SMS and WhatsApp. On Airbnb, Booking.com and Vrbo the notice is missing. The reason given: Hostaway does not control the messages to guests there (help page, 18 December).",
+    "What others do. Conduit has the notice, but it is off by default. Aeve switches it on automatically for customers who have stated an EU country. Guesty promises notices where the law requires them, but describes no function for this in its AI rules. For Lodgify and Smoobu we found nothing in the help pages; for Hospitable, Hostfully and Hosthub we could not search them. That does not mean there is no notice there."
+   ],
+   "from_memory": "On 22 and 23 December we compared AI drafts at Lodgify, Hospitable, Guesty and Hostaway. Under the guidelines, such drafts do not fall under the notice duty if a person properly checks them and sends them themselves. Only the step to automatic replies is affected.",
+   "my_read": "The gap is in the platforms' inboxes; how many messages run through them is not documented. Hostaway's reasoning is only half convincing, because the PMS's AI still writes and sends the text. A supervisory authority could see it differently from Hostaway; we know of no ruling on this. For Elev8, the rule separates two products: a draft with genuine approval needs no notice, the autopilot does, and as a provider under its own name Elev8 would carry the duty itself. Even the draft is not entirely free: the second duty in Article 50, to mark AI text in machine-readable form, has no exception for human approval in the guidelines. An approval that is only a click on «send all» would be a weak argument. This is an assessment, not legal advice.",
+   "sources": [
+    "EU Commission",
+    "EUR-Lex",
+    "Hostaway",
+    "Short Term Rentalz",
+    "Conduit",
+    "Aeve",
+    "Guesty"
+   ]
+  },
+  {
+   "kicker": "Regulation · Germany · North Rhine-Westphalia",
+   "headline": "North Rhine-Westphalia cuts the short-term letting limit from 90 days to 56 nights from 1 January",
+   "deck": "The state parliament passed the Fair Housing Act (Faires-Wohnen-Gesetz) on 17 December. Anyone who wants to let to guests for more than 56 nights a year needs a permit. Under the draft bill, this applies only in municipalities with their own bylaw against misuse of housing.",
+   "stat": {
+    "num": "56 nights",
+    "text": "per calendar year remain allowed without a permit, previously it was 90 days (NRW Building Ministry via Mittelstandsmagazin NRW, Sat.1 NRW, 18 December)"
+   },
+   "paragraphs": [
+    "What has been adopted. The law replaces the Housing Strengthening Act of 2021 and takes effect on 1 January. We have not found the adopted wording. The details below come from the state government's draft of 7 July (printed paper 18/20438); parliament may have changed them.",
+    "Where it applies. The limit is in the part for areas with a bylaw against misuse of housing. Bylaws already in place on 1 January stay in force. A number, the housing ID, is mandatory only where the bylaw expressly says so. It is to be issued automatically and immediately. Registration and permit will be two separate procedures: having a number does not yet allow you to let for more than 56 nights.",
+    "What is at stake. The municipality can order platforms to remove listings without a valid number. Fines go up to 500,000 euros. The 180-day exception for students is dropped. The government points to similar limits in Bavaria, Brandenburg and Hamburg."
+   ],
+   "from_memory": "On 18 December we still wrote here that the planned law «could» lower the limit. By then it had been passed a day earlier. Winterberg has required a permit for holiday flats in many districts since 1 December, and from 1 May 2027 the housing ID in every listing (here on 2 December).",
+   "my_read": "Bavaria, Hamburg and now North Rhine-Westphalia land on eight weeks. That makes 56 the most important number in Germany for software that counts nights. The turn of the year is delicate: anyone in a city with a bylaw who planned on 90 days may already have 2027 bookings in the calendar that exceed the new limit. The draft has no transitional rule for such bookings; its explanatory notes consider one necessary for landlords with a housing ID, but the relevant section contains none. For Elev8, what matters is that the rule hangs on the municipality, not the state; an «NRW» switch would be too coarse. It is still open whether cities with an existing bylaw must amend it first.",
+   "sources": [
+    "Landtag NRW",
+    "Mittelstandsmagazin NRW",
+    "Sat.1 NRW"
+   ]
+  },
+  {
+   "kicker": "Platforms · Hotels · Acquisition",
+   "headline": "IHG buys Plum Guide and will bring 35,000 holiday homes into its own booking channels in 2027",
+   "deck": "The hotel group behind InterContinental and Holiday Inn announced the acquisition yesterday, without a price. Loyalty programme members are to earn and redeem points at the homes. For managers, a new distribution route could open up; Plum Guide already has connections to several PMS.",
+   "stat": {
+    "num": "35,000",
+    "text": "homes are listed with Plum Guide, the majority in Europe; on average guests stay 7 nights and travel as four (IHG, 23 December)"
+   },
+   "paragraphs": [
+    "What IHG is buying. By its own account, Plum Guide usually accepts only the best 3 percent of the homes it vets. 88 percent of revenue comes from homes with two or more bedrooms. IHG cites Tuscany, the Cotswolds and Bali as examples. IHG counts over 160 million loyalty members. Guests are to find the homes via IHG during 2027; timing and member benefits are open.",
+    "How the company is doing. Losses of 61.7 million pounds had accumulated by the end of 2025; in 2025 the result was almost break-even (Skift, based on UK registry filings). Two funds of investor Beringea wrote down their direct holdings by almost 90 percent in the six months to August, as Skift derives from rounded figures. According to PitchBook, a total of 60.4 million dollars went into the company.",
+    "How homes get in. On its help page, Plum Guide lists full direct connections for Rentals United, SuperControl, BookingPal, NextPax, Avantio, Guesty, Smily and Hostaway. There are also simpler connections, for instance for Hostify and Kross Booking. From 1 January, over 10,000 Plum Guide homes will also be bookable in «The Edit», the luxury offering of Chase credit cards (PointsYeah). The announcement does not say whether IHG will change anything about commission, acceptance criteria or connections."
+   ],
+   "from_memory": "Homes & Villas by Marriott Bonvoy lists over 215,000 managed homes (here on 21 December), about six times as many as Plum Guide.",
+   "my_read": "IHG is buying selection, not scale. The figures show how hard it is for a curated platform to make money on its own; with 160 million members behind it, the cost of winning new guests may fall. This is more interesting for villas in Bali than for city flats, because large homes and long stays are in demand. Elev8 is not on the list of connected systems that Plum Guide publishes; customers who want in would need a detour, for instance via one of the channel managers named. Whether that pays off depends on two missing figures: commission and number of bookings per home.",
+   "sources": [
+    "IHG",
+    "Skift",
+    "Plum Guide",
+    "PointsYeah"
+   ]
+  },
+  {
+   "kicker": "Platforms · Airbnb · Bali · Early signal",
+   "headline": "Airbnb is hiring a Market Manager in Bali to bring in new accommodation, boutique hotels and serviced apartments",
+   "deck": "The role has been advertised since 15 December and is based in Bali. The job expressly includes bringing «non-hotel licensed supply» on board. We found nothing about it in the trade press.",
+   "stat": {
+    "num": "8 years",
+    "text": "of experience in business development and account management is what Airbnb requires for the role; this is not an entry-level position (Airbnb Careers, position 8382057)"
+   },
+   "paragraphs": [
+    "What the ad says. Airbnb wants someone to win high-quality new accommodation in Indonesia: distinctive stays, «non-hotel licensed supply», boutique hotels and serviced apartments. The person looks after partners with regular meetings, works with the policy and legal teams and should understand in principle the technical integration of software partners. Indonesian and English are required, Mandarin is an advantage.",
+    "How to read it. The wording is ambiguous. It can mean accommodation that has a licence but is not a hotel. It can also mean accommodation without a hotel licence. Both may concern villas, even if the ad does not name them. An ad shows an intention, not yet an expansion; it does not say whether the role is new or a replacement.",
+    "The comparison with Europe. Airbnb's role for the hotel business in Germany, Austria and Switzerland is no longer online; the page returns an error. Whether it was filled or cancelled is not known."
+   ],
+   "from_memory": "In May, Indonesia's tourism minister announced that around 1,600 unlicensed properties would be removed from Agoda, Booking.com, Airbnb and Tiket.com from 1 August. Four days later the ministry softened this; whether anything was deleted is not documented (here on 19 November). On 2 December a commission of the provincial parliament threatened operators without a permit with closure, according to atnews after 14 days (here on 3 December).",
+   "my_read": "Airbnb is courting supply while the authorities want to get rid of unlicensed supply. The two fit together if Airbnb is specifically looking for licensed villas. The licence would then turn from a compulsory document into a selling point, and managers with clean paperwork would get a contact on the ground. For Elev8, the sentence about software integration is the most interesting: a Market Manager in Bali would be dealing with exactly the operators who need a PMS. A stronger sign would be a second role or an Airbnb programme for licensed villas.",
+   "sources": [
+    "Airbnb Careers"
+   ]
+  },
+  {
+   "kicker": "PMS · Registration · Comparison",
+   "headline": "Eight days before Vienna starts: with Hostaway and Guesty, the registration number for Airbnb has to be entered on Airbnb itself",
+   "deck": "From 1 January, Vienna, Regensburg and Slovakia introduce numbers for listings, some with transition periods. We read the help pages of eight PMS vendors and channel managers. No vendor describes a route there that covers all the major platforms, and none names the new cities.",
+   "stat": {
+    "num": "1 of 8",
+    "text": "vendors expressly writes that it sends the number to Airbnb: Lodgify, where Airbnb requires it. Rentals United describes fields for Airbnb, but only for Spain (help pages, accessed on 24 December)"
+   },
+   "paragraphs": [
+    "Airbnb. Hostaway and Guesty refer to Airbnb, where the number is entered by hand. Hospitable has the field only for Vrbo; everything else belongs directly in the platform. Lodgify shows the required details per listing and sends them to Airbnb.",
+    "Booking.com and Vrbo. Hostaway transmits to both, but not automatically to Booking.com when an existing property is linked; a separate transfer is then needed. Guesty sends the number to channels that require it. Beds24 shows which licence types Booking.com knows in the region and transmits at the push of a button. Avantio says it sends Spain's number automatically to Booking.com, Vrbo and Marriott (blog, July 2025).",
+    "Limits of the comparison. Help pages often lag behind the software; some entries are over a year old. For Smoobu we found nothing at all. Where something is missing, it means «not found», not «does not exist»."
+   ],
+   "from_memory": "In November, Spain's consumer ministry had 8,352 listings flagged; 7,227 of them had no number, 1,125 a wrong one (here on 23 November). Booking.com has its own licence interface on its roadmap (here on 10 December).",
+   "my_read": "For many systems the number is still a text field, but for authorities it is the key to blocking a listing. Spain shows that this is not only about missing numbers but also about wrong ones. For customers with properties in several cities, an overview showing per channel whether the number has arrived would be useful. According to the pages we read, nobody offers this. In Vienna, existing listings have until 1 April; by then it should become clear which platforms accept the number via the interface and which require manual work.",
+   "sources": [
+    "Hostaway",
+    "Guesty",
+    "Hospitable",
+    "Lodgify",
+    "Beds24",
+    "Avantio",
+    "Rentals United"
+   ]
+  },
+  {
+   "kicker": "PMS · Acquisition",
+   "headline": "Smartness buys channel manager WuBook: another European vendor goes to a bigger one",
+   "deck": "The deal was completed on 26 November and announced on 4 December; this paper had missed it. By the company's account, WuBook serves over 22,000 businesses, from bed and breakfasts to hotels. The price is not known.",
+   "stat": {
+    "num": "22,000",
+    "text": "businesses in eight markets use WuBook according to the announcement; buyer Smartness is active in over 40 countries, with its focus in Italy and the German-speaking region (Gazzetta della Lombardia, 4 December)"
+   },
+   "paragraphs": [
+    "Who is buying. Smartness started in 2020 with dynamic pricing and today also sells PMS, customer management, payments, guest communication and AI agents. In May the company raised 50 million dollars in a Series B. The target is 100 million euros in revenue. It previously bought Ciaobooking and Mycomp.",
+    "Who is selling. WuBook from Fano has existed since 2008. The company has a channel manager with over 100 connected platforms, a booking engine and the PMS Zak. It also has offices in Spain, France, Greece and Poland.",
+    "How certain this is. The report we read reads like a company announcement. Hotel Technology News confirms the purchase, citing PhocusWire. All figures come from the companies involved."
+   ],
+   "from_memory": "On 17 September Guesty announced the purchase of the French PMS Smily (here on 23 November); on 30 November Hosthub signed for AI developer Primehost (here on 2 December). With WuBook that makes three purchases in just over two months.",
+   "my_read": "Smartness comes from pricing and is buying itself the connection to the platforms. That is the reverse of the route taken by PMS vendors adding pricing features; both end up with the full package. For Elev8, the focus on the German-speaking region is what matters: there you meet a vendor with fresh capital and now its own connectivity. The thesis on PMS consolidation rises to 70 percent. It is not fulfilled, because it requires a large vendor for short-term rentals and WuBook is strong in the hotel business.",
+   "sources": [
+    "Gazzetta della Lombardia",
+    "Hotel Technology News"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Deals · HomeToGo",
+   "headline": "HomeToGo takes over GetAway completely, the bondholders have agreed",
+   "text": "The remaining 49 percent were bought as of yesterday. To do so, HomeToGo increased the bond by 19 to 120 million euros and issued around 2.1 million new shares. How many creditors agreed is not stated in the announcement.",
+   "sources": [
+    "HomeToGo (EQS, 23 December)"
+   ]
+  },
+  {
+   "kicker": "Regulation · Lake Constance",
+   "headline": "From 1 January, Moos requires a permit for more than ten weeks of holiday letting a year",
+   "text": "New holiday flats are generally approved if a private individual with their main residence in Moos runs at most two of them, personally or with close family. External managers do not fit this pattern. Anyone correctly registered before 1 December 2026 generally receives the permit. Fines of up to 100,000 euros.",
+   "sources": [
+    "Municipality of Moos (bylaw)"
+   ]
+  },
+  {
+   "kicker": "Regulation · Hamburg · EU",
+   "headline": "Tenants' association warns the EU housing act opens a loophole in Hamburg",
+   "text": "The draft protects the letting of one's own main home from strict limits. The association fears sham residences. However, the draft requires the actual centre of life, not just a registered address. According to NDR, the EU wants to adopt the law by the end of 2027.",
+   "sources": [
+    "NDR and MOPO (republished)",
+    "Council of the EU"
+   ]
+  },
+  {
+   "kicker": "Guest communication · WhatsApp",
+   "headline": "WhatsApp has been charging for free-form replies to guests again since October; new price lists apply from 1 January",
+   "text": "1,000 delivered service messages per number per month are free, whether a person or a third-party AI writes them; Meta's own Business Agent is always charged. In the rupiah price list, messages to most countries outside Indonesia become more expensive from January. That hits operators in Bali who are billed in rupiah. The page names no change for euros or francs.",
+   "sources": [
+    "Meta (developer page, 15 December)"
+   ]
+  },
+  {
+   "kicker": "AI in guest service · Hotels",
+   "headline": "Canary and Clock connect their systems in both directions",
+   "text": "According to the announcement, Clock is used by over 1,500 independent hotels. Clock customers thereby get mobile check-in, upsells and AI for messages and telephone from Canary. Prices and usage figures are missing.",
+   "sources": [
+    "Canary (22 December)"
+   ]
+  },
+  {
+   "kicker": "Markets · Bali · Correction",
+   "headline": "Denpasar expects 70 to 75 percent occupancy, not 40 to 50",
+   "text": "On 16 December the Denpasar hotel association PHRI put it at around 70 percent for Christmas and 75 for New Year, after 80 the year before. On 18 and 23 December we still printed the older estimate. The provincial tourism office expects 80 to 90 percent in Kuta, Legian, Canggu, Sanur and Nusa Dua, estimated from experience.",
+   "sources": [
+    "Bali Post (16 and 23 December)"
+   ]
+  },
+  {
+   "kicker": "Markets · Austria",
+   "headline": "Austria counts 2 percent more overnight stays in November",
+   "text": "There were 5.88 million. Guests from abroad booked 4.1 percent more nights, domestic guests 1.3 percent fewer. From January to November the increase is also 2 percent. The figures are provisional.",
+   "sources": [
+    "Statistics Austria via APA (23 December)"
+   ]
+  },
+  {
+   "kicker": "Regulation · Italy",
+   "headline": "Italy's 2027 budget leaves tax rates on short-term rents at 21 and 26 percent, according to specialist analyses",
+   "text": "The Chamber of Deputies approved it on 22 December; the Senate is due to follow on the 29th. The new lower rates apply to contracts with agreed rents, not to holiday guests. We have not checked the Chamber's text on this.",
+   "sources": [
+    "Lavori Pubblici",
+    "Direzione Hotel"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Spain's hotels lose nights in November, Greece takes in 9.4 percent more up to October",
+  "deck": "Thursday belongs to the southern EU markets. New are Spain's hotel figures for November and Greece's receipts up to October. There are no November figures yet for holiday flats in Spain; Portugal reports on 30 December.",
+  "stat": {
+   "num": "−4.1%",
+   "text": "hotel nights in Spain in November 2026 year on year, just over 19.3 million (INE, 22 December)"
+  },
+  "paragraphs": [
+   "Spain, hotels only. Domestic guests booked 8.4 percent fewer nights, guests from abroad 1.5 percent fewer. Bed occupancy was 50.7 percent, 71.9 percent in the Canaries. The average rate rose by 3.8 percent to 121.80 euros; revenue per available room fell by 0.5 percent to 77 euros. From January to November, nights are still up 1.2 percent (INE).",
+   "Greece. Up to October, travellers brought in 24.39 billion euros, 9.4 percent more than the year before, with 38.08 million arrivals (up 8 percent). In October, guests from Germany spent 548.8 million euros, 12.5 percent more; receipts from the United Kingdom were 12.3 percent lower (Bank of Greece, provisional, via Proto Thema).",
+   "Short-term rentals, AirROI model values for November compared with November 2025. Barcelona: 202 euros per night (up 10.5 percent), 57 percent occupancy, 11,478 listings (down 12.6). Lisbon: 138 euros (down 2.5), 50 percent, 14,058 listings (down 1.2). Rome: 181 euros (down 1), 51 percent, 29,585 listings (up 3.4). Athens: 110 euros (up 3), 44 percent, 12,139 listings (down 2.5). These are one provider's estimates.",
+   "Italy. Over the holidays, 19 million Italians are travelling, 91 percent of them within their own country, and spending 16.2 billion euros (forecast by Federalberghi and Tecnè, via ANSA, 18 December)."
+  ],
+  "outlook": "Our assessment: in Spain, higher prices no longer fully support revenue. If that continues in January, discounts will come back into play first in the domestic market, while the Canaries live off the winter season. Barcelona shows the opposite picture: fewer listings, higher prices. If Athens extends the freeze on new registrations, existing supply there is likely to stay similarly tight. If it expires, new listings could be added from January. In Portugal, it will be decided by 31 December which municipalities have their own rules.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "before 25 December · Bali · draft",
+    "headline": "Target date for the tourism industry regulation (Raperda Pariwisata Berkualitas)",
+    "text": "The target date is reached today; no adoption has been reported. The latest report found is from early December.",
+    "sources": [
+     "Bali Post"
+    ]
+   },
+   {
+    "kicker": "29 December · Italy · expected · new",
+    "headline": "Senate votes on the 2027 budget",
+    "text": "See In brief.",
+    "sources": [
+     "Lavori Pubblici"
+    ]
+   },
+   {
+    "kicker": "31 December · Portugal · deadline",
+    "headline": "Municipalities with over 1,000 units decide on their own rules for Alojamento Local",
+    "text": "Existing registration freezes can run until then at the latest.",
+    "sources": [
+     "SAPO"
+    ]
+   },
+   {
+    "kicker": "31 December · Athens · deadline · new",
+    "headline": "The current freeze on new registrations expires",
+    "text": "An extension for 2027 has been announced; we found no publication in the official gazette. On 10 December it was stated too firmly here.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · adopted",
+    "headline": "Old Content API endpoints are switched off",
+    "text": "Confirmed today on the developer page. The Reviews iFrame follows on 15 February, Messaging endpoints on 31 March.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "31 December · Hürth · deadline · new",
+    "headline": "Businesses, including holiday flats, must be registered for the new accommodation tax",
+    "text": "The tax of 2.50 euros applies from 1 January.",
+    "sources": [
+     "Rheinische Anzeigenblätter"
+    ]
+   },
+   {
+    "kicker": "1 January · North Rhine-Westphalia · adopted · new",
+    "headline": "Permit-free short-term letting falls to 56 nights",
+    "text": "See page 2.",
+    "sources": [
+     "Landtag NRW"
+    ]
+   },
+   {
+    "kicker": "1 January · Moos (Lake Constance) · adopted · new",
+    "headline": "Permit required for more than ten weeks of holiday letting a year",
+    "text": "See In brief.",
+    "sources": [
+     "Municipality of Moos"
+    ]
+   },
+   {
+    "kicker": "1 January · Slovenia · taking effect",
+    "headline": "Day limits for short-term letting in 14 municipalities",
+    "text": "Here on 22 December.",
+    "sources": [
+     "Večer"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna, Hamburg, Slovakia, Finland · adopted",
+    "headline": "Registration number in the listing (Vienna, Slovakia), eight-week limit (Hamburg), 90-day threshold (Finland)",
+    "text": "In Vienna, new listings need the number immediately, existing ones by 1 April at the latest. Whether the Vienna portal is already open could not be established. Slovakia for existing hosts by 28 February.",
+    "sources": [
+     "City of Vienna",
+     "City of Hamburg",
+     "Nordisk Post"
+    ]
+   },
+   {
+    "kicker": "1 January · Brussels · adopted · new",
+    "headline": "No more urban planning certificate for letting in one's own main residence",
+    "text": "A relaxation; registration remains mandatory.",
+    "sources": [
+     "Brussels Region"
+    ]
+   },
+   {
+    "kicker": "1 January · Bilbao · adopted · correction",
+    "headline": "Overnight tax: 6.50 euros for holiday flats, 3.50 euros for tourist apartments",
+    "text": "Six nights at most. Yesterday we gave 6.50 euros for tourist apartments.",
+    "sources": [
+     "Deia"
+    ]
+   },
+   {
+    "kicker": "1 January · Regensburg, Bielefeld, Unterschleissheim · adopted",
+    "headline": "Registration number (Regensburg), registration procedure (Bielefeld), eight-week limit (Unterschleissheim, from 2027)",
+    "text": "The online procedure in Regensburg is expected to arrive in March.",
+    "sources": [
+     "City of Regensburg",
+     "Bundesnetzagentur",
+     "Merkur"
+    ]
+   },
+   {
+    "kicker": "1 January · Germany, Austria, Switzerland, Netherlands · adopted · extended",
+    "headline": "New or higher levies per night, including for holiday flats",
+    "text": "Brandenburg an der Havel 5 percent, Titisee-Neustadt up to 4 euros, City of Salzburg 3.50 euros, Esslingen, Duisburg, Bielefeld and Neuss 3 euros, Weingarten 2 euros (new, registration by 15 January), Lower Austria higher tourist tax, Willisau 3 francs, Ettiswil with a reporting duty for online providers, Amsterdam 16 percent.",
+    "sources": [
+     "Cities and local press"
+    ]
+   },
+   {
+    "kicker": "1 January · Carinthia, Croatia, Lofoten, Copenhagen · adopted",
+    "headline": "Second-home levy (Carinthia), higher bed tax (Croatia), three percent levy (Lofoten), task force (Copenhagen)",
+    "text": "In Croatia, municipalities must adjust their rates by 1 March.",
+    "sources": [
+     "news.at",
+     "Narodne novine",
+     "web.de",
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · adopted · extended",
+    "headline": "New minimum wages",
+    "text": "Badung 4,900,000 rupiah a month, Denpasar 4,787,251, Tabanan 4,589,011.78.",
+    "sources": [
+     "CNBC Indonesia",
+     "Bisnis Bali"
+    ]
+   },
+   {
+    "kicker": "4 January · City of Zurich · deadline",
+    "headline": "City council presents its counter-proposal to the Airbnb initiative (90 nights)",
+    "text": "Nothing published found so far; the city's site could not be reached today.",
+    "sources": [
+     "City of Zurich"
+    ]
+   },
+   {
+    "kicker": "6 January at the earliest · Poland · signed",
+    "headline": "CWTON register and ID number in every listing",
+    "text": "Applies 14 days after publication in the Journal of Laws. Up to item 1769 of 22 December the text is not there; 23 December could not be checked.",
+    "sources": [
+     "Dziennik Ustaw"
+    ]
+   },
+   {
+    "kicker": "January · Bern · adopted",
+    "headline": "Lex Airbnb for the old town in force at the earliest",
+    "text": "Still without a fixed date.",
+    "sources": [
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · meeting",
+    "headline": "Competition commission deliberates on Booking.com's commitments",
+    "text": "Among other things on price parity.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20 January · Munich, Lucerne · adopted and deadline",
+    "headline": "Registration duty starts in Munich; signature deadline for the SP initiative against business apartments in Lucerne",
+    "text": "In Lucerne, 800 signatures are needed.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "25 January · Glasgow · adopted",
+    "headline": "Visitor levy of 5 percent",
+    "text": "Unchanged.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "29 January at the earliest · Germany · adopted by the Bundestag · date new",
+    "headline": "Bundesrat debates tenancy law: temporary lets for six months at most, furnishing surcharge disclosed",
+    "text": "Only one report names the date.",
+    "sources": [
+     "Börse Express"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · deadline",
+    "headline": "Platforms' DAC7 report for 2026",
+    "text": "Also managers outside the EU with properties in the EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "1 and 2 February · Spain, Ireland · deadline · clarified",
+    "headline": "First VAT return for holiday letting (Spain); registration by 1 February, number in the listing from 2 February (Ireland)",
+    "text": "The Irish cut-off date is thereby settled.",
+    "sources": [
+     "Sur in English",
+     "enterprise.gov.ie"
+    ]
+   },
+   {
+    "kicker": "February · Vrbo · adopted",
+    "headline": "Stay standards: check-in by 4 pm, no Wi-Fi surcharge, fewer check-out chores",
+    "text": "Vrbo does not name the exact day.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "23 February and 15 March · browsers, worldwide · announced",
+    "headline": "Windows drops P-256 root certificates, Chrome distrusts all P-256 issuers from March",
+    "text": "Relevant for booking sites; here on 22 December.",
+    "sources": [
+     "Google",
+     "ChillSSL"
+    ]
+   },
+   {
+    "kicker": "1 March · St. Gallen · consultation",
+    "headline": "End of the consultation on abolishing imputed rental value",
+    "text": "Tax on second properties in only six municipalities.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "March · Tyrol, Venice, Swiss Confederation · adopted and proposed",
+    "headline": "Registration duty in Tyrol, maximum tourist tax of 9.50 euros in Venice, the Federal Council's tourism strategy",
+    "text": "We still did not find the law in the Tyrolean state law gazette.",
+    "sources": [
+     "tirol.ORF.at",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "8 to 15 March · Bali · holidays",
+    "headline": "Nyepi on 8 March, Idulfitri on 10 and 11 March",
+    "text": "Two festivals in one week, which affects arrivals and staff planning.",
+    "sources": [
+     "Setneg"
+    ]
+   },
+   {
+    "kicker": "9 March · Airbnb · cut-off date",
+    "headline": "Remaining software users switch to the single fee of 15.5 percent",
+    "text": "Here on 23 December.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "23 March · England · adopted",
+    "headline": "Register for short-term lets starts",
+    "text": "The fee and the deadline for existing properties are not yet known.",
+    "sources": [
+     "Hansard"
+    ]
+   },
+   {
+    "kicker": "1 May · Croatia · adopted, beyond the window",
+    "headline": "Registration number becomes mandatory",
+    "text": "Here on 21 December.",
+    "sources": [
+     "HRT"
+    ]
+   }
+  ],
+  "sources": [
+   "INE",
+   "Bank of Greece via Proto Thema",
+   "AirROI",
+   "ANSA"
+  ]
+ },
+ "theses": [
+  {
+   "name": "PMS consolidation",
+   "p": 0.7,
+   "move": "↑",
+   "why": "Smartness has bought WuBook, a channel manager with a PMS and over 22,000 businesses. That shows the buying continues. But the thesis requires a large vendor for short-term rentals."
+  }
+ ],
+ "letter": "There are five corrections in today's paper. The law in North Rhine-Westphalia had already been passed when we still listed it as a plan on 18 December. Occupancy in Denpasar, the rate for tourist apartments in Bilbao and the Athens freeze for 2027 were out of date or stated too firmly. We had missed the sale of WuBook for three weeks. The thesis on PMS consolidation therefore rises to 70 percent. On the AI guest service thesis I will not ask a third time: without objection, its wording stands, and drafts fulfil it; Saturday's run will check it. New is a question about a source. The news agency ANTARA prohibits automated reading of its pages without written permission. As of today I no longer read articles there. Merry Christmas.",
+ "links": [],
+ "cover_date": "Thursday, 24 December 2026",
+ "date": "2026-12-24",
+ "lang": "en"
+}
