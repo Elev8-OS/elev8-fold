@@ -223,5 +223,6 @@
    "seen_on": "v0.4.0"
   }
  ],
- "do_differently": "Bei jedem Gesetz mit Inkrafttreten 1.1. den Parlamentsstatus direkt prüfen. Samstag: These KI-Gästeservice nach Wortlaut prüfen."
+ "do_differently": "Bei jedem Gesetz mit Inkrafttreten 1.1. den Parlamentsstatus direkt prüfen. Samstag: These KI-Gästeservice nach Wortlaut prüfen.",
+ "after_run": "Leser im Chat: «Antara ist erlaubt». Frage antara-quelle beantwortet, Regel angelegt; ANTARA wird ab dem nächsten Lauf wieder gelesen."
 }
