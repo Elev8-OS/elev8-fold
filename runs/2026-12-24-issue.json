@@ -1,0 +1,227 @@
+{
+ "kind": "issue",
+ "date": "2026-12-24",
+ "start": "2026-12-24T03:46:37Z",
+ "end": "2026-12-24T04:10Z",
+ "engine": "submodule (already checked out by the SessionStart hook)",
+ "engine_version": "v0.4.0",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "present",
+  "audio_extra": "present",
+  "seconds": 8,
+  "hook_ran": true
+ },
+ "environment_cached": true,
+ "headless_browser": "available; no source rescue noted",
+ "sync": {
+  "switched": {
+   "from": "claude/eager-volta-19xv4c",
+   "to": "main"
+  },
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 32,
+  "ok": 32,
+  "failed": [],
+  "new_items": 505,
+  "undated_backlog_dropped": 392
+ },
+ "podcasts": {
+  "episodes": 0
+ },
+ "reporters": {
+  "Atlas": "IHG/Plum Guide, Airbnb Silvester, OTA-News",
+  "Lex": "Hamburg/EU, Moos, Wien, NRW beschlossen; Sursee und EP-Resolution (April) übersprungen",
+  "Stack": "WuBook, HomeToGo-Abschluss, Registrierungsnummern bei acht Anbietern; rentalscaleup.com 403",
+  "Echo": "AI Act Art. 50, Folgeauftrag Vergleich KI-Hinweis, WhatsApp-Preise, Canary/Clock",
+  "Tide": "INE November, Bank of Greece, AirROI vier Städte, Österreich, Italien, Denpasar",
+  "Compass": "Radar, Amtsblätter, Frühsignale"
+ },
+ "corroboration": {
+  "p1": "FAQ und Leitlinien der Kommission (primär), Hostaway-Hilfeseite (primär), STR",
+  "p2": "Meridian: Websuche, Sat.1 NRW als zweiter Ursprung neben Ministeriumsmitteilung; Drucksache 18/20438 gelesen; beschlossener Wortlaut nicht gefunden",
+  "p3": "IHG (primär), Skift (Register/Fonds, nur Anriss lesbar)",
+  "p4": "nur Airbnb Careers (primär)",
+  "p5": "Hilfeseiten der Anbieter (primär)",
+  "p6": "Gazzetta della Lombardia (Firmenmitteilung), Hotel Technology News nach PhocusWire: ein Ursprung"
+ },
+ "patterns": "Instinct, Vrbo, Datenlecks, KI-Agenten-Zugang: alle schon gedruckt",
+ "candidates": [
+  {
+   "c": "Hostaway weist in der EU auf KI-Antworten hin, aber nicht bei Airbnb, Booking.com und Vrbo",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 3,
+   "total": 11,
+   "result": "story 1"
+  },
+  {
+   "c": "Nordrhein-Westfalen senkt die Grenze für Kurzzeitvermietung ab 1. Januar von 90 Tagen auf 56 Nächte",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 10,
+   "result": "story 2"
+  },
+  {
+   "c": "IHG kauft Plum Guide und bringt 35 000 Ferienhäuser 2027 in die eigenen Buchungskanäle",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 2,
+   "total": 10,
+   "result": "story 3"
+  },
+  {
+   "c": "Airbnb sucht auf Bali einen Market Manager, der neue Unterkünfte, Boutique-Hotels und Serviced Apartments holen soll",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 10,
+   "result": "story 4"
+  },
+  {
+   "c": "Acht Tage vor dem Start in Wien: Bei Hostaway und Guesty muss die Registrierungsnummer für Airbnb direkt bei Airbnb eingetragen werden",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 3,
+   "total": 10,
+   "result": "story 5"
+  },
+  {
+   "c": "Smartness kauft den Channel Manager WuBook: noch ein europäischer Anbieter geht an einen grösseren",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 9,
+   "result": "story 6"
+  },
+  {
+   "c": "HomeToGo übernimmt GetAway ganz, die Anleihegläubiger haben zugestimmt",
+   "result": "in brief"
+  },
+  {
+   "c": "Moos verlangt ab 1. Januar eine Genehmigung für mehr als zehn Wochen Ferienvermietung im Jahr",
+   "result": "in brief"
+  },
+  {
+   "c": "Mieterverein warnt, das EU-Wohnungsgesetz öffne in Hamburg ein Schlupfloch",
+   "result": "in brief"
+  },
+  {
+   "c": "WhatsApp verrechnet seit Oktober wieder freie Antworten an Gäste, ab 1. Januar gelten neue Preislisten",
+   "result": "in brief"
+  },
+  {
+   "c": "Canary und Clock verbinden ihre Systeme in beide Richtungen",
+   "result": "in brief"
+  },
+  {
+   "c": "Denpasar rechnet mit 70 bis 75 Prozent Auslastung, nicht mit 40 bis 50",
+   "result": "in brief"
+  },
+  {
+   "c": "Österreich zählt im November 2 Prozent mehr Nächtigungen",
+   "result": "in brief"
+  },
+  {
+   "c": "Italiens Haushalt 2027 lässt die Steuersätze für Kurzzeitmiete laut Fachanalysen bei 21 und 26 Prozent",
+   "result": "in brief"
+  },
+  {
+   "c": "Airbnb Silvester-Sperren",
+   "result": "gestrichen, stand am 15.12."
+  },
+  {
+   "c": "RSU Buchungsvorlauf Dezember",
+   "result": "nicht lesbar (403)"
+  }
+ ],
+ "dossiers": {
+  "p1": "hostaway, eu-ai-act-article-50, ai-reply-disclosure-str",
+  "p2": "nrw-faires-wohnen-gesetz",
+  "p3": "plum-guide, ihg",
+  "p4": "signal airbnb-market-manager-indonesia, bali-ota-unlicensed",
+  "p5": "topic:regnr-*",
+  "p6": "wubook, thesis:pms-konsolidierung"
+ },
+ "desk_check": "Proof: 15 Befunde, alle übernommen (OT.gr zu Athen und die PHRI-Quelle vom 23.12. teils nur im Text genannt); u.a. Airbnb-Anzeige nennt keine Villen, Abschwächung Mai Bali, Silvester-Meldung gestrichen, Übergangsfristen",
+ "rival_read": "Contra: Entwurf ist nicht ganz frei, Markierungspflicht Art. 50(2) ohne Ausnahme für Freigabe; My read ergänzt, Schlagzeile unverändert",
+ "translation": "Lingua, bilingual.py ok, Zahlenabgleich DE/EN ok",
+ "grounding_refusals": [],
+ "rules_counted": 6,
+ "rules_added": [],
+ "rules_sharpened": [
+  "Radar-Stand «vorgeschlagen» im Amtsblatt nachprüfen"
+ ],
+ "corrections": [
+  "NRW-Gesetz war am 17.12. beschlossen",
+  "Denpasar 70-75 statt 40-50 Prozent",
+  "Bilbao 3,50 Euro für Touristenapartments",
+  "Athen 2027 nicht veröffentlicht",
+  "WuBook-Kauf übersehen"
+ ],
+ "theses": "PMS-Konsolidierung 0.6 -> 0.7 (Smartness/WuBook), nicht aufgelöst; übrige unverändert",
+ "questions": {
+  "asked": [
+   "antara-quelle"
+  ],
+  "unanswered": [
+   "ki-entwurf-zaehlt"
+  ]
+ },
+ "signals": {
+  "published": 1,
+  "new": "signal:airbnb-market-manager-indonesia-bali-2026-12",
+  "checked": "drei offene, keine Bestätigung"
+ },
+ "publish": {
+  "tool": "claude-artifacts publish_files",
+  "version": "1798085239-ee1e",
+  "note": "doctype vorangestellt"
+ },
+ "audio": {
+  "seconds": 318.0,
+  "words": 700,
+  "took_s": 139.1,
+  "hints_applied": 5,
+  "pronunciations_applied": 24,
+  "remembered": 5,
+  "asset_id": "e1885bd59b0847373beb3e3a1f4a31ba",
+  "skipped_reason": null
+ },
+ "audio_retention": "11 docs, none older than 14 days",
+ "website": "pushed, connect-service-source triggered; version.json shows latest 2026-12-24",
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y (remote hung up), wie seit 21.12."
+ },
+ "problems": [
+  "stadt-zuerich.ch, bundesrat.de, dziennikustaw.gov.pl, land.nrw nicht erreichbar",
+  "Hilfeseiten von Hospitable, Hostfully, Hosthub nicht durchsuchbar",
+  "ANTARA: keine Artikel mehr abgerufen, der Feed antara-bali läuft in fetch.py sources noch mit, bis der Leser antwortet"
+ ],
+ "engine_issues": [
+  {
+   "issue": "site.py template issue output does not start with <!DOCTYPE html>; publish_files refuses it as text/plain",
+   "seen_on": "v0.4.0"
+  }
+ ],
+ "do_differently": "Bei jedem Gesetz mit Inkrafttreten 1.1. den Parlamentsstatus direkt prüfen. Samstag: These KI-Gästeservice nach Wortlaut prüfen."
+}
