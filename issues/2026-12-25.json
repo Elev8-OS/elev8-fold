@@ -1,0 +1,762 @@
+{
+ "number": 33,
+ "date": "2026-12-25",
+ "stories": [
+  {
+   "kicker": "PMS · Nächtelimit · Vergleich",
+   "headline": "Nächtelimits ab 1. Januar: Von zwölf geprüften Anbietern erklärt nur Guesty, wie die Sperre funktioniert, und sie lässt Überschreitungen zu",
+   "deck": "Am 1. Januar beginnen alle Jahreszähler neu, und in Nordrhein-Westfalen, Hamburg und 14 slowenischen Gemeinden gelten tiefere Grenzen. Wer über mehrere Portale vermietet, muss die Nächte zusammenzählen. Eine Anleitung zur Kalendersperre fand die Redaktion nur bei Guesty.",
+   "stat": {
+    "num": "58 von 60",
+    "text": "Nächten gebucht: In diesem Beispiel von Guesty kann trotzdem noch eine Sofortbuchung über mehr als zwei Nächte hereinkommen (Hilfeseite, 8. November)"
+   },
+   "paragraphs": [
+    "Was Guesty kann. Pro Objekt lässt sich eine Höchstzahl Nächte im Kalenderjahr festlegen. Ist sie erreicht, meldet sich Guesty und sperrt den Kalender für den Rest des Jahres. Gesperrt wird laut Hilfeseite aber erst nach dem Überschreiten. Seit November zeigt der Kalender zudem einen Zähler, etwa 45/90, und warnt zwei Nächte vor dem Limit. Welche Kanäle und welche Buchungen mitzählen, steht auf den gelesenen Seiten nicht.",
+    "Was andere beschreiben. Hostaway schreibt in seinem Glossar, seine Kalender- und Berichtswerkzeuge könnten die Verfügbarkeit automatisch sperren, wenn das Limit näher rückt; eine Anleitung dazu fand die Redaktion nicht. Smoobu zeigt alle Buchungen an einem Ort, was das Zählen erleichtert. Bei Rentals United fand die Redaktion für London nur eine Einstellung, die an Airbnb weitergereicht wird. PriceLabs schreibt, dass eine Kalendereinstellung kein Jahreslimit durchsetzt. Bei Hospitable, Lodgify, OwnerRez, Beds24, Hostfully, Avantio und Wheelhouse fand die Redaktion keine solche Funktion, bei den letzten drei nur per Suche. Das heisst nicht, dass es sie nicht gibt.",
+    "Was Airbnb selbst tut. In London stoppt Airbnb ganze Unterkünfte ohne Ausnahmebewilligung bei 90 Nächten pro Jahr und nimmt keine Buchung an, die darüber hinausführt. Für Amsterdam nennt dieselbe Hilfeseite eine Sperre bei 60 Nächten, obwohl sie die städtische Regel mit 30 Nächten angibt. Die Seite ist von 2019 und noch online. Gezählt werden die Nächte im Inserat; dass Buchungen anderer Portale mitzählen, steht dort nicht. Zu Booking.com fand die Redaktion keine Hilfeseite."
+   ],
+   "from_memory": "Gestern stand hier, dass in Nordrhein-Westfalen ab 1. Januar 56 statt 90 Nächte ohne Genehmigung erlaubt sind, in Gemeinden mit eigener Satzung. In Ljubljana sind es 60 Tage im Jahr (hier am 22. Dezember).",
+   "my_read": "Jedes Portal sieht nur seinen eigenen Teil, das PMS sieht alle Buchungen. Darum gehört der Zähler ins PMS, und dort ist er erstaunlich selten beschrieben. Der heikle Punkt ist die letzte Buchung: Eine Sperre nach dem Überschreiten kommt zu spät, wenn ab der 57. Nacht eine Genehmigung nötig ist. Airbnbs Londoner Sperre zeigt, dass es anders geht, denn sie lässt nur noch zu, was ins Restkontingent passt. Für Elev8 läge der Unterschied in einem Zähler über alle Kanäle, der die maximale Aufenthaltsdauer mit dem Restkontingent verkleinert. Zwei fast gleichzeitige Buchungen auf verschiedenen Portalen fängt auch das nicht sicher ab. Wie viele Kunden das betrifft, hängt davon ab, wie viele Objekte in Gemeinden mit Limit liegen und keine Genehmigung haben.",
+   "sources": [
+    "Guesty",
+    "Hostaway",
+    "Smoobu",
+    "Rentals United",
+    "PriceLabs",
+    "Airbnb"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 3,
+    "total": 11
+   },
+   "body": "Was Guesty kann. Pro Objekt lässt sich eine Höchstzahl Nächte im Kalenderjahr festlegen. Ist sie erreicht, meldet sich Guesty und sperrt den Kalender für den Rest des Jahres. Gesperrt wird laut Hilfeseite aber erst nach dem Überschreiten. Seit November zeigt der Kalender zudem einen Zähler, etwa 45/90, und warnt zwei Nächte vor dem Limit. Welche Kanäle und welche Buchungen mitzählen, steht auf den gelesenen Seiten nicht.\n\nWas andere beschreiben. Hostaway schreibt in seinem Glossar, seine Kalender- und Berichtswerkzeuge könnten die Verfügbarkeit automatisch sperren, wenn das Limit näher rückt; eine Anleitung dazu fand die Redaktion nicht. Smoobu zeigt alle Buchungen an einem Ort, was das Zählen erleichtert. Bei Rentals United fand die Redaktion für London nur eine Einstellung, die an Airbnb weitergereicht wird. PriceLabs schreibt, dass eine Kalendereinstellung kein Jahreslimit durchsetzt. Bei Hospitable, Lodgify, OwnerRez, Beds24, Hostfully, Avantio und Wheelhouse fand die Redaktion keine solche Funktion, bei den letzten drei nur per Suche. Das heisst nicht, dass es sie nicht gibt.\n\nWas Airbnb selbst tut. In London stoppt Airbnb ganze Unterkünfte ohne Ausnahmebewilligung bei 90 Nächten pro Jahr und nimmt keine Buchung an, die darüber hinausführt. Für Amsterdam nennt dieselbe Hilfeseite eine Sperre bei 60 Nächten, obwohl sie die städtische Regel mit 30 Nächten angibt. Die Seite ist von 2019 und noch online. Gezählt werden die Nächte im Inserat; dass Buchungen anderer Portale mitzählen, steht dort nicht. Zu Booking.com fand die Redaktion keine Hilfeseite.",
+   "desk": [
+    "Stack"
+   ],
+   "stat_text": "58 von 60 Nächten gebucht: In diesem Beispiel von Guesty kann trotzdem noch eine Sofortbuchung über mehr als zwei Nächte hereinkommen (Hilfeseite, 8. November)"
+  },
+  {
+   "kicker": "Regulierung · Griechenland",
+   "headline": "Athen und Thessaloniki: Die Sperre für neue Kurzzeitvermietungen gilt bis Ende 2027, beim Verkauf erlischt laut einem Bericht die Registrierung",
+   "deck": "Drei Ministerien haben die Sperre um ein Jahr verlängert, laut mehreren griechischen Berichten vom 24. Dezember steht der Entscheid im Amtsblatt. Bestehende Registrierungen laufen weiter. Wer eine Wohnung im Sperrgebiet kauft, bekommt aber keine neue Nummer.",
+   "stat": {
+    "num": "20 000 €",
+    "text": "beträgt die Mindestbusse beim ersten Verstoss, 40 000 Euro bei Wiederholung im selben Steuerjahr (Eleftheros Typos, 24. Dezember)"
+   },
+   "paragraphs": [
+    "Wo die Sperre gilt. In Athen betrifft sie den 1., 2. und 3. Stadtbezirk, also unter anderem Syntagma, Plaka, Exarchia, Pangrati, Koukaki und Petralona. In Thessaloniki gilt sie im 1. Stadtbezirk mit dem historischen Zentrum. Athen sperrt seit Anfang 2025, Thessaloniki seit Juli 2026.",
+    "Was beim Verkauf passiert. Ein Gesetz vom Juni 2026 streicht Wohnungen in den Sperrgebieten aus dem Register, wenn sie zu Lebzeiten den Besitzer wechseln, durch Verkauf, Schenkung oder Übertragung an Kinder. Solange die Sperre gilt, ist keine neue Eintragung möglich. Erbschaften sind ausgenommen.",
+    "Was Verstösse kosten. Die Busse beträgt die Hälfte der Einnahmen, mindestens aber 20 000 Euro. Sie gilt auch für Vermietungen ohne Plattform. Wer von der Kurzzeit- auf die Langzeitmiete wechselt, kann die Mieteinnahmen unter Bedingungen weiterhin 36 Monate steuerfrei beziehen.",
+    "Wie sicher das ist. Die Berichte ähneln sich stark und dürften auf dieselbe Quelle zurückgehen. Eine Nummer des Amtsblatts nennt keiner, den Erlass selbst hat die Redaktion nicht gelesen. Die Regel zum Verkauf steht in den Berichten vom 24. Dezember nur bei Eleftheros Typos. Greek City Times riet Käufern am 2. Dezember ebenfalls, nicht mit einer Übernahme der Registrierung zu rechnen."
+   ],
+   "from_memory": "Gestern schrieben wir im Radar, eine Veröffentlichung der Verlängerung sei nicht zu finden; das ist überholt. Für Weihnachten waren in Athen laut AirDNA 16,4 Prozent weniger Nächte gebucht, zu 13,1 Prozent höheren Preisen (hier am 16. Dezember).",
+   "my_read": "Die Registrierung wird in Athen zu einem Recht, das an der Person hängt und nicht an der Wohnung. Das verändert das Geschäft von Verwaltern: Wechselt ein Objekt den Eigentümer, fällt es aus dem Bestand; was mit schon gebuchten Aufenthalten geschieht, sagen die Berichte nicht. Neue Objekte im Zentrum gibt es nur noch, wenn sie bereits registriert sind. Wachstum kommt damit aus dem Wechsel des Verwalters, nicht aus neuem Angebot, und dabei zählt die Software mehr als sonst. Für Preise spricht das knappe Angebot. Die schwache Buchungslage über Weihnachten zeigt aber, dass Knappheit allein keine Nachfrage schafft.",
+   "sources": [
+    "Eleftheros Typos",
+    "B2Green",
+    "Newsbreak",
+    "Greek City Times"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 3,
+    "total": 10
+   },
+   "body": "Wo die Sperre gilt. In Athen betrifft sie den 1., 2. und 3. Stadtbezirk, also unter anderem Syntagma, Plaka, Exarchia, Pangrati, Koukaki und Petralona. In Thessaloniki gilt sie im 1. Stadtbezirk mit dem historischen Zentrum. Athen sperrt seit Anfang 2025, Thessaloniki seit Juli 2026.\n\nWas beim Verkauf passiert. Ein Gesetz vom Juni 2026 streicht Wohnungen in den Sperrgebieten aus dem Register, wenn sie zu Lebzeiten den Besitzer wechseln, durch Verkauf, Schenkung oder Übertragung an Kinder. Solange die Sperre gilt, ist keine neue Eintragung möglich. Erbschaften sind ausgenommen.\n\nWas Verstösse kosten. Die Busse beträgt die Hälfte der Einnahmen, mindestens aber 20 000 Euro. Sie gilt auch für Vermietungen ohne Plattform. Wer von der Kurzzeit- auf die Langzeitmiete wechselt, kann die Mieteinnahmen unter Bedingungen weiterhin 36 Monate steuerfrei beziehen.\n\nWie sicher das ist. Die Berichte ähneln sich stark und dürften auf dieselbe Quelle zurückgehen. Eine Nummer des Amtsblatts nennt keiner, den Erlass selbst hat die Redaktion nicht gelesen. Die Regel zum Verkauf steht in den Berichten vom 24. Dezember nur bei Eleftheros Typos. Greek City Times riet Käufern am 2. Dezember ebenfalls, nicht mit einer Übernahme der Registrierung zu rechnen.",
+   "desk": [
+    "Compass"
+   ],
+   "stat_text": "20 000 € beträgt die Mindestbusse beim ersten Verstoss, 40 000 Euro bei Wiederholung im selben Steuerjahr (Eleftheros Typos, 24. Dezember)"
+  },
+  {
+   "kicker": "Plattformen · Airbnb · Frühsignal",
+   "headline": "Airbnb will die Betreuung von Channel Managern und PMS-Partnern mit KI neu aufbauen und stellt in Berlin für den Vertrieb ein",
+   "deck": "Eine Stelle vom 18. Dezember soll die Werkzeuge für Airbnbs API-Partner neu bauen, von der Anwerbung bis zur Betreuung. Zwei weitere Stellen in Berlin gelten professionellen Gastgebern und Hotels. In der Fachpresse fand die Redaktion dazu nichts.",
+   "stat": {
+    "num": "3 Stellen",
+    "text": "seit dem 14. Dezember: eine in San Francisco für API-Partner, zwei in Berlin für den Vertrieb (Airbnb Careers, abgerufen am 25. Dezember)"
+   },
+   "paragraphs": [
+    "Was Airbnb über sich schreibt. Ein bedeutender Teil des Umsatzes komme über Partner, also Channel Manager, PMS-Anbieter und andere Anbindungen. Ihre Betreuung sei heute «a fragmented, manual operation held together by spreadsheets and workarounds». Daraus soll ein System werden, das jeden Partner vom ersten Kontakt über die Anbindung bis zum Wachstum verfolgt.",
+    "Was sich für Partner ändern könnte. Zur Stelle gehören der Status und die Gesundheit der Anbindung, Eskalationen bei Problemen und Leistungsberichte mit Umsatz- und Angebotszielen. KI soll bei der Anwerbung, Prüfung, Einführung und Betreuung helfen. Menschen soll sie laut Anzeige nicht ersetzen. Eine Änderung an der Schnittstelle selbst kündigt der Text nicht an.",
+    "Was in Berlin gesucht wird. Der Market Manager betreut professionelle Gastgeber, gewinnt neue Unterkünfte und soll die Anbindung von Softwarepartnern verstehen. Der Account Executive spricht Hotels an und eröffnet neue Märkte. Welche Länder die beiden betreuen, steht nicht in den Anzeigen."
+   ],
+   "from_memory": "Am 8. Dezember berichteten wir über eine Airbnb-Stelle für Hotels in Deutschland, Österreich und der Schweiz. Gestern stand hier, dass das Inserat nicht mehr online ist. Am 9. März wechseln die letzten Software-Nutzer auf die einheitliche Gebühr von 15,5 Prozent (hier am 23. Dezember).",
+   "my_read": "Airbnb gibt zu, dass die Partnerbetreuung heute Handarbeit ist, und will sie messbar machen. Für ein PMS wie Elev8 hat das zwei Seiten. Kleinere Partner könnten schneller Antworten bekommen, weil Technik übernimmt, wofür bisher die Zeit fehlte. Zugleich würde sichtbar, wessen Anbindung Fehler macht und wessen Kunden wachsen; wer schlecht abschneidet, könnte Aufmerksamkeit verlieren. Eine Anzeige ist eine Absicht, noch kein Programm. Ein stärkeres Zeichen wären neue Partnerstufen oder ein Bericht zur Anbindung im Partnerportal.",
+   "sources": [
+    "Airbnb Careers"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 10
+   },
+   "body": "Was Airbnb über sich schreibt. Ein bedeutender Teil des Umsatzes komme über Partner, also Channel Manager, PMS-Anbieter und andere Anbindungen. Ihre Betreuung sei heute «a fragmented, manual operation held together by spreadsheets and workarounds». Daraus soll ein System werden, das jeden Partner vom ersten Kontakt über die Anbindung bis zum Wachstum verfolgt.\n\nWas sich für Partner ändern könnte. Zur Stelle gehören der Status und die Gesundheit der Anbindung, Eskalationen bei Problemen und Leistungsberichte mit Umsatz- und Angebotszielen. KI soll bei der Anwerbung, Prüfung, Einführung und Betreuung helfen. Menschen soll sie laut Anzeige nicht ersetzen. Eine Änderung an der Schnittstelle selbst kündigt der Text nicht an.\n\nWas in Berlin gesucht wird. Der Market Manager betreut professionelle Gastgeber, gewinnt neue Unterkünfte und soll die Anbindung von Softwarepartnern verstehen. Der Account Executive spricht Hotels an und eröffnet neue Märkte. Welche Länder die beiden betreuen, steht nicht in den Anzeigen.",
+   "desk": [
+    "Compass"
+   ],
+   "stat_text": "3 Stellen seit dem 14. Dezember: eine in San Francisco für API-Partner, zwei in Berlin für den Vertrieb (Airbnb Careers, abgerufen am 25. Dezember)"
+  },
+  {
+   "kicker": "KI im Gästeservice · Telefon · Preise",
+   "headline": "KI am Telefon: Zwei Anbieter für Ferienwohnungen nennen 16 und 18 Dollar pro Einheit und Monat, beim Baukasten Retell kostet die Minute 7 bis 44 Cent",
+   "deck": "Die Redaktion hat veröffentlichte Preise für KI-Telefonagenten verglichen. Fertige Produkte rechnen pro Einheit ab, Baukästen pro Minute. Welches Modell günstiger ist, entscheidet die Zahl der Gesprächsminuten.",
+   "stat": {
+    "num": "16 $",
+    "text": "pro Inserat und Monat kostet Eve Autopilot von Aeve, Telefon-KI für ein- und ausgehende Anrufe inbegriffen (Preisseite, abgerufen am 25. Dezember)"
+   },
+   "paragraphs": [
+    "Fertige Produkte. Aeve verlangt 16 Dollar, ab 50 Inseraten ändert sich der Preis. Conduit nennt ab 18 Dollar pro Einheit, dazu ein Startpaket für 899 Dollar im Monat für bis zu 25 Einheiten (Firmenblog, 4. November). Ob Minuten begrenzt sind oder Telefongebühren dazukommen, stand in den gelesenen Texten nicht. Bei Enso Connect sind Anrufe erst angekündigt.",
+    "Baukästen. Retell nennt 7 bis 44 Cent pro Minute. Im Beispiel mit 2000 Minuten kostet ein einfacher Agent 210 Dollar im Monat, ein Agent, der Sprache direkt in Sprache umsetzt (GPT Realtime 2.1), 870 Dollar. ElevenLabs verlangt 8 Cent pro Minute, Modell und Telefon kommen dazu. Vapi berechnet 5 Cent für den Betrieb; mit Spracherkennung, Modell und Stimme ergibt das nach eigener Rechnung rund 8 bis 13 Cent, ohne Telefon.",
+    "Wo kein Preis steht. Canary und Besty zeigen auf ihren Preisseiten keine Beträge. Bei Guesty, Hostaway und Hospitable fand die Redaktion keinen Preis für einen eigenen Telefonagenten. Alle Angaben sind Listenpreise der Anbieter und nicht direkt vergleichbar, weil sie Verschiedenes enthalten."
+   ],
+   "from_memory": "Am 22. Dezember meldeten wir 5 Cent pro Minute für GPT-Live von OpenAI. Das gilt für reine Gespräche. Mit Video kostet die Minute 7 Cent, und Modell- und Werkzeugkosten kommen in beiden Fällen dazu.",
+   "my_read": "Rechnen lässt sich das so: 16 Dollar entsprechen beim günstigen Retell-Beispiel rund 150 Gesprächsminuten, beim Beispiel mit GPT Realtime rund 37. Eine Ferienwohnung, deren Gäste selten anrufen, bleibt vermutlich darunter; dann verdient der Anbieter am Pauschalpreis. Bei vielen Anrufen kippt das. Für Elev8 heisst das, dass die Minuten pro Einheit die entscheidende Zahl sind, und die nennt kein Anbieter. Die Preise der Bausteine lassen Platz für einen Pauschalpreis unter 16 Dollar, aber nur mit einem günstigen Modell und einer Grenze für Vielnutzer. Offen bleibt, ob die günstigen Modelle auf Deutsch und Indonesisch gut genug klingen; dazu fand die Redaktion keine Messung.",
+   "sources": [
+    "Aeve",
+    "Conduit",
+    "Retell",
+    "ElevenLabs",
+    "Vapi",
+    "OpenAI"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 9
+   },
+   "body": "Fertige Produkte. Aeve verlangt 16 Dollar, ab 50 Inseraten ändert sich der Preis. Conduit nennt ab 18 Dollar pro Einheit, dazu ein Startpaket für 899 Dollar im Monat für bis zu 25 Einheiten (Firmenblog, 4. November). Ob Minuten begrenzt sind oder Telefongebühren dazukommen, stand in den gelesenen Texten nicht. Bei Enso Connect sind Anrufe erst angekündigt.\n\nBaukästen. Retell nennt 7 bis 44 Cent pro Minute. Im Beispiel mit 2000 Minuten kostet ein einfacher Agent 210 Dollar im Monat, ein Agent, der Sprache direkt in Sprache umsetzt (GPT Realtime 2.1), 870 Dollar. ElevenLabs verlangt 8 Cent pro Minute, Modell und Telefon kommen dazu. Vapi berechnet 5 Cent für den Betrieb; mit Spracherkennung, Modell und Stimme ergibt das nach eigener Rechnung rund 8 bis 13 Cent, ohne Telefon.\n\nWo kein Preis steht. Canary und Besty zeigen auf ihren Preisseiten keine Beträge. Bei Guesty, Hostaway und Hospitable fand die Redaktion keinen Preis für einen eigenen Telefonagenten. Alle Angaben sind Listenpreise der Anbieter und nicht direkt vergleichbar, weil sie Verschiedenes enthalten.",
+   "desk": [
+    "Echo"
+   ],
+   "stat_text": "16 $ pro Inserat und Monat kostet Eve Autopilot von Aeve, Telefon-KI für ein- und ausgehende Anrufe inbegriffen (Preisseite, abgerufen am 25. Dezember)"
+  },
+  {
+   "kicker": "Regulierung · Österreich · Wien",
+   "headline": "Eine Woche vor der Wiener Nummernpflicht ist die Adresse des Registers auf den geprüften Seiten der Stadt nicht zu finden",
+   "deck": "Ab 1. Januar darf in Wien keine neue Unterkunft ohne Registrierungsnummer auf Airbnb oder Booking.com stehen. Das Gesetz verspricht die Nummer sofort nach der Online-Eingabe. Wo man sie beantragt, war heute auf den geprüften Seiten nicht angegeben.",
+   "stat": {
+    "num": "1. April",
+    "text": "2027 ist der letzte Tag für Unterkünfte, die beim Start schon auf einer Plattform stehen; bis dann muss die Nummer im Inserat sein (LGBl. für Wien 40/2026)"
+   },
+   "paragraphs": [
+    "Was die Redaktion geprüft hat. Laut Gesetz gibt die Stadt die Internetadresse des Registers auf www.gemeinderecht.wien.gv.at bekannt. Auf der Startseite und in den Rubriken «Bauen und Wohnen» und «Wirtschaft» war heute kein Hinweis darauf. Auch die Informationsseite der Stadt und ihr Merkblatt vom Oktober nennen das Register, aber keine Adresse. Das heisst nicht, dass das Portal nicht rechtzeitig kommt.",
+    "Was Gastgeber eingeben müssen. Verlangt werden unter anderem die genaue Adresse mit Stiege und Topnummer, die Art der Unterkunft, die Zahl der Schlafplätze und die bewilligte Widmung. Bei Wohnungen kommt die Ausnahmebewilligung mit Geschäftszahl dazu. Jede Wohnung und jedes einzeln vermietete Zimmer braucht eine eigene Nummer, auch beim Home-Sharing unter 90 Tagen.",
+    "Was die Nummer nicht ist. Sie ersetzt keine baurechtliche Bewilligung. Die Stadt kann Belege nachfordern, die Nummer aussetzen und Plattformen anweisen, das Inserat zu entfernen. Bussen reichen bis 50 000 Euro, bei Wiederholung sind es mindestens 2000 Euro."
+   ],
+   "from_memory": "Der Wiener Landtag beschloss das Register am 20. Oktober. Gestern verglichen wir acht Anbieter: Bei Hostaway und Guesty muss die Nummer für Airbnb direkt bei Airbnb eingetragen werden.",
+   "my_read": "Für bestehende Inserate ist das kein Problem, sie haben drei Monate. Heikel ist nur der Start neuer Objekte Anfang Januar: Ohne Portal gibt es keine Nummer, und ohne Nummer darf das Inserat nicht online gehen. Verwalter mit solchen Objekten könnten ein paar Tage Leerlauf haben. Für ein PMS ist die Liste der Pflichtangaben das Nützlichste, denn Widmung und Geschäftszahl stehen in den wenigsten Objektdaten. Wer diese Felder schon führt, könnte die Registrierung vorbereiten, bevor das Portal bekannt ist.",
+   "sources": [
+    "Stadt Wien",
+    "RIS (LGBl. 40/2026)"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 1,
+    "origins": 2,
+    "depth": 3,
+    "total": 9
+   },
+   "body": "Was die Redaktion geprüft hat. Laut Gesetz gibt die Stadt die Internetadresse des Registers auf www.gemeinderecht.wien.gv.at bekannt. Auf der Startseite und in den Rubriken «Bauen und Wohnen» und «Wirtschaft» war heute kein Hinweis darauf. Auch die Informationsseite der Stadt und ihr Merkblatt vom Oktober nennen das Register, aber keine Adresse. Das heisst nicht, dass das Portal nicht rechtzeitig kommt.\n\nWas Gastgeber eingeben müssen. Verlangt werden unter anderem die genaue Adresse mit Stiege und Topnummer, die Art der Unterkunft, die Zahl der Schlafplätze und die bewilligte Widmung. Bei Wohnungen kommt die Ausnahmebewilligung mit Geschäftszahl dazu. Jede Wohnung und jedes einzeln vermietete Zimmer braucht eine eigene Nummer, auch beim Home-Sharing unter 90 Tagen.\n\nWas die Nummer nicht ist. Sie ersetzt keine baurechtliche Bewilligung. Die Stadt kann Belege nachfordern, die Nummer aussetzen und Plattformen anweisen, das Inserat zu entfernen. Bussen reichen bis 50 000 Euro, bei Wiederholung sind es mindestens 2000 Euro.",
+   "desk": [
+    "Lex"
+   ],
+   "stat_text": "1. April 2027 ist der letzte Tag für Unterkünfte, die beim Start schon auf einer Plattform stehen; bis dann muss die Nummer im Inserat sein (LGBl. für Wien 40/2026)"
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulierung · Niederösterreich",
+   "headline": "Niederösterreich lehnt eine Registrierungspflicht für Kurzzeitvermietung ab",
+   "text": "Der Landtag wies am 17. Dezember einen Antrag der Grünen zurück, der Gemeinden auch Beschränkungen erlaubt hätte. ÖVP, FPÖ und NEOS stimmten für die Ablehnung, SPÖ und Grüne dagegen. Die NEOS sagten, man wisse nicht, wie viele Gemeinden überhaupt ein Problem hätten. Wien und Tirol gehen den anderen Weg.",
+   "sources": [
+    "Landtag Niederösterreich (OTS)",
+    "Kosmo"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Stadt Luzern",
+   "headline": "Anbieter warnen vor der SP-Initiative gegen Business-Apartments",
+   "text": "Die Luzerner Zeitung titelt am 24. Dezember, eine strikte Umsetzung käme einem Verbot gleich; lesbar war nur der Titel, wer das sagt, bleibt offen. Der Anbieter Glandon mit über 650 möblierten Wohnungen in der Schweiz nannte die Initiative am 12. Dezember das falsche Mittel und will den fehlenden Bestandesschutz rechtlich prüfen lassen. Die Sammelfrist endet am 20. Januar.",
+   "sources": [
+    "Luzerner Zeitung (Titel)",
+    "Bote der Urschweiz"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Airbnb · Haftung",
+   "headline": "Nach dem Brand mit sieben Toten in Montréal klagt der Hausbesitzer auch gegen Airbnb",
+   "text": "Er verlangt 22,57 Millionen kanadische Dollar und nennt Airbnb einen faktischen Untervermieter, der Buchungen annahm, ohne die örtlichen Regeln zu prüfen. Der Vorwurf ist nicht gerichtlich beurteilt. Der Kläger ist selbst angeklagt, unter anderem wegen siebenfachen Totschlags.",
+   "sources": [
+    "CBC (24. Dezember)"
+   ]
+  },
+  {
+   "kicker": "Plattformen · Booking.com · Datenleck",
+   "headline": "Zweite Sammelklage gegen den Prüfdienstleister AU10TIX in Dallas",
+   "text": "Sie wurde am 20. Dezember eingereicht. Die Klage gegen Booking.com in Connecticut ist noch nicht als Sammelklage zugelassen. Booking.com hat den betroffenen Dienstleister bisher nicht genannt; dass es AU10TIX ist, behaupten die Kläger.",
+   "sources": [
+    "ClaimMoney (23. Dezember)"
+   ]
+  },
+  {
+   "kicker": "Regulierung · USA",
+   "headline": "Bayonne in New Jersey schafft Kurzzeitvermietung ab",
+   "text": "Der Stadtrat verbot am 16. Dezember Vermietungen bis 60 Tage. Laufende Bewilligungen gelten bis zum Ende ihres Jahres. Erlaubt sind 25 Einheiten, aktiv sind laut Stadt rund 400. Eine Klage ist eingereicht. Gemeint ist nicht das französische Bayonne.",
+   "sources": [
+    "Short Term Rentalz",
+    "Jersey Digs",
+    "TAPinto"
+   ]
+  },
+  {
+   "kicker": "Regulierung · USA",
+   "headline": "Atlanta büsst ab 1. Januar Gastgeber ohne Lizenz",
+   "text": "Die Lizenz kostet 150 Dollar im Jahr. Zugleich fällt die Obergrenze für die Zahl der Einheiten pro Gastgeber. Neue Pflichten für Plattformen kommen nicht dazu.",
+   "sources": [
+    "Deep Arrival",
+    "Center for Civic Innovation"
+   ]
+  }
+ ],
+ "theses": [
+  {
+   "name": "KI-Gästeservice wird Standard",
+   "p": 0.95,
+   "move": "→",
+   "moved": false
+  },
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.75,
+   "move": "→",
+   "moved": false
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.7,
+   "move": "→",
+   "moved": false
+  }
+ ],
+ "heard": [],
+ "letter": "Die Nachrichtenlage ist an Weihnachten dünn, darum habe ich mehr selbst nachgelesen: Hilfeseiten, Preisseiten und Stellenanzeigen. Bei Vergleichen gilt wie gestern, dass «nicht gefunden» nicht «gibt es nicht» bedeutet. Falls Elev8 Nächte über alle Kanäle zählt, steht es also gut da. Eine Angabe von gestern ist überholt: Die Athener Sperre ist laut griechischen Berichten verlängert. ANTARA lese ich nach deiner Antwort wieder; heute brachen die Verbindungen dorthin allerdings ab, die Bali-Zahlen kommen aus anderen Zeitungen. Morgen prüft der Samstagslauf die These KI-Gästeservice. Eine Frage habe ich heute nicht. Schöne Weihnachten.",
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Bali: Höhere Auslastung, aber in vier Märkten 9 bis 16 Prozent tiefere Preise als vor einem Jahr",
+  "deck": "Freitag gehört dem Markt mit der grössten Bewegung der Woche. In Bali streiten Gouverneur, Hotels und Presse darüber, ob die Insel leer ist. Die Zahlen zeigen eher Druck auf die Preise als leere Betten.",
+  "stat": {
+   "num": "−16 %",
+   "text": "Durchschnittspreis pro Nacht bei Kurzzeitvermietungen in Ubud, November 2026 gegenüber Vorjahr, auf 85 Dollar (Modellwert von AirROI)"
+  },
+  "paragraphs": [
+   "Kurzzeitvermietung, Modellwerte von AirROI für November gegenüber November 2025. Canggu: 46 Prozent Auslastung (Vorjahr 43), 154 Dollar pro Nacht (minus 10 Prozent). Seminyak: 47 Prozent (46), 242 Dollar (minus 9). Ubud: 38 Prozent (35), 85 Dollar (minus 16). Pecatu mit Uluwatu: 49 Prozent (45), 188 Dollar (minus 11). Der Erlös pro verfügbare Nacht sank überall, um 3 bis 10 Prozent. In Pecatu stieg die Zahl der Inserate um 43 Prozent auf 3305; ein Teil davon könnte an der Datenerfassung liegen.",
+   "Hotels. Sternehotels waren von Januar bis Oktober zu 61,52 Prozent belegt, nach 60,62 Prozent im Vorjahr (BPS via Bali Post). Der Verband PHRI in Tabanan sieht trotzdem eine Lücke zwischen Ankünften und Belegung. Kilas Bali nennt als einen Grund Villen, Homestays und Unterkünfte ohne Bewilligung, eine Zahl dazu fehlt. Ein Hotelmanager verweist auf 800 bis 900 neue Zimmer in Ubud in diesem Jahr (NusaBali, 20. Dezember).",
+   "Gäste. Von Januar bis Oktober kamen laut Statistikamt 0,8 Prozent weniger Gäste aus dem Ausland (hier am 23. Dezember). Inlandreisen nach Bali nahmen um 4,58 Prozent zu. Gouverneur Koster spricht dagegen von rund 5000 Inlandgästen weniger bis Ende November und gibt teuren Flügen die Schuld; vermutlich misst er etwas anderes (NusaBali, Kompas).",
+   "Festtage. Vom 18. bis 22. Dezember zählte der Flughafen 333 992 Passagiere, 3,1 Prozent weniger als im Vorjahr, bei 1,7 Prozent mehr Flugbewegungen (Warta Bali). Vizetourismusministerin Ni Luh Puspa erwartet den Anstieg ab dem 26. Dezember (Kompas)."
+  ],
+  "outlook": "Einschätzung der Redaktion: Wenn die Buchungen nach dem 26. Dezember anziehen, dürfte das die Auslastung bis Neujahr stützen, die Preise aber kaum auf den Stand des Vorjahres heben. Danach beginnt die Nebensaison. Das chinesische Neujahr am 6. Februar kann eine kurze Spitze bringen. Mitte März fallen Nyepi am 8. und Idulfitri am 10. und 11. in dieselbe Woche: Am Nyepi-Tag steht der Flughafen still, danach reisen Gäste aus dem Inland. Wächst das Angebot im Süden weiter so schnell, wird der Preisdruck in Pecatu am grössten. Handelt die Provinz gegen Unterkünfte ohne Bewilligung, trifft das zuerst das Angebot und könnte Preise lizenzierter Villen stützen. Die Bank Indonesia erwartet für Balis Wirtschaft 2027 ein Wachstum von 5,6 bis 6,2 Prozent (Bali Tribune, 2. Dezember).",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "Zieltermin verstrichen · Bali · Entwurf",
+    "headline": "Verordnung zur Tourismusbranche (Raperda Pariwisata Berkualitas)",
+    "text": "Der Beschluss war vor dem 25. Dezember geplant, gemeldet ist keiner. Der letzte gefundene Stand ist von Ende November.",
+    "sources": [
+     "Bali Post"
+    ]
+   },
+   {
+    "kicker": "29. Dezember · Italien · erwartet",
+    "headline": "Senat stimmt über den Haushalt 2027 ab",
+    "text": "Die Sätze für Kurzzeitmiete bleiben laut Fachanalysen bei 21 und 26 Prozent; hier am 24. Dezember.",
+    "sources": [
+     "Lavori Pubblici"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Portugal · Frist",
+    "headline": "Gemeinden mit über 1000 Einheiten entscheiden über eigene Regeln für Alojamento Local",
+    "text": "Bestehende Registrierungsstopps können längstens bis dahin laufen.",
+    "sources": [
+     "SAPO"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "Betroffen sind OTA_HotelDescriptiveContentNotif, OTA_HotelSummaryNotif, OTA_HotelDescriptiveInfo und die alten Endpunkte für Hausregeln. Preise und Verfügbarkeit stehen nicht auf dieser Liste. Das Reviews-iFrame folgt am 15. Februar, Messaging-Endpunkte am 31. März.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Hürth · Frist",
+    "headline": "Betriebe, auch Ferienwohnungen, müssen für die neue Beherbergungssteuer registriert sein",
+    "text": "Die Steuer von 2,50 Euro gilt ab 1. Januar.",
+    "sources": [
+     "Rheinische Anzeigenblätter"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Athen, Thessaloniki · laut Berichten beschlossen · neu",
+    "headline": "Die Sperre für neue Registrierungen gilt ein weiteres Jahr, bis 31. Dezember 2027",
+    "text": "Siehe Seite 2.",
+    "sources": [
+     "Eleftheros Typos"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Nordrhein-Westfalen · beschlossen",
+    "headline": "Genehmigungsfreie Kurzzeitvermietung sinkt auf 56 Nächte",
+    "text": "Nur in Gemeinden mit eigener Satzung; hier am 24. Dezember.",
+    "sources": [
+     "Landtag NRW"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Moos (Bodensee) · beschlossen",
+    "headline": "Genehmigung nötig für mehr als zehn Wochen Ferienvermietung im Jahr",
+    "text": "Hier am 24. Dezember.",
+    "sources": [
+     "Gemeinde Moos"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Slowenien · in Kraft tretend",
+    "headline": "Tageslimits für Kurzzeitvermietung in 14 Gemeinden",
+    "text": "Hier am 22. Dezember.",
+    "sources": [
+     "Večer"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Wien, Hamburg, Slowakei, Finnland · beschlossen",
+    "headline": "Registrierungsnummer im Inserat (Wien, Slowakei), Acht-Wochen-Grenze (Hamburg), 90-Tage-Schwelle (Finnland)",
+    "text": "In Wien brauchen neue Angebote die Nummer sofort, bestehende bis 1. April; siehe Seite 5. Slowakei für bestehende Gastgeber bis 28. Februar.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "Nordisk Post"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Brüssel · beschlossen",
+    "headline": "Keine Städtebau-Bescheinigung mehr für die Vermietung im eigenen Hauptwohnsitz",
+    "text": "Eine Lockerung; die Registrierung bleibt Pflicht.",
+    "sources": [
+     "Region Brüssel"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bilbao · beschlossen",
+    "headline": "Übernachtungssteuer: 6,50 Euro für Ferienwohnungen, 3,50 Euro für Touristenapartments",
+    "text": "Höchstens sechs Nächte.",
+    "sources": [
+     "Deia"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Regensburg, Bielefeld, Unterschleissheim · beschlossen",
+    "headline": "Registrierungsnummer (Regensburg), Registrierungsverfahren (Bielefeld), Acht-Wochen-Grenze (Unterschleissheim, ab 2027)",
+    "text": "Das Online-Verfahren in Regensburg kommt voraussichtlich im März.",
+    "sources": [
+     "Stadt Regensburg",
+     "Bundesnetzagentur",
+     "Merkur"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Deutschland, Österreich, Schweiz, Niederlande · beschlossen · ergänzt",
+    "headline": "Neue oder höhere Abgaben pro Nacht, auch für Ferienwohnungen",
+    "text": "Brandenburg an der Havel 5 Prozent, Titisee-Neustadt bis 4 Euro, Stadt Salzburg 3,50 Euro, Baiersbronn 3,50 Euro (neu in der Liste, 2027), Esslingen, Duisburg, Bielefeld und Neuss 3 Euro, Weingarten 2 Euro (Anmeldung bis 15. Januar), Kevelaer und Messstetten 2 Euro (neu in der Liste), Stendal 1,50 Euro (neu in der Liste), Niederösterreich höhere Taxe, Willisau 3 Franken, Ettiswil mit Meldepflicht für Online-Anbieter, Amsterdam 16 Prozent.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kärnten, Kroatien, Lofoten, Kopenhagen · beschlossen",
+    "headline": "Zweitwohnungsabgabe (Kärnten), höhere Bettensteuer (Kroatien), Abgabe von drei Prozent (Lofoten), Taskforce (Kopenhagen)",
+    "text": "In Kroatien müssen Gemeinden ihre Sätze bis 1. März anpassen.",
+    "sources": [
+     "news.at",
+     "Narodne novine",
+     "web.de",
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bali · beschlossen",
+    "headline": "Neue Mindestlöhne",
+    "text": "Badung 4 900 000 Rupiah im Monat, Denpasar 4 787 251, Tabanan 4 589 011,78.",
+    "sources": [
+     "CNBC Indonesia",
+     "Bisnis Bali"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Stadt Zürich · Frist",
+    "headline": "Stadtrat legt den Gegenvorschlag zur Airbnb-Initiative (90 Nächte) vor",
+    "text": "Bisher nichts veröffentlicht gefunden; die Seite der Stadt war auch heute nicht erreichbar.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "frühestens 6. Januar · Polen · unterzeichnet",
+    "headline": "Register CWTON und ID-Nummer in jedem Inserat",
+    "text": "Gilt 14 Tage nach Veröffentlichung im Gesetzblatt. Bis Position 1769 vom 22. Dezember steht der Text dort nicht; spätere Positionen waren heute nicht abrufbar. Kommt er später, verschiebt sich der Termin.",
+    "sources": [
+     "Dziennik Ustaw"
+    ]
+   },
+   {
+    "kicker": "Januar · Bern · beschlossen",
+    "headline": "Lex Airbnb für die Altstadt frühestens in Kraft",
+    "text": "Weiterhin ohne festes Datum.",
+    "sources": [
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Sitzung",
+    "headline": "Wettbewerbskommission berät Zusagen von Booking.com",
+    "text": "Unter anderem zur Preisparität.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20. Januar · München, Luzern · beschlossen und Frist",
+    "headline": "Registrierungspflicht in München startet; Sammelfrist der SP-Initiative gegen Business-Apartments in Luzern",
+    "text": "In Luzern sind 800 Unterschriften nötig; siehe Kurz notiert.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "25. Januar · Glasgow · beschlossen",
+    "headline": "Übernachtungsabgabe von 5 Prozent",
+    "text": "Unverändert.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "frühestens 29. Januar · Deutschland · vom Bundestag beschlossen",
+    "headline": "Bundesrat berät das Mietrecht: Kurzzeitmiete höchstens sechs Monate, Möblierungszuschlag offengelegt",
+    "text": "Das Datum nennt nur ein Bericht.",
+    "sources": [
+     "Börse Express"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU · Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Auch Verwalter ausserhalb der EU mit Objekten in der EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "31. Januar · Esslingen · Frist · neu in der Liste",
+    "headline": "Bestehende Betriebe müssen sich für die Beherbergungssteuer anmelden",
+    "text": "Die Steuer von 3 Euro gilt ab 1. Januar, auch für Ferienwohnungen.",
+    "sources": [
+     "Stadt Esslingen"
+    ]
+   },
+   {
+    "kicker": "1. und 2. Februar · Spanien, Irland · Frist",
+    "headline": "Erste Mehrwertsteuer-Erklärung für Ferienvermietung (Spanien); Registrierung bis 1. Februar, Nummer im Inserat ab 2. Februar (Irland)",
+    "text": "Irland: Registrierung und Nummer sind zwei getrennte Schritte an zwei Tagen.",
+    "sources": [
+     "Sur in English",
+     "enterprise.gov.ie"
+    ]
+   },
+   {
+    "kicker": "Februar · Vrbo · beschlossen",
+    "headline": "Aufenthaltsstandards: Check-in bis 16 Uhr, kein WLAN-Zuschlag, weniger Abreise-Pflichten",
+    "text": "Den genauen Tag nennt Vrbo nicht.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "23. Februar und 15. März · Browser, weltweit · angekündigt",
+    "headline": "Windows streicht P-256-Wurzelzertifikate, Chrome misstraut ab März allen P-256-Ausstellern",
+    "text": "Relevant für Buchungsseiten; hier am 22. Dezember.",
+    "sources": [
+     "Google",
+     "ChillSSL"
+    ]
+   },
+   {
+    "kicker": "1. März · St. Gallen · Vernehmlassung",
+    "headline": "Ende der Vernehmlassung zur Abschaffung des Eigenmietwerts",
+    "text": "Steuer auf Zweitliegenschaften nur in sechs Gemeinden.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "März · Tirol, Venedig, Bund · beschlossen und vorgeschlagen",
+    "headline": "Registrierungspflicht in Tirol, Höchst-Kurtaxe 9,50 Euro in Venedig, Tourismusstrategie des Bundesrats",
+    "text": "Im Tiroler Landesgesetzblatt ist das Gesetz weiterhin nicht zu finden.",
+    "sources": [
+     "tirol.ORF.at",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "bis März · Airbnb · läuft · neu in der Liste",
+    "headline": "Erste Prüfung aller Inserate auf die neuen Hausregeln",
+    "text": "Die Regeln gelten seit 20. November. Wer eine Aufforderung erhält, hat mindestens 20 Tage zum Anpassen oder für einen Einspruch.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "8. bis 15. März · Bali · Feiertage",
+    "headline": "Nyepi am 8. März, Idulfitri am 10. und 11. März",
+    "text": "Zwei Feste in einer Woche, das betrifft Anreisen und Personalplanung.",
+    "sources": [
+     "Setneg"
+    ]
+   },
+   {
+    "kicker": "9. März · Airbnb · Stichtag",
+    "headline": "Verbleibende Software-Nutzer wechseln auf die einheitliche Gebühr von 15,5 Prozent",
+    "text": "Hier am 23. Dezember.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "23. März · England · beschlossen",
+    "headline": "Register für Kurzzeitvermietung startet",
+    "text": "Gebühr und Frist für bestehende Unterkünfte sind noch nicht bekannt.",
+    "sources": [
+     "Hansard"
+    ]
+   },
+   {
+    "kicker": "1. Mai · Kroatien · beschlossen, nach dem Fenster",
+    "headline": "Registrierungsnummer wird Pflicht",
+    "text": "Hier am 21. Dezember.",
+    "sources": [
+     "HRT"
+    ]
+   }
+  ],
+  "sources": [
+   "AirROI",
+   "BPS via Bali Post",
+   "NusaBali",
+   "Kilas Bali",
+   "Kompas",
+   "Warta Bali"
+  ]
+ },
+ "links": [
+  {
+   "url": "https://help.guesty.com/hc/en-gb/articles/9372001707677-Setting-a-property-s-annual-night-limit",
+   "title": "Guesty: Annual night limit"
+  },
+  {
+   "url": "https://www.guesty.com/product-releases/",
+   "title": "Guesty: Product releases"
+  },
+  {
+   "url": "https://www.hostaway.com/glossary/rental-day-limit/",
+   "title": "Hostaway: Rental day limit"
+  },
+  {
+   "url": "https://www.smoobu.com/en/blog/how-to-manage-airbnb-legally-in-the-uk/",
+   "title": "Smoobu: Airbnb im Vereinigten Königreich"
+  },
+  {
+   "url": "https://docs.rentalsunited.com/hc/en-gb/articles/34265288715165",
+   "title": "Rentals United: Airbnb-Lizenzfelder"
+  },
+  {
+   "url": "https://hello.pricelabs.co/blog/short-term-rental-laws-by-state/",
+   "title": "PriceLabs: Short-term rental laws"
+  },
+  {
+   "url": "https://www.airbnb.co.uk/help/article/1628",
+   "title": "Airbnb: Night limits in Amsterdam and London"
+  },
+  {
+   "url": "https://www.eleftherostypos.gr/oikonomia/airbnb-pagonoun-kai-to-2027-oi-nees-vrachychronies-misthoseis-se-athina-kai-thessaloniki",
+   "title": "Eleftheros Typos: Sperre bis Ende 2027"
+  },
+  {
+   "url": "https://news.b2green.gr/82811/paratasi-apagoreysis-nea-airbnb-2027",
+   "title": "B2Green: Verlängerung der Sperre"
+  },
+  {
+   "url": "https://www.newsbreak.gr/oikonomia/1076177/airbnb-paratasi/",
+   "title": "Newsbreak: Verlängerung der Sperre"
+  },
+  {
+   "url": "https://greekcitytimes.com/2026/12/02/athens-property-investment-2026-latest-figures/",
+   "title": "Greek City Times: Athens property 2026"
+  },
+  {
+   "url": "https://careers.airbnb.com/positions/8497123?gh_jid=8497123",
+   "title": "Airbnb Careers: Senior Platform Manager, API Supply"
+  },
+  {
+   "url": "https://careers.airbnb.com/positions/8485107?gh_jid=8485107",
+   "title": "Airbnb Careers: Market Manager, Berlin"
+  },
+  {
+   "url": "https://careers.airbnb.com/positions/8485116?gh_jid=8485116",
+   "title": "Airbnb Careers: Account Executive, Berlin"
+  },
+  {
+   "url": "https://www.aeve.ai/pricing",
+   "title": "Aeve: Preise"
+  },
+  {
+   "url": "https://www.conduit.ai/blog/vacation-rental-phone-systems",
+   "title": "Conduit: Telefonsysteme"
+  },
+  {
+   "url": "https://ensoconnect.com/pricing",
+   "title": "Enso Connect: Preise"
+  },
+  {
+   "url": "https://www.retellai.com/pricing",
+   "title": "Retell AI: Preise"
+  },
+  {
+   "url": "https://elevenlabs.io/pricing/agents",
+   "title": "ElevenLabs: Preise für Agenten"
+  },
+  {
+   "url": "https://vapi.ai/pricing",
+   "title": "Vapi: Preise"
+  },
+  {
+   "url": "https://developers.openai.com/api/docs/pricing",
+   "title": "OpenAI: API-Preise"
+  },
+  {
+   "url": "https://www.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_WI_20261109_40/LGBLA_WI_20261109_40.html",
+   "title": "RIS: LGBl. für Wien 40/2026"
+  },
+  {
+   "url": "https://www.wien.gv.at/wirtschaft/privat-vermieten-touristische-zwecke",
+   "title": "Stadt Wien: Wohnungen touristisch vermieten"
+  },
+  {
+   "url": "https://www.wien.gv.at/pdf/ma37/merkblatt-registrierungspflicht.pdf",
+   "title": "Stadt Wien: Merkblatt Registrierungspflicht"
+  },
+  {
+   "url": "https://www.gemeinderecht.wien.gv.at/",
+   "title": "Stadt Wien: Rechtlich verbindliche Kundmachungen"
+  },
+  {
+   "url": "https://www.ots.at/presseaussendung/OTS_20261217_OTS0178/sitzung-des-noe-landtages",
+   "title": "Landtag Niederösterreich: Sitzung vom 17. Dezember"
+  },
+  {
+   "url": "https://www.kosmo.at/feriengaeste-statt-nachbarn-niederoesterreich-lehnt-strengere-vermietungsregeln-ab/",
+   "title": "Kosmo: Niederösterreich lehnt ab"
+  },
+  {
+   "url": "https://www.bote.ch/nachrichten/zentralschweiz/business-apartments-unter-druck-anbieter-warnen-vor-sp-initiative-art-1736884",
+   "title": "Bote der Urschweiz: Business-Apartments"
+  },
+  {
+   "url": "https://www.cbc.ca/news/canada/montreal/old-montreal-fire-lawsuit-9.7474064",
+   "title": "CBC: Klage nach Brand in Montréal"
+  },
+  {
+   "url": "https://claimmoney.com/lawsuits/au10tix-data-breach-lawsuit/",
+   "title": "ClaimMoney: AU10TIX"
+  },
+  {
+   "url": "https://claimmoney.com/lawsuits/booking-com-data-breach-lawsuit/",
+   "title": "ClaimMoney: Booking.com"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/legislation-news/bayonne-short-term-rental-ban/",
+   "title": "Short Term Rentalz: Bayonne"
+  },
+  {
+   "url": "https://jerseydigs.com/short-term-rental-ban-bayonne/",
+   "title": "Jersey Digs: Bayonne"
+  },
+  {
+   "url": "https://www.tapinto.net/towns/bayonne/sections/government/articles/bayonne-moves-to-phase-out-airbnb-type-rentals-as-property-owners-challenge-city-s-authority",
+   "title": "TAPinto: Bayonne"
+  },
+  {
+   "url": "https://deeparrival.com/news/atlanta-airbnb-license-enforcement-january-1-2027/",
+   "title": "Deep Arrival: Atlanta"
+  },
+  {
+   "url": "https://civicatlanta.org/blog/2026-09-27-primary-residence-limit-on-short-term-rental-licenses-removed",
+   "title": "Center for Civic Innovation: Atlanta"
+  },
+  {
+   "url": "https://www.airroi.com",
+   "title": "AirROI: Marktdaten"
+  },
+  {
+   "url": "https://www.balipost.com/news/2026/12/23/607880/Okupansi-Hotel-di-Bali-Diprediksi...html",
+   "title": "Bali Post: Hotelbelegung"
+  },
+  {
+   "url": "https://kilasbali.com/2026/12/24/phri-bali-tabanan-lihat-anomali-antara-kedatangan-wisatawan-dan-hunian-hotel/",
+   "title": "Kilas Bali: PHRI Tabanan"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/239502/isu-bali-sepi-akhir-tahun-perlu-cek-baseline-kunjungan",
+   "title": "NusaBali: Ist Bali leer?"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/238544/nataru-okupansi-hotel-bidik-100-persen",
+   "title": "NusaBali: Besucherzahlen bis Oktober"
+  },
+  {
+   "url": "https://travel.kompas.com/read/2026/12/24/070700827/bali-sepi-jelang-libur-akhir-tahun-ini-sebabnya-menurut-gubernur",
+   "title": "Kompas: Koster zu den Gästezahlen"
+  },
+  {
+   "url": "https://wartabalionline.com/2026/12/23/lima-hari-posko-nataru-2026-2027-bandara-ngurah-rai-layani-333-992-penumpang-dan-26-extra-flight/",
+   "title": "Warta Bali: Flughafen Ngurah Rai"
+  },
+  {
+   "url": "https://balitribune.co.id/content/bi-dorong-diversifikasi-ekonomi-bali-pertumbuhan-2027-diproyeksikan-tembus-62-persen",
+   "title": "Bali Tribune: Bank Indonesia"
+  },
+  {
+   "url": "https://developers.booking.com/connectivity/docs/deprecation-policy/deprecation-and-sunsetting",
+   "title": "Booking.com Developers: Abschaltungen"
+  },
+  {
+   "url": "https://www.airbnb.com/resources/hosting-homes/a/important-changes-to-house-rules-21",
+   "title": "Airbnb: Änderungen bei Hausregeln"
+  }
+ ],
+ "cover_date": "Freitag, 25. Dezember 2026",
+ "lang": "de"
+}
