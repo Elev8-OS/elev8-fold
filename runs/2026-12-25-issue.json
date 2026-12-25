@@ -1,0 +1,202 @@
+{
+ "kind": "issue",
+ "date": "2026-12-25",
+ "start": "2026-12-25T03:46:30Z",
+ "end": "2026-12-25T04:06:17Z",
+ "engine": "submodule (vom SessionStart-Hook ausgecheckt)",
+ "engine_version": "v0.4.0",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "installed",
+  "audio_extra": "installed",
+  "seconds": 40,
+  "hook_ran": true
+ },
+ "environment_cached": false,
+ "headless_browser": "verfügbar; rettete help.guesty.com",
+ "sync": {
+  "switched": {
+   "from": "claude/eager-volta-g11fei",
+   "to": "main"
+  },
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 32,
+  "ok": 31,
+  "failed": [
+   {
+    "id": "source:htr",
+    "error": "ReadTimeout"
+   }
+  ],
+  "new_items": 518,
+  "undated_backlog_dropped": 407
+ },
+ "podcasts": {
+  "episodes": 0
+ },
+ "reporters": {
+  "Atlas": "Klage Montréal, AU10TIX, Booking-Abschaltungen, Atlanta; Daily Mail und Südkorea übersprungen",
+  "Lex": "Bayonne (New Jersey, nicht Frankreich), NÖ, Luzern, Wien; Kanaren, Symi, EU-Plattform übersprungen",
+  "Stack": "Nächtelimits bei zwölf Anbietern und Airbnb; keine neuen Deals",
+  "Echo": "Preise für KI-Telefonagenten; GPT-Live geprüft",
+  "Tide": "Bali: PHRI, Koster, Flughafen, BI, AirROI vier Märkte",
+  "Compass": "Radar, Athen-Verlängerung, Airbnb-Stellen"
+ },
+ "corroboration": {
+  "p1": "Hilfeseiten (primär), Meridian las Guesty und Airbnb 1628 selbst",
+  "p2": "drei Berichte vom 24.12. als ein Ursprung gezählt; ΦΕΚ nicht gefunden; Verkaufsregel nur Eleftheros Typos, Hinweis bei Greek City Times 2.12. im Archiv",
+  "p3": "Airbnb Careers (primär)",
+  "p4": "Preisseiten (primär)",
+  "p5": "LGBl. 40/2026, Stadt Wien (primär); Kundmachungsseite geprüft"
+ },
+ "patterns": "Datenlecks, Instinct, Canary, HomeToGo, Lighthouse, Inlandreisen Bali: gedruckt oder ohne neue Entwicklung",
+ "candidates": [
+  {
+   "c": "Nächtelimits ab 1. Januar: Von zwölf geprüften Anbietern erklärt nur Guesty, wie die Sperre funktioniert, und sie lässt Überschreitungen zu",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 3,
+   "total": 11,
+   "result": "story 1"
+  },
+  {
+   "c": "Athen und Thessaloniki: Die Sperre für neue Kurzzeitvermietungen gilt bis Ende 2027, beim Verkauf erlischt laut einem Bericht die Registrierung",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 3,
+   "total": 10,
+   "result": "story 2"
+  },
+  {
+   "c": "Airbnb will die Betreuung von Channel Managern und PMS-Partnern mit KI neu aufbauen und stellt in Berlin für den Vertrieb ein",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 10,
+   "result": "story 3"
+  },
+  {
+   "c": "KI am Telefon: Zwei Anbieter für Ferienwohnungen nennen 16 und 18 Dollar pro Einheit und Monat, beim Baukasten Retell kostet die Minute 7 bis 44 Cent",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 9,
+   "result": "story 4"
+  },
+  {
+   "c": "Eine Woche vor der Wiener Nummernpflicht ist die Adresse des Registers auf den geprüften Seiten der Stadt nicht zu finden",
+   "impact": 3,
+   "novelty": 1,
+   "origins": 2,
+   "depth": 3,
+   "total": 9,
+   "result": "story 5"
+  },
+  {
+   "c": "Niederösterreich lehnt Registrierung ab (OTS, Kosmo; 8)",
+   "result": "in brief"
+  },
+  {
+   "c": "Luzern Business-Apartments (nur Titel)",
+   "result": "in brief"
+  },
+  {
+   "c": "Klage gegen Airbnb Montréal",
+   "result": "in brief"
+  },
+  {
+   "c": "Zweite Klage AU10TIX",
+   "result": "in brief"
+  },
+  {
+   "c": "Bayonne NJ",
+   "result": "in brief"
+  },
+  {
+   "c": "Atlanta",
+   "result": "in brief"
+  }
+ ],
+ "dossiers": {
+  "p1": "topic:annual-night-limit-tools, company:guesty, company:airbnb",
+  "p2": "event:athens-str-freeze-2027-12-31",
+  "p3": "company:airbnb",
+  "p5": "policy:wkvrg"
+ },
+ "desk_check": "Proof: 11 Befunde, alle übernommen (u.a. falsche Zuschreibung an die SP Luzern, Hostaway-Glossar nennt automatische Sperre, Lead-Schlagzeile geändert); Nachkontrolle Seite 1: 2 Präzisierungen übernommen",
+ "rival_read": "Contra: Zähler allein garantiert keine kanalübergreifende Sperre bei gleichzeitigen Buchungen; My read eingeschränkt",
+ "translation": "Lingua, von Meridian ganz gelesen, 6 Stellen korrigiert, bilingual.py ok",
+ "grounding_refusals": [],
+ "rules_counted": 6,
+ "rules_added": [],
+ "corrections": [
+  "Athen-Sperre: am 24.12. als nicht veröffentlicht gemeldet, laut Berichten verlängert",
+  "Flughafen Bali: Plus von 0,9 Prozent nach fünf Tagen ein Minus von 3,1"
+ ],
+ "theses": "unverändert",
+ "questions": {
+  "asked": []
+ },
+ "signals": {
+  "published": 2,
+  "new": [
+   "signal:airbnb-api-supply-platform-manager-2026-12",
+   "signal:airbnb-berlin-hotel-supply-roles-2026-12"
+  ],
+  "checked": "Bali-Stelle und Booking-Abschaltungen, keine Fachpresse"
+ },
+ "publish": {
+  "tool": "claude-artifacts publish_files",
+  "version": "1798171507-6217"
+ },
+ "audio": {
+  "seconds": 233.3,
+  "words": 494,
+  "hints_applied": 7,
+  "pronunciations_applied": 12,
+  "took_s": 97.6,
+  "remembered": 7,
+  "asset_id": "78090eb944b2bd352105235486810cae",
+  "skipped_reason": null
+ },
+ "audio_retention": "12 docs, none older than 14 days",
+ "website": "connect-service-source ausgelöst; siehe website_check",
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y (remote hung up), wie seit 21.12."
+ },
+ "problems": [
+  "htr.ch Zeitüberschreitung",
+  "ANTARA: Verbindungsabbrüche bei Artikelseiten",
+  "rentalscaleup.com und hospitalitynet.org 403",
+  "stadt-zuerich.ch, dziennikustaw.gov.pl, jobs.booking.com nicht erreichbar",
+  "Umgebung nicht aus dem Cache: Pakete neu installiert (40 s)"
+ ],
+ "engine_issues": [
+  {
+   "issue": "site.py template issue output does not start with <!DOCTYPE html>; publish_files refuses it as text/plain",
+   "seen_on": "v0.4.0"
+  }
+ ],
+ "do_differently": "Bei Ortsnamen zuerst das Land klären (Bayonne). Samstag: These KI-Gästeservice nach Wortlaut prüfen.",
+ "website_check": {
+  "latest": "2026-12-25",
+  "issues": 28,
+  "built": "2026-12-25T04:06:01.512Z"
+ }
+}
