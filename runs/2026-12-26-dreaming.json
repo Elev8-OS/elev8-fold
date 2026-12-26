@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-26",
+ "kind": "dreaming",
+ "start": "2026-12-26T03:46:30Z",
+ "end": "2026-12-26T03:52:20Z",
+ "engine": "submodule present via session hook; updated v0.4.0 -> v0.5.1",
+ "engine_version": "v0.5.1",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "present",
+  "audio_extra": "present",
+  "seconds": 7,
+  "hook_ran": true
+ },
+ "environment_cached": true,
+ "sync": {
+  "switched": "claude/eager-volta-b4nabk -> main",
+  "merged": [],
+  "conflicts": []
+ },
+ "replies": "none new (replies 0, answers 0, reactions 0)",
+ "reading": {
+  "editions": 3,
+  "opened": 2,
+  "back_page": 1,
+  "audio_started": 0,
+  "note": "telemetry docs exist only since 2026-12-23; too few for the audio-keep, issue-shorter and week-ahead-keep questions, none asked"
+ },
+ "weak_facts": {
+  "listed": 60,
+  "confirmed": 36,
+  "corrected": 15,
+  "deleted": 9,
+  "replaced": 8,
+  "left": 0,
+  "weak_count": "352 -> 290",
+  "by": "Mnemo (2 Sonnet agents, 30 each)",
+  "examples": [
+   "e:139306dc613c490f IHGMA 6.15m arrivals contradicts BPS 5,845,504: conf 0.75->0.45",
+   "e:d99772ec32a595a5 VwGH ruling dated 2026-11-11",
+   "e:11dd82cdf9ede2f8 Amadeus/IDeaS was Skift's report, not Amadeus' statement -> deal:amadeus-ideas-2026",
+   "e:ddaacb3e468ae4f3 voice-vendor comparison was no evidence against the KI thesis"
+  ]
+ },
+ "editor_fixes": {
+  "invalidated": [
+   "e:89576ad17a169d80 Chesky SOLD -> SAID (Form 144 is a planned sale)",
+   "e:41a3843762a5e84c Venice: quote about the access fee, not the overnight tax",
+   "e:6c6d4a7855bcc5e8 and e:746c5eb3d94f1565 Croatia: laws adopted 1.12.",
+   "e:9bdff217d4192646 Koster forecast superseded by 7.4-7.5m",
+   "e:648bc1e1a901f1d3 domestic trips hung on the foreign-arrivals topic",
+   "e:4d1ea86e8ca7223b wrong actor"
+  ],
+  "deleted_edges": [
+   "e:4586c7342d79cf7a (duplicate quote)",
+   "e:ed35fffb499af679 (duplicate parent)"
+  ]
+ },
+ "merges": [
+  "duplicate Skift article on Airbnb hotels (18.11.)",
+  "topic:bali-domestic-visitors-2026 -> bali-domestic-trips-2026",
+  "topic:bali-wisman-forecast-2026 -> bali-foreign-arrivals-2026"
+ ],
+ "deleted_nodes": [
+  "company:payoneer",
+  "company:saxo-bank",
+  "topic:pms-registrierungsnummer-uebertragung (all orphans)"
+ ],
+ "orphans_kept": [
+  "company:elev8",
+  "company:guestway",
+  "company:redawning",
+  "company:uplisting"
+ ],
+ "open_conflicts": [
+  "Omri Morgenshtern CEO of Agoda and Booking Partner Division: both true",
+  "BPS domestic trips Jan-Oct: 22,667,292 (+2.86 %) vs 19,112,103 (+4.58 %) in NusaBali 10.12.: unresolved, name the source when printing",
+  "Koster domestic guests -5,000 vs BPS plus"
+ ],
+ "summaries": "141 entities rewritten in German; none left without summary; regulator:comune-venezia (22.12. problem) fixed",
+ "theses": {
+  "resolved": "KI-Gästeservice wird Standard: resolved_true on 2026-12-26, final p 0.95, time-averaged Brier 0.143. Vendor pages re-read today: Lodgify and Hospitable (all plans), Guesty pricing page ('Every Guesty plan includes ... ReplyAI guest messaging'). Wording asks for no full automation. Question ki-entwurf-zaehlt set unanswered.",
+  "others": "Bali-Registrierung and PMS-Konsolidierung well-formed, unchanged; props.short added"
+ },
+ "signals": "6 open, none due",
+ "rules": {
+  "added": [
+   "rule:thesen-an-primarseiten-prufen"
+  ],
+  "sharpened": [
+   "rule:zweisprachige-ausgabe (qid list only in the German block)",
+   "rule:artifact-live-version-voll-lesen (base_version is enough with publish_files)"
+  ],
+  "retired": [
+   "rule:doctype-vor-publish (templates now start with the doctype)"
+  ]
+ },
+ "sources_review": {
+  "promoted_active": [
+   "source:hostaway-newsroom (5 articles/30d)"
+  ],
+  "dead": [],
+  "note": "hospitalitynet 403 persists, kept candidate"
+ },
+ "podcasts": "no podcast sources registered",
+ "instance_edits": [
+  "sources.json: hostaway-newsroom active",
+  "site/issue_template.html: <!DOCTYPE html> as first line"
+ ],
+ "engine_update": {
+  "first_try": "rolled back: test_instance.test_example_passes_with_the_defaults failed",
+  "cause": "v0.5.1 needs torch and pocket-tts for German papers; they were not installed yet and the test compares the example's (English) warnings with speak.missing_extra() of the German instance",
+  "fix": "ran v0.5.1's own `speak.py install` from a scratch copy, then update passed all tests",
+  "after": "sync_snippets run, templates build, web build ok, hook ok, German voice juergen synthesised the example script in 34 s"
+ },
+ "audio": {
+  "skipped_reason": "no edition today"
+ },
+ "audio_assets": "12 assets, 12 docs, no orphans",
+ "problems": [],
+ "engine_issues": [
+  {
+   "issue": "instance.py update can never pass for a German paper that lacks the new audio extra: test_instance reads the running instance's language through speak.missing_extra() while checking the English example",
+   "seen_on": "v0.5.1"
+  },
+  {
+   "issue": "sync_snippets.py --instance does not add <!DOCTYPE html> to an instance's own issue template",
+   "seen_on": "v0.5.1"
+  }
+ ],
+ "engine_feedback": "off: not sent",
+ "do_differently": "Monday: say in the letter that the KI thesis is resolved and suggest a successor (for example fully automatic AI replies in the standard plan). The letter now also asks once about the Home Screen widget."
+}
