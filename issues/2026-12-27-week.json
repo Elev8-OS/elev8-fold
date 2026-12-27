@@ -1,0 +1,342 @@
+{
+ "title": "Elev8 Fold",
+ "place": "Zürich",
+ "kind": "Wochenvorschau",
+ "issued": "Sonntag, 27. Dezember 2026",
+ "week_label": "28. Dezember – 3. Januar",
+ "lede": "Am 1. Januar ändern sich die Regeln an vielen Orten gleichzeitig: Nummernpflicht in Wien und Regensburg, tiefere Nächtelimits in Nordrhein-Westfalen und Slowenien, höhere Abgaben von Kroatien bis Amsterdam. Davor schaltet Booking.com alte Schnittstellen ab, und Bali erwartet seine stärksten Tage.",
+ "days": [
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "title": "Bali: Flughafen erwartet den stärksten Tag der Festtage, 79 700 Passagiere",
+     "kind": "other",
+     "why": "Vor Weihnachten blieb die Spitze unter der Prognose: 71 506 statt 78 800 Passagiere am 23. Dezember. Bleibt auch dieser Tag darunter, spricht das gegen die 95 bis 100 Prozent Auslastung, die der Hotelverband in Badung bis 5. Januar erhofft."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "title": "Italien: Der Senat stimmt über das Haushaltsgesetz 2027 ab",
+     "kind": "regulatory",
+     "why": "Laut Fachanalysen bleiben die Steuersätze für Kurzzeitmiete bei 21 und 26 Prozent. Die Abgeordnetenkammer hat zugestimmt, Änderungen im Senat gelten als ausgeschlossen."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "title": "Portugal: Statistikamt INE veröffentlicht die Beherbergungszahlen für November",
+     "kind": "results",
+     "why": "Ein erster Blick auf die Nebensaison in einem Markt, in dem Gemeinden gerade über neue Registrierungsstopps entscheiden."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "title": "Booking.com schaltet alte Content-Endpunkte der Connectivity-API ab",
+     "kind": "deadline",
+     "why": "Betroffen sind Beschreibungen und Hausregeln. Wer als PMS oder Channel Manager noch über die alten Endpunkte liefert, kann diese Inhalte danach nicht mehr übertragen."
+    },
+    {
+     "title": "Portugal: Frist für Gemeinden mit über 1000 Ferienwohnungen",
+     "kind": "deadline",
+     "why": "Sie müssen entscheiden, ob sie ein eigenes Reglement erlassen oder anpassen. Vorläufige Registrierungsstopps dürfen laut Berichten nicht über diesen Tag hinaus gelten."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "title": "Wien: Registrierungspflicht für neue Kurzzeitvermietungen",
+     "kind": "regulatory",
+     "why": "Neue Angebote brauchen ab diesem Tag eine Nummer, bestehende haben bis 1. April Zeit. Am 25. Dezember fand die Redaktion auf den geprüften Seiten der Stadt noch keine Adresse des Registers."
+    },
+    {
+     "title": "Nordrhein-Westfalen und Hamburg: engere Grenzen für Kurzzeitvermietung",
+     "kind": "regulatory",
+     "why": "In Nordrhein-Westfalen sinkt die Grenze von 90 Tagen auf 56 Nächte, laut Gesetzentwurf nur in Gemeinden mit eigener Satzung. In Hamburg fällt die 50-Prozent-Ausnahme, auch für einzelne Zimmer gelten dann acht Wochen. Buchungen für 2027 können schon darüber liegen."
+    },
+    {
+     "title": "Slowenien: Tageslimits in 14 Gemeinden, in Ljubljana 60 Tage",
+     "kind": "regulatory",
+     "why": "Das Limit gilt pro Wohnung über alle Kanäle. Das Register, das die Tage zählen soll, war laut Večer am 11. Dezember noch nicht umgerüstet."
+    },
+    {
+     "title": "Regensburg und Slowakei: Registrierung für Kurzzeitvermietung startet",
+     "kind": "regulatory",
+     "why": "Regensburg verlangt die Nummer sofort, vergibt sie online aber voraussichtlich erst ab März. In der Slowakei haben bestehende Gastgeber bis 28. Februar Zeit. Auch Bielefeld plant den Start seines Verfahrens auf diesen Tag."
+    },
+    {
+     "title": "Höhere Abgaben: Kroatien, Amsterdam und mehrere deutsche Städte",
+     "kind": "regulatory",
+     "why": "Private Vermieter zahlen in Kroatiens stärksten Tourismusorten mindestens 150 Euro pro Bett und Jahr. Amsterdams Touristensteuer steigt von 12 auf 16 Prozent. Duisburg, Neuss, Bielefeld und Esslingen verlangen neu 3 Euro pro Person und Nacht. Preise und Steuerfelder müssen zum Datum stimmen."
+    },
+    {
+     "title": "WhatsApp: neue Preislisten für Geschäftsnachrichten",
+     "kind": "other",
+     "why": "In der Rupiah-Preisliste werden Nachrichten in die meisten Länder ausserhalb Indonesiens teurer. Das trifft Betreiber auf Bali, die Gäste im Ausland anschreiben."
+    },
+    {
+     "title": "Indonesien: Neujahr, neue Mindestlöhne in Bali",
+     "kind": "other",
+     "why": "Ein einzelner Feiertag ohne Brückentag. Für Betreiber zählen die höheren Löhne in Bali, Badung und Denpasar, die ab diesem Tag gelten sollen."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "items": []
+  },
+  {
+   "date": "2027-01-03",
+   "items": [
+    {
+     "title": "Bali: Rückreisewelle, der Flughafen rechnet mit 79 500 Passagieren",
+     "kind": "other",
+     "why": "Zwei Tage später endet die Spitze der Festtagssaison. Erste Bilanzen der Hotelverbände könnten zeigen, ob Badungs hohe Erwartung stimmte."
+    }
+   ]
+  }
+ ],
+ "later": [
+  {
+   "date": "4. Jan.",
+   "title": "Zürich: Frist für den Gegenvorschlag des Stadtrats zur Airbnb-Initiative (90-Nächte-Limite)"
+  },
+  {
+   "date": "4. Jan.",
+   "title": "Tripadvisor: Alex Dichter übernimmt als Interim-CEO"
+  },
+  {
+   "date": "7. Jan.",
+   "title": "Polen: Das Gesetz zur Kurzzeitvermietung tritt in Kraft, mit zentralem Register und Nummer in jedem Inserat. Es steht seit 23. Dezember im Gesetzblatt; Verbote durch Hausgemeinschaften und Gemeinden sind erst ab 2028 möglich"
+  },
+  {
+   "date": "15. Jan.",
+   "title": "Schweiz: Bundesamt für Statistik meldet die Hotel-Logiernächte für November"
+  },
+  {
+   "date": "19. Jan.",
+   "title": "Griechenland: Die Wettbewerbskommission behandelt den Fall Booking.com im Plenum"
+  },
+  {
+   "date": "20. Jan.",
+   "title": "München: Start der Registrierung für Ferienwohnungen laut Bundesnetzagentur"
+  },
+  {
+   "date": "20. Jan.",
+   "title": "Luzern: Die Sammelfrist der SP-Initiative gegen Business-Apartments endet"
+  },
+  {
+   "date": "Januar",
+   "title": "Vrbo will Details zu den neuen Standards ab Februar nennen, laut Fachpresse"
+  },
+  {
+   "date": "29. Jan.",
+   "title": "Deutschland: frühester Termin für die Mietrechtsreform mit der Sechs-Monats-Grenze im Bundesrat, nicht bestätigt"
+  },
+  {
+   "date": "offen",
+   "title": "Bali: Der Zieltermin 25. Dezember für die Raperda «Pariwisata Berkualitas» ist verstrichen, ein Beschluss war bis heute nicht zu finden"
+  }
+ ],
+ "watch": [
+  {
+   "what": "Bali, Provinzparlament und Satpol PP",
+   "signal": "Das Parlament setzt einen Termin für den Beschluss der Raperda, oder Satpol PP schliesst Villen, deren Betreiber die 14-Tage-Frist vom 3. Dezember verpasst haben. Eine weitere Ankündigung ohne Datum zählt nicht.",
+   "theses": [
+    "Bali-Registrierung greift"
+   ]
+  },
+  {
+   "what": "Übernahmen zum Jahreswechsel",
+   "signal": "Hostaway, Guesty, Hospitable, Lodgify, Smoobu oder ein ähnlich grosser Anbieter für Kurzzeitvermietung kauft ein PMS oder wird gekauft. Käufe von KI-Firmen wie Primehost durch Hosthub zählen nicht.",
+   "theses": [
+    "PMS-Konsolidierung"
+   ]
+  },
+  {
+   "what": "Wien, Start des Registers",
+   "signal": "Die Stadt veröffentlicht die Adresse des Registers, und erste Gastgeber melden, dass sie ihre Nummer sofort erhalten. Fehlt der Zugang am 1. Januar, können neue Objekte nicht regelkonform online gehen.",
+   "theses": []
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "claim": "Zwischen dem 18.11.2026 und dem 30.06.2027 verkündet eine indonesische Behörde (national oder Provinz Bali) eine neue Frist oder Durchsetzungsmassnahme für Registrierung, Lizenz oder Steuer bei Villa- und Kurzzeitvermietungen in Bali, die ausdrücklich Online-Plattformen oder Betreiber betrifft. Die Löschfrist vom 1.8.2026 und die Plattform-Zusagen vom September zählen nicht.",
+   "p": 0.75,
+   "history": [
+    0.4,
+    0.7,
+    0.75
+   ],
+   "resolves": "2027-06-30",
+   "why": "Diese Woche unverändert. Der Zieltermin für die Raperda ist ohne gemeldeten Beschluss verstrichen, ein Vollzug nach der 14-Tage-Frist vom 3. Dezember ist nicht bekannt."
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "claim": "Bis zum 30.06.2027 gibt mindestens ein grosser PMS- oder Channel-Manager-Anbieter für Kurzzeitvermietung (Hostaway, Guesty, Hospitable, Lodgify, Smoobu o.ä.) eine Übernahme eines anderen PMS-Anbieters oder eine Übernahme durch einen grösseren Käufer öffentlich bekannt.",
+   "p": 0.7,
+   "history": [
+    0.45,
+    0.6,
+    0.7
+   ],
+   "resolves": "2027-06-30",
+   "why": "Diese Woche von 60 auf 70 Prozent. Smartness hat den Channel Manager WuBook mit über 22 000 Betrieben gekauft; er ist hotellastig, darum ist die These noch nicht erfüllt."
+  }
+ ],
+ "record": {
+  "theses_resolved": 1,
+  "mean_brier": 0.1426,
+  "signals_published": 6,
+  "signals_confirmed": 0
+ },
+ "sources": [
+  {
+   "title": "Bandara Ngurah Rai layani 474 ribu penumpang sepekan Posko Nataru",
+   "url": "https://lenteraesai.id/2026/12/25/bandara-ngurah-rai-layani-474-ribu-penumpang-sepekan-posko-nataru/"
+  },
+  {
+   "title": "Bandara Ngurah Rai Proyeksi Layani 1,38 Juta Penumpang Selama 19 Hari Periode Nataru dengan 273 Extra Flight",
+   "url": "https://mediaindonesia.com/nusantara/969209/bandara-ngurah-rai-proyeksi-layani-138-juta-penumpang-selama-19-hari-periode-nataru-dengan-273-extra-flight"
+  },
+  {
+   "title": "Balinetizen: Okupansi Hotel di Badung diprediksi capai 100 persen",
+   "url": "https://www.balinetizen.com/libur-akhir-tahun-2026-okupansi-hotel-di-badung-diprediksi-capai-100-persen"
+  },
+  {
+   "title": "Legge di Bilancio 2027: sì della Camera a condono edilizio e bonus",
+   "url": "https://www.lavoripubblici.it/news/legge-bilancio-2027-approvata-camera-condono-edilizio-bonus-edilizi-39407"
+  },
+  {
+   "title": "Sky TG24: Manovra, la Camera approva con 210 sì",
+   "url": "https://tg24.sky.it/politica/2026/12/22/legge-di-bilancio-voto-camera-oggi-diretta"
+  },
+  {
+   "title": "Quarto de hotel em Portugal: quanto rende cada noite",
+   "url": "https://simula.pt/noticias/hoteis-preco-quarto-outubro-2026/"
+  },
+  {
+   "title": "Booking.com Connectivity: Deprecation and sunsetting",
+   "url": "https://developers.booking.com/connectivity/docs/deprecation-policy/deprecation-and-sunsetting"
+  },
+  {
+   "title": "Governo prolonga prazo para municípios decidirem sobre regulamento para alojamento local",
+   "url": "https://sapo.pt/artigo/governo-prolonga-prazo-para-municipios-decidirem-sobre-regulamento-para-alojamento-local-6a2ebc3fcf250e36949ffd24"
+  },
+  {
+   "title": "Wohnungen für touristische Zwecke vermieten (Stadt Wien)",
+   "url": "https://www.wien.gv.at/wirtschaft/privat-vermieten-touristische-zwecke"
+  },
+  {
+   "title": "NRW beschließt Faires-Wohnen-Gesetz: Neue Regeln für Vermieter ab 2027",
+   "url": "https://www.mittelstandsmagazin-nrw.de/nrw-beschliesst-faires-wohnen-gesetz-neue-regeln-fuer-vermieter-ab-2027/"
+  },
+  {
+   "title": "Hamburg stärkt die Sicherung von dauerhaftem Wohnraum",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/aktuelles/pressemeldungen/neue-regeln-fuer-die-kurzzeit-und-ferienvermietung-1172596"
+  },
+  {
+   "title": "Sobodajalci pred letom negotovosti: Oddajanje le 60 dni, položnice pa vseh 365 dni v letu?",
+   "url": "https://vecer.com/slovenija/turisticno-oddajanje-gostinski-zakon-omejevanje-kratkotrajnega-najema-sobodajalci-10502584"
+  },
+  {
+   "title": "Registrierungspflicht für Kurzzeitvermietungen gilt ab 1. Januar 2027",
+   "url": "https://www.regensburg.de/aktuelles/pressemitteilungen/159998/624108/registrierungspflicht-fuer-kurzzeitvermietungen-gilt-ab-1-januar-2027.html"
+  },
+  {
+   "title": "Register of Short-Term Rental Units from 1 Jan 2027",
+   "url": "https://www.akmv.sk/en/register-of-units-for-the-provision-of-short-term-accommodation-rental-services-from-1-january-2027"
+  },
+  {
+   "title": "Kurzzeitvermietungs-Verordnung: Die neue europäische Regulierung (Bundesnetzagentur)",
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/start.html"
+  },
+  {
+   "title": "Zakon o izmjenama i dopunama Zakona o porezu na dohodak (NN 142/26)",
+   "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_12_142_1785.html"
+  },
+  {
+   "title": "Urlaub in dieser beliebten Stadt wird 2027 deutlich teurer",
+   "url": "https://www.sol.de/deutschland-und-welt/urlaub-in-dieser-beliebten-stadt-wird-2027-deutlich-teurer-re-1,824538.html"
+  },
+  {
+   "title": "Preisgestaltung für die WhatsApp Business-Plattform (Stand 15.12.2026)",
+   "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+  },
+  {
+   "title": "Volksinitiative «Wohnraum schützen – Airbnb und Business Apartments regulieren» ist gültig",
+   "url": "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/03/volksinitiative-wohnraum-schuetzen-airbnb-und-business-apartments-regulieren-ist-gueltig.html"
+  },
+  {
+   "title": "Tripadvisor Names Interim CEO, Moves Up Transition by Six Weeks",
+   "url": "https://skift.com/2026/12/07/tripadvisor-names-interim-ceo-moves-up-transition-by-six-weeks/"
+  },
+  {
+   "title": "Będzie musiał zamontować każdy Polak na swój własny koszt – od 80 do 300 zł. Od 7 stycznia 2027 wchodzi kolejny etap nowego obowiązku",
+   "url": "https://warszawawpigulce.pl/bedzie-musial-zamontowac-kazdy-polak-na-swoj-wlasny-koszt-od-80-do-300-zl-od-7-stycznia-2027-wchodzi-kolejny-etap-nowego-obowiazku/"
+  },
+  {
+   "title": "Najem krótkoterminowy: nowe przepisy ppoż. i opinia do gminy",
+   "url": "https://fireconsult.pl/najem-krotkoterminowy-przepisy-przeciwpozarowe/"
+  },
+  {
+   "title": "Booking.com: Δύο κρίσιμα μέτωπα το 2027 για 18.135 Ευρωπαίους και Έλληνες ξενοδόχους",
+   "url": "https://www.ot.gr/2026/11/23/tourismos/booking-com-dyo-krisima-metopa-to-2027-gia-18-135-eyropaious-kai-ellines-ksenodoxous/"
+  },
+  {
+   "title": "Bundestag billigt Reform des Mietrechts",
+   "url": "https://denkstrom.org/artikel/bundestag-billigt-reform-des-mietrechts/"
+  },
+  {
+   "title": "Hosthub: Primehost is joining Hosthub",
+   "url": "https://www.hosthub.com/blog/hosthub-acquires-primehost/"
+  },
+  {
+   "title": "Kritik an geplanter Bettensteuer in Duisburg",
+   "url": "https://www.tageskarte.io/politik/detail/kritik-an-geplanter-bettensteuer-in-duisburg.html"
+  },
+  {
+   "title": "Beherbergungssteuer kommt",
+   "url": "https://www.neusserblatt.de/beherbergungssteuer-kommt-17997/"
+  },
+  {
+   "title": "Stadt Bielefeld führt zum 1. Januar 2027 Beherbergungssteuer ein",
+   "url": "https://www.bielefeld.de/node/37861"
+  },
+  {
+   "title": "Esslingen: Satzung über die Erhebung der Beherbergungssteuer (Amtliche Bekanntmachung)",
+   "url": "https://www.esslingen.de/site/Esslingen_Layout_2022/get/documents_E1622484018/es/Datenquelle-Esslingen-2022/Amtliche%20Bekanntmachungen/%C3%96ffentliche%20Bekanntmachungen/23-26_%C3%B6ffentl.Bekanntmachung%20Beherbergungssteuersatzung.pdf"
+  },
+  {
+   "title": "Sah! Bali Ketok UMK 2027, Tertinggi Rp4,9 Juta-Bukan di Denpasar",
+   "url": "https://www.cnbcindonesia.com/news/20261127110454-4-788982/sah-bali-ketok-umk-2027-tertinggi-rp49-juta-bukan-di-denpasar"
+  },
+  {
+   "title": "Schweizer Hotels im November mit weniger Übernachtungen",
+   "url": "https://www.moneycab.com/schweiz/schweizer-hotels-im-november-mit-weniger-uebernachtungen-2/"
+  },
+  {
+   "title": "ECO: Autarquias podem regulamentar alojamento local até ao final do ano",
+   "url": "https://eco.sapo.pt/2026/07/30/autarquias-podem-regulamentar-alojamento-local-ate-ao-final-do-ano/"
+  },
+  {
+   "title": "Crafted Stays: Vrbo’s February 2027 Policy Changes",
+   "url": "https://craftedstays.co/blog/vrbo-policy-changes-february-2027/"
+  },
+  {
+   "title": "Kilas Bali: DPRD Bali dan Pemprov Bahas Raperda Tata Kelola Usaha Pariwisata Bali Berkualitas",
+   "url": "https://kilasbali.com/2026/11/28/dprd-bali-dan-pemprov-bahas-raperda-tata-kelola-usaha-pariwisata-bali-berkualitas/"
+  }
+ ]
+}

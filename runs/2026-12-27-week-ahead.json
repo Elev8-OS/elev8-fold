@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-27",
+ "kind": "week-ahead",
+ "start": "2026-12-27T03:46:20Z",
+ "end": "2026-12-27T03:53:04Z",
+ "engine": "session checkout stood at v0.4.0 while the pinned commit is v0.5.1; git submodule update --init engine fixed it",
+ "engine_version": "v0.5.1",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "present",
+  "audio_extra": "present",
+  "seconds": 7,
+  "hook_ran": true
+ },
+ "environment_cached": true,
+ "sync": {
+  "switched": "claude/eager-volta-t8u70s -> main",
+  "merged": [],
+  "conflicts": []
+ },
+ "replies": "none new (replies 0, answers 0, reactions 0)",
+ "podcasts": "no podcast sources",
+ "calendar_sources": "none; week built from graph events and searches",
+ "searches": [
+  "Polen Dz.U.: found, poz. 1775 of 23.12., in force 7.1.2027 (two pages; official site not reachable)",
+  "Raperda Pariwisata Berkualitas: no adoption found, target 25.12. passed",
+  "Italy Senate: 29.12., text locked (Sky TG24)",
+  "Wien register: still no portal address in the results; city pages not re-read today",
+  "PMS acquisitions December: only Hosthub/Primehost (known, AI company)",
+  "Bali airport: 71,506 on 23.12. vs 78,800 projected",
+  "Portugal AL deadline 31.12. confirmed (ECO)",
+  "Zurich counter-proposal: none found yet",
+  "platform policies January: none; Vrbo details due in January",
+  "Satpol PP closures late December: none found"
+ ],
+ "events_stored": [
+  "event:pl-str-law-in-force-14-days-after-publication (date set to 2027-01-07)",
+  "event:bali-airport-peak-2026-12-28",
+  "event:bali-raperda-pariwisata-berkualitas-ziel-2026-12-25 (status)"
+ ],
+ "writes_refused": [],
+ "theses_week": {
+  "Bali-Registrierung greift": "0.75 -> 0.75",
+  "PMS-Konsolidierung": "0.6 -> 0.7 (WuBook, 24.12.)",
+  "KI-Gästeservice wird Standard": "resolved_true 26.12."
+ },
+ "rules": {
+  "Radar-Stand «vorgeschlagen» im Amtsblatt nachprüfen": "helpful"
+ },
+ "publish": {
+  "artifact_version": "1798343491-9740",
+  "seq": 36,
+  "check_issue": "ok: week page",
+  "capabilities": "carried forward (assets, db, user); no pending file"
+ },
+ "issue_json": "issues/2026-12-27-week.json",
+ "audio": {
+  "seconds": 69.6,
+  "words": 202,
+  "took_s": 58.1,
+  "hints_applied": 5,
+  "pronunciations_applied": 0,
+  "remembered": 0,
+  "voice": "juergen",
+  "asset_id": "d83be62adccfab6a983343acb5912e4d",
+  "skipped_reason": null
+ },
+ "audio_retention": "13 docs, oldest 2026-12-13 is exactly 14 days old; nothing deleted",
+ "widget": "setting ask, not on; nothing to fill (question belongs in the weekday letter)",
+ "problems": [
+  "torch and pocket_tts missing at start (hook ran with the v0.4.0 checkout); speak.py install fixed it",
+  "dziennikustaw.gov.pl, gov.pl, antaranews.com: connection reset; rentalscaleup.com 403; pancarpos.com served a bot check, its text was archived as cc71f24c and is worthless"
+ ],
+ "engine_issues": [],
+ "do_differently": "Dreaming run: merge duplicate events event:wkvrg-inkrafttreten / event:wien-wkvrg-in-kraft-2027-01-01, the two Glasgow levy events and the two Booking Partner Division events. Monday: re-check the Vienna register address and the airport peak; say in the letter that the KI thesis is resolved."
+}
