@@ -1,0 +1,222 @@
+{
+ "kind": "issue",
+ "date": "2026-12-28",
+ "start": "2026-12-28T03:46:00Z",
+ "end": "2026-12-28T04:18:00Z",
+ "engine": "submodule (vom SessionStart-Hook ausgecheckt)",
+ "engine_version": "v0.5.1",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "installed",
+  "audio_extra": "installed",
+  "voice_model": "fetching",
+  "seconds": 51,
+  "hook_ran": true
+ },
+ "environment_cached": false,
+ "sync": {
+  "switched": "claude/eager-volta-2024iz -> main",
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 30,
+  "ok": 30,
+  "failed": [],
+  "new_items": 180,
+  "undated_backlog_dropped": 406
+ },
+ "podcasts": {
+  "episodes": 0
+ },
+ "name_search": [
+  {
+   "entity": "Airbnb",
+   "hits": 1,
+   "outcome": "15-Prozent-Hotelguthaben (Kurz notiert)"
+  },
+  {
+   "entity": "Booking.com",
+   "hits": 0,
+   "outcome": "nichts Neues mit Primärquelle"
+  },
+  {
+   "entity": "PriceLabs",
+   "hits": 1,
+   "outcome": "Zusatzoptionen umbenannt: Korrektur"
+  },
+  {
+   "entity": "Elev8",
+   "hits": 0,
+   "outcome": "nichts"
+  },
+  {
+   "entity": "Hostaway",
+   "hits": 0,
+   "outcome": "bekannte Meldungen"
+  },
+  {
+   "entity": "Guesty",
+   "hits": 1,
+   "outcome": "Produktseite Dezember"
+  }
+ ],
+ "reporters": {
+  "Atlas": "Airbnb-Hilfeseiten Steuereinzug, Booking.com-Partnerhilfe und API",
+  "Lex": "Polen (Sejm-Text), Wien, England, Malta",
+  "Stack": "Guesty, PriceLabs, Steuern in vier PMS, AirDNA Spanien",
+  "Echo": "KI ohne Freigabe bei elf Anbietern",
+  "Tide": "Bali: Flughafen, Sanur, Ulun Danu, NET89",
+  "Compass": "Spanien, Italien, Portugal, Radar, Frühsignale"
+ },
+ "candidates": [
+  {
+   "c": "Neue Bettensteuern ab 1. Januar: Fünf Städte behandeln bestehende Buchungen nach vier verschiedenen Regeln",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 3,
+   "total": 11,
+   "result": "story 1"
+  },
+  {
+   "c": "KI-Antworten ohne Freigabe: Sieben von elf geprüften Anbietern verschicken sie, fünf davon nur im teureren Plan oder gegen Aufpreis",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 3,
+   "total": 11,
+   "result": "story 2"
+  },
+  {
+   "c": "Polen: Ab 7. Januar gilt die Nummernpflicht, für schon eingetragene Unterkünfte aber erst nach der Übertragung ins neue Register",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 3,
+   "total": 10,
+   "result": "story 3"
+  },
+  {
+   "c": "Spanien: Die 10 Prozent Mehrwertsteuer könnten unter PP und Vox wieder fallen, beschlossen ist nichts",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 1,
+   "depth": 3,
+   "total": 9,
+   "result": "story 4"
+  },
+  {
+   "c": "Das Register ab März soll die vermieteten Nächte nicht zählen",
+   "result": "in brief"
+  },
+  {
+   "c": "Abgabe für Kurzzeitgäste soll von 1,50 auf 10 Euro pro Nacht steigen",
+   "result": "in brief"
+  },
+  {
+   "c": "Erst fünf von 22 Gemeinden haben eigene Regeln für Ferienwohnungen",
+   "result": "in brief"
+  },
+  {
+   "c": "Zweiter Bericht: Beim Verkauf erlischt die Registrierung in den Sperrgebieten von Athen und Thessaloniki",
+   "result": "in brief"
+  },
+  {
+   "c": "Die «zwei neuen Zusatzfunktionen» sind umbenannte alte",
+   "result": "in brief"
+  },
+  {
+   "c": "Ältere Rechnungslinks öffnen ab 1. Januar nicht mehr",
+   "result": "in brief"
+  },
+  {
+   "c": "PriceLabs: Weniger Dezembernächte gebucht in vier Ländern, aber zu höheren Preisen",
+   "result": "in brief"
+  },
+  {
+   "c": "15 Prozent Guthaben auf ausgewählte Hotels, laut Anzeige bis 4. Januar",
+   "result": "in brief"
+  },
+  {
+   "c": "Polizei findet Villa für 50 Milliarden Rupiah hinter Firmenanteilen",
+   "result": "in brief"
+  }
+ ],
+ "corroboration": {
+  "p1": "Stadtseiten Brandenburg, Bielefeld; Esslinger Satzung im Archiv; Neusser Blatt; MICE-Kontor für Duisburg und Göttingen (Satzungen nicht gelesen)",
+  "p2": "Hilfe- und Preisseiten der Anbieter; Hospitable und Hostaway von Meridian selbst gelesen",
+  "p3": "Sejm-Text, Business Insider Polska, FireConsult; verkündeter Text nicht erreichbar",
+  "p4": "EFE (ein Ursprung, auch Majorca Daily Bulletin) und Winahost"
+ },
+ "patterns": "Instinct, Flughafen Bali u.a.: ohne neue Entwicklung ausser Flughafen (Seite Märkte)",
+ "dossiers": {
+  "p1": "topic:de-bettensteuer-altbuchungen-2027",
+  "p2": "company:hospitable, guesty, hostaway",
+  "p3": "policy:pl-hotel-services-act-str-2026",
+  "p4": "policy:es-vat-10-short-term-rentals-2026"
+ },
+ "desk_check": "Proof: 15 Punkte, alle übernommen (u.a. Brandschutzfrist Polen, Steuerschuldner Duisburg, Erbschaften Athen nicht neu, toter Link Esslingen). Keine zweite Kontrolle der Titelgeschichte nach der Umarbeitung von My read.",
+ "rival_read": "Contra: Übergangsproblem, Neuss nur bis Juni, Zeitraum seit Ende Juli; My read neu geschrieben",
+ "translation": "Lingua; Meridian las alles ausser den Radar-Einträgen, 2 Stellen angepasst",
+ "grounding_refusals": [
+  "ein Zitat mit PDF-Sonderzeichen (Lex), behoben"
+ ],
+ "rules_counted": 9,
+ "rules_added": [],
+ "corrections": [
+  "22.12.: Hospitable Q&A Auto Replies ab Plan Host sind vom Gastgeber geschrieben, nicht von der KI",
+  "15.12.: PriceLabs-Zusätze sind umbenannt, nicht neu",
+  "Polen: in_force_from im Graphen auf 7.1.2027"
+ ],
+ "theses": "neu eröffnet: KI-Autopilot auch bei den Nachzüglern 0,60 (editor); andere unverändert",
+ "questions": {
+  "asked": [
+   "widget"
+  ]
+ },
+ "signals": {
+  "published": 0,
+  "checked": "vier Signale gesucht, nichts gefunden"
+ },
+ "publish": {
+  "tool": "claude-artifacts publish_files",
+  "version": "1798431355-9db9"
+ },
+ "audio": {
+  "seconds": 193.4,
+  "words": 576,
+  "took_s": 100.6,
+  "hints_applied": 16,
+  "pronunciations_applied": 0,
+  "remembered": 3,
+  "asset_id": "dc9eb0fdba0596221404d67f4926ac63",
+  "skipped_reason": null
+ },
+ "audio_retention": "Folge vom 13.12. (15 Tage alt) samt Asset gelöscht",
+ "widget": "Einstellung ask; Frage heute im Brief gestellt",
+ "website": "siehe website_check",
+ "problems": [
+  "Umgebung nicht aus dem Cache (51 s Installation)",
+  "dziennikustaw.gov.pl, gov.pl, stadt-zuerich.ch, boe.es nicht erreichbar; rentalscaleup.com, hospitalitynet.org 403",
+  "fetch.py hängt bei antaranews.com; Tide holte zwei Seiten per curl",
+  "site.py lehnt eine Frage ohne data-qid in ul.ask ab: im englischen Teil als Absatz gesetzt",
+  "ein eigener grep ohne Datei hing 2 Minuten"
+ ],
+ "engine_issues": [
+  {
+   "issue": "site.py template issue output lacks <!DOCTYPE html>; publish_files would refuse it",
+   "seen_on": "v0.5.1"
+  },
+  {
+   "issue": "a bilingual letter cannot carry the same question in both languages (duplicate or empty qid refused)",
+   "seen_on": "v0.5.1"
+  }
+ ],
+ "do_differently": "Englische Frage gleich als Absatz übersetzen lassen. Satzungen von Duisburg und Göttingen selbst lesen. Morgen: Abschlusszahl Flughafen 28.12., Senat Italien, Zusage Vox."
+}
