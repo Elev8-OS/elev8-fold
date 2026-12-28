@@ -218,5 +218,18 @@
    "seen_on": "v0.5.1"
   }
  ],
- "do_differently": "Englische Frage gleich als Absatz übersetzen lassen. Satzungen von Duisburg und Göttingen selbst lesen. Morgen: Abschlusszahl Flughafen 28.12., Senat Italien, Zusage Vox."
+ "do_differently": "Englische Frage gleich als Absatz übersetzen lassen. Satzungen von Duisburg und Göttingen selbst lesen. Morgen: Abschlusszahl Flughafen 28.12., Senat Italien, Zusage Vox.",
+ "website_check": {
+  "trigger": "connect-service-source",
+  "latest": "2026-12-28",
+  "issues": 29,
+  "built": "2026-12-28T04:17:26.662Z"
+ },
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y (remote hung up), wie seit 21.12."
+ }
 }
