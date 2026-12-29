@@ -2,7 +2,7 @@
  "kind": "issue",
  "date": "2026-12-29",
  "start": "2026-12-29T03:46:34Z",
- "end": null,
+ "end": "2026-12-29T04:31:00Z",
  "engine": "submodule (vom SessionStart-Hook ausgecheckt)",
  "engine_version": "v0.5.1",
  "session_start": {
@@ -205,5 +205,18 @@
   "skipped_reason": null
  },
  "audio_retention": "Folge vom 14.12. samt Asset gelöscht",
- "website": "siehe website_check"
+ "website": "siehe website_check",
+ "website_check": {
+  "trigger": "connect-service-source",
+  "latest": "2026-12-29",
+  "issues": 30,
+  "built": "2026-12-29T04:27:09Z"
+ },
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y (remote hung up), wie seit 21.12."
+ }
 }
