@@ -1,0 +1,209 @@
+{
+ "kind": "issue",
+ "date": "2026-12-29",
+ "start": "2026-12-29T03:46:34Z",
+ "end": null,
+ "engine": "submodule (vom SessionStart-Hook ausgecheckt)",
+ "engine_version": "v0.5.1",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "present",
+  "audio_extra": "present",
+  "voice_model": "fetching",
+  "seconds": 9,
+  "hook_ran": true
+ },
+ "environment_cached": true,
+ "sync": {
+  "switched": "claude/eager-volta-m8lu6c -> main",
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 21,
+  "ok": 21,
+  "failed": [],
+  "new_items": 183,
+  "undated_backlog_dropped": 245
+ },
+ "browser": "verfügbar; Stack nutzte ihn für Preisrechner",
+ "podcasts": {
+  "episodes": 0
+ },
+ "name_search": "nur montags",
+ "reporters": {
+  "Atlas": "Booking.com-Abschaltung, Airbnb Silvester, Stellen",
+  "Lex": "Wien, Schweiz per 1.1., vier Bettensteuersatzungen, Frankreich",
+  "Stack": "Changelogs, Preisvergleich, Airbnb-Aufschlag",
+  "Echo": "Reinigungsfotos/Aufgaben, Hostfully Assist, Modellabschaltungen",
+  "Tide": "Schweiz, Bali",
+  "Compass": "Bali-Verordnungen, Italien, Griechenland, Registerportale"
+ },
+ "candidates": [
+  {
+   "c": "Drei Tage vor dem Start: Die Slowakei verschiebt ihr Register auf den 4. Januar, Slowenien wartet auf die neue Anwendung, Wien nennt keine Adresse",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 3,
+   "total": 12,
+   "result": "story 1"
+  },
+  {
+   "c": "Hostfully rät Gastgebern, die KI auch auf Nachfrage zu verschweigen, und antwortet Gästen schon ohne Freigabe",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 3,
+   "total": 11,
+   "result": "story 2"
+  },
+  {
+   "c": "Bali streitet über leere Hotels, eine amtliche Zahl zu den Festtagen fehlt: Bei Kurzzeitvermietungen zeigen Modelldaten viele freie Nächte",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 3,
+   "total": 11,
+   "result": "story 3"
+  },
+  {
+   "c": "Was ein PMS für 20 Objekte kostet: Vergleichbare Pläne in Dollar liegen zwischen 196 und 359 im Monat, Hostaway und Guesty Pro nennen keinen Preis",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 10,
+   "result": "story 4"
+  },
+  {
+   "c": "Reinigungsfotos prüfen: Zwei Spezialisten lassen die KI ran, die grossen Aufgabentools beschreiben nur das Sammeln",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 9,
+   "result": "story 5"
+  },
+  {
+   "c": "Booking.com: Abschaltung alter Endpunkte",
+   "impact": 3,
+   "novelty": 1,
+   "origins": 2,
+   "depth": 1,
+   "total": 7,
+   "result": "in brief, am 1.12. schon Geschichte"
+  },
+  {
+   "c": "Bettensteuer: Bielefeld und Hürth, Altbuchungen",
+   "impact": 2,
+   "novelty": 1,
+   "origins": 2,
+   "depth": 2,
+   "total": 7,
+   "result": "in brief, Nachtrag zum 28.12."
+  },
+  {
+   "c": "Die Sperre für Athen und Thessaloniki steht im Gesetzblatt",
+   "result": "in brief"
+  },
+  {
+   "c": "2026 kommt keine neue Verordnung zur Tourismusbranche",
+   "result": "in brief"
+  },
+  {
+   "c": "Ministerium will Lizenzen ab Juni 2027 per Schnittstelle bei den Portalen prüfen",
+   "result": "in brief"
+  },
+  {
+   "c": "Behörde wendet die 10 Euro ab 1. Januar an, das Gesetz steht bei ihr noch als Entwurf",
+   "result": "in brief"
+  },
+  {
+   "c": "15,5 Prozent: Hostaway und Hospitable schlagen nur auf den Nachtpreis auf",
+   "result": "in brief"
+  },
+  {
+   "c": "Vier Neuerungen in acht Tagen",
+   "result": "in brief"
+  },
+  {
+   "c": "Smoobu gibt KI-Entwürfe für alle Nutzer frei",
+   "result": "in brief"
+  },
+  {
+   "c": "Im Januar enden mehrere Modelle, Gemini wird teurer",
+   "result": "in brief"
+  },
+  {
+   "c": "Parlament deckelt Abschreibungen auf Ferienwohnungen",
+   "result": "in brief"
+  }
+ ],
+ "corroboration": {
+  "p1": "rpku.sk (Banner im Roh-HTML) und AJPES von Meridian selbst gelesen, LGBl und Merkblatt Wien, Infoblatt München",
+  "p2": "drei Hostfully-Seiten und Leitlinien von Meridian selbst gelesen; WebSearch nach einem EU-Hinweis: nichts",
+  "p3": "AirROI-API, NusaBali, Radar Bali, CNN Indonesia",
+  "p4": "Preisseiten je Anbieter; keine unabhängige Quelle",
+  "p5": "Produkt- und Hilfeseiten je Anbieter; keine unabhängige Prüfung"
+ },
+ "dossiers": "hostfully, wkvrg, bali-occupancy-nataru, booking-com, hospitable, guesty",
+ "patterns": "ohne neue Entwicklung ausser Bali Nataru (Geschichte 3)",
+ "desk_check": "Proof: 15 Punkte, alle übernommen (u.a. OwnerRez legt Aufgaben selbst an, Uplisting bündelt KI schon im Preis, AJPES-Mitteilung veraltet, PYMNTS-Zahl von einer Firma, AirROI nicht nur Villen). p1 und p2 nur im My read eingeschränkt, Hauptaussagen unverändert, keine zweite Kontrolle.",
+ "rival_read": "Contra: p1 Luft nur bei der Nummer, nicht bei den Regeln; p2 Gegensatz zu Hostaway überzeichnet. Beides übernommen",
+ "translation": "Lingua; Meridian las alles ausser dem Radar, 1 Stelle angepasst",
+ "grounding_refusals": [],
+ "rules_counted": 9,
+ "rules_added": [
+  "Vor «kann das nicht»: eigenes Blatt und alle Produkte des Anbieters prüfen"
+ ],
+ "corrections": [
+  "28.12.: Hostfully antwortet mit Assist ohne Freigabe (8 von 11, 6 davon gegen Aufpreis)",
+  "25./28.12.: Athen, Ausnahme für Erbschaften nicht gesichert"
+ ],
+ "theses": "zurückgezogen: KI-Autopilot auch bei den Nachzüglern (bei Eröffnung schon erfüllt); neu: KI-Autopilot bei Lodgify oder Smoobu 0,50",
+ "questions": {
+  "asked": []
+ },
+ "signals": {
+  "published": 0,
+  "checked": "keine fällig; Atlas fand keine Fachpresse"
+ },
+ "publish": {
+  "tool": "claude-artifacts publish_files",
+  "version": "1798518312-a184"
+ },
+ "widget": "Einstellung ask, Frage vom 28.12. offen, nicht fällig",
+ "problems": [
+  "voice_model beim Start noch im Laden, Synthese trotzdem erfolgreich",
+  "fetch.py läuft bei antaranews.com ins Timeout (wie am 28.12.)",
+  "hospitalitynet.org, Večer-Portal teils, Guesty-Hilfeseite zum Markup, PMS-Seiten 403",
+  "AirROI-Zahlen stammen aus der API; Zitat im Graphen ist eine eigene Zusammenfassung",
+  "site/issue_json.py --merge verwirft short und page der Kurzmeldungen, danach neu gesetzt",
+  "passages.py index und Sprachsynthese parallel gestartet, beide dadurch langsamer"
+ ],
+ "engine_issues": [
+  {
+   "issue": "fetch.py article hangs without own timeout on antaranews.com",
+   "seen_on": "v0.5.1"
+  }
+ ],
+ "do_differently": "Bei Vergleichen über Anbieter zuerst das eigene Archiv durchsuchen. Morgen: Senat Italien, Flughafen Bali 28.12., ist das Wiener Register online, INE Portugal.",
+ "audio": {
+  "seconds": 218.0,
+  "words": 640,
+  "took_s": 190.1,
+  "hints_applied": 0,
+  "pronunciations_applied": 0,
+  "remembered": 0,
+  "asset_id": "c9fd786c49d66f6ef05fcbd2a70126df",
+  "skipped_reason": null
+ },
+ "audio_retention": "Folge vom 14.12. samt Asset gelöscht",
+ "website": "siehe website_check"
+}
