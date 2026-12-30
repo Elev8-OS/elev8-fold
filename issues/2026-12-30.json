@@ -1,0 +1,831 @@
+{
+ "number": 37,
+ "date": "2026-12-30",
+ "stories": [
+  {
+   "kicker": "Booking.com und PMS · Bettensteuer",
+   "headline": "Neue Bettensteuer über Neujahr: Bei Booking.com zählt laut Doku das Abreisedatum, dann fällt sie für den ganzen Aufenthalt an",
+   "deck": "So beschreibt es die Entwicklerseite für Steuern, die ein PMS per Schnittstelle mit Startdatum anlegt. Dazu ein Vergleich von acht Anbietern: Nächtedeckel kommen beim Portal oft nicht an, und Altersgrenzen beschreibt kaum jemand.",
+   "stat": {
+    "num": "Abreisetag",
+    "text": "entscheidet bei Booking.com, ob eine neue Abgabe gilt. Beginnt sie während des Aufenthalts, «it will be applied to the full reservation» (Entwicklerdoku der Charges API)"
+   },
+   "paragraphs": [
+    "Was das heisst. Ein Gast bleibt vom 28. Dezember bis 3. Januar in einer Stadt, die ab 1. Januar 3 Euro pro Nacht verlangt. Ist die Steuer mit Startdatum 1. Januar angelegt, rechnet Booking.com sie nach dieser Beschreibung auch für die vier Nächte, die im Dezember beginnen. Das Beispiel auf der Seite ist eine Reinigungsgebühr, die Regel steht dort für alle Abgaben. Ob das Buchungen trifft, die schon vor dem Anlegen bestanden, sagt die Seite nicht. Getestet hat es die Redaktion nicht.",
+    "Nächtedeckel. Hürth besteuert höchstens 21 Nächte, Bilbao höchstens sechs. Booking.com kennt gegenüber Partnern, die Preise abrufen, eine Steuer «for a maximum of n consecutive nights». In der Schnittstelle, über die ein PMS Steuern anlegt, fand die Redaktion kein Feld dafür. OwnerRez schreibt, Booking.com unterstütze keine Höchstzahl, zu viel Bezahltes müsse der Gastgeber von Hand erstatten. Bei Hostfully gilt die Regel nur für Direktbuchungen und Airbnb, Guesty wendet Bedingungen auf Direktbuchungen und teils auf Vrbo an.",
+    "Kinder. Booking.com nimmt Altersstufen über die Schnittstelle an, für Beträge pro Person. Auf den gelesenen Seiten der PMS fand die Redaktion diese Übertragung nicht. Hostaway befreit seit November nach Alter, auf der eigenen Buchungswebsite. Smoobus Zusatzartikel kennt keine Altersstufen, Hospitable keine Befreiung für einzelne Gäste.",
+    "Stichtag. Hostaway, Guesty und Hospitable wenden eine geänderte Steuer nur auf neue Buchungen an. Bei OwnerRez lässt sich wählen, ob Anreise- oder Buchungsdatum zählt; bestehende Buchungen ändert auch OwnerRez nicht. Alles stammt aus Hilfeseiten, auch von Lodgify und Beds24. «Nicht gefunden» heisst nicht, dass es die Funktion nicht gibt."
+   ],
+   "from_memory": "Am 28. Dezember zeigte der Vergleich von fünf Städten vier verschiedene Regeln für Altbuchungen: Neuss etwa verschont Aufenthalte bis 30. Juni, wenn sie vor dem 1. Januar gebucht wurden.",
+   "my_read": "Drei Uhren laufen hier nebeneinander: Die Städte rechnen nach Übernachtung oder Buchungstag, mehrere PMS nach dem Moment der Eingabe, Booking.com nach dem Abreisetag. Für denselben Aufenthalt über Neujahr können also drei verschiedene Beträge herauskommen. Pro Buchung dürfte es um wenige Euro gehen. Das Problem kehrt aber mit jeder Stadt zurück, die einen Satz ändert. Bei den Kindern ist die Lage anders: Das Portal kann es, die Lücke liegt eher beim PMS. Das wäre eine Funktion, mit der sich Elev8 abheben könnte, sofern die Anbindung diese Felder nutzt. Beim Deckel hilft vorerst nur der Vergleich zwischen dem Betrag des Portals und der Satzung. Dagegen spricht, dass viele Betriebe die Steuer direkt im Extranet pflegen oder einem Partner wie bnbills überlassen. Dann nützt ihnen eine Rechnung im PMS wenig.",
+   "sources": [
+    "Booking.com Developers",
+    "OwnerRez",
+    "Hostaway",
+    "Guesty",
+    "Hostfully",
+    "Hospitable",
+    "Smoobu",
+    "Lodgify",
+    "Beds24"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 3,
+    "total": 11
+   },
+   "body": "Was das heisst. Ein Gast bleibt vom 28. Dezember bis 3. Januar in einer Stadt, die ab 1. Januar 3 Euro pro Nacht verlangt. Ist die Steuer mit Startdatum 1. Januar angelegt, rechnet Booking.com sie nach dieser Beschreibung auch für die vier Nächte, die im Dezember beginnen. Das Beispiel auf der Seite ist eine Reinigungsgebühr, die Regel steht dort für alle Abgaben. Ob das Buchungen trifft, die schon vor dem Anlegen bestanden, sagt die Seite nicht. Getestet hat es die Redaktion nicht.\n\nNächtedeckel. Hürth besteuert höchstens 21 Nächte, Bilbao höchstens sechs. Booking.com kennt gegenüber Partnern, die Preise abrufen, eine Steuer «for a maximum of n consecutive nights». In der Schnittstelle, über die ein PMS Steuern anlegt, fand die Redaktion kein Feld dafür. OwnerRez schreibt, Booking.com unterstütze keine Höchstzahl, zu viel Bezahltes müsse der Gastgeber von Hand erstatten. Bei Hostfully gilt die Regel nur für Direktbuchungen und Airbnb, Guesty wendet Bedingungen auf Direktbuchungen und teils auf Vrbo an.\n\nKinder. Booking.com nimmt Altersstufen über die Schnittstelle an, für Beträge pro Person. Auf den gelesenen Seiten der PMS fand die Redaktion diese Übertragung nicht. Hostaway befreit seit November nach Alter, auf der eigenen Buchungswebsite. Smoobus Zusatzartikel kennt keine Altersstufen, Hospitable keine Befreiung für einzelne Gäste.\n\nStichtag. Hostaway, Guesty und Hospitable wenden eine geänderte Steuer nur auf neue Buchungen an. Bei OwnerRez lässt sich wählen, ob Anreise- oder Buchungsdatum zählt; bestehende Buchungen ändert auch OwnerRez nicht. Alles stammt aus Hilfeseiten, auch von Lodgify und Beds24. «Nicht gefunden» heisst nicht, dass es die Funktion nicht gibt.",
+   "short": "Booking: Neue Steuer zählt ab Abreise",
+   "desk": [
+    "Stack",
+    "Atlas"
+   ],
+   "stat_text": "Abreisetag entscheidet bei Booking.com, ob eine neue Abgabe gilt. Beginnt sie während des Aufenthalts, «it will be applied to the full reservation» (Entwicklerdoku der Charges API)"
+  },
+  {
+   "kicker": "Regulierung · Italien",
+   "headline": "Italiens Haushalt ist beschlossen: Zwei Prozent der Kurtaxe gehen an den, der sie abführt, laut Presse auch an Hosts und Verwalter",
+   "deck": "Der Senat stimmte am Dienstag mit 107 zu 60 zu. Wie das Geld fliesst, regelt der Text nicht. Zugleich dürfen Gemeinden ihre erhöhten Kurtaxen 2027 weiterführen.",
+   "stat": {
+    "num": "200 Euro",
+    "text": "erhält zurück, wer 10 000 Euro Kurtaxe an die Gemeinde abführt (ItaliaOggi, 22. Dezember)"
+   },
+   "paragraphs": [
+    "Was gilt. Zwei Prozent der eingenommenen Kurtaxe gehen «al soggetto responsabile del pagamento», also an den, der für die Zahlung verantwortlich ist, als Ausgleich für seinen Aufwand. Das Fachportal Extralberghiero zitiert den Text aus der Kommission. Der Senat nahm die Fassung der Kammer unverändert an (Milano Finanza). Den Text im Amtsblatt hat die Redaktion nicht gesehen. Für 2027 schätzt die Beratung JFC die Kurtaxe auf 1,41 Milliarden Euro, zwei Prozent davon sind 28,2 Millionen (Il Sole 24 Ore).",
+    "Wer es bekommt. Il Sole 24 Ore zählt Hosts, Verwalter und Portale dazu, wenn sie die Steuer einziehen und abführen. Der Tourismusminister sprach zuerst nur von Hoteliers; das Ministerium stellte es laut Extralberghiero einen Tag später richtig. Wo Airbnb die Steuer selbst abführt, könnte das Geld an Airbnb gehen.",
+    "Was fehlt. Die Hotelverbände Federalberghi und Confindustria Alberghi warnen, die Regel könne lange auf dem Papier bleiben, weil Ausführungsregeln fehlen. Rom zahlt seit 2024 schon 1,8 Prozent, verlangt aber Angaben zum Kartenterminal; das beschränkt es laut ItaliaOggi faktisch auf Unternehmen. Der Verbraucherverband Codacons will klagen.",
+    "Was teurer bleibt. Gemeinden dürfen den Zuschlag von zwei Euro auch 2027 erheben: bis 12 Euro pro Person und Nacht in Rom, Venedig und stark besuchten Provinzhauptstädten, sonst bis 7 Euro (ItaliaOggi). Für Venedig steigt die Obergrenze auf 20 Euro, wahlweise als Zutritts- oder Übernachtungsabgabe. Das ist ein Rahmen, kein beschlossener Satz."
+   ],
+   "from_memory": "Am 2. Dezember stand hier, dass die Kurtaxe 2025 in Italien 1,172 Milliarden Euro brachte und 1411 Gemeinden sie erheben.",
+   "my_read": "Für den einzelnen Gastgeber ist das Trinkgeld: Auf 30 Euro Kurtaxe kommen 60 Cent. Interessant ist es für Verwalter mit vielen Objekten, und interessanter noch ist das Prinzip. Italien bezahlt künftig den, der die Steuer einzieht, statt ihn nur haften zu lassen. Damit bekommt die Frage, wer abführt, einen Preis: Übernimmt es das Portal, wandern womöglich auch die zwei Prozent dorthin. Für Software zählt der Nachweis. Wer die abgeführte Steuer pro Objekt und Gemeinde sauber ausweist, kann den Anteil später belegen. Weil der Ablauf fehlt, ist offen, ob er abgezogen oder ausbezahlt wird. Solange die Ausführungsregeln fehlen, dürfte kaum etwas fliessen.",
+   "sources": [
+    "Il Sole 24 Ore",
+    "ItaliaOggi",
+    "Milano Finanza",
+    "Extralberghiero",
+    "Sky TG24",
+    "Albenga Corsara"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 3,
+    "depth": 3,
+    "total": 11
+   },
+   "body": "Was gilt. Zwei Prozent der eingenommenen Kurtaxe gehen «al soggetto responsabile del pagamento», also an den, der für die Zahlung verantwortlich ist, als Ausgleich für seinen Aufwand. Das Fachportal Extralberghiero zitiert den Text aus der Kommission. Der Senat nahm die Fassung der Kammer unverändert an (Milano Finanza). Den Text im Amtsblatt hat die Redaktion nicht gesehen. Für 2027 schätzt die Beratung JFC die Kurtaxe auf 1,41 Milliarden Euro, zwei Prozent davon sind 28,2 Millionen (Il Sole 24 Ore).\n\nWer es bekommt. Il Sole 24 Ore zählt Hosts, Verwalter und Portale dazu, wenn sie die Steuer einziehen und abführen. Der Tourismusminister sprach zuerst nur von Hoteliers; das Ministerium stellte es laut Extralberghiero einen Tag später richtig. Wo Airbnb die Steuer selbst abführt, könnte das Geld an Airbnb gehen.\n\nWas fehlt. Die Hotelverbände Federalberghi und Confindustria Alberghi warnen, die Regel könne lange auf dem Papier bleiben, weil Ausführungsregeln fehlen. Rom zahlt seit 2024 schon 1,8 Prozent, verlangt aber Angaben zum Kartenterminal; das beschränkt es laut ItaliaOggi faktisch auf Unternehmen. Der Verbraucherverband Codacons will klagen.\n\nWas teurer bleibt. Gemeinden dürfen den Zuschlag von zwei Euro auch 2027 erheben: bis 12 Euro pro Person und Nacht in Rom, Venedig und stark besuchten Provinzhauptstädten, sonst bis 7 Euro (ItaliaOggi). Für Venedig steigt die Obergrenze auf 20 Euro, wahlweise als Zutritts- oder Übernachtungsabgabe. Das ist ein Rahmen, kein beschlossener Satz.",
+   "short": "Italien: 2 % der Kurtaxe für Hosts",
+   "desk": [
+    "Lex"
+   ],
+   "stat_text": "200 Euro erhält zurück, wer 10 000 Euro Kurtaxe an die Gemeinde abführt (ItaliaOggi, 22. Dezember)"
+  },
+  {
+   "kicker": "Plattformen · Booking.com",
+   "headline": "Amsterdamer Gericht: Booking.coms Betrugsstatistik reichte nicht für den Rauswurf eines Schweizer Apartment-Anbieters, unbezahlte Rechnungen schon",
+   "deck": "Das Urteil im Eilverfahren ist vom 29. September und stand hier noch nicht. Es zeigt, was vor Gericht als Nachweis einer Rückzahlung zählt. Ein Bildschirmfoto aus dem PMS war es nicht.",
+   "stat": {
+    "num": "130 000 Euro",
+    "text": "offene Rechnungen für Gästebeschwerden, rund: Sie trugen am Ende die Kündigung per 1. Januar 2026 (Urteil, Ziffer 6.17)"
+   },
+   "paragraphs": [
+    "Der Streit. Swiss Hotel Apartments (SHA) vermietet über 70 Unterkünfte und arbeitete neun Jahre mit Booking.com. Die Plattform kündigte im Frühjahr 2025 fristlos, wegen angeblicher Beteiligung an Kreditkartenbetrug und einer selbst geschriebenen Bewertung.",
+    "Der Betrugsvorwurf. Booking.com stützte sich vor allem auf eigene Statistik und räumte ein, dass die Buchungen mit gestohlenen Karten nicht direkt mit SHA zu verbinden seien. Das genügte dem Gericht vorläufig nicht; Booking.com habe auch keine gezielten Fragen gestellt. Dass der Chef nach einer Testbuchung selbst eine Bewertung schrieb, räumte SHA ein; es blieb ein Einzelfall. Mildere Mittel wie Löschen oder eine Verwarnung hätten bereitgestanden.",
+    "Die Rechnungen. Erstattet ein Gastgeber nicht und schickt auf Anfrage nicht innert 24 Stunden einen Beleg, zahlt Booking.com den Gast und stellt den Betrag in Rechnung. SHA liess solche Rechnungen offen und sagte, ein Teil sei schon erstattet. Als Beleg gab es Bildschirmfotos aus dem PMS Mews. Das sei kein Zahlungssystem, hielt das Gericht fest, und der Bankauszug zeigte nur Sammelbeträge. Dass sich keine Einzelbelege liefern liessen, gehe zulasten von SHA. Diese Kündigung hielt.",
+    "Was offen ist. Es ist ein vorläufiger Entscheid. Ob ein Hauptverfahren läuft, ist der Redaktion nicht bekannt. Aufmerksam wurde sie durch einen Kommentar auf Hospitality Net vom 29. Dezember."
+   ],
+   "from_memory": "Am 27. November stand hier, dass Booking.com virtuelle Karten laut Fachpresse seit dem 10. November nur noch an den Hauptinhaber einer Unterkunft auszahlt.",
+   "my_read": "Zwei Lehren zeigen in verschiedene Richtungen. Wer jemanden des Betrugs bezichtigt, braucht mehr als die eigene Statistik, zumindest vorläufig und in diesem Fall. Das hilft Gastgebern, aber nur solchen, die vor Gericht gehen können, und SHA verlor den Zugang am Ende trotzdem. Die zweite Lehre betrifft jedes PMS: Der Vermerk «erstattet» ist kein Beweis. Gefehlt hat die Verbindung zwischen Buchung, Gast und Bankbewegung. Das Gericht nannte auch andere Wege, etwa eine Erklärung des Buchhalters oder betroffener Gäste. Ein Export, der zu jeder Rückzahlung die Referenz des Zahlungsanbieters nennt, könnte Kunden von Elev8 im Streit helfen. Ob er genügt hätte, sagt das Urteil nicht: SHA scheiterte auch an den Sammelzahlungen. Ob ein anderes Gericht gleich entscheiden würde, ist offen; es ging um niederländisches Recht und einen einzelnen Fall.",
+   "sources": [
+    "Rechtspraak.nl (Urteil)",
+    "De Haan",
+    "Blenheim",
+    "Hospitality Net"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 2,
+    "total": 9
+   },
+   "body": "Der Streit. Swiss Hotel Apartments (SHA) vermietet über 70 Unterkünfte und arbeitete neun Jahre mit Booking.com. Die Plattform kündigte im Frühjahr 2025 fristlos, wegen angeblicher Beteiligung an Kreditkartenbetrug und einer selbst geschriebenen Bewertung.\n\nDer Betrugsvorwurf. Booking.com stützte sich vor allem auf eigene Statistik und räumte ein, dass die Buchungen mit gestohlenen Karten nicht direkt mit SHA zu verbinden seien. Das genügte dem Gericht vorläufig nicht; Booking.com habe auch keine gezielten Fragen gestellt. Dass der Chef nach einer Testbuchung selbst eine Bewertung schrieb, räumte SHA ein; es blieb ein Einzelfall. Mildere Mittel wie Löschen oder eine Verwarnung hätten bereitgestanden.\n\nDie Rechnungen. Erstattet ein Gastgeber nicht und schickt auf Anfrage nicht innert 24 Stunden einen Beleg, zahlt Booking.com den Gast und stellt den Betrag in Rechnung. SHA liess solche Rechnungen offen und sagte, ein Teil sei schon erstattet. Als Beleg gab es Bildschirmfotos aus dem PMS Mews. Das sei kein Zahlungssystem, hielt das Gericht fest, und der Bankauszug zeigte nur Sammelbeträge. Dass sich keine Einzelbelege liefern liessen, gehe zulasten von SHA. Diese Kündigung hielt.\n\nWas offen ist. Es ist ein vorläufiger Entscheid. Ob ein Hauptverfahren läuft, ist der Redaktion nicht bekannt. Aufmerksam wurde sie durch einen Kommentar auf Hospitality Net vom 29. Dezember.",
+   "short": "Gericht: Booking gegen Apartments",
+   "desk": [
+    "Atlas"
+   ],
+   "stat_text": "130 000 Euro offene Rechnungen für Gästebeschwerden, rund: Sie trugen am Ende die Kündigung per 1. Januar 2026 (Urteil, Ziffer 6.17)"
+  },
+  {
+   "kicker": "Märkte · Spanien",
+   "headline": "Spanien verliert ein Zehntel des Angebots, die Inserate kamen nach dem Urteil gegen das Register nicht zurück",
+   "deck": "Die Zahl selbst stand hier am 28. Dezember. Neu ist, was dahinter steckt: AirDNA macht die Löschaktionen verantwortlich, der Verband Exceltur auch die Städte. Wie stark der Markt schrumpft, hängt davon ab, wer zählt.",
+   "stat": {
+    "num": "+9 %",
+    "text": "höherer Durchschnittspreis pro Nacht, aber nur +4,5 Prozent bei denselben Objekten (AirDNA, zwölf Monate bis Oktober 2026)"
+   },
+   "paragraphs": [
+    "Die Ursache laut AirDNA. Der Rückgang folgte auf zwei Anordnungen vom Mai 2025 und Februar 2026, Inserate ohne gültige Nummer zu löschen. Im Mai 2026 hob das Oberste Gericht das nationale Register auf. Im August lag das Angebot trotzdem 11,2 Prozent unter dem Höchststand vom Juli 2025.",
+    "Der Einwand. Exceltur zählt Plätze in 25 Städten: minus 11,3 Prozent von Januar bis Mai, minus 8,3 Prozent im Sommer. Der Verband sieht die Regeln der Städte am Werk und meint, das Urteil habe den Rückgang gebremst. AirDNA erklärt dasselbe Nachlassen vor allem damit, dass der Vergleichsmonat schon tiefer lag. Exceltur vertritt die grossen Tourismusfirmen, AirDNA verkauft Marktdaten.",
+    "Städte. In Valencia sank das Angebot um 14,1 Prozent, die gebuchten Nächte nur um 5,7. Die Auslastung stieg auf 70,8 Prozent. Málaga hielt sich mit minus 1,5 Prozent fast stabil. Im ganzen Land sanken die gebuchten Nächte um 10,3 Prozent, die Auslastung blieb bei 62,2 Prozent.",
+    "Der Widerspruch. Eurostat meldet für das zweite Quartal 1,9 Prozent mehr Nächte in Spanien, gebucht über grosse Plattformen (hier am 3. Dezember). Zeitraum und Methode sind anders. Ein Einbruch der Nachfrage lässt sich daraus nicht ablesen."
+   ],
+   "from_memory": "Am 23. November stand hier, dass das Konsumministerium zwei Plattformen aufforderte, 8352 Inserate ohne gültige Nummer zu entfernen. Auch nach dem Urteil wird also weiter gelöscht.",
+   "my_read": "Wer blieb, konnte teurer vermieten. Ein Teil des Anstiegs dürfte aber vom Angebotsmix kommen: Der Durchschnitt stieg um 9 Prozent, der Index für dieselben Objekte um 4,5. Der Landesschnitt überzeichnet also, was ein einzelner Gastgeber gewonnen hat. Für Elev8 zeigt das eine Falle in jeder Auswertung: Ein steigender Durchschnittspreis im Portfolio kann einfach heissen, dass die billigen Wohnungen gegangen sind. Politisch ist die Lehre unbequem für beide Seiten. Eine Nummernpflicht wirkt, solange Plattformen löschen müssen, und das Aus vor Gericht bringt die Inserate nicht automatisch zurück. Ob die Regeln der Städte oder das nationale Register mehr bewirkt haben, lässt sich mit diesen Daten nicht trennen.",
+   "sources": [
+    "AirDNA",
+    "Exceltur (El Debate)",
+    "Eurostat"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 2,
+    "origins": 3,
+    "depth": 3,
+    "total": 10
+   },
+   "body": "Die Ursache laut AirDNA. Der Rückgang folgte auf zwei Anordnungen vom Mai 2025 und Februar 2026, Inserate ohne gültige Nummer zu löschen. Im Mai 2026 hob das Oberste Gericht das nationale Register auf. Im August lag das Angebot trotzdem 11,2 Prozent unter dem Höchststand vom Juli 2025.\n\nDer Einwand. Exceltur zählt Plätze in 25 Städten: minus 11,3 Prozent von Januar bis Mai, minus 8,3 Prozent im Sommer. Der Verband sieht die Regeln der Städte am Werk und meint, das Urteil habe den Rückgang gebremst. AirDNA erklärt dasselbe Nachlassen vor allem damit, dass der Vergleichsmonat schon tiefer lag. Exceltur vertritt die grossen Tourismusfirmen, AirDNA verkauft Marktdaten.\n\nStädte. In Valencia sank das Angebot um 14,1 Prozent, die gebuchten Nächte nur um 5,7. Die Auslastung stieg auf 70,8 Prozent. Málaga hielt sich mit minus 1,5 Prozent fast stabil. Im ganzen Land sanken die gebuchten Nächte um 10,3 Prozent, die Auslastung blieb bei 62,2 Prozent.\n\nDer Widerspruch. Eurostat meldet für das zweite Quartal 1,9 Prozent mehr Nächte in Spanien, gebucht über grosse Plattformen (hier am 3. Dezember). Zeitraum und Methode sind anders. Ein Einbruch der Nachfrage lässt sich daraus nicht ablesen.",
+   "short": "Spanien: weniger Angebot, wer bremst?",
+   "desk": [
+    "Tide"
+   ],
+   "stat_text": "+9 % höherer Durchschnittspreis pro Nacht, aber nur +4,5 Prozent bei denselben Objekten (AirDNA, zwölf Monate bis Oktober 2026)"
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "KI im Gästeservice · Kennzeichnung",
+   "headline": "Bei Duve ist der KI-Hinweis ab Werk aus, Enso Connect und Jurny überlassen ihn dem Verwalter",
+   "text": "Damit sind es vier Anbieter, die den Entscheid weitergeben, mit Conduit (hier am 24. Dezember). OwnerRez bietet eine frei wählbare Signatur. Bei Duve, Enso, Jurny und OwnerRez fand die Redaktion auf den gelesenen Seiten keinen Bezug zur EU-Hinweispflicht. Guesty nennt den AI Act in seiner KI-Richtlinie und verspricht den Hinweis, wo das Recht ihn verlangt; die Hilfeseite zu AutoReply (Guesty Lite) beschreibt nur eine kurze Verzögerung, «to simulate human interaction». Ein Verstoss ist nicht festgestellt.",
+   "sources": [
+    "Duve",
+    "Enso Connect",
+    "Jurny",
+    "OwnerRez",
+    "Guesty"
+   ],
+   "short": "Duve: KI-Hinweis ab Werk aus"
+  },
+  {
+   "kicker": "PMS · KI",
+   "headline": "Lodgify stellt einen Co-Host in Aussicht, der allein handelt",
+   "text": "Heute gilt laut Produktseite: Nichts wird verschickt, bevor der Gastgeber zustimmt. Dieselbe Seite wirbt aber: «It learns first, and then it can handle them on its own.» Gemeint sind Zahlungserinnerungen, Check-in-Angaben und Bewertungsanfragen. Ein Datum fehlt.",
+   "sources": [
+    "Lodgify"
+   ],
+   "short": "Lodgify: Co-Host soll allein handeln"
+  },
+  {
+   "kicker": "Märkte · Bali",
+   "headline": "Flughafen: 1,6 Prozent weniger Passagiere als im Vorjahr, international 3,5 Prozent weniger",
+   "text": "Vom 18. bis 28. Dezember zählte Ngurah Rai 766 180 Passagiere, 439 253 davon auf internationalen Strecken. Bis 26. Dezember lag das Minus bei 1,8 Prozent (hier am 28. Dezember). Am 27. Dezember kamen und gingen 80 645, mehr als an jedem vorab erwarteten Spitzentag. Der Flughafen rechnet bis 5. Januar weiter mit rund einem Prozent Plus. Passagiere sind keine Übernachtungen.",
+   "sources": [
+    "ANTARA"
+   ],
+   "short": "Bali: Flughafen 1,6 % im Minus"
+  },
+  {
+   "kicker": "Regulierung · Portugal",
+   "headline": "Morgen laufen die befristeten Stopps für neue Alojamento-Local-Registrierungen aus",
+   "text": "Das Gesetz begrenzt sie bis 31. Dezember. Bis dann sollen auch Gemeinden mit über 1000 Einheiten entscheiden, ob sie eigene Regeln wollen; wer die Frist verpasst, muss laut Executive Digest mit keiner automatischen Folge rechnen. Regeln in Kraft hatten Mitte Dezember fünf von 22 Gemeinden, darunter Lissabon und Porto. Stopps in geltenden Reglementen bleiben. Welche Gemeinde noch einen befristeten Stopp hat, ist nicht geprüft.",
+   "sources": [
+    "Diário da República",
+    "Executive Digest"
+   ],
+   "short": "Portugal: Stopps laufen morgen aus"
+  },
+  {
+   "kicker": "Regulierung · Schweiz",
+   "headline": "Frutigen verlangt für neue Vermietung über Airbnb eine Baubewilligung",
+   "text": "Seit 10. Dezember gilt im Berner Oberländer Ort eine Planungszone, befristet auf zwei Jahre. Der Zweitwohnungsanteil liegt über 19 Prozent; ab 20 Prozent verbietet Bundesrecht neue Zweitwohnungen grundsätzlich. Die Gemeinde will in der Zeit dauerhafte Regeln ausarbeiten.",
+   "sources": [
+    "Frutigländer",
+    "nau.ch"
+   ],
+   "short": "Frutigen: Airbnb nur mit Bewilligung"
+  },
+  {
+   "kicker": "Regulierung · Deutschland",
+   "headline": "Heidelberg verlängert das Zweckentfremdungsverbot um fünf Jahre",
+   "text": "Der Gemeinderat beschloss die neue Satzung am 15. Dezember einstimmig, sie gilt rückwirkend ab 1. Dezember. Wer eine Wohnung mehr als zehn Wochen im Jahr an Gäste vermietet, braucht eine Genehmigung. Die Satzung selbst hat die Redaktion nicht gelesen.",
+   "sources": [
+    "Heidelberg Express"
+   ],
+   "short": "Heidelberg: Verbot bis 2031"
+  },
+  {
+   "kicker": "Regulierung · Indonesien",
+   "headline": "Die Einwanderungsbehörde will 2027 das Investorenvisum überarbeiten",
+   "text": "Das sagte Generaldirektor Hendarsam am 21. Dezember. Einen Entwurf oder ein Datum gibt es nicht. Auf Bali zählte die Behörde 2026 bisher 904 Massnahmen gegen Ausländer. Ob Villenbetreiber betroffen wären, ist offen.",
+   "sources": [
+    "CNBC Indonesia",
+    "Tirto"
+   ],
+   "short": "Indonesien prüft Investorenvisum"
+  },
+  {
+   "kicker": "Booking.com · China",
+   "headline": "Ab 1. Januar keine neuen Inlandsbuchungen in Festlandchina",
+   "text": "Betroffen sind Nutzer in China, die dort eine Unterkunft suchen. Booking.com will sich auf Gäste aus dem Ausland konzentrieren. Für Gastgeber in Europa und auf Bali ändert sich nach dieser Meldung nichts.",
+   "sources": [
+    "Longbridge"
+   ],
+   "short": "Booking.com: Schluss mit China-Inland"
+  }
+ ],
+ "theses": [
+  {
+   "name": "KI-Autopilot bei Lodgify oder Smoobu",
+   "p": 0.55,
+   "move": "↑",
+   "why": "Vorher 50. Lodgify schreibt auf der Produktseite, der Co-Host könne Aufgaben nach einer Lernphase selbst erledigen. Verschickt wird heute noch nichts ohne Zustimmung, und ob Antworten auf Gästefragen gemeint sind, bleibt offen. Smoobu bleibt beim Klick.",
+   "moved": true
+  },
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.75,
+   "move": "→",
+   "moved": false,
+   "why": ""
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.7,
+   "move": "→",
+   "moved": false,
+   "why": ""
+  }
+ ],
+ "heard": [],
+ "letter": "Heute geht es dreimal um dasselbe: Wer kann belegen, was er getan hat? Das Gericht in Amsterdam wollte einen Zahlungsnachweis und bekam ein Bildschirmfoto. Italien bezahlt den, der die Kurtaxe abführt, sagt aber nicht, wie. Und zwischen PMS und Portal gehen Steuerregeln verloren, die niemand vermisst, bis ein Gast nachrechnet. Das Urteil ist drei Monate alt; ich bringe es trotzdem, weil es einen Schweizer Anbieter betrifft und hier fehlte. Im Januar ändert sich so viel auf einmal, dass ich die Register am Montag wieder prüfe. Fragen habe ich heute keine neuen; die zum Widget vom 28. Dezember ist weiterhin offen.",
+ "letter_questions": [],
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Deutschland und Österreich: Garmisch und Kitzbühel sind zu Silvester über die Hälfte gebucht, Berlin zu einem Drittel",
+  "deck": "Mittwoch gehört Deutschland und Österreich. Neu sind ein eigener Abruf des Buchungsstands in vier Orten und die Zahlen des Statistischen Bundesamts zu Ferienwohnungen im Oktober.",
+  "stat": {
+   "num": "58 %",
+   "text": "der Kurzzeitvermietungen in Garmisch-Partenkirchen sind für die Nacht auf den 1. Januar gebucht, in Kitzbühel 56, in Wien 47, in Berlin 34 Prozent (AirROI, eigener Abruf vom 30. Dezember)"
+  },
+  "paragraphs": [
+   "Buchungsstand der nächsten Wochen, Modellwerte von AirROI. Vom 4. bis 14. Januar: Kitzbühel 28 Prozent, Garmisch 25, Wien 15, Berlin 13. Vom 6. bis 28. Februar: Kitzbühel 36, Garmisch 24, Wien und Berlin je 9. In Kitzbühel kosten gebuchte Februarnächte im Schnitt 487 Euro, freie sind mit 580 ausgeschrieben. In Wien sind es 123 und 149 Euro. Ein Vorjahreswert fehlt, und Kitzbühel ist mit rund 230 Einheiten eine kleine Stichprobe.",
+   "Deutschland. In Ferienwohnungen, Ferienhäusern und ähnlichen Betrieben ab zehn Betten zählte das Statistische Bundesamt im Oktober 6,70 Millionen Übernachtungen, 0,4 Prozent weniger als ein Jahr zuvor. Gäste aus dem Inland minus 1,2 Prozent, aus dem Ausland plus 5,2. Das Bettenangebot wuchs um 5,1 Prozent, belegt waren 35,7 Prozent. Von Januar bis Oktober steht ein Plus von 1,1 Prozent. Kleine Vermieter fehlen in dieser Statistik.",
+   "Österreich. Zum Plus von 2,0 Prozent im November (hier am 24. Dezember) gibt es nun Details: Wien plus 6,0 Prozent, Tirol plus 1,1, Salzburg minus 0,9. Gäste aus dem Ausland plus 4,1, aus dem Inland minus 1,3 Prozent (Statistik Austria). Wiens Hotels sind zu Silvester laut Wirtschaftskammer «in allen Kategorien sehr gut gebucht»; eine Zahl nennt sie nicht."
+  ],
+  "outlook": "Einschätzung der Redaktion: Die Berge füllen sich früher als die Städte, das war gestern in der Schweiz genauso. Für Berlin und Wien sagen 9 Prozent im Februar deshalb wenig. In Kitzbühel und Wien sind freie Februarnächte rund ein Fünftel teurer ausgeschrieben als gebuchte; das kann auch daran liegen, dass andere Objekte übrig sind. Bleibt die Nachfrage aus, dürften diese Preise nachgeben. Bei den Regeln kommt viel auf einmal: Wien verlangt ab Freitag die Nummer für neue Inserate und ab April für alle, Nordrhein-Westfalen senkt die Grenze auf 56 Nächte, München startet am 20. Januar. Wenn die Ämter das durchsetzen, sinkt in den Städten eher das Angebot als die Nachfrage. Spanien zeigt, was dann mit den Preisen geschehen kann (Seite 4). Dezemberzahlen aus Österreich werden Ende Januar erwartet.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "31. Dezember · Portugal · Frist",
+    "headline": "Frist für eigene Regeln zu Alojamento Local; befristete Registrierungsstopps laufen aus",
+    "text": "Siehe Kurz notiert.",
+    "sources": [
+     "Diário da República",
+     "Executive Digest"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "Das ist morgen. Das Reviews-iFrame folgt am 15. Februar, Messaging-Endpunkte am 31. März.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Hürth · Frist laut Presse",
+    "headline": "Betriebe, auch Ferienwohnungen, müssen für die neue Beherbergungssteuer registriert sein",
+    "text": "Die Satzung nennt kein Datum, die Pflicht entsteht «unmittelbar nach Erlass». Höchstens 21 Nächte werden besteuert.",
+    "sources": [
+     "Stadt Hürth",
+     "Rheinische Anzeigenblätter"
+    ]
+   },
+   {
+    "kicker": "in Kraft · Athen, Thessaloniki",
+    "headline": "Die Sperre für neue Registrierungen gilt bis 31. Dezember 2027",
+    "text": "Hier am 29. Dezember.",
+    "sources": [
+     "Greek City Times"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Nordrhein-Westfalen · beschlossen",
+    "headline": "Genehmigungsfreie Kurzzeitvermietung sinkt auf 56 Nächte",
+    "text": "Nur in Gemeinden mit eigener Satzung; hier am 24. Dezember.",
+    "sources": [
+     "Landtag NRW"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Moos (Bodensee) · beschlossen",
+    "headline": "Genehmigung nötig für mehr als zehn Wochen Ferienvermietung im Jahr",
+    "text": "Hier am 24. Dezember.",
+    "sources": [
+     "Gemeinde Moos"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Slowenien · in Kraft tretend",
+    "headline": "Tageslimits für Kurzzeitvermietung in 14 Gemeinden",
+    "text": "Die erneuerte Anwendung des Registers steht laut AJPES weiterhin nicht bereit (Stand heute).",
+    "sources": [
+     "Večer",
+     "AJPES"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Wien, Hamburg, Finnland · beschlossen",
+    "headline": "Registrierungsnummer im Inserat (Wien), Acht-Wochen-Grenze (Hamburg), 90-Tage-Schwelle (Finnland)",
+    "text": "In Wien brauchen neue Angebote die Nummer sofort, bestehende bis 1. April. Eine Adresse des Registers fand die Redaktion auch heute nicht; nicht alle Seiten der Stadt waren lesbar.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "Nordisk Post"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Brüssel · beschlossen",
+    "headline": "Keine Städtebau-Bescheinigung mehr für die Vermietung im eigenen Hauptwohnsitz",
+    "text": "Eine Lockerung; die Registrierung bleibt Pflicht.",
+    "sources": [
+     "Region Brüssel"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bilbao · beschlossen",
+    "headline": "Übernachtungssteuer: 6,50 Euro für Ferienwohnungen, 3,50 Euro für Touristenapartments",
+    "text": "Höchstens sechs Nächte.",
+    "sources": [
+     "Deia"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Regensburg, Bielefeld, Unterschleissheim · beschlossen",
+    "headline": "Registrierungsnummer (Regensburg), Registrierungsverfahren (Bielefeld), Acht-Wochen-Grenze (Unterschleissheim, ab 2027)",
+    "text": "Das Online-Verfahren in Regensburg kommt voraussichtlich im März.",
+    "sources": [
+     "Stadt Regensburg",
+     "Bundesnetzagentur",
+     "Merkur"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Italien · beschlossen · neu",
+    "headline": "Haushalt 2027: zwei Prozent der Kurtaxe für den, der sie abführt; höhere Obergrenzen bleiben",
+    "text": "Siehe Seite 2.",
+    "sources": [
+     "Il Sole 24 Ore",
+     "Milano Finanza"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Malta · Entwurf laut Behörde",
+    "headline": "Abgabe von 10 Euro pro Nacht in Kurzzeitvermietungen",
+    "text": "Eine Verabschiedung des Gesetzes fand die Redaktion auch heute nicht belegt; die Behörde kündigt die Abgabe trotzdem an.",
+    "sources": [
+     "Malta Tourism Authority"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Deutschland, Österreich, Schweiz, Niederlande · beschlossen",
+    "headline": "Neue oder höhere Abgaben pro Nacht, auch für Ferienwohnungen",
+    "text": "Neu in der Liste: Schwäbisch Gmünd 3 Euro, Stein (AR) 1,50 Franken, Tujetsch und Disentis Gästetaxe plus 30 Prozent. Weiterhin: Göttingen und Brandenburg an der Havel 5 Prozent, Titisee-Neustadt bis 4 Euro, Stadt Salzburg 3,50 Euro, Baiersbronn 3,50 Euro (2027), Esslingen, Duisburg, Bielefeld und Neuss 3 Euro, Hürth 2,50 Euro, Weingarten 2 Euro (Anmeldung bis 15. Januar), Kevelaer und Messstetten 2 Euro, Stendal 1,50 Euro, Niederösterreich höhere Taxe, Willisau 3 Franken, Ettiswil mit Meldepflicht für Online-Anbieter, Amsterdam 16 Prozent.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kärnten, Kroatien, Lofoten, Kopenhagen · beschlossen",
+    "headline": "Zweitwohnungsabgabe (Kärnten), höhere Bettensteuer (Kroatien), Abgabe von drei Prozent (Lofoten), Taskforce (Kopenhagen)",
+    "text": "In Kroatien müssen Gemeinden ihre Sätze bis 1. März anpassen.",
+    "sources": [
+     "news.at",
+     "Narodne novine",
+     "web.de",
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bali · beschlossen",
+    "headline": "Neue Mindestlöhne",
+    "text": "Badung 4 900 000 Rupiah im Monat, Denpasar 4 787 251, Tabanan 4 589 011,78.",
+    "sources": [
+     "CNBC Indonesia",
+     "Bisnis Bali"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Indonesien · beschlossen · neu",
+    "headline": "Ende der pauschalen Steuer von 0,5 Prozent auf den Umsatz für Firmen (CV, gewöhnliche PT), deren Übergangszeit 2026 abläuft",
+    "text": "Sie versteuern dann nach Buchführung. Die Regel gilt für alle Branchen, nicht eigens für Vermieter.",
+    "sources": [
+     "Radar Bojonegoro"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Slowakei · verschoben",
+    "headline": "Register für Kurzzeitvermietung öffnet",
+    "text": "Sofern das Katasteramt seine Dienste bis dann wieder anbietet (Stand heute unverändert). Bestehende Gastgeber haben bis 28. Februar Zeit.",
+    "sources": [
+     "rpku.sk"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Stadt Zürich · Frist",
+    "headline": "Stadtrat legt den Gegenvorschlag zur Airbnb-Initiative (90 Nächte) vor",
+    "text": "Auch heute nichts Veröffentlichtes gefunden; die Seite mit den Medienmitteilungen war nicht lesbar.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "6. Januar · Indonesien · angekündigt · neu",
+    "headline": "Visa-Anträge werden wieder bearbeitet",
+    "text": "Vom 1. bis 5. Januar ruht die Bearbeitung, das Visum bei der Einreise läuft weiter. Das meldet eine Beratungsfirma, nicht die Behörde.",
+    "sources": [
+     "LMI Consultancy"
+    ]
+   },
+   {
+    "kicker": "7. Januar · Polen · beschlossen",
+    "headline": "Register CWTON und ID-Nummer in jedem Inserat",
+    "text": "Für schon eingetragene Unterkünfte gilt die Pflicht erst nach der Übertragung ins neue Register (hier am 28. Dezember). Danach: etwa 7. April Übertragung der alten Einträge, etwa 7. Mai Anpassung der Einträge.",
+    "sources": [
+     "Sejm"
+    ]
+   },
+   {
+    "kicker": "Januar · Bern · beschlossen",
+    "headline": "Lex Airbnb für die Altstadt frühestens in Kraft",
+    "text": "Weiterhin ohne festes Datum.",
+    "sources": [
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "Januar · Spanien · erwartet",
+    "headline": "Abstimmung über eine Regierung von Alberto Núñez Feijóo",
+    "text": "Danach entscheidet sich, ob die Mehrwertsteuer auf Ferienwohnungen bleibt; hier am 28. Dezember.",
+    "sources": [
+     "Qué!"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Sitzung",
+    "headline": "Wettbewerbskommission berät Zusagen von Booking.com",
+    "text": "Unter anderem zur Preisparität.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20. Januar · München, Luzern · beschlossen und Frist",
+    "headline": "Registrierungspflicht in München startet; Sammelfrist der SP-Initiative gegen Business-Apartments in Luzern",
+    "text": "Für München ist noch keine Portaladresse bekannt (Stand Infoblatt Juli). In Luzern sind 800 Unterschriften nötig.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "25. Januar · Glasgow · beschlossen",
+    "headline": "Übernachtungsabgabe von 5 Prozent",
+    "text": "Unverändert.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "frühestens 29. Januar · Deutschland · vom Bundestag beschlossen",
+    "headline": "Bundesrat berät das Mietrecht: Kurzzeitmiete höchstens sechs Monate, Möblierungszuschlag offengelegt",
+    "text": "Das Datum nennt nur ein Bericht.",
+    "sources": [
+     "Börse Express"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU · Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Auch Verwalter ausserhalb der EU mit Objekten in der EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "31. Januar · Esslingen · Frist",
+    "headline": "Bestehende Betriebe müssen sich für die Beherbergungssteuer anmelden",
+    "text": "Die Steuer von 3 Euro gilt ab 1. Januar, auch für Ferienwohnungen.",
+    "sources": [
+     "Stadt Esslingen"
+    ]
+   },
+   {
+    "kicker": "1. und 2. Februar · Spanien, Irland · Frist",
+    "headline": "Erste Mehrwertsteuer-Erklärung für Ferienvermietung (Spanien); Registrierung bis 1. Februar, Nummer im Inserat ab 2. Februar (Irland)",
+    "text": "Irland: Registrierung und Nummer sind zwei getrennte Schritte an zwei Tagen.",
+    "sources": [
+     "Sur in English",
+     "enterprise.gov.ie"
+    ]
+   },
+   {
+    "kicker": "Februar · Vrbo · beschlossen",
+    "headline": "Aufenthaltsstandards: Check-in bis 16 Uhr, kein WLAN-Zuschlag, weniger Abreise-Pflichten",
+    "text": "Den genauen Tag nennt Vrbo nicht.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "23. Februar und 15. März · Browser, weltweit · angekündigt",
+    "headline": "Windows streicht P-256-Wurzelzertifikate, Chrome misstraut ab März allen P-256-Ausstellern",
+    "text": "Relevant für Buchungsseiten; hier am 22. Dezember.",
+    "sources": [
+     "Google",
+     "ChillSSL"
+    ]
+   },
+   {
+    "kicker": "1. März und 1. April · Einsiedeln, Matten · Termin laut Suchtreffer und beschlossen",
+    "headline": "Höhere Kurtaxen",
+    "text": "Einsiedeln 4,90 statt 2,60 Franken; das Ergebnis der Abstimmung vom 29. November ist nicht aus erster Hand belegt. Matten bei Interlaken 2,50 statt 2,20 Franken ab 1. April.",
+    "sources": [
+     "Bezirk Einsiedeln",
+     "Gemeinde Matten"
+    ]
+   },
+   {
+    "kicker": "1. März · St. Gallen · Vernehmlassung",
+    "headline": "Ende der Vernehmlassung zur Abschaffung des Eigenmietwerts",
+    "text": "Steuer auf Zweitliegenschaften nur in sechs Gemeinden.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "März · Tirol, Venedig, Bund · beschlossen und vorgeschlagen",
+    "headline": "Registrierungspflicht in Tirol, Höchst-Kurtaxe 9,50 Euro in Venedig, Tourismusstrategie des Bundesrats",
+    "text": "Im Tiroler Landesgesetzblatt ist das Gesetz weiterhin nicht zu finden.",
+    "sources": [
+     "tirol.ORF.at",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "1. Quartal · Frankreich · geplant · neu",
+    "headline": "Nationales Register für Ferienwohnungen soll öffnen",
+    "text": "Der Start wurde auf 2027 verschoben; das schreibt eine Kanzlei mit Verweis auf die Wirtschaftsbehörde DGE.",
+    "sources": [
+     "Kohen Avocats"
+    ]
+   },
+   {
+    "kicker": "bis März · Airbnb · läuft",
+    "headline": "Erste Prüfung aller Inserate auf die neuen Hausregeln",
+    "text": "Die Regeln gelten seit 20. November. Wer eine Aufforderung erhält, hat mindestens 20 Tage zum Anpassen oder für einen Einspruch.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "8. bis 15. März · Bali · Feiertage",
+    "headline": "Nyepi am 8. März, Idulfitri am 10. und 11. März",
+    "text": "Zwei Feste in einer Woche, das betrifft Anreisen und Personalplanung.",
+    "sources": [
+     "Setneg"
+    ]
+   },
+   {
+    "kicker": "9. März · Airbnb · Stichtag",
+    "headline": "Verbleibende Software-Nutzer wechseln auf die einheitliche Gebühr von 15,5 Prozent",
+    "text": "Hier am 23. Dezember.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "23. März · England · beschlossen",
+    "headline": "Register für Kurzzeitvermietung startet",
+    "text": "Gebühr und Frist für bestehende Unterkünfte sind noch nicht bekannt.",
+    "sources": [
+     "Hansard"
+    ]
+   },
+   {
+    "kicker": "31. März · Budapest · verlängert · neu",
+    "headline": "Moratorium für neue Kurzzeitunterkünfte gilt drei Monate länger",
+    "text": "Es wäre am 31. Dezember ausgelaufen. Die Verkündung meldet bisher nur ein Medium.",
+    "sources": [
+     "Világgazdaság"
+    ]
+   },
+   {
+    "kicker": "1. Mai · Kroatien · beschlossen, nach dem Fenster",
+    "headline": "Registrierungsnummer wird Pflicht",
+    "text": "Hier am 21. Dezember.",
+    "sources": [
+     "HRT"
+    ]
+   },
+   {
+    "kicker": "Juni 2027 · Indonesien · geplant, nach dem Fenster",
+    "headline": "Portale prüfen Lizenzen per Schnittstelle",
+    "text": "Hier am 29. Dezember.",
+    "sources": [
+     "Klik Sumut"
+    ]
+   }
+  ],
+  "sources": [
+   "AirROI",
+   "Destatis",
+   "Statistik Austria",
+   "Wirtschaftskammer Wien"
+  ]
+ },
+ "links": [
+  {
+   "url": "https://developers.booking.com/connectivity/docs/charges-api/manage-property-room-charges",
+   "title": "Booking.com Developers: Abgaben verwalten (Charges API)"
+  },
+  {
+   "url": "https://developers.booking.com/demand/docs/accommodations/charge-calculation",
+   "title": "Booking.com Developers: Berechnung von Abgaben"
+  },
+  {
+   "url": "https://www.ownerrez.com/support/articles/configuring-taxes",
+   "title": "OwnerRez: Steuern einrichten"
+  },
+  {
+   "url": "https://changelog.hostaway.com/p/guests-can-now-enter-childrens-ages-on-your-booking-website-IUC3fg",
+   "title": "Hostaway: Alter der Kinder auf der Buchungswebsite"
+  },
+  {
+   "url": "https://support.hostaway.com/hc/en-us/articles/1260801381070",
+   "title": "Hostaway: Steuern"
+  },
+  {
+   "url": "https://help.guesty.com/hc/en-gb/articles/9364129012893-Setting-up-taxes",
+   "title": "Guesty: Steuern einrichten"
+  },
+  {
+   "url": "https://help.hostfully.com/en/articles/3586061-set-up-your-listing-fees-taxes-and-policies",
+   "title": "Hostfully: Gebühren und Steuern"
+  },
+  {
+   "url": "https://help.hospitable.com/en/articles/7435813-how-taxes-are-handled-in-direct",
+   "title": "Hospitable: Steuern bei Direktbuchungen"
+  },
+  {
+   "url": "https://support.smoobu.com/hc/en-us/articles/4517893424530-How-do-I-add-tourist-tax-to-my-bookings",
+   "title": "Smoobu: Kurtaxe hinzufügen"
+  },
+  {
+   "url": "https://www.lodgify.com/blog/victoria-short-stay-levy/",
+   "title": "Lodgify: Abgabe in Victoria"
+  },
+  {
+   "url": "https://wiki.beds24.com/index.php/Upsell_Items",
+   "title": "Beds24: Zusatzartikel"
+  },
+  {
+   "url": "https://www.ilsole24ore.com/art/imposta-soggiorno-arrivo-28-milioni-rimborso-gestori-AJnXsexC",
+   "title": "Il Sole 24 Ore: 28 Millionen für die Betriebe"
+  },
+  {
+   "url": "https://www.italiaoggi.it/enti-locali-e-pa/contabilita-e-tributi/imposta-di-soggiorno-2027-a-chi-spetta-il-rimborso-del-2-e-dove-si-arriva-a-12-euro-rgu8ryup",
+   "title": "ItaliaOggi: Wer die zwei Prozent erhält"
+  },
+  {
+   "url": "https://www.milanofinanza.it/news/manovra-2027-dal-senato-via-libera-definitivo-con-107-si-202612291310585001",
+   "title": "Milano Finanza: Senat nimmt den Haushalt an"
+  },
+  {
+   "url": "https://www.extralberghiero.it/tassa-di-soggiorno-il-rimborso-del-2-spetta-anche-allextralberghiero-e-agli-affitti-brevi-facciamo-chiarezza/9742/",
+   "title": "Extralberghiero: Text der Regel"
+  },
+  {
+   "url": "https://tg24.sky.it/economia/2026/12/22/affitti-brevi-imposta-soggiorno-host",
+   "title": "Sky TG24: Reaktionen"
+  },
+  {
+   "url": "https://www.albengacorsara.it/2026/12/29/turismo-legge-bilancio-2027-misure-imposta-soggiorno-trattamento-integrativo",
+   "title": "Albenga Corsara: Tourismus im Haushalt, Venedig"
+  },
+  {
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2026:2767",
+   "title": "Gerichtshof Amsterdam: Urteil ECLI:NL:GHAMS:2026:2767"
+  },
+  {
+   "url": "https://www.airdna.co/blog/spain-short-term-rental-market",
+   "title": "AirDNA: Spaniens Markt"
+  },
+  {
+   "url": "https://www.eldebate.com/economia/20261012/restricciones-municipales-pasan-factura-pisos-turisticos-pierden-casi-33000-plazas-ano_468687.html",
+   "title": "El Debate: Zahlen von Exceltur"
+  },
+  {
+   "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Short-stay_accommodation_offered_via_online_platforms_-_monthly_data",
+   "title": "Eurostat: Nächte über Plattformen"
+  },
+  {
+   "url": "https://helpcenter.duve.com/hc/en-us/articles/20654143600029-DuveAI-Overview-AI-Agents-Features-and-Setup",
+   "title": "Duve: KI-Agenten"
+  },
+  {
+   "url": "https://ensoconnect.com/features/enso-ai",
+   "title": "Enso Connect: KI"
+  },
+  {
+   "url": "https://blog.jurny.com/from-check-in-instructions-to-late-night-emergencies-how-ai-handles-every-guest-message",
+   "title": "Jurny: KI und Gästenachrichten"
+  },
+  {
+   "url": "https://www.ownerrez.com/support/articles/rezzy-ai-setup-configure",
+   "title": "OwnerRez: Rezzy einrichten"
+  },
+  {
+   "url": "https://www.guesty.com/ai-use-policy/",
+   "title": "Guesty: KI-Richtlinie"
+  },
+  {
+   "url": "https://help-lite.guesty.com/hc/en-gb/articles/34189428358173-Automating-responses-with-AutoReply",
+   "title": "Guesty Lite: AutoReply"
+  },
+  {
+   "url": "https://www.lodgify.com/ai-cohost/",
+   "title": "Lodgify: AI Co-Host"
+  },
+  {
+   "url": "https://www.antaranews.com/berita/5941130/bandara-ngurah-rai-layani-766-ribu-penumpang-hingga-h-4-natal",
+   "title": "ANTARA: Passagiere in Ngurah Rai"
+  },
+  {
+   "url": "https://files.diariodarepublica.pt/1s/2026/07/14600/0001000012.pdf",
+   "title": "Diário da República: Decreto-Lei 151/2026"
+  },
+  {
+   "url": "https://executivedigest.sapo.pt/alojamento-local-22-concelhos-tem-ate-31-de-dezembro-para-decidir-se-o-regulam-e-so-cinco-tem-regras-em-vigor/",
+   "title": "Executive Digest: 22 Gemeinden vor der Frist"
+  },
+  {
+   "url": "https://www.frutiglaender.ch/2026/12/29/wohnraum-fuer-einheimische-sichern/",
+   "title": "Frutigländer: Planungszone"
+  },
+  {
+   "url": "https://www.nau.ch/ort/frutigen/frutigen-be-gemeinde-bremst-kurzzeitige-vermietung-von-zweitwohnungen-67216687",
+   "title": "nau.ch: Frutigen"
+  },
+  {
+   "url": "https://heidelbergexpress.de/zweckentfremdungsverbot-heidelberg-verlaengert-2026/",
+   "title": "Heidelberg Express: Zweckentfremdung"
+  },
+  {
+   "url": "https://www.cnbcindonesia.com/news/20261221123020-4-795957/aturan-visa-investor-ri-mau-direvisi-ini-biang-keroknya",
+   "title": "CNBC Indonesia: Investorenvisum"
+  },
+  {
+   "url": "https://tirto.id/152-juta-wna-melintas-sepanjang-2026-904-ditindak-di-bali-ifdA",
+   "title": "Tirto: 904 Massnahmen auf Bali"
+  },
+  {
+   "url": "https://longbridge.com/en/news/309835311",
+   "title": "Longbridge: Booking.com in China"
+  },
+  {
+   "url": "https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Gastgewerbe-Tourismus/Publikationen/Downloads-Tourismus/statistischer-bericht-monatserhebung-tourismus-2060710261105.xlsx?__blob=publicationFile&v=2",
+   "title": "Destatis: Monatserhebung Tourismus, Oktober"
+  },
+  {
+   "url": "https://www.statistik.at/fileadmin/announcement/2026/12/20261223AnkuenfteNaechtigungenNovember2026.pdf",
+   "title": "Statistik Austria: November"
+  },
+  {
+   "url": "https://www.wko.at/wien/news/jahreswechsel-in-wien-gute-geschaefte-und-gut-gebuchte-hotels",
+   "title": "Wirtschaftskammer Wien: Silvester"
+  },
+  {
+   "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/baka-andras-karacsony-torvenyek-magyar-kozlony-gvh",
+   "title": "Világgazdaság: Moratorium in Budapest"
+  },
+  {
+   "url": "https://kohenavocats.fr/2026/11/24/declaration-meuble-de-tourisme-teleservice-national-repousse-2027-numero-enregistrement-cerfa-mairie-amendes/",
+   "title": "Kohen Avocats: Register in Frankreich"
+  },
+  {
+   "url": "https://www.lmiconsultancy.com/indonesia-announces-january-2027-visa-processing-schedule-what-foreign-travellers-need-to-know/",
+   "title": "LMI Consultancy: Visa in Indonesien"
+  },
+  {
+   "url": "https://radarbojonegoro.jawapos.com/ekonomi/2612220020/masa-transisi-pajak-05-persen-berakhir-cv-dan-bumdes-siap-siap-2027",
+   "title": "Radar Bojonegoro: Ende der 0,5-Prozent-Steuer"
+  }
+ ],
+ "cover_date": "Mittwoch, 30. Dezember 2026",
+ "lang": "de"
+}

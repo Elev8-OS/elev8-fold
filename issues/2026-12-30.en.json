@@ -1,0 +1,575 @@
+{
+ "stories": [
+  {
+   "kicker": "Booking.com and PMS · Bed tax",
+   "headline": "New bed tax over New Year: according to the docs, Booking.com goes by the departure date, and then the tax applies to the whole stay",
+   "deck": "That is how the developer page describes it, for taxes a PMS creates with a start date via the interface. Plus a comparison of eight providers: night caps often do not reach the portal, and hardly anyone describes age limits.",
+   "stat": {
+    "num": "Departure day",
+    "text": "decides at Booking.com whether a new charge applies. If it starts during the stay, ‘it will be applied to the full reservation’ (Charges API developer documentation)"
+   },
+   "paragraphs": [
+    "What this means. A guest stays from 28 December to 3 January in a city that charges 3 euros per night from 1 January. If the tax is set up with a start date of 1 January, then by this description Booking.com also charges it for the four nights that begin in December. The example on the page is a cleaning fee; the rule there is stated for all charges. The page does not say whether this affects bookings that existed before the tax was set up. The editors have not tested it.",
+    "Night caps. Hürth taxes at most 21 nights, Bilbao at most six. Towards partners that retrieve prices, Booking.com knows a tax ‘for a maximum of n consecutive nights’. In the interface through which a PMS creates taxes, the editors found no field for it. OwnerRez writes that Booking.com supports no maximum number, and that the host must refund any overpayment by hand. At Hostfully the rule applies only to direct bookings and Airbnb; Guesty applies conditions to direct bookings and in part to Vrbo.",
+    "Children. Booking.com accepts age bands via the interface, for per-person amounts. On the PMS pages read, the editors did not find this transfer. Since November, Hostaway exempts by age, on its own booking website. Smoobu's add-on items have no age bands, Hospitable no exemption for individual guests.",
+    "Cut-off date. Hostaway, Guesty and Hospitable apply a changed tax only to new bookings. At OwnerRez you can choose whether the arrival or booking date counts; OwnerRez does not change existing bookings either. All of this comes from help pages, including those of Lodgify and Beds24. ‘Not found’ does not mean the function does not exist."
+   ],
+   "from_memory": "On 28 December, the comparison of five cities showed four different rules for existing bookings: Neuss, for example, spares stays up to 30 June if they were booked before 1 January.",
+   "my_read": "Three clocks run side by side here: the cities count by overnight stay or booking day, several PMS by the moment of entry, Booking.com by the departure day. So the same stay over New Year can produce three different amounts. Per booking it is likely a matter of a few euros. But the problem returns with every city that changes a rate. With children the situation differs: the portal can do it, the gap is more likely in the PMS. That would be a feature with which Elev8 could stand out, provided the connection uses these fields. For the cap, the only help for now is comparing the portal's amount with the by-law. Against this: many operators maintain the tax directly in the extranet or leave it to a partner such as bnbills. A calculation in the PMS is then of little use to them.",
+   "sources": [
+    "Booking.com Developers",
+    "OwnerRez",
+    "Hostaway",
+    "Guesty",
+    "Hostfully",
+    "Hospitable",
+    "Smoobu",
+    "Lodgify",
+    "Beds24"
+   ]
+  },
+  {
+   "kicker": "Regulation · Italy",
+   "headline": "Italy's budget is passed: two percent of the tourist tax goes to whoever pays it over, according to the press to hosts and managers too",
+   "deck": "The Senate voted 107 to 60 in favour on Tuesday. The text does not regulate how the money flows. At the same time, municipalities may keep their raised tourist taxes in 2027.",
+   "stat": {
+    "num": "200 euros",
+    "text": "is what someone gets back who pays 10,000 euros of tourist tax over to the municipality (ItaliaOggi, 22 December)"
+   },
+   "paragraphs": [
+    "What applies. Two percent of the tourist tax collected goes ‘al soggetto responsabile del pagamento’, that is, to whoever is responsible for payment, as compensation for their effort. The trade portal Extralberghiero quotes the text from the committee. The Senate adopted the Chamber's version unchanged (Milano Finanza). The editors have not seen the text in the official gazette. For 2027, the consultancy JFC estimates the tourist tax at 1.41 billion euros, two percent of which is 28.2 million (Il Sole 24 Ore).",
+    "Who gets it. Il Sole 24 Ore includes hosts, managers and portals if they collect the tax and pay it over. The Tourism Minister at first spoke only of hoteliers; according to Extralberghiero, the ministry corrected this a day later. Where Airbnb pays the tax over itself, the money could go to Airbnb.",
+    "What is missing. The hotel associations Federalberghi and Confindustria Alberghi warn that the rule could remain on paper for a long time because implementing rules are missing. Rome has already been paying 1.8 percent since 2024, but requires details of the card terminal; according to ItaliaOggi, this in effect restricts it to businesses. The consumer association Codacons intends to sue.",
+    "What stays more expensive. Municipalities may levy the two-euro surcharge in 2027 too: up to 12 euros per person per night in Rome, Venice and heavily visited provincial capitals, otherwise up to 7 euros (ItaliaOggi). For Venice the ceiling rises to 20 euros, optionally as an access or overnight charge. That is a framework, not an adopted rate."
+   ],
+   "from_memory": "On 2 December it said here that the tourist tax brought in 1.172 billion euros in Italy in 2025 and that 1,411 municipalities levy it.",
+   "my_read": "For the individual host this is small change: 30 euros of tourist tax yields 60 cents. It is interesting for managers with many properties, and more interesting still is the principle. Italy will in future pay whoever collects the tax instead of only holding them liable. That puts a price on the question of who pays it over: if the portal takes it on, the two percent may move there too. For software, what counts is the proof. Whoever reports the tax paid over cleanly per property and municipality can later substantiate the share. Because the procedure is missing, it is open whether it is deducted or paid out. As long as the implementing rules are missing, hardly anything is likely to flow.",
+   "sources": [
+    "Il Sole 24 Ore",
+    "ItaliaOggi",
+    "Milano Finanza",
+    "Extralberghiero",
+    "Sky TG24",
+    "Albenga Corsara"
+   ]
+  },
+  {
+   "kicker": "Platforms · Booking.com",
+   "headline": "Amsterdam court: Booking.com's fraud statistics were not enough to throw out a Swiss apartment provider, unpaid invoices were",
+   "deck": "The ruling in the summary proceedings dates from 29 September and had not yet appeared here. It shows what counts in court as proof of a refund. A screenshot from the PMS did not.",
+   "stat": {
+    "num": "130,000 euros",
+    "text": "in open invoices for guest complaints, roughly: in the end they justified the termination as of 1 January 2026 (ruling, para. 6.17)"
+   },
+   "paragraphs": [
+    "The dispute. Swiss Hotel Apartments (SHA) lets more than 70 units and worked with Booking.com for nine years. The platform terminated without notice in spring 2025, citing alleged involvement in credit card fraud and a self-written review.",
+    "The fraud allegation. Booking.com relied mainly on its own statistics and conceded that the bookings with stolen cards could not be directly linked to SHA. That was provisionally not enough for the court; Booking.com had also asked no targeted questions. SHA admitted that its boss wrote a review himself after a test booking; it remained a one-off. Milder measures such as deletion or a warning would have been available.",
+    "The invoices. If a host does not refund and does not send a receipt within 24 hours on request, Booking.com pays the guest and invoices the amount. SHA left such invoices open and said some had already been refunded. As proof it offered screenshots from the PMS Mews. That is not a payment system, the court held, and the bank statement showed only lump sums. That no individual receipts could be supplied counts against SHA. This termination stood.",
+    "What is open. It is a provisional decision. The editors do not know whether main proceedings are under way. They became aware of it through a comment on Hospitality Net of 29 December."
+   ],
+   "from_memory": "On 27 November it said here that, according to the trade press, Booking.com has since 10 November paid out virtual cards only to the primary account holder of a property.",
+   "my_read": "Two lessons point in different directions. Anyone accusing someone of fraud needs more than their own statistics, at least provisionally and in this case. That helps hosts, but only those who can go to court, and SHA lost access in the end anyway. The second lesson concerns every PMS: the note ‘refunded’ is not proof. What was missing was the link between booking, guest and bank movement. The court also named other routes, such as a statement from the accountant or affected guests. An export that states the payment provider's reference for every refund could help Elev8 customers in a dispute. The ruling does not say whether it would have sufficed: SHA also failed because of the lump-sum payments. Whether another court would decide the same way is open; this was Dutch law and a single case.",
+   "sources": [
+    "Rechtspraak.nl (ruling)",
+    "De Haan",
+    "Blenheim",
+    "Hospitality Net"
+   ]
+  },
+  {
+   "kicker": "Markets · Spain",
+   "headline": "Spain loses a tenth of its supply, the listings did not return after the ruling against the register",
+   "deck": "The figure itself appeared here on 28 December. What is new is what lies behind it: AirDNA holds the takedown campaigns responsible, the association Exceltur the cities as well. How much the market is shrinking depends on who is counting.",
+   "stat": {
+    "num": "+9%",
+    "text": "higher average price per night, but only +4.5 percent for the same properties (AirDNA, twelve months to October 2026)"
+   },
+   "paragraphs": [
+    "The cause according to AirDNA. The decline followed two orders, of May 2025 and February 2026, to delete listings without a valid number. In May 2026 the Supreme Court struck down the national register. In August, supply was nevertheless 11.2 percent below the peak of July 2025.",
+    "The objection. Exceltur counts beds in 25 cities: down 11.3 percent from January to May, down 8.3 percent in summer. The association sees the cities' rules at work and believes the ruling slowed the decline. AirDNA explains the same easing mainly by the fact that the comparison month was already lower. Exceltur represents the large tourism firms, AirDNA sells market data.",
+    "Cities. In Valencia supply fell by 14.1 percent, booked nights by only 5.7. Occupancy rose to 70.8 percent. Málaga held almost steady at minus 1.5 percent. Across the country, booked nights fell by 10.3 percent, occupancy stayed at 62.2 percent.",
+    "The contradiction. Eurostat reports 1.9 percent more nights in Spain for the second quarter, booked via large platforms (here on 3 December). Period and method are different. A slump in demand cannot be read from this."
+   ],
+   "from_memory": "On 23 November it said here that the Consumer Affairs Ministry had ordered two platforms to remove 8,352 listings without a valid number. So deletions continue even after the ruling.",
+   "my_read": "Those who stayed could let at higher prices. Part of the increase, however, is likely to come from the supply mix: the average rose by 9 percent, the index for the same properties by 4.5. The national average therefore overstates what an individual host has gained. For Elev8 this shows a trap in every analysis: a rising average price in a portfolio can simply mean that the cheap flats have gone. Politically the lesson is uncomfortable for both sides. A number requirement works as long as platforms must delete, and its defeat in court does not automatically bring the listings back. Whether the cities' rules or the national register had more effect cannot be separated with these data.",
+   "sources": [
+    "AirDNA",
+    "Exceltur (El Debate)",
+    "Eurostat"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "AI in guest service · Labelling",
+   "headline": "At Duve the AI notice is off by default, Enso Connect and Jurny leave it to the manager",
+   "text": "That makes four providers that pass the decision on, together with Conduit (here on 24 December). OwnerRez offers a freely selectable signature. At Duve, Enso, Jurny and OwnerRez, the editors found no reference to the EU notice obligation on the pages read. Guesty names the AI Act in its AI policy and promises the notice where the law requires it; the help page on AutoReply (Guesty Lite) describes only a short delay, ‘to simulate human interaction’. No breach has been established.",
+   "sources": [
+    "Duve",
+    "Enso Connect",
+    "Jurny",
+    "OwnerRez",
+    "Guesty"
+   ]
+  },
+  {
+   "kicker": "PMS · AI",
+   "headline": "Lodgify holds out the prospect of a co-host that acts on its own",
+   "text": "For now, according to the product page: nothing is sent before the host approves. But the same page advertises: ‘It learns first, and then it can handle them on its own.’ This refers to payment reminders, check-in details and review requests. No date is given.",
+   "sources": [
+    "Lodgify"
+   ]
+  },
+  {
+   "kicker": "Markets · Bali",
+   "headline": "Airport: 1.6 percent fewer passengers than a year earlier, international 3.5 percent fewer",
+   "text": "From 18 to 28 December, Ngurah Rai counted 766,180 passengers, 439,253 of them on international routes. Up to 26 December the shortfall was 1.8 percent (here on 28 December). On 27 December, 80,645 arrived and departed, more than on any of the peak days expected in advance. The airport still expects around one percent growth up to 5 January. Passengers are not overnight stays.",
+   "sources": [
+    "ANTARA"
+   ]
+  },
+  {
+   "kicker": "Regulation · Portugal",
+   "headline": "Tomorrow the temporary freezes on new Alojamento Local registrations expire",
+   "text": "The law limits them to 31 December. By then, municipalities with more than 1,000 units are also meant to decide whether they want their own rules; according to Executive Digest, whoever misses the deadline need not expect any automatic consequence. In mid-December, five of 22 municipalities had rules in force, including Lisbon and Porto. Freezes in existing regulations remain. Which municipality still has a temporary freeze has not been checked.",
+   "sources": [
+    "Diário da República",
+    "Executive Digest"
+   ]
+  },
+  {
+   "kicker": "Regulation · Switzerland",
+   "headline": "Frutigen requires a building permit for new letting via Airbnb",
+   "text": "Since 10 December, a planning zone has applied in the Bernese Oberland town, limited to two years. The share of second homes is above 19 percent; from 20 percent, federal law in principle bans new second homes. The municipality wants to draw up permanent rules in that time.",
+   "sources": [
+    "Frutigländer",
+    "nau.ch"
+   ]
+  },
+  {
+   "kicker": "Regulation · Germany",
+   "headline": "Heidelberg extends the ban on misuse of housing by five years",
+   "text": "The municipal council adopted the new by-law unanimously on 15 December; it applies retroactively from 1 December. Anyone letting a flat to guests for more than ten weeks a year needs a permit. The editors have not read the by-law itself.",
+   "sources": [
+    "Heidelberg Express"
+   ]
+  },
+  {
+   "kicker": "Regulation · Indonesia",
+   "headline": "The immigration authority wants to revise the investor visa in 2027",
+   "text": "Director General Hendarsam said so on 21 December. There is no draft or date. In Bali the authority has so far counted 904 measures against foreigners in 2026. Whether villa operators would be affected is open.",
+   "sources": [
+    "CNBC Indonesia",
+    "Tirto"
+   ]
+  },
+  {
+   "kicker": "Booking.com · China",
+   "headline": "No new domestic bookings in mainland China from 1 January",
+   "text": "This affects users in China searching for accommodation there. Booking.com wants to concentrate on guests from abroad. For hosts in Europe and on Bali, nothing changes according to this report.",
+   "sources": [
+    "Longbridge"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Germany and Austria: Garmisch and Kitzbühel are more than half booked for New Year's Eve, Berlin a third",
+  "deck": "Wednesday belongs to Germany and Austria. New are our own retrieval of booking levels in four places and the Federal Statistical Office's figures on holiday flats in October.",
+  "stat": {
+   "num": "58%",
+   "text": "of short-term rentals in Garmisch-Partenkirchen are booked for the night into 1 January, 56 in Kitzbühel, 47 in Vienna, 34 percent in Berlin (AirROI, own retrieval of 30 December)"
+  },
+  "paragraphs": [
+   "Booking levels for the coming weeks, AirROI model values. From 4 to 14 January: Kitzbühel 28 percent, Garmisch 25, Vienna 15, Berlin 13. From 6 to 28 February: Kitzbühel 36, Garmisch 24, Vienna and Berlin 9 each. In Kitzbühel, booked February nights cost 487 euros on average, open ones are listed at 580. In Vienna the figures are 123 and 149 euros. A prior-year value is missing, and Kitzbühel, with around 230 units, is a small sample.",
+   "Germany. In holiday flats, holiday homes and similar establishments with ten beds or more, the Federal Statistical Office counted 6.70 million overnight stays in October, 0.4 percent fewer than a year earlier. Domestic guests down 1.2 percent, foreign guests up 5.2. Bed supply grew by 5.1 percent, 35.7 percent were occupied. From January to October there is a rise of 1.1 percent. Small landlords are missing from these statistics.",
+   "Austria. On the 2.0 percent rise in November (here on 24 December) there are now details: Vienna up 6.0 percent, Tyrol up 1.1, Salzburg down 0.9. Foreign guests up 4.1, domestic down 1.3 percent (Statistics Austria). According to the Chamber of Commerce, Vienna's hotels are ‘in allen Kategorien sehr gut gebucht’ for New Year's Eve; it gives no figure."
+  ],
+  "outlook": "The editors' assessment: the mountains fill up earlier than the cities; it was the same in Switzerland yesterday. For Berlin and Vienna, 9 percent in February therefore says little. In Kitzbühel and Vienna, open February nights are listed around a fifth more expensive than booked ones; this may also be because different properties are left over. If demand fails to appear, these prices are likely to give way. On rules, much arrives at once: Vienna requires the number for new listings from Friday and for all from April, North Rhine-Westphalia lowers the limit to 56 nights, Munich starts on 20 January. If the authorities enforce this, supply in the cities will sooner fall than demand. Spain shows what can then happen to prices (page 4). December figures from Austria are expected at the end of January.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "31 December · Portugal · Deadline",
+    "headline": "Deadline for own rules on Alojamento Local; temporary registration freezes expire",
+    "text": "See In brief.",
+    "sources": [
+     "Diário da República",
+     "Executive Digest"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · adopted",
+    "headline": "Old Content API endpoints are switched off",
+    "text": "That is tomorrow. The Reviews iFrame follows on 15 February, messaging endpoints on 31 March.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "31 December · Hürth · Deadline according to the press",
+    "headline": "Establishments, including holiday flats, must be registered for the new accommodation tax",
+    "text": "The by-law names no date; the obligation arises ‘unmittelbar nach Erlass’. At most 21 nights are taxed.",
+    "sources": [
+     "Stadt Hürth",
+     "Rheinische Anzeigenblätter"
+    ]
+   },
+   {
+    "kicker": "in force · Athens, Thessaloniki",
+    "headline": "The block on new registrations applies until 31 December 2027",
+    "text": "Here on 29 December.",
+    "sources": [
+     "Greek City Times"
+    ]
+   },
+   {
+    "kicker": "1 January · North Rhine-Westphalia · adopted",
+    "headline": "Permit-free short-term letting drops to 56 nights",
+    "text": "Only in municipalities with their own by-law; here on 24 December.",
+    "sources": [
+     "Landtag NRW"
+    ]
+   },
+   {
+    "kicker": "1 January · Moos (Lake Constance) · adopted",
+    "headline": "Permit needed for more than ten weeks of holiday letting a year",
+    "text": "Here on 24 December.",
+    "sources": [
+     "Gemeinde Moos"
+    ]
+   },
+   {
+    "kicker": "1 January · Slovenia · taking effect",
+    "headline": "Daily limits for short-term letting in 14 municipalities",
+    "text": "According to AJPES, the renewed register application is still not available (as of today).",
+    "sources": [
+     "Večer",
+     "AJPES"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna, Hamburg, Finland · adopted",
+    "headline": "Registration number in the listing (Vienna), eight-week limit (Hamburg), 90-day threshold (Finland)",
+    "text": "In Vienna, new listings need the number immediately, existing ones by 1 April. The editors found no address for the register today either; not all of the city's pages were readable.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "Nordisk Post"
+    ]
+   },
+   {
+    "kicker": "1 January · Brussels · adopted",
+    "headline": "No more urban planning certificate for letting one's own main residence",
+    "text": "A relaxation; registration remains mandatory.",
+    "sources": [
+     "Region Brüssel"
+    ]
+   },
+   {
+    "kicker": "1 January · Bilbao · adopted",
+    "headline": "Overnight tax: 6.50 euros for holiday flats, 3.50 euros for tourist apartments",
+    "text": "At most six nights.",
+    "sources": [
+     "Deia"
+    ]
+   },
+   {
+    "kicker": "1 January · Regensburg, Bielefeld, Unterschleissheim · adopted",
+    "headline": "Registration number (Regensburg), registration procedure (Bielefeld), eight-week limit (Unterschleissheim, from 2027)",
+    "text": "The online procedure in Regensburg is expected to arrive in March.",
+    "sources": [
+     "Stadt Regensburg",
+     "Bundesnetzagentur",
+     "Merkur"
+    ]
+   },
+   {
+    "kicker": "1 January · Italy · adopted · new",
+    "headline": "2027 budget: two percent of the tourist tax for whoever pays it over; higher ceilings remain",
+    "text": "See page 2.",
+    "sources": [
+     "Il Sole 24 Ore",
+     "Milano Finanza"
+    ]
+   },
+   {
+    "kicker": "1 January · Malta · Draft according to the authority",
+    "headline": "Charge of 10 euros per night in short-term rentals",
+    "text": "Today too, the editors found no evidence that the law has been passed; the authority announces the charge nonetheless.",
+    "sources": [
+     "Malta Tourism Authority"
+    ]
+   },
+   {
+    "kicker": "1 January · Germany, Austria, Switzerland, Netherlands · adopted",
+    "headline": "New or higher charges per night, for holiday flats too",
+    "text": "New on the list: Schwäbisch Gmünd 3 euros, Stein (AR) 1.50 francs, Tujetsch and Disentis guest tax plus 30 percent. Still: Göttingen and Brandenburg an der Havel 5 percent, Titisee-Neustadt up to 4 euros, City of Salzburg 3.50 euros, Baiersbronn 3.50 euros (2027), Esslingen, Duisburg, Bielefeld and Neuss 3 euros, Hürth 2.50 euros, Weingarten 2 euros (registration by 15 January), Kevelaer and Messstetten 2 euros, Stendal 1.50 euros, Lower Austria a higher tax, Willisau 3 francs, Ettiswil with a reporting duty for online providers, Amsterdam 16 percent.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1 January · Carinthia, Croatia, Lofoten, Copenhagen · adopted",
+    "headline": "Second-home levy (Carinthia), higher bed tax (Croatia), charge of three percent (Lofoten), task force (Copenhagen)",
+    "text": "In Croatia, municipalities must adjust their rates by 1 March.",
+    "sources": [
+     "news.at",
+     "Narodne novine",
+     "web.de",
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · adopted",
+    "headline": "New minimum wages",
+    "text": "Badung 4,900,000 rupiah a month, Denpasar 4,787,251, Tabanan 4,589,011.78.",
+    "sources": [
+     "CNBC Indonesia",
+     "Bisnis Bali"
+    ]
+   },
+   {
+    "kicker": "1 January · Indonesia · adopted · new",
+    "headline": "End of the flat tax of 0.5 percent on turnover for companies (CV, ordinary PT) whose transition period expires in 2026",
+    "text": "They will then be taxed on the basis of bookkeeping. The rule applies to all sectors, not specifically to landlords.",
+    "sources": [
+     "Radar Bojonegoro"
+    ]
+   },
+   {
+    "kicker": "4 January · Slovakia · postponed",
+    "headline": "Register for short-term letting opens",
+    "text": "Provided the cadastral office offers its services again by then (unchanged as of today). Existing hosts have until 28 February.",
+    "sources": [
+     "rpku.sk"
+    ]
+   },
+   {
+    "kicker": "4 January · City of Zurich · Deadline",
+    "headline": "City council presents the counter-proposal to the Airbnb initiative (90 nights)",
+    "text": "Today too, nothing published was found; the page with the media releases was not readable.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "6 January · Indonesia · announced · new",
+    "headline": "Visa applications are processed again",
+    "text": "From 1 to 5 January processing is paused; the visa on arrival continues. This is reported by a consultancy, not the authority.",
+    "sources": [
+     "LMI Consultancy"
+    ]
+   },
+   {
+    "kicker": "7 January · Poland · adopted",
+    "headline": "CWTON register and ID number in every listing",
+    "text": "For accommodation already registered, the obligation applies only after the transfer to the new register (here on 28 December). Then: around 7 April transfer of the old entries, around 7 May adjustment of the entries.",
+    "sources": [
+     "Sejm"
+    ]
+   },
+   {
+    "kicker": "January · Bern · adopted",
+    "headline": "Lex Airbnb for the old town in force at the earliest",
+    "text": "Still without a fixed date.",
+    "sources": [
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "January · Spain · expected",
+    "headline": "Vote on a government under Alberto Núñez Feijóo",
+    "text": "After that it will be decided whether the VAT on holiday flats stays; here on 28 December.",
+    "sources": [
+     "Qué!"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · Meeting",
+    "headline": "Competition commission discusses commitments by Booking.com",
+    "text": "Among other things on price parity.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20 January · Munich, Lucerne · adopted and deadline",
+    "headline": "Registration requirement starts in Munich; collection deadline of the SP initiative against business apartments in Lucerne",
+    "text": "No portal address is known yet for Munich (as of the July information sheet). In Lucerne, 800 signatures are needed.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "25 January · Glasgow · adopted",
+    "headline": "Overnight charge of 5 percent",
+    "text": "Unchanged.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "29 January at the earliest · Germany · passed by the Bundestag",
+    "headline": "Bundesrat debates tenancy law: short-term rent for at most six months, furnishing surcharge disclosed",
+    "text": "Only one report gives the date.",
+    "sources": [
+     "Börse Express"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · Deadline",
+    "headline": "DAC7 reporting by platforms for 2026",
+    "text": "Also managers outside the EU with properties in the EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "31 January · Esslingen · Deadline",
+    "headline": "Existing establishments must register for the accommodation tax",
+    "text": "The tax of 3 euros applies from 1 January, to holiday flats too.",
+    "sources": [
+     "Stadt Esslingen"
+    ]
+   },
+   {
+    "kicker": "1 and 2 February · Spain, Ireland · Deadline",
+    "headline": "First VAT return for holiday letting (Spain); registration by 1 February, number in the listing from 2 February (Ireland)",
+    "text": "Ireland: registration and number are two separate steps on two days.",
+    "sources": [
+     "Sur in English",
+     "enterprise.gov.ie"
+    ]
+   },
+   {
+    "kicker": "February · Vrbo · adopted",
+    "headline": "Stay standards: check-in by 4 pm, no Wi-Fi surcharge, fewer departure duties",
+    "text": "Vrbo does not name the exact day.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "23 February and 15 March · Browsers, worldwide · announced",
+    "headline": "Windows removes P-256 root certificates, Chrome distrusts all P-256 issuers from March",
+    "text": "Relevant for booking pages; here on 22 December.",
+    "sources": [
+     "Google",
+     "ChillSSL"
+    ]
+   },
+   {
+    "kicker": "1 March and 1 April · Einsiedeln, Matten · Date according to a search result and adopted",
+    "headline": "Higher tourist taxes",
+    "text": "Einsiedeln 4.90 instead of 2.60 francs; the result of the vote of 29 November is not confirmed first-hand. Matten near Interlaken 2.50 instead of 2.20 francs from 1 April.",
+    "sources": [
+     "Bezirk Einsiedeln",
+     "Gemeinde Matten"
+    ]
+   },
+   {
+    "kicker": "1 March · St. Gallen · Consultation",
+    "headline": "End of the consultation on abolishing the imputed rental value",
+    "text": "Tax on second properties in only six municipalities.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "March · Tyrol, Venice, Confederation · adopted and proposed",
+    "headline": "Registration requirement in Tyrol, maximum tourist tax of 9.50 euros in Venice, the Federal Council's tourism strategy",
+    "text": "The law still cannot be found in the Tyrolean state law gazette.",
+    "sources": [
+     "tirol.ORF.at",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "1st quarter · France · planned · new",
+    "headline": "National register for holiday flats is due to open",
+    "text": "The start was postponed to 2027; so writes a law firm, citing the economic authority DGE.",
+    "sources": [
+     "Kohen Avocats"
+    ]
+   },
+   {
+    "kicker": "by March · Airbnb · ongoing",
+    "headline": "First check of all listings against the new house rules",
+    "text": "The rules have applied since 20 November. Anyone who receives a request has at least 20 days to adjust or to appeal.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "8 to 15 March · Bali · Holidays",
+    "headline": "Nyepi on 8 March, Idulfitri on 10 and 11 March",
+    "text": "Two festivals in one week; this affects arrivals and staff planning.",
+    "sources": [
+     "Setneg"
+    ]
+   },
+   {
+    "kicker": "9 March · Airbnb · Cut-off date",
+    "headline": "Remaining software users switch to the single fee of 15.5 percent",
+    "text": "Here on 23 December.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "23 March · England · adopted",
+    "headline": "Register for short-term letting starts",
+    "text": "Fee and deadline for existing accommodation are not yet known.",
+    "sources": [
+     "Hansard"
+    ]
+   },
+   {
+    "kicker": "31 March · Budapest · extended · new",
+    "headline": "Moratorium on new short-term accommodation applies three months longer",
+    "text": "It would have expired on 31 December. So far only one outlet reports the promulgation.",
+    "sources": [
+     "Világgazdaság"
+    ]
+   },
+   {
+    "kicker": "1 May · Croatia · adopted, outside the window",
+    "headline": "Registration number becomes mandatory",
+    "text": "Here on 21 December.",
+    "sources": [
+     "HRT"
+    ]
+   },
+   {
+    "kicker": "June 2027 · Indonesia · planned, outside the window",
+    "headline": "Portals check licences via an interface",
+    "text": "Here on 29 December.",
+    "sources": [
+     "Klik Sumut"
+    ]
+   }
+  ],
+  "sources": [
+   "AirROI",
+   "Destatis",
+   "Statistik Austria",
+   "Wirtschaftskammer Wien"
+  ]
+ },
+ "theses": [
+  {
+   "name": "AI autopilot at Lodgify or Smoobu",
+   "p": 0.55,
+   "move": "↑",
+   "why": "Previously 50. Lodgify writes on the product page that the co-host can handle tasks on its own after a learning phase. For now nothing is sent without approval, and whether answers to guest questions are meant remains open. Smoobu sticks with the click."
+  }
+ ],
+ "letter": "Today it is three times about the same thing: who can prove what they have done? The court in Amsterdam wanted proof of payment and got a screenshot. Italy pays whoever pays the tourist tax over, but does not say how. And between PMS and portal, tax rules get lost that nobody misses until a guest does the sums. The ruling is three months old; I am carrying it anyway because it concerns a Swiss provider and was missing here. So much changes at once in January that I will check the registers again on Monday. I have no new questions today; the one about the widget of 28 December is still open.",
+ "links": [],
+ "cover_date": "Wednesday, 30 December 2026",
+ "date": "2026-12-30",
+ "lang": "en"
+}
