@@ -1,0 +1,192 @@
+{
+ "kind": "issue",
+ "date": "2026-12-30",
+ "start": "2026-12-30T03:46:00Z",
+ "end": "2026-12-30T04:09:00Z",
+ "engine": "submodule (vom SessionStart-Hook ausgecheckt)",
+ "engine_version": "v0.5.1",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "present",
+  "audio_extra": "present",
+  "voice_model": "fetching",
+  "seconds": 7,
+  "hook_ran": true
+ },
+ "environment_cached": true,
+ "sync": {
+  "switched": "claude/eager-volta-lhuzl0 -> main",
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 21,
+  "ok": 21,
+  "failed": [],
+  "new_items": 196,
+  "undated_backlog_dropped": 246
+ },
+ "browser": "verfügbar, von fetch.py genutzt (u.a. Milano Finanza)",
+ "podcasts": {
+  "episodes": 0
+ },
+ "name_search": "nur montags",
+ "reporters": {
+  "Atlas": "Booking.com-Urteil, Silvesterfilter, China",
+  "Lex": "Italien, Portugal, Frutigen, Heidelberg, Registerstand",
+  "Stack": "Steuerfelder von acht PMS, Truvi",
+  "Echo": "KI-Kennzeichnung, Lodgify/Smoobu",
+  "Tide": "DE/AT, AirROI-Abruf, Spanien",
+  "Compass": "Bali, Indonesien, Radar"
+ },
+ "candidates": [
+  {
+   "c": "Neue Bettensteuer über Neujahr: Bei Booking.com zählt laut Doku das Abreisedatum, dann fällt sie für den ganzen Aufenthalt an",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 3,
+   "total": 11,
+   "result": "story 1"
+  },
+  {
+   "c": "Italiens Haushalt ist beschlossen: Zwei Prozent der Kurtaxe gehen an den, der sie abführt, laut Presse auch an Hosts und Verwalter",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 3,
+   "total": 11,
+   "result": "story 2"
+  },
+  {
+   "c": "Amsterdamer Gericht: Booking.coms Betrugsstatistik reichte nicht für den Rauswurf eines Schweizer Apartment-Anbieters, unbezahlte Rechnungen schon",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 2,
+   "total": 9,
+   "result": "story 3"
+  },
+  {
+   "c": "Spanien verliert ein Zehntel des Angebots, die Inserate kamen nach dem Urteil gegen das Register nicht zurück",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 3,
+   "depth": 3,
+   "total": 10,
+   "result": "story 4"
+  },
+  {
+   "c": "KI-Kennzeichnung bei weiteren Anbietern (Duve, Enso, Jurny, OwnerRez)",
+   "impact": 3,
+   "novelty": 1,
+   "origins": 2,
+   "depth": 2,
+   "total": 8,
+   "result": "in brief, am 24. und 29.12. schon Geschichte"
+  },
+  {
+   "c": "Bali: Flughafen 1,6 % im Minus",
+   "impact": 2,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 1,
+   "total": 7,
+   "result": "in brief, Fortschreibung vom 28.12."
+  },
+  {
+   "c": "Lodgify stellt einen Co-Host in Aussicht, der allein handelt",
+   "result": "in brief"
+  },
+  {
+   "c": "Morgen laufen die befristeten Stopps für neue Alojamento-Local-Registrierungen aus",
+   "result": "in brief"
+  },
+  {
+   "c": "Frutigen verlangt für neue Vermietung über Airbnb eine Baubewilligung",
+   "result": "in brief"
+  },
+  {
+   "c": "Heidelberg verlängert das Zweckentfremdungsverbot um fünf Jahre",
+   "result": "in brief"
+  },
+  {
+   "c": "Die Einwanderungsbehörde will 2027 das Investorenvisum überarbeiten",
+   "result": "in brief"
+  },
+  {
+   "c": "Ab 1. Januar keine neuen Inlandsbuchungen in Festlandchina",
+   "result": "in brief"
+  }
+ ],
+ "corroboration": {
+  "p1": "Charges-API-Doku, Demand-Doku und OpenAPI-Spezifikation von Meridian selbst gelesen; kein zweiter unabhängiger Bericht",
+  "p2": "Il Sole (2), ItaliaOggi, Extralberghiero, Sky, Milano Finanza, Albenga Corsara gelesen; Gesetzestext im Amtsblatt nicht gesehen",
+  "p3": "Urteil im Original gelesen (Ziffern 6.4 bis 6.24)",
+  "p4": "AirDNA und El Debate/Exceltur selbst gelesen, Eurostat nur über Reporter und Ausgabe vom 3.12."
+ },
+ "dossiers": "booking-com, fünf PMS, it-legge-bilancio-2027, airdna, ghams-2026-2767",
+ "patterns": "nichts Neues ausser Bali-Flughafen (Kurz notiert)",
+ "desk_check": "Proof: 12 Punkte, alle übernommen (u.a. Truvi-Meldung gestrichen, stand am 21.12.; Spanien-Lesart abgeschwächt; Quellen im Gedächtnis-Kasten). Neue Seite 1 mitgeprüft.",
+ "rival_read": "Contra fand die Altersstufen in Bookings Charges API. Seite 1 darauf neu geschrieben, neue Hauptaussage: Abreisedatum. Urteil: Lesart eingeschränkt.",
+ "translation": "Lingua; Meridian las den grössten Teil, das Radar nur teilweise; Seitenverweis im Radar korrigiert",
+ "grounding_refusals": [
+  "Lodgify-Zitat zuerst dem falschen Artikel zugeordnet, danach mit eigenem Artikel gespeichert"
+ ],
+ "rules_counted": 6,
+ "rules_added": [],
+ "theses": "KI-Autopilot bei Lodgify oder Smoobu 0,50 -> 0,55 (Lodgify-Produktseite)",
+ "questions": {
+  "asked": []
+ },
+ "signals": {
+  "published": 0,
+  "checked": "keine fällig; Bali-Stelle, API Supply und Berlin werden am 31.12. bzw. 1.1. fällig"
+ },
+ "publish": {
+  "tool": "claude-artifacts publish_files",
+  "version": "1798603598-c774"
+ },
+ "widget": "Einstellung ask, Frage vom 28.12. offen, nicht fällig",
+ "problems": [
+  "hospitalitynet-Seiten 403",
+  "check_issue: eigene react-Zeilen in pages.html führten zu doppelten Leisten; site.py setzt sie selbst",
+  "bali.antaranews.com nicht lesbar, antaranews.com ging",
+  "Regel negativaussage-eigenes-blatt in diesem Lauf zweimal gezählt",
+  "AirROI-Zahlen aus der API, nicht im Graphen",
+  "site/issue_json.py --merge verwirft short der Kurzmeldungen, danach neu gesetzt",
+  "Beispiel in Bookings Doku ist eine Reinigungsgebühr; so auf der Seite vermerkt",
+  "Verschiebung bestehender Buchungen in der Charges API nicht geklärt"
+ ],
+ "engine_issues": [],
+ "do_differently": "Bei PMS-Vergleichen immer auch die Entwicklerdoku der Portale lesen, vor dem ersten Entwurf. Morgen: EU-Markt (Portugal INE vom 30.12.), Amsterdam Helmersbuurt 15 Nächte und Funchal Kurtaxe prüfen, Zürich, Wien.",
+ "audio": {
+  "seconds": 196.4,
+  "words": 585,
+  "took_s": 96.6,
+  "hints_applied": 0,
+  "pronunciations_applied": 0,
+  "remembered": 0,
+  "asset_id": "203f62bd9a91d96e5f0f79b88f36d5ee",
+  "skipped_reason": null
+ },
+ "audio_retention": "Folge vom 15.12. samt Asset gelöscht",
+ "website": {
+  "trigger": "connect-service-source",
+  "latest": "2026-12-30",
+  "issues": 31,
+  "built": "2026-12-30T04:07:18Z"
+ },
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y (remote hung up), wie seit 21.12."
+ }
+}
