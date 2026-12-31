@@ -1,0 +1,205 @@
+{
+ "kind": "issue",
+ "date": "2026-12-31",
+ "start": "2026-12-31T03:46:00Z",
+ "end": "2026-12-31T04:20:00Z",
+ "engine": "submodule (vom SessionStart-Hook ausgecheckt)",
+ "engine_version": "v0.5.1",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "present",
+  "audio_extra": "present",
+  "voice_model": "fetching",
+  "seconds": 6,
+  "hook_ran": true
+ },
+ "environment_cached": true,
+ "sync": {
+  "switched": "claude/eager-volta-v0wvuz -> main",
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 21,
+  "ok": 21,
+  "failed": [],
+  "new_items": 202,
+  "undated_backlog_dropped": 246
+ },
+ "browser": "verfügbar, von fetch.py genutzt",
+ "podcasts": {
+  "episodes": 0
+ },
+ "name_search": "nur montags",
+ "reporters": {
+  "Atlas": "Hausregeln und PMS-Felder, Booking.com-Benachrichtigungen, Stellen",
+  "Lex": "Wien, Amsterdam, Unterschleissheim",
+  "Stack": "Request to Book 2.0",
+  "Echo": "Automatisierungsquoten, OLG Hamm, Breezeway",
+  "Tide": "Griechenland, Portugal, Ausblick",
+  "Compass": "Bali-Entwurf, Karangasem, Beben, Radar"
+ },
+ "candidates": [
+  {
+   "c": "Booking.com ändert die Buchungsanfrage: Sie sperrt neu sofort den Kalender, Guesty stellt berechtigte Inserate am 1. Februar um",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 2,
+   "total": 11,
+   "result": "story 1"
+  },
+  {
+   "c": "Bali entwirft eine Frist: Wer ein Geschäftsgebäude ohne Bewilligung betreibt, soll drei Monate Zeit bekommen, sie nachzuholen",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 1,
+   "depth": 3,
+   "total": 10,
+   "result": "story 2"
+  },
+  {
+   "c": "Enso Connect wirbt mit bis zu 95 Prozent automatisierten Gästegesprächen, der Durchschnitt aller Konten liegt bei 52",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 10,
+   "result": "story 3"
+  },
+  {
+   "c": "Airbnbs Hausregeln: Hostaway überträgt drei Standardregeln nicht, OwnerRez lässt die meisten Check-out-Aufgaben weg",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 3,
+   "total": 10,
+   "result": "story 4"
+  },
+  {
+   "c": "Amsterdam halbiert ab morgen in einem weiteren Quartier die Ferienvermietung: In der Helmersbuurt sind nur noch 15 Nächte erlaubt",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 9,
+   "result": "story 5"
+  },
+  {
+   "c": "Wien: Register startet ohne Adresse",
+   "impact": 3,
+   "novelty": 1,
+   "origins": 2,
+   "depth": 2,
+   "total": 8,
+   "result": "in brief, am 25. und 29.12. schon Geschichte"
+  },
+  {
+   "c": "Hotels in Karangasem zu 60 Prozent belegt, im Vorjahr waren es laut Verband 90 bis 100",
+   "result": "in brief"
+  },
+  {
+   "c": "Beben der Stärke 6,8 südlich von Java war heute auch auf Bali zu spüren",
+   "result": "in brief"
+  },
+  {
+   "c": "Benachrichtigungen mit einfachem Passwort enden nach dem 31. Mai",
+   "result": "in brief"
+  },
+  {
+   "c": "Guesty bucht Provision und Zahlungsgebühr von Booking.com bald als eigene Zeile",
+   "result": "in brief"
+  },
+  {
+   "c": "Deutsches Gericht: Falsche Aussagen eines Chatbots muss sich die Firma zurechnen lassen",
+   "result": "in brief"
+  },
+  {
+   "c": "Breezeway verlangt auf Wunsch Videos statt Fotos",
+   "result": "in brief"
+  },
+  {
+   "c": "Die Stelle für den Hotelvertrieb im DACH-Raum ist verschwunden, die fünf anderen beobachteten sind noch offen",
+   "result": "in brief"
+  },
+  {
+   "c": "Die Acht-Wochen-Grenze gilt seit 18. Dezember, nicht erst ab 2027",
+   "result": "in brief"
+  }
+ ],
+ "corroboration": {
+  "p1": "Booking.com-Entwicklerdoku, Guesty, Hostaway, Hospitable, OwnerRez selbst gelesen; Datum 1.2. nur bei Guesty",
+  "p2": "ANTARA, NusaBali, Majalah Fakta gelesen, alle vom selben Auftritt; BaliPost ist ANTARA-Relay",
+  "p3": "Enso, HostBuddy, Conduit, Akia, Hostaway, Hostfully, Travolution, Hosthub selbst gelesen",
+  "p4": "Airbnb 4168, OwnerRez (2), Hostaway, Hostfully, The Host Report gelesen; Aufschub = ein Ursprung (Airbnb)",
+  "p5": "Gemeenteblad im Original gelesen samt Tabelle"
+ },
+ "dossiers": "hostaway+ownerrez, enso+hospitable, stadt-amsterdam, booking-com+guesty",
+ "patterns": "AU10TIX-Datenleck und PMS-Preise, beide schon gedruckt",
+ "desk_check": "Proof: 13 Punkte, alle übernommen (u.a. Nieuwe Pijp näher an der Schwelle als Bellamybuurt, 80-Prozent-Regel, sieben statt acht Anbieter, Ensos Fehlerquote, ein gemeinsamer Auftritt auf Bali)",
+ "rival_read": "Contra zu p1 und p2: beide My read eingeschränkt (Sperre endet mit der Antwort; «erstmals» gestrichen, Fristbeginn offen)",
+ "translation": "Lingua; Meridian las den ganzen englischen Text ausser dem Radar (aus eigener Vorlage)",
+ "grounding_refusals": [
+  "Ein Zitat bei Echo am falschen Artikel, dann richtig gespeichert"
+ ],
+ "rules_counted": 6,
+ "rules_added": [],
+ "theses": "Bali-Registrierung greift 0,75 -> 0,78 (Verordnungsentwurf)",
+ "questions": {
+  "asked": []
+ },
+ "signals": {
+  "published": 0,
+  "checked": "fünf Airbnb-Stellen am 31.12. geprüft, keine bestätigt; Market Manager DACH (Hotels) nicht mehr ausgeschrieben"
+ },
+ "publish": {
+  "tool": "claude-artifacts publish_files",
+  "version": "1798690526-b043"
+ },
+ "widget": "Einstellung ask, Frage vom 28.12. offen, nicht fällig",
+ "problems": [
+  "bali.antaranews.com mehrmals sehr langsam, Text aus dem Cache des Reporters",
+  "ine.pt, amsterdam.nl, idealista nicht lesbar; INE nur über ECO und Observador",
+  "INSETE-PDF: fetch.py liest nur 120 Seiten, Seiten 142 bis 152 separat geprüft",
+  "hospitalitynet-Seiten 403",
+  "AirROI-Zahlen aus der API, nicht im Graphen",
+  "Doppelknoten zum Wiener Gesetz: policy:wkvrg und policy:wien-kurzzeitvermietungsregistergesetz-2026, Samstag zusammenführen",
+  "Malta und Stadt Zürich im Radar heute nicht neu geprüft, so vermerkt",
+  "Korrektur gedruckt: Unterschleissheim gilt seit 18.12."
+ ],
+ "engine_issues": [
+  {
+   "issue": "fetch.py article kürzt PDFs nach 120 Seiten ohne Hinweis im Zitat-Check; Zitate von späteren Seiten werden so abgelehnt",
+   "seen_on": "v0.5.1"
+  }
+ ],
+ "do_differently": "Changelogs der grossen PMS öfter direkt lesen: Hostaways Anfrageweg vom 8.12. fiel erst heute auf. Morgen: Wiener Register, Slowenien, Alojamento Local nach Fristende, Markt mit der grössten Bewegung.",
+ "audio": {
+  "seconds": 217.5,
+  "words": 657,
+  "took_s": 189.7,
+  "hints_applied": 0,
+  "pronunciations_applied": 0,
+  "remembered": 0,
+  "asset_id": "1acddade1c10a457a42693fac517e764",
+  "skipped_reason": null
+ },
+ "audio_retention": "Folge vom 16.12. samt Asset gelöscht",
+ "website": {
+  "trigger": "connect-service-source",
+  "latest": "2026-12-31",
+  "issues": 32,
+  "built": "2026-12-31T04:17:32Z"
+ },
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": []
+ }
+}
