@@ -1,0 +1,647 @@
+{
+ "stories": [
+  {
+   "kicker": "Booking.com and PMS · Booking requests",
+   "headline": "Booking.com changes the booking request: it now blocks the calendar at once, and Guesty switches eligible listings on 1 February",
+   "deck": "The guest puts up the money with the request, and the host’s acceptance confirms the booking at once. This applies in seven countries, Germany among them, and for connected properties only if the PMS plays along.",
+   "stat": {
+    "num": "1 February",
+    "text": "2027: eligible listings at Guesty switch automatically and ‘cannot stay on the previous one’ (Guesty, undated announcement, retrieved on 31 December)"
+   },
+   "paragraphs": [
+    "What changes. Until now a request was non-binding: the host accepted, the guest then had to come back and pay, and in the meantime the dates stayed free. Now Booking.com holds the amount for the whole stay on the guest’s card. If the host accepts, the booking stands. If the host declines or the 24-hour deadline expires, the dates become free again.",
+    "Who is affected. Properties in the USA, Australia, France, Spain, Great Britain, Germany and Italy that use request bookings and where Booking.com collects the money. Switzerland, Austria and Indonesia are not on the list. The software provider must support and enable the new flow; until then the old request remains.",
+    "What a PMS has to do. According to the developer documentation, it should block the dates on all channels when the request arrives, and reopen them on decline, expiry, withdrawal or error. If the booking then comes in, it must not block a second time.",
+    "Where the providers stand. Hostaway has supported the flow since 8 December. Hospitable describes both paths and, with the new one, blocks the other channels too. OwnerRez rather advises against requests: with the old path, a booking from another channel could get in between for up to 48 hours. The editors found no information for Smoobu, Lodgify, Hostfully, Beds24 and Avantio. Only Guesty names the date of 1 February."
+   ],
+   "from_memory": "On 23 December this paper reported that Hostaway now controls three Booking.com discounts directly. The new request path arrived there two weeks earlier and was missing from this paper.",
+   "my_read": "The old flow had a gap every channel manager knows: the host accepts, and until the guest pays, Airbnb can sell the same night. This gap closes, but only if the block goes to all channels at once. The price: every request takes the dates off the market until the host answers, 24 hours at most. Those who decide quickly lose little; those who leave requests lying could miss a booking in a strong week. In return, non-binding requests are likely to become rarer, because the guest puts up the full amount. For Elev8 the question is whether its connection already handles the new flow; the editors have not checked that. It does not affect customers in Bali and Switzerland for now, and those in Germany or Italy only if they let on request and have Booking.com collect the money. Anyone using instant booking will notice nothing. None of the sources says how many properties run on request at all.",
+   "sources": [
+    "Booking.com Developers",
+    "Guesty",
+    "Hostaway",
+    "Hospitable",
+    "OwnerRez"
+   ]
+  },
+  {
+   "kicker": "Regulation · Bali",
+   "headline": "Bali drafts a deadline: anyone running a commercial building without a permit is to get three months to obtain it",
+   "deck": "The headlines belong to the 45-metre buildings. For landlords, a subordinate clause in the same draft counts. It has not been adopted, and the reports do not expressly mention villas.",
+   "stat": {
+    "num": "3 months",
+    "text": "of tolerance are provided in the draft governor’s regulation for existing commercial buildings that have no permit or exceed it (ANTARA, NusaBali, 30 and 31 December)"
+   },
+   "paragraphs": [
+    "What is on the table. The lawyer I Made Arya Utama, who is helping to write the draft for the province, presented it in Denpasar on 30 December. It governs how Bali uses its land and, according to Majalah Fakta, is to have 44 articles. All three reports go back to this appearance; none gives a date for adoption. The editors have not seen the draft itself.",
+    "No amnesty. The permit would not be granted automatically, Arya Utama said according to Majalah Fakta. Building safety, location and distances, for instance to temples, would be checked. According to NusaBali, protected areas, protected farmland, traditional residential areas, hazard zones and the surroundings of sacred sites remain off limits. For violations, the measures range from a warning to official enforcement. Officials who approve inadmissible buildings would have to expect criminal proceedings.",
+    "The rest of the draft. Heights of up to 45 metres are to become possible in three zones: Kura Kura, Nusa Dua and the cultural centre in Klungkung. Elsewhere the limit of 15 metres still applies. Governor Wayan Koster justifies this with the land: from 2015 to 2025, 15,590 hectares of rice fields and farmland were converted. He wants to act strictly against this from 2027.",
+    "Meanwhile Denpasar is looking for taxpayers. The city wants to record hotels, villas and homestays that are not yet listed as taxpayers, with the help of village and neighbourhood heads. It named no date (NusaBali, 31 December)."
+   ],
+   "from_memory": "On 3 December this paper reported that Commission I of the provincial parliament, according to atnews, gave operators of villas and hotels 14 days to submit missing permits, failing which temporary closure threatened.",
+   "my_read": "Taken together this shows a direction: first the cases in parliament, now a rule for everyone. If the draft is adopted as it stands, existing commercial buildings would get an orderly path. How narrow it is depends on an open question: is it enough to apply for the permit within three months, or must it be in hand by then? No report says when the period begins either. It is unlikely to help villas on protected farmland or close to temples; there the ban remains. For Elev8 and its customers, a plain question thus moves up: is it known for every property which permit exists and what it covers? The thesis on registration in Bali rises slightly, from 75 to 78 percent. More would be premature: it is a draft, it speaks of commercial buildings rather than letting, and drafts in Bali often still change.",
+   "sources": [
+    "ANTARA",
+    "NusaBali",
+    "Majalah Fakta"
+   ]
+  },
+  {
+   "kicker": "AI in guest service · Figures",
+   "headline": "Enso Connect advertises up to 95 percent automated guest conversations; the average across all accounts is 52",
+   "deck": "Both figures are on pages of the same provider. The comparison with seven others shows: most name peak values, and hardly two count the same thing.",
+   "stat": {
+    "num": "52%",
+    "text": "‘average AI automation ratio across all accounts’ at Enso Connect; weaker accounts reach around 25 percent, the best over 90 (comparison page, dated 23 December, figures checked on 20 May according to the page)"
+   },
+   "paragraphs": [
+    "What Enso discloses. The 52 percent are on a page in which Enso compares itself with its competitor SuiteOp. 25 percent are guaranteed, subject to conditions. On another page Enso advertises ‘up to 95%’ and explains how it counts: each incoming guest conversation counts as one turn. Period and number of accounts are missing.",
+    "Peak values. HostBuddy names over 95 percent ‘for top hosts’. Conduit names 70 to 90 percent ‘once fully deployed’. Akia, mainly for hotels, and Hostaway both write ‘up to 90%’, Hostaway only for routine messages and with the addition that the result depends on the set-up. Hostfully advertises 95 percent with the footnote that all data are averages; of what, it does not say.",
+    "Drafts. Hospitable reported in August 2025 that almost 60 percent of AI suggestions are sent without changes, up from 49 percent at the start of the year. That measures something else: here a person still reads along. In its dashboard, Hosthub separates what the AI sends on its own, what the host writes and what remains open. Hosthub publishes no rate on the page read.",
+    "What is missing. All figures are the providers’ own. The editors found no independent measurement and no error rate for answers to guests. Enso names one only for operators’ conversations with its agent: fewer than 6 in 100 fail, compared with around 11 at the start."
+   ],
+   "from_memory": "On 21 December this paper reported that Guesty counts 111,077 automatically answered messages in around 15 weeks, measured across more than 900 early and particularly active users. A share of all messages was missing.",
+   "my_read": "About half is the most sober figure in this comparison, and it comes from a provider that wants to advertise with it. It is more likely too high than too low: whoever switches an AI off may no longer show up. For Elev8 it is still useful, as a yardstick for talks with customers who are promised 95 percent elsewhere. More revealing than the rate is the gap between 25 and 90 percent within the same product. It suggests that property data and set-up matter a lot, but does not prove it; the kind of guests and houses can explain it too. A display on Hosthub’s model, sent alone, by hand, open, would be easier to check than any percentage in advertising. A fourth column is missing on all the pages read: how often the answer to the guest was wrong.",
+   "sources": [
+    "Enso Connect",
+    "HostBuddy",
+    "Conduit",
+    "Akia",
+    "Hostaway",
+    "Hostfully",
+    "Travolution (Hospitable)",
+    "Hosthub"
+   ]
+  },
+  {
+   "kicker": "Airbnb and PMS · House rules",
+   "headline": "Airbnb’s house rules: Hostaway does not transfer three standard rules, OwnerRez drops most check-out tasks",
+   "deck": "Airbnb is checking all listings by March. Three PMS providers speak of a postponement for hosts with software. Airbnb’s pages that were checked say nothing about it.",
+   "stat": {
+    "num": "3 of 7",
+    "text": "standard rules have to be set directly in Airbnb with Hostaway: quiet hours, commercial photography, locking up at check-out (help page, 6 November)"
+   },
+   "paragraphs": [
+    "What applies. For bookings since 20 November, hosts may as a rule no longer require guests to strip beds, wash dishes or take rubbish off the premises. Rules must be in the field provided for them; messages and signs do not count. If a violation persists, a notice in the listing or less visibility threatens.",
+    "What does not arrive. OwnerRez sends only two check-out items to Airbnb: locking up and a free-text field of at most 400 characters. ‘Other checkout tasks aren't sent to Airbnb.’ If the text is too long, it does not go out at all, and OwnerRez shows an error. Hostaway transfers pets, smoking and events. According to its help page, Hostfully cuts check-out tasks off after 400 characters.",
+    "The postponement. OwnerRez wrote to customers on 28 October that Airbnb had said ‘verbally’ that connected hosts might get until 1 March 2027. According to The Host Report, Hospitable spoke of a written statement in an internal Airbnb document, Hostfully only of a different timetable. All three rely on Airbnb, so this is one origin. OwnerRez itself advised planning with 20 November, because support does not apply exceptions consistently."
+   ],
+   "from_memory": "On 20 November this paper reported that Airbnb had removed the section for check-out instructions from the editor. Vrbo introduces similar limits in February (here on 11 December).",
+   "my_read": "The rule is six weeks old, and the gap easily goes unnoticed: the PMS says ‘collect towels’, Airbnb says nothing. Under Airbnb’s rules, what is not there at the time of booking cannot be added by the host later. Conversely, an old rules text with ‘strip the beds’ could get back into the listing with every synchronisation. For a PMS, a view showing what is really in the listing would be useful, plus a warning for banned tasks and texts that are too long. Relying on the postponement would be risky; nobody has shown it publicly in writing. If it is true, it expires in two months, and then many businesses are likely to need help at the same time. The help pages may also lag behind the software.",
+   "sources": [
+    "Airbnb",
+    "Hostaway",
+    "OwnerRez",
+    "Hostfully",
+    "The Host Report"
+   ]
+  },
+  {
+   "kicker": "Regulation · Amsterdam",
+   "headline": "From tomorrow, Amsterdam halves holiday letting in one more neighbourhood: only 15 nights are allowed in Helmersbuurt",
+   "deck": "The stricter limit thus applies in nine neighbourhoods. The decision also shows the formula by which the city picks the next one.",
+   "stat": {
+    "num": "15 nights",
+    "text": "per calendar year instead of 30 is how long a home in Helmersbuurt may be let to tourists from 1 January 2027 (Gemeenteblad 600804, 24 December)"
+   },
+   "paragraphs": [
+    "The decision. The mayor and aldermen took it on 15 December; it was published on the 24th. Eight neighbourhoods in the Centrum and Zuid districts have had the limit since 1 April 2026. In most of the others it remains 30 nights. 82 submissions came in, most of them against the reduction.",
+    "The formula. A neighbourhood moves up when three things come together: at least 30 percent of households report nuisance from holiday letting, the pressure from tourism is considered too high, and more nights are reported than the city average of 15 per 100 homes. For 2025, Helmersbuurt reached 47 nights and, measured together with Vondelparkbuurt, 33 percent. Just below the threshold are Nieuwe Pijp (37 nights, 29 percent) and Bellamybuurt (41 nights, 28 percent). If 80 percent of a district’s neighbourhoods exceed the values, others with high pressure can be hit too.",
+    "What happens next. The review takes place every two years. After two good results in a row, the limit can rise back to 30 nights. If things get worse, the city can ban holiday letting in the neighbourhood altogether. The court struck down three such bans from 2020 because milder measures had not been examined.",
+    "Existing bookings. The city writes that the early announcement gives guests and landlords enough time to change or cancel planned bookings. The editors found no exemption in the decision for nights already booked. Anyone who filed a submission can go to court within six weeks."
+   ],
+   "from_memory": "On 25 December this paper reported that an old Airbnb help page for Amsterdam still names a block at 60 nights. Of twelve PMS providers checked, only Guesty explained how a night block works.",
+   "my_read": "A small neighbourhood is affected; the method matters more. Amsterdam no longer regulates only the city but the individual neighbourhood, with measured values that can be looked up. Anyone managing properties there can see in the table which neighbourhood is close to the threshold. This does not say whether Nieuwe Pijp or Bellamybuurt will ever be added. For software this means: one limit per city is no longer enough. The counter needs the neighbourhood, the calendar year and the nights from all portals. The timing is favourable, because on 1 January every count starts at zero. After the ruling against the bans of 2020, the city has set out at length why this time it is taking the milder path. That is likely to make the decision harder to challenge, but it is not certain. For professional managers with flats let all year round, little changes: they could not work with 30 nights either.",
+   "sources": [
+    "Gemeente Amsterdam (Gemeenteblad)"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulation · Vienna",
+   "headline": "The register starts tomorrow, and even the day before the city names no address",
+   "text": "The release of 30 December only says that registration takes place electronically. It says nothing about the fee either. New offers need the number from tomorrow. On the deadline for existing ones the sources contradict each other: the release names 31 March, the law ‘längstens 1. April’. 31 March is the earlier of the two dates.",
+   "sources": [
+    "Stadt Wien (OTS)",
+    "Wiener Landesgesetzblatt"
+   ]
+  },
+  {
+   "kicker": "Markets · Bali",
+   "headline": "Hotels in Karangasem 60 percent occupied; a year earlier it was 90 to 100, according to the association",
+   "text": "The chairman of the PHRI hotel association in the east of the island said this on 30 December. There are said to be 40 percent fewer guests from abroad. As reasons he names expensive flights and the congestion at the ferry from Java. It is an association’s figure, not an official one.",
+   "sources": [
+    "Bali Tribune"
+   ]
+  },
+  {
+   "kicker": "Bali · Earthquake",
+   "headline": "Magnitude 6.8 quake south of Java was also felt in Bali today",
+   "text": "It occurred at 10.16 am local time, around 178 kilometres south-east of Trenggalek. According to the BMKG agency there is no tsunami danger. No damage had been reported by the time of going to press. The editors found no information on the airport.",
+   "sources": [
+    "ANTARA",
+    "CNN Indonesia"
+   ]
+  },
+  {
+   "kicker": "Booking.com · Interface",
+   "headline": "Notifications with a simple password end after 31 May",
+   "text": "This affects software partners that have messages from Booking.com sent to their own addresses and still use ‘basic authentication’. As a replacement the portal recommends signed messages, planned from 11 January. They need no login server of their own. Today the old content endpoints also end (here on 29 December).",
+   "sources": [
+    "Booking.com Developers"
+   ]
+  },
+  {
+   "kicker": "PMS · Guesty",
+   "headline": "Guesty will soon book Booking.com’s commission and payment fee as separate lines",
+   "text": "This applies to payouts from which Booking.com has already deducted the costs. Guesty recalculates existing and future bookings. In addition, a property can in future be hidden on one channel and shown on the others. Both come in stages, without a date.",
+   "sources": [
+    "Guesty"
+   ]
+  },
+  {
+   "kicker": "AI · Liability",
+   "headline": "German court: a company must answer for a chatbot’s false statements",
+   "text": "The ruling of the Hamm Higher Regional Court is dated 12 May and was missing here. A chatbot had attributed specialist medical titles to doctors that do not exist. An appeal to the Federal Court of Justice was allowed; the editors do not know whether one is under way. The case was not about letting, but the reasoning is likely to count for information given to guests too.",
+   "sources": [
+    "Legal Tribune Online"
+   ]
+  },
+  {
+   "kicker": "Operations · Cleaning",
+   "headline": "Breezeway can require videos instead of photos on request",
+   "text": "Since 21 December, managers can require a video in tasks and attach a sample. Guests can send voice messages via SMS and WhatsApp. Breezeway describes no automatic checking of the videos. On 29 December we compared who checks cleaning photos with AI.",
+   "sources": [
+    "Breezeway"
+   ]
+  },
+  {
+   "kicker": "Airbnb · Early signal",
+   "headline": "The post for hotel sales in the DACH region has disappeared; the five others watched are still open",
+   "text": "The ‘Market Manager DACH (Hotels)’ (here on 8 December) is missing from Airbnb’s list of vacancies. Whether the post has been filled or cut is not known. People are still being sought for Berlin, Bali and support for software partners, among others.",
+   "sources": [
+    "Airbnb Careers"
+   ]
+  },
+  {
+   "kicker": "Correction · Unterschleissheim",
+   "headline": "The eight-week limit has applied since 18 December, not only from 2027",
+   "text": "So says the city’s announcement of 23 December. Since 22 December this paper had written ‘ab 2027’, following a press report. The by-law applies for five years, and fines run up to 500,000 euros.",
+   "sources": [
+    "Stadt Unterschleissheim"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Greece and Portugal: Athens is a third booked for New Year’s Eve, Rome half, and Portugal loses guests in November",
+  "deck": "Thursday belongs to the EU markets. New are Portugal’s November figures, the annual report of the Greek institute INSETE and our own query for three cities.",
+  "stat": {
+   "num": "+18%",
+   "text": "more revenue from Airbnb bookings in Greece in 2025, with only 6 percent more nights: 3.9 instead of 3.3 billion euros (INSETE, provisional, excluding stays of 28 nights or more)"
+  },
+  "paragraphs": [
+   "Greece, a look back at 2025. In July INSETE counted 245,944 short-term rentals with 1.08 million beds on four platforms. According to Dimokratiki, hotels have 902,328 beds. The comparison is rough: the passage read does not say whether properties listed on several platforms count only once. The price per Airbnb night rose from 204 to 227 euros. In Attica, including Athens, revenue grew by 32 percent. In central Athens new registration is blocked until the end of 2027.",
+   "Portugal, November. Overnight stays fell by 3.2 percent to 4.9 million, the sharpest decline since April 2024. British minus 9.2 percent, Germans minus 5.8, Spaniards plus 2.3. The room rate rose by 1.6 percent to 98.60 euros, revenue per available room fell by 2.7 percent to 45.90 euros. The Algarve lost 8.3 percent, Lisbon held up (INE via ECO). Landlords with fewer than ten beds are missing from these statistics.",
+   "Booking status, AirROI model values of 31 December. Night into 1 January: Rome 49 percent, Lisbon 41, Athens 33. From 4 to 14 January: Rome 16, Lisbon 14, Athens 10. February: Rome 12, Lisbon 9, Athens 6. In Holy Week from 22 to 28 March, 11 percent are booked in Rome, at 244 euros on average; free nights stand at 232. There is no prior-year value."
+  ],
+  "outlook": "The editors’ assessment: for Greece, the look back and the look ahead do not match. In 2025 revenue rose strongly, while for January to March 2027 the airlines plan 1.9 percent fewer seats, 7.9 percent fewer from Germany (INSETE via Greek City Times). Athens itself is slightly up. If this stays so, the winter is likely to weaken above all in Thessaloniki and Chania; there 24 and 41.5 percent of seats are being dropped. For Portugal, a weak November is not yet a trend; from January to November overnight stays are up 1.4 percent. If the British continue to stay away, this will hit the Algarve and Madeira first. In Funchal the tourist tax also doubles to 4 euros from tomorrow. With booked Easter nights priced above the free ones, the more expensive properties in Rome may have sold first; at 11 percent this is not yet a sign of scarcity.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "31 December · Portugal · Deadline",
+    "headline": "Temporary registration freezes for Alojamento Local end today; deadline for municipalities’ own rules",
+    "text": "The editors found no extension. Whether new registrations are possible from tomorrow depends on the municipality’s own regulation; here on 30 December.",
+    "sources": [
+     "Diário da República",
+     "Executive Digest"
+    ]
+   },
+   {
+    "kicker": "31 December · Booking.com · adopted",
+    "headline": "Old Content API endpoints are switched off",
+    "text": "That is today. The Reviews iFrame follows on 15 February, messaging endpoints on 31 March.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "31 December · Hürth · Deadline according to the press",
+    "headline": "Establishments, including holiday flats, must be registered for the new accommodation tax",
+    "text": "The by-law names no date; the obligation arises ‘unmittelbar nach Erlass’. At most 21 nights are taxed.",
+    "sources": [
+     "Stadt Hürth",
+     "Rheinische Anzeigenblätter"
+    ]
+   },
+   {
+    "kicker": "in force · Athens, Thessaloniki",
+    "headline": "The block on new registrations applies until 31 December 2027",
+    "text": "Here on 29 December.",
+    "sources": [
+     "Greek City Times"
+    ]
+   },
+   {
+    "kicker": "1 January · North Rhine-Westphalia · adopted",
+    "headline": "Permit-free short-term letting drops to 56 nights",
+    "text": "Only in municipalities with their own by-law; here on 24 December.",
+    "sources": [
+     "Landtag NRW"
+    ]
+   },
+   {
+    "kicker": "in force since 18 December · Unterschleissheim · correction",
+    "headline": "Permit needed above eight weeks of holiday letting a year",
+    "text": "See In brief.",
+    "sources": [
+     "Stadt Unterschleissheim"
+    ]
+   },
+   {
+    "kicker": "1 January · Moos (Lake Constance) · adopted",
+    "headline": "Permit needed for more than ten weeks of holiday letting a year",
+    "text": "Here on 24 December.",
+    "sources": [
+     "Gemeinde Moos"
+    ]
+   },
+   {
+    "kicker": "1 January · Slovenia · taking effect",
+    "headline": "Daily limits for short-term letting in 14 municipalities",
+    "text": "According to the economy ministry, the upgraded register is expected in February, a month after the limits.",
+    "sources": [
+     "Večer",
+     "Bloomberg Adria"
+    ]
+   },
+   {
+    "kicker": "1 January · Vienna, Hamburg, Finland · adopted",
+    "headline": "Registration number in the listing (Vienna), eight-week limit (Hamburg), 90-day threshold (Finland)",
+    "text": "In Vienna, new listings need the number immediately. On the deadline for existing ones, see In brief.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "Nordisk Post"
+    ]
+   },
+   {
+    "kicker": "1 January · Amsterdam · adopted · new",
+    "headline": "Helmersbuurt: at most 15 instead of 30 nights a year",
+    "text": "See page 5.",
+    "sources": [
+     "Gemeenteblad"
+    ]
+   },
+   {
+    "kicker": "1 January · Brussels · adopted",
+    "headline": "No more urban planning certificate for letting one's own main residence",
+    "text": "A relaxation; registration remains mandatory.",
+    "sources": [
+     "Region Brüssel"
+    ]
+   },
+   {
+    "kicker": "1 January · Bilbao · adopted",
+    "headline": "Overnight tax: 6.50 euros for holiday flats, 3.50 euros for tourist apartments",
+    "text": "At most six nights.",
+    "sources": [
+     "Deia"
+    ]
+   },
+   {
+    "kicker": "1 January · Regensburg, Bielefeld · adopted",
+    "headline": "Registration number (Regensburg), registration procedure (Bielefeld)",
+    "text": "The online procedure in Regensburg is expected to arrive in March.",
+    "sources": [
+     "Stadt Regensburg",
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "1 January · Italy · adopted",
+    "headline": "2027 budget: two percent of the tourist tax for whoever pays it over; higher ceilings remain",
+    "text": "Here on 30 December.",
+    "sources": [
+     "Il Sole 24 Ore",
+     "Milano Finanza"
+    ]
+   },
+   {
+    "kicker": "1 January · Malta · Draft according to the authority",
+    "headline": "Charge of 10 euros per night in short-term rentals",
+    "text": "Up to 30 December the editors found no evidence that the law has been passed; the authority announces the charge nonetheless.",
+    "sources": [
+     "Malta Tourism Authority"
+    ]
+   },
+   {
+    "kicker": "1 January · Germany, Austria, Switzerland, Netherlands · adopted",
+    "headline": "New or higher charges per night, for holiday flats too",
+    "text": "Schwäbisch Gmünd 3 euros, Stein (AR) 1.50 francs, Tujetsch and Disentis guest tax plus 30 percent. Also Göttingen and Brandenburg an der Havel 5 percent, Titisee-Neustadt up to 4 euros, City of Salzburg 3.50 euros, Baiersbronn 3.50 euros (2027), Esslingen, Duisburg, Bielefeld and Neuss 3 euros, Hürth 2.50 euros, Weingarten 2 euros (registration by 15 January), Kevelaer and Messstetten 2 euros, Stendal 1.50 euros, Lower Austria a higher tax, Willisau 3 francs, Ettiswil with a reporting duty for online providers, Amsterdam 16 percent.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1 January · Funchal (Madeira) · adopted · new",
+    "headline": "Tourist tax doubles to 4 euros a night, for Alojamento Local too",
+    "text": "At most seven nights; children up to 12 are exempt.",
+    "sources": [
+     "Portugal Resident"
+    ]
+   },
+   {
+    "kicker": "1 January · Carinthia, Croatia, Lofoten, Copenhagen · adopted",
+    "headline": "Second-home levy (Carinthia), higher bed tax (Croatia), charge of three percent (Lofoten), task force (Copenhagen)",
+    "text": "In Croatia, municipalities must adjust their rates by 1 March.",
+    "sources": [
+     "news.at",
+     "Narodne novine",
+     "web.de",
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "1 January · Bali · adopted",
+    "headline": "New minimum wages",
+    "text": "Badung 4,900,000 rupiah a month, Denpasar 4,787,251, Tabanan 4,589,011.78.",
+    "sources": [
+     "CNBC Indonesia",
+     "Bisnis Bali"
+    ]
+   },
+   {
+    "kicker": "2027 · Bali · announced · new",
+    "headline": "Draft regulation on land use: three months for buildings without a permit",
+    "text": "No date given. The province also wants to apply the ban on converting rice fields strictly from 2027; see page 2.",
+    "sources": [
+     "ANTARA",
+     "NusaBali"
+    ]
+   },
+   {
+    "kicker": "1 January · Indonesia · adopted",
+    "headline": "End of the flat tax of 0.5 percent on turnover for companies (CV, ordinary PT) whose transition period expires in 2026",
+    "text": "They will then be taxed on the basis of bookkeeping. The rule applies to all sectors, not specifically to landlords.",
+    "sources": [
+     "Radar Bojonegoro"
+    ]
+   },
+   {
+    "kicker": "4 January · Slovakia · postponed",
+    "headline": "Register for short-term letting opens",
+    "text": "The reason was a shutdown at the cadastral office. The start page read today no longer shows 4 January, only the obligation from 1 January. Existing hosts have until 28 February.",
+    "sources": [
+     "rpku.sk"
+    ]
+   },
+   {
+    "kicker": "4 January · City of Zurich · Deadline",
+    "headline": "City council presents the counter-proposal to the Airbnb initiative (90 nights)",
+    "text": "Up to 30 December nothing published was found; the page with the media releases was not readable.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "6 January · Indonesia · announced",
+    "headline": "Visa applications are processed again",
+    "text": "From 1 to 5 January processing is paused; the visa on arrival continues. This is reported by a consultancy, not the authority.",
+    "sources": [
+     "LMI Consultancy"
+    ]
+   },
+   {
+    "kicker": "7 January · Poland · adopted",
+    "headline": "CWTON register and ID number in every listing",
+    "text": "For accommodation already registered, the obligation applies only after the transfer to the new register (here on 28 December). Then: around 7 April transfer of the old entries, around 7 May adjustment of the entries.",
+    "sources": [
+     "Sejm"
+    ]
+   },
+   {
+    "kicker": "11 January · Booking.com · planned · new",
+    "headline": "Signed notifications for software partners",
+    "text": "The old password login ends after 31 May; see In brief.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "January · Bern · adopted",
+    "headline": "Lex Airbnb for the old town in force at the earliest",
+    "text": "Still without a fixed date.",
+    "sources": [
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "January · Spain · expected",
+    "headline": "Vote on a government under Alberto Núñez Feijóo",
+    "text": "After that it will be decided whether the VAT on holiday flats stays; here on 28 December.",
+    "sources": [
+     "Qué!"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · Meeting",
+    "headline": "Competition commission discusses commitments by Booking.com",
+    "text": "Among other things on price parity.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20 January · Munich, Lucerne · adopted and deadline",
+    "headline": "Registration requirement starts in Munich; collection deadline of the SP initiative against business apartments in Lucerne",
+    "text": "No portal address is known yet for Munich (as of the July information sheet). In Lucerne, 800 signatures are needed.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "25 January · Glasgow · adopted",
+    "headline": "Overnight charge of 5 percent",
+    "text": "Unchanged.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "29 January at the earliest · Germany · passed by the Bundestag",
+    "headline": "Bundesrat debates tenancy law: short-term rent for at most six months, furnishing surcharge disclosed",
+    "text": "Only one report gives the date.",
+    "sources": [
+     "Börse Express"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · Deadline",
+    "headline": "DAC7 reporting by platforms for 2026",
+    "text": "Also managers outside the EU with properties in the EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "31 January · Esslingen · Deadline",
+    "headline": "Existing establishments must register for the accommodation tax",
+    "text": "The tax of 3 euros applies from 1 January, to holiday flats too.",
+    "sources": [
+     "Stadt Esslingen"
+    ]
+   },
+   {
+    "kicker": "1 February · Booking.com · announced by Guesty · new",
+    "headline": "Eligible Guesty listings switch to the new request flow",
+    "text": "See page 1.",
+    "sources": [
+     "Guesty"
+    ]
+   },
+   {
+    "kicker": "1 and 2 February · Spain, Ireland · Deadline",
+    "headline": "First VAT return for holiday letting (Spain); registration by 1 February, number in the listing from 2 February (Ireland)",
+    "text": "Ireland: registration and number are two separate steps on two days.",
+    "sources": [
+     "Sur in English",
+     "enterprise.gov.ie"
+    ]
+   },
+   {
+    "kicker": "February · Vrbo · adopted",
+    "headline": "Stay standards: check-in by 4 pm, no Wi-Fi surcharge, fewer departure duties",
+    "text": "Vrbo does not name the exact day.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "23 February and 15 March · Browsers, worldwide · announced",
+    "headline": "Windows removes P-256 root certificates, Chrome distrusts all P-256 issuers from March",
+    "text": "Relevant for booking pages; here on 22 December.",
+    "sources": [
+     "Google",
+     "ChillSSL"
+    ]
+   },
+   {
+    "kicker": "1 March and 1 April · Einsiedeln, Matten · Date according to a search result and adopted",
+    "headline": "Higher tourist taxes",
+    "text": "Einsiedeln 4.90 instead of 2.60 francs; the result of the vote of 29 November is not confirmed first-hand. Matten near Interlaken 2.50 instead of 2.20 francs from 1 April.",
+    "sources": [
+     "Bezirk Einsiedeln",
+     "Gemeinde Matten"
+    ]
+   },
+   {
+    "kicker": "1 March · St. Gallen · Consultation",
+    "headline": "End of the consultation on abolishing the imputed rental value",
+    "text": "Tax on second properties in only six municipalities.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "March · Tyrol, Venice, Confederation · adopted and proposed",
+    "headline": "Registration requirement in Tyrol, maximum tourist tax of 9.50 euros in Venice, the Federal Council's tourism strategy",
+    "text": "The state of Tyrol confirmed March on 30 December. The law still cannot be found in the state law gazette.",
+    "sources": [
+     "Salzburger Nachrichten (APA)",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "1st quarter · France · planned",
+    "headline": "National register for holiday flats is due to open",
+    "text": "The start was postponed to 2027; so writes a law firm, citing the economic authority DGE.",
+    "sources": [
+     "Kohen Avocats"
+    ]
+   },
+   {
+    "kicker": "by March · Airbnb · ongoing",
+    "headline": "First check of all listings against the new house rules",
+    "text": "The rules have applied since 20 November. Anyone who receives a request has at least 20 days to adjust or to appeal.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "8 to 15 March · Bali · Holidays",
+    "headline": "Nyepi on 8 March, Idulfitri on 10 and 11 March",
+    "text": "Two festivals in one week; this affects arrivals and staff planning.",
+    "sources": [
+     "Setneg"
+    ]
+   },
+   {
+    "kicker": "9 March · Airbnb · Cut-off date",
+    "headline": "Remaining software users switch to the single fee of 15.5 percent",
+    "text": "Here on 23 December.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "23 March · England · adopted",
+    "headline": "Register for short-term letting starts",
+    "text": "Fee and deadline for existing accommodation are not yet known.",
+    "sources": [
+     "Hansard"
+    ]
+   },
+   {
+    "kicker": "31 March · Budapest · extended",
+    "headline": "Moratorium on new short-term accommodation applies three months longer",
+    "text": "Promulgated on 23 December according to Világgazdaság. On 25 December Economx still called the extension a bill; the editors have not read the gazette itself.",
+    "sources": [
+     "Világgazdaság",
+     "Economx"
+    ]
+   },
+   {
+    "kicker": "1 May · Croatia · adopted, outside the window",
+    "headline": "Registration number becomes mandatory",
+    "text": "Here on 21 December.",
+    "sources": [
+     "HRT"
+    ]
+   },
+   {
+    "kicker": "June 2027 · Indonesia · planned, outside the window",
+    "headline": "Portals check licences via an interface",
+    "text": "Here on 29 December.",
+    "sources": [
+     "Klik Sumut"
+    ]
+   }
+  ],
+  "sources": [
+   "INSETE",
+   "Dimokratiki",
+   "INE via ECO",
+   "Observador",
+   "AirROI",
+   "Greek City Times"
+  ]
+ },
+ "theses": [
+  {
+   "name": "Bali registration takes hold",
+   "p": 0.78,
+   "move": "↑",
+   "why": "Previously 75. A draft provincial regulation provides a three-month deadline for commercial buildings without a permit. It has not been adopted and, in the reports, names neither villas nor platforms."
+  }
+ ],
+ "letter": "At the turn of the year, the same observation three times: what matters is in the small print. Bali talks about high-rises and writes a deadline for buildings without a permit into the same draft. Enso Connect advertises 95 percent and names 52 on another page. And Booking.com changes the flow of a request, which one notices mainly when the calendar is suddenly closed. There are two things I have to correct or catch up on: Unterschleissheim’s rule has applied since 18 December, and the new request path at Hostaway was missing here for three weeks. Tomorrow is Friday and New Year’s Day, and the paper appears as usual; then I will check whether Vienna has opened its register. I have no new questions today; the one about the widget is still open. Happy New Year!",
+ "links": [],
+ "cover_date": "Thursday, 31 December 2026",
+ "date": "2026-12-31",
+ "lang": "en"
+}

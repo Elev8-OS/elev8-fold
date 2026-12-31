@@ -1,0 +1,936 @@
+{
+ "number": 38,
+ "date": "2026-12-31",
+ "stories": [
+  {
+   "kicker": "Booking.com und PMS · Buchungsanfragen",
+   "headline": "Booking.com ändert die Buchungsanfrage: Sie sperrt neu sofort den Kalender, Guesty stellt berechtigte Inserate am 1. Februar um",
+   "deck": "Der Gast hinterlegt das Geld schon mit der Anfrage, die Zusage bestätigt die Buchung sofort. Das gilt in sieben Ländern, darunter Deutschland, und bei angebundenen Unterkünften nur, wenn das PMS mitmacht.",
+   "stat": {
+    "num": "1. Februar",
+    "text": "2027: Berechtigte Inserate bei Guesty wechseln automatisch und «cannot stay on the previous one» (Guesty, Ankündigung ohne Datum, abgerufen am 31. Dezember)"
+   },
+   "paragraphs": [
+    "Was sich ändert. Bisher war eine Anfrage unverbindlich: Der Gastgeber sagte zu, der Gast musste danach zurückkommen und zahlen, und in der Zwischenzeit blieben die Daten frei. Neu blockiert Booking.com den Betrag für den ganzen Aufenthalt auf der Karte des Gastes. Sagt der Gastgeber zu, steht die Buchung. Lehnt er ab oder läuft die Frist von 24 Stunden ab, werden die Daten wieder frei.",
+    "Wer betroffen ist. Unterkünfte in den USA, Australien, Frankreich, Spanien, Grossbritannien, Deutschland und Italien, die Buchungen auf Anfrage nutzen und bei denen Booking.com das Geld einzieht. Die Schweiz, Österreich und Indonesien fehlen auf der Liste. Der Anbieter der Software muss den neuen Ablauf unterstützen und freischalten; bis dahin bleibt es bei der alten Anfrage.",
+    "Was ein PMS tun muss. Laut Entwicklerdoku soll es die Daten beim Eingang der Anfrage auf allen Kanälen sperren und bei Ablehnung, Ablauf, Rückzug oder Fehler wieder öffnen. Kommt danach die Buchung herein, darf es nicht ein zweites Mal sperren.",
+    "Wo die Anbieter stehen. Hostaway unterstützt den Ablauf seit 8. Dezember. Hospitable beschreibt beide Wege und sperrt beim neuen auch die anderen Kanäle. OwnerRez rät von Anfragen eher ab: Beim alten Weg könne bis zu 48 Stunden lang eine Buchung aus einem anderen Kanal dazwischenkommen. Bei Smoobu, Lodgify, Hostfully, Beds24 und Avantio fand die Redaktion keine Angaben. Das Datum 1. Februar nennt nur Guesty."
+   ],
+   "from_memory": "Am 23. Dezember stand hier, dass Hostaway drei Booking.com-Rabatte neu direkt steuert. Der neue Anfrageweg kam dort zwei Wochen früher und fehlte in dieser Zeitung.",
+   "my_read": "Der alte Ablauf hatte eine Lücke, die jeder Channel Manager kennt: Der Gastgeber sagt zu, und bis der Gast zahlt, kann Airbnb dieselbe Nacht verkaufen. Diese Lücke schliesst sich, aber nur, wenn die Sperre sofort auf alle Kanäle geht. Der Preis dafür: Jede Anfrage nimmt die Daten vom Markt, bis der Gastgeber antwortet, höchstens 24 Stunden. Wer schnell entscheidet, verliert kaum etwas; wer Anfragen liegen lässt, könnte in einer starken Woche eine Buchung verpassen. Dafür dürften unverbindliche Anfragen seltener werden, weil der Gast den ganzen Betrag hinterlegt. Für Elev8 ist die Frage, ob die Anbindung den neuen Ablauf schon kennt; das hat die Redaktion nicht geprüft. Kunden auf Bali und in der Schweiz betrifft er vorerst nicht, solche in Deutschland oder Italien nur, wenn sie auf Anfrage vermieten und Booking.com kassieren lassen. Wer Sofortbuchung nutzt, merkt nichts davon. Wie viele Unterkünfte überhaupt auf Anfrage laufen, sagt keine der Quellen.",
+   "sources": [
+    "Booking.com Developers",
+    "Guesty",
+    "Hostaway",
+    "Hospitable",
+    "OwnerRez"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 3,
+    "depth": 2,
+    "total": 11
+   },
+   "body": "Was sich ändert. Bisher war eine Anfrage unverbindlich: Der Gastgeber sagte zu, der Gast musste danach zurückkommen und zahlen, und in der Zwischenzeit blieben die Daten frei. Neu blockiert Booking.com den Betrag für den ganzen Aufenthalt auf der Karte des Gastes. Sagt der Gastgeber zu, steht die Buchung. Lehnt er ab oder läuft die Frist von 24 Stunden ab, werden die Daten wieder frei.\n\nWer betroffen ist. Unterkünfte in den USA, Australien, Frankreich, Spanien, Grossbritannien, Deutschland und Italien, die Buchungen auf Anfrage nutzen und bei denen Booking.com das Geld einzieht. Die Schweiz, Österreich und Indonesien fehlen auf der Liste. Der Anbieter der Software muss den neuen Ablauf unterstützen und freischalten; bis dahin bleibt es bei der alten Anfrage.\n\nWas ein PMS tun muss. Laut Entwicklerdoku soll es die Daten beim Eingang der Anfrage auf allen Kanälen sperren und bei Ablehnung, Ablauf, Rückzug oder Fehler wieder öffnen. Kommt danach die Buchung herein, darf es nicht ein zweites Mal sperren.\n\nWo die Anbieter stehen. Hostaway unterstützt den Ablauf seit 8. Dezember. Hospitable beschreibt beide Wege und sperrt beim neuen auch die anderen Kanäle. OwnerRez rät von Anfragen eher ab: Beim alten Weg könne bis zu 48 Stunden lang eine Buchung aus einem anderen Kanal dazwischenkommen. Bei Smoobu, Lodgify, Hostfully, Beds24 und Avantio fand die Redaktion keine Angaben. Das Datum 1. Februar nennt nur Guesty.",
+   "short": "Booking.com: Anfrage sperrt Kalender",
+   "desk": [
+    "Stack"
+   ],
+   "stat_text": "1. Februar 2027: Berechtigte Inserate bei Guesty wechseln automatisch und «cannot stay on the previous one» (Guesty, Ankündigung ohne Datum, abgerufen am 31. Dezember)"
+  },
+  {
+   "kicker": "Regulierung · Bali",
+   "headline": "Bali entwirft eine Frist: Wer ein Geschäftsgebäude ohne Bewilligung betreibt, soll drei Monate Zeit bekommen, sie nachzuholen",
+   "deck": "Die Schlagzeilen gehören den 45 Meter hohen Häusern. Für Vermieter zählt ein Nebensatz im selben Entwurf. Beschlossen ist er nicht, und Villen nennen die Berichte nicht ausdrücklich.",
+   "stat": {
+    "num": "3 Monate",
+    "text": "Toleranz sieht der Entwurf der Gouverneursverordnung für bestehende Geschäftsbauten vor, die keine Bewilligung haben oder über sie hinausgehen (ANTARA, NusaBali, 30. und 31. Dezember)"
+   },
+   "paragraphs": [
+    "Was vorliegt. Der Jurist I Made Arya Utama, der den Entwurf für die Provinz mit ausarbeitet, stellte ihn am 30. Dezember in Denpasar vor. Er regelt, wie Bali seinen Boden nutzt, und soll laut Majalah Fakta 44 Artikel haben. Alle drei Berichte gehen auf diesen Auftritt zurück, ein Datum für die Verabschiedung nennt keiner. Den Entwurf selbst hat die Redaktion nicht gesehen.",
+    "Keine Amnestie. Die Bewilligung werde nicht automatisch erteilt, sagte Arya Utama laut Majalah Fakta. Geprüft würden Bausicherheit, Lage und Abstände, etwa zu Tempeln. Gesperrt bleiben laut NusaBali Schutzgebiete, geschütztes Ackerland, traditionelle Wohngebiete, Gefahrenzonen und der Umkreis heiliger Stätten. Bei Verstössen reichen die Mittel von der Verwarnung bis zum behördlichen Zwang. Beamte, die unzulässige Bauten bewilligen, müssten mit Strafverfahren rechnen.",
+    "Der Rest des Entwurfs. Bis 45 Meter Höhe sollen in drei Zonen möglich werden: Kura Kura, Nusa Dua und das Kulturzentrum in Klungkung. Sonst gilt weiter die Grenze von 15 Metern. Gouverneur Wayan Koster begründet das mit dem Boden: Von 2015 bis 2025 wurden 15 590 Hektar Reisfelder und Ackerland umgenutzt. Dagegen will er ab 2027 streng vorgehen.",
+    "Daneben sucht Denpasar Steuerzahler. Die Stadt will Hotels, Villen und Homestays erfassen, die noch nicht als Steuerpflichtige geführt werden, mit Hilfe der Dorf- und Quartiervorsteher. Einen Termin nannte sie nicht (NusaBali, 31. Dezember)."
+   ],
+   "from_memory": "Am 3. Dezember stand hier, dass die Kommission I des Provinzparlaments Betreibern von Villen und Hotels laut atnews 14 Tage gab, fehlende Bewilligungen nachzureichen, sonst drohe die vorläufige Schliessung.",
+   "my_read": "Zusammen ergibt das eine Richtung: erst die Fälle im Parlament, jetzt eine Regel für alle. Wird der Entwurf so beschlossen, bekämen bestehende Geschäftsbauten einen geordneten Weg. Wie eng er ist, hängt an einer offenen Frage: Reicht es, die Bewilligung innert drei Monaten zu beantragen, oder muss sie dann vorliegen? Auch wann die Frist beginnt, sagt kein Bericht. Villen auf geschütztem Ackerland oder nahe an Tempeln dürfte sie nicht helfen, dort bleibt das Verbot. Für Elev8 und seine Kunden rückt damit eine schlichte Frage nach vorn: Ist zu jedem Objekt bekannt, welche Bewilligung vorliegt und wofür sie gilt? Die These zur Registrierung auf Bali steigt leicht, von 75 auf 78 Prozent. Mehr wäre voreilig: Es ist ein Entwurf, er spricht von Geschäftsbauten statt von Vermietung, und Entwürfe auf Bali ändern sich oft noch.",
+   "sources": [
+    "ANTARA",
+    "NusaBali",
+    "Majalah Fakta"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 1,
+    "depth": 3,
+    "total": 10
+   },
+   "body": "Was vorliegt. Der Jurist I Made Arya Utama, der den Entwurf für die Provinz mit ausarbeitet, stellte ihn am 30. Dezember in Denpasar vor. Er regelt, wie Bali seinen Boden nutzt, und soll laut Majalah Fakta 44 Artikel haben. Alle drei Berichte gehen auf diesen Auftritt zurück, ein Datum für die Verabschiedung nennt keiner. Den Entwurf selbst hat die Redaktion nicht gesehen.\n\nKeine Amnestie. Die Bewilligung werde nicht automatisch erteilt, sagte Arya Utama laut Majalah Fakta. Geprüft würden Bausicherheit, Lage und Abstände, etwa zu Tempeln. Gesperrt bleiben laut NusaBali Schutzgebiete, geschütztes Ackerland, traditionelle Wohngebiete, Gefahrenzonen und der Umkreis heiliger Stätten. Bei Verstössen reichen die Mittel von der Verwarnung bis zum behördlichen Zwang. Beamte, die unzulässige Bauten bewilligen, müssten mit Strafverfahren rechnen.\n\nDer Rest des Entwurfs. Bis 45 Meter Höhe sollen in drei Zonen möglich werden: Kura Kura, Nusa Dua und das Kulturzentrum in Klungkung. Sonst gilt weiter die Grenze von 15 Metern. Gouverneur Wayan Koster begründet das mit dem Boden: Von 2015 bis 2025 wurden 15 590 Hektar Reisfelder und Ackerland umgenutzt. Dagegen will er ab 2027 streng vorgehen.\n\nDaneben sucht Denpasar Steuerzahler. Die Stadt will Hotels, Villen und Homestays erfassen, die noch nicht als Steuerpflichtige geführt werden, mit Hilfe der Dorf- und Quartiervorsteher. Einen Termin nannte sie nicht (NusaBali, 31. Dezember).",
+   "short": "Bali: 3 Monate für Bauten ohne Papiere",
+   "desk": [
+    "Compass"
+   ],
+   "stat_text": "3 Monate Toleranz sieht der Entwurf der Gouverneursverordnung für bestehende Geschäftsbauten vor, die keine Bewilligung haben oder über sie hinausgehen (ANTARA, NusaBali, 30. und 31. Dezember)"
+  },
+  {
+   "kicker": "KI im Gästeservice · Zahlen",
+   "headline": "Enso Connect wirbt mit bis zu 95 Prozent automatisierten Gästegesprächen, der Durchschnitt aller Konten liegt bei 52",
+   "deck": "Beide Zahlen stehen auf Seiten desselben Anbieters. Der Vergleich mit sieben weiteren zeigt: Die meisten nennen Spitzenwerte, und kaum zwei zählen dasselbe.",
+   "stat": {
+    "num": "52 %",
+    "text": "«average AI automation ratio across all accounts» bei Enso Connect; schwächere Konten kommen auf rund 25 Prozent, die besten auf über 90 (Vergleichsseite, datiert 23. Dezember, Angaben laut Seite am 20. Mai geprüft)"
+   },
+   "paragraphs": [
+    "Was Enso offenlegt. Die 52 Prozent stehen auf einer Seite, die Enso mit dem Konkurrenten SuiteOp vergleicht. Garantiert werden 25 Prozent, unter Bedingungen. Auf einer anderen Seite wirbt Enso mit «up to 95%» und erklärt die Zählweise: Jedes eingehende Gästegespräch zählt als eine Runde. Zeitraum und Zahl der Konten fehlen.",
+    "Spitzenwerte. HostBuddy nennt über 95 Prozent «for top hosts». Conduit nennt 70 bis 90 Prozent «once fully deployed». Akia, vor allem für Hotels, und Hostaway schreiben beide «up to 90%», Hostaway nur für Routinenachrichten und mit dem Zusatz, das Ergebnis hänge von der Einrichtung ab. Hostfully wirbt mit 95 Prozent und der Fussnote, alle Daten seien Durchschnitte; wovon, steht dort nicht.",
+    "Entwürfe. Hospitable meldete im August 2025, dass fast 60 Prozent der KI-Vorschläge ohne Änderung verschickt werden, nach 49 Prozent zu Jahresbeginn. Das misst etwas anderes: Hier liest noch ein Mensch mit. Hosthub trennt in seinem Dashboard, was die KI allein schickt, was der Gastgeber schreibt und was offen bleibt. Eine Quote veröffentlicht Hosthub auf der gelesenen Seite nicht.",
+    "Was fehlt. Alle Zahlen sind Eigenangaben. Eine unabhängige Messung oder eine Fehlerquote für Antworten an Gäste fand die Redaktion nicht. Enso nennt eine nur für die Gespräche der Betreiber mit seinem Agenten: unter 6 von 100 scheitern, zu Beginn waren es rund 11."
+   ],
+   "from_memory": "Am 21. Dezember stand hier, dass Guesty 111 077 automatisch beantwortete Nachrichten in rund 15 Wochen meldet, gemessen an über 900 frühen und besonders aktiven Nutzern. Ein Anteil an allen Nachrichten fehlte.",
+   "my_read": "Etwa die Hälfte ist die nüchternste Zahl, die in diesem Vergleich steht, und sie kommt von einem Anbieter, der damit werben will. Sie dürfte eher zu hoch als zu tief sein: Wer eine KI abschaltet, taucht womöglich nicht mehr auf. Für Elev8 ist sie trotzdem brauchbar, als Massstab für Gespräche mit Kunden, denen anderswo 95 Prozent versprochen werden. Aufschlussreicher als die Quote ist der Abstand zwischen 25 und 90 Prozent im selben Produkt. Er spricht dafür, dass Objektdaten und Einrichtung viel ausmachen, beweist es aber nicht; auch die Art der Gäste und Häuser kann ihn erklären. Eine Anzeige nach Hosthubs Muster, allein verschickt, von Hand, offen, wäre leichter zu prüfen als jede Prozentzahl in der Werbung. Eine vierte Spalte fehlt auf allen gelesenen Seiten: wie oft die Antwort an den Gast falsch war.",
+   "sources": [
+    "Enso Connect",
+    "HostBuddy",
+    "Conduit",
+    "Akia",
+    "Hostaway",
+    "Hostfully",
+    "Travolution (Hospitable)",
+    "Hosthub"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 10
+   },
+   "body": "Was Enso offenlegt. Die 52 Prozent stehen auf einer Seite, die Enso mit dem Konkurrenten SuiteOp vergleicht. Garantiert werden 25 Prozent, unter Bedingungen. Auf einer anderen Seite wirbt Enso mit «up to 95%» und erklärt die Zählweise: Jedes eingehende Gästegespräch zählt als eine Runde. Zeitraum und Zahl der Konten fehlen.\n\nSpitzenwerte. HostBuddy nennt über 95 Prozent «for top hosts». Conduit nennt 70 bis 90 Prozent «once fully deployed». Akia, vor allem für Hotels, und Hostaway schreiben beide «up to 90%», Hostaway nur für Routinenachrichten und mit dem Zusatz, das Ergebnis hänge von der Einrichtung ab. Hostfully wirbt mit 95 Prozent und der Fussnote, alle Daten seien Durchschnitte; wovon, steht dort nicht.\n\nEntwürfe. Hospitable meldete im August 2025, dass fast 60 Prozent der KI-Vorschläge ohne Änderung verschickt werden, nach 49 Prozent zu Jahresbeginn. Das misst etwas anderes: Hier liest noch ein Mensch mit. Hosthub trennt in seinem Dashboard, was die KI allein schickt, was der Gastgeber schreibt und was offen bleibt. Eine Quote veröffentlicht Hosthub auf der gelesenen Seite nicht.\n\nWas fehlt. Alle Zahlen sind Eigenangaben. Eine unabhängige Messung oder eine Fehlerquote für Antworten an Gäste fand die Redaktion nicht. Enso nennt eine nur für die Gespräche der Betreiber mit seinem Agenten: unter 6 von 100 scheitern, zu Beginn waren es rund 11.",
+   "short": "KI-Quote: 52 statt 95 Prozent",
+   "desk": [
+    "Echo"
+   ],
+   "stat_text": "52 % «average AI automation ratio across all accounts» bei Enso Connect; schwächere Konten kommen auf rund 25 Prozent, die besten auf über 90 (Vergleichsseite, datiert 23. Dezember, Angaben laut Seite am 20. Mai geprüft)"
+  },
+  {
+   "kicker": "Airbnb und PMS · Hausregeln",
+   "headline": "Airbnbs Hausregeln: Hostaway überträgt drei Standardregeln nicht, OwnerRez lässt die meisten Check-out-Aufgaben weg",
+   "deck": "Airbnb prüft bis März alle Inserate. Drei PMS-Anbieter sprechen von einem Aufschub für Gastgeber mit Software. Auf Airbnbs geprüften Seiten steht davon nichts.",
+   "stat": {
+    "num": "3 von 7",
+    "text": "Standardregeln muss man bei Hostaway direkt in Airbnb setzen: Ruhezeiten, gewerbliches Fotografieren, Abschliessen beim Check-out (Hilfeseite, 6. November)"
+   },
+   "paragraphs": [
+    "Was gilt. Für Buchungen seit 20. November dürfen Gastgeber in der Regel nicht mehr verlangen, dass Gäste Betten abziehen, Geschirr spülen oder Müll ausser Haus bringen. Regeln müssen im dafür vorgesehenen Feld stehen; Nachrichten und Schilder zählen nicht. Bleibt ein Verstoss bestehen, droht ein Hinweis im Inserat oder weniger Sichtbarkeit.",
+    "Was nicht ankommt. OwnerRez schickt nur zwei Check-out-Punkte an Airbnb: das Abschliessen und ein Freitextfeld von höchstens 400 Zeichen. «Other checkout tasks aren't sent to Airbnb.» Ist der Text zu lang, geht er gar nicht hinaus, und OwnerRez zeigt einen Fehler. Hostaway überträgt Haustiere, Rauchen und Veranstaltungen. Hostfully kürzt Check-out-Aufgaben laut Hilfeseite nach 400 Zeichen.",
+    "Der Aufschub. OwnerRez schrieb Kunden am 28. Oktober, Airbnb habe «verbally» gesagt, verbundene Gastgeber bekämen womöglich bis 1. März 2027 Zeit. Hospitable sprach laut The Host Report von einer schriftlichen Angabe in einem internen Airbnb-Dokument, Hostfully nur von einem anderen Zeitplan. Alle drei berufen sich auf Airbnb, das ist also ein Ursprung. OwnerRez selbst riet, mit dem 20. November zu planen, weil der Support Ausnahmen nicht einheitlich anwende."
+   ],
+   "from_memory": "Am 20. November stand hier, dass Airbnb den Abschnitt für Check-out-Anweisungen aus dem Editor entfernt hat. Vrbo führt im Februar ähnliche Grenzen ein (hier am 11. Dezember).",
+   "my_read": "Die Regel ist sechs Wochen alt, die Lücke bleibt leicht unbemerkt: Im PMS steht «Handtücher einsammeln», bei Airbnb steht nichts. Was dort beim Buchen nicht steht, kann der Gastgeber nach Airbnbs Regeln später nicht nachschieben. Umgekehrt könnte ein alter Regeltext mit «Betten abziehen» bei jedem Abgleich wieder ins Inserat geraten. Für ein PMS wäre eine Ansicht nützlich, die zeigt, was wirklich im Inserat steht, dazu eine Warnung bei verbotenen Aufgaben und zu langen Texten. Auf den Aufschub zu bauen wäre gewagt; schriftlich hat ihn öffentlich niemand gezeigt. Sollte er stimmen, läuft er in zwei Monaten aus, und dann dürften viele Betriebe gleichzeitig Hilfe brauchen. Die Hilfeseiten können zudem hinter der Software herhinken.",
+   "sources": [
+    "Airbnb",
+    "Hostaway",
+    "OwnerRez",
+    "Hostfully",
+    "The Host Report"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 3,
+    "total": 10
+   },
+   "body": "Was gilt. Für Buchungen seit 20. November dürfen Gastgeber in der Regel nicht mehr verlangen, dass Gäste Betten abziehen, Geschirr spülen oder Müll ausser Haus bringen. Regeln müssen im dafür vorgesehenen Feld stehen; Nachrichten und Schilder zählen nicht. Bleibt ein Verstoss bestehen, droht ein Hinweis im Inserat oder weniger Sichtbarkeit.\n\nWas nicht ankommt. OwnerRez schickt nur zwei Check-out-Punkte an Airbnb: das Abschliessen und ein Freitextfeld von höchstens 400 Zeichen. «Other checkout tasks aren't sent to Airbnb.» Ist der Text zu lang, geht er gar nicht hinaus, und OwnerRez zeigt einen Fehler. Hostaway überträgt Haustiere, Rauchen und Veranstaltungen. Hostfully kürzt Check-out-Aufgaben laut Hilfeseite nach 400 Zeichen.\n\nDer Aufschub. OwnerRez schrieb Kunden am 28. Oktober, Airbnb habe «verbally» gesagt, verbundene Gastgeber bekämen womöglich bis 1. März 2027 Zeit. Hospitable sprach laut The Host Report von einer schriftlichen Angabe in einem internen Airbnb-Dokument, Hostfully nur von einem anderen Zeitplan. Alle drei berufen sich auf Airbnb, das ist also ein Ursprung. OwnerRez selbst riet, mit dem 20. November zu planen, weil der Support Ausnahmen nicht einheitlich anwende.",
+   "short": "Airbnb-Hausregeln: Lücken im PMS",
+   "desk": [
+    "Atlas"
+   ],
+   "stat_text": "3 von 7 Standardregeln muss man bei Hostaway direkt in Airbnb setzen: Ruhezeiten, gewerbliches Fotografieren, Abschliessen beim Check-out (Hilfeseite, 6. November)"
+  },
+  {
+   "kicker": "Regulierung · Amsterdam",
+   "headline": "Amsterdam halbiert ab morgen in einem weiteren Quartier die Ferienvermietung: In der Helmersbuurt sind nur noch 15 Nächte erlaubt",
+   "deck": "Damit gilt die strengere Grenze in neun Quartieren. Der Entscheid zeigt auch, nach welcher Formel die Stadt das nächste auswählt.",
+   "stat": {
+    "num": "15 Nächte",
+    "text": "pro Kalenderjahr statt 30 darf eine Wohnung in der Helmersbuurt ab 1. Januar 2027 an Touristen vermietet werden (Gemeenteblad 600804, 24. Dezember)"
+   },
+   "paragraphs": [
+    "Der Entscheid. Bürgermeisterin und Beigeordnete beschlossen ihn am 15. Dezember, veröffentlicht wurde er am 24. Acht Quartiere in den Stadtteilen Centrum und Zuid haben die Grenze seit 1. April 2026. In den meisten anderen bleiben es 30 Nächte. 82 Stellungnahmen gingen ein, die meisten gegen die Senkung.",
+    "Die Formel. Ein Quartier rückt nach, wenn drei Dinge zusammenkommen: Mindestens 30 Prozent der Haushalte berichten von Belästigung durch Ferienvermietung, der Druck durch Tourismus gilt als zu hoch, und es werden mehr Nächte gemeldet als im städtischen Schnitt von 15 pro 100 Wohnungen. Für 2025 kam die Helmersbuurt auf 47 Nächte und, zusammen mit der Vondelparkbuurt gemessen, auf 33 Prozent. Knapp unter der Schwelle liegen die Nieuwe Pijp (37 Nächte, 29 Prozent) und die Bellamybuurt (41 Nächte, 28 Prozent). Überschreiten 80 Prozent der Quartiere eines Stadtteils die Werte, kann es auch andere mit hohem Druck treffen.",
+    "Wie es weitergeht. Geprüft wird alle zwei Jahre. Nach zwei guten Ergebnissen in Folge kann die Grenze zurück auf 30 Nächte steigen. Wird es schlechter, kann die Stadt die Ferienvermietung im Quartier ganz verbieten. Drei solche Verbote von 2020 hob das Gericht auf, weil mildere Mittel nicht geprüft waren.",
+    "Bestehende Buchungen. Die Stadt schreibt, die frühe Ankündigung gebe Gästen und Vermietern genug Zeit, geplante Buchungen zu ändern oder abzusagen. Eine Ausnahme für schon gebuchte Nächte fand die Redaktion im Entscheid nicht. Wer eine Stellungnahme eingereicht hat, kann innert sechs Wochen vor Gericht gehen."
+   ],
+   "from_memory": "Am 25. Dezember stand hier, dass eine alte Airbnb-Hilfeseite für Amsterdam noch eine Sperre bei 60 Nächten nennt. Von zwölf geprüften PMS-Anbietern erklärte nur Guesty, wie eine Nächtesperre funktioniert.",
+   "my_read": "Betroffen ist ein kleines Quartier, die Methode ist wichtiger. Amsterdam regelt nicht mehr nur die Stadt, sondern das einzelne Quartier, mit Messwerten, die sich nachlesen lassen. Wer dort Objekte verwaltet, sieht in der Tabelle, welches Quartier nahe an der Schwelle liegt. Ob Nieuwe Pijp oder Bellamybuurt je dazukommen, ist damit nicht gesagt. Für Software heisst das: Ein Limit pro Stadt reicht nicht mehr. Der Zähler braucht das Quartier, das Kalenderjahr und die Nächte aller Portale. Der Zeitpunkt ist günstig, denn am 1. Januar beginnt jede Zählung bei null. Nach dem Urteil gegen die Verbote von 2020 hat die Stadt ausführlich begründet, warum sie diesmal den milderen Weg nimmt. Das dürfte den Entscheid schwerer angreifbar machen, sicher ist es nicht. Für professionelle Verwalter mit ganzjährig vermieteten Wohnungen ändert sich wenig: Sie konnten schon mit 30 Nächten nicht arbeiten.",
+   "sources": [
+    "Gemeente Amsterdam (Gemeenteblad)"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 9
+   },
+   "body": "Der Entscheid. Bürgermeisterin und Beigeordnete beschlossen ihn am 15. Dezember, veröffentlicht wurde er am 24. Acht Quartiere in den Stadtteilen Centrum und Zuid haben die Grenze seit 1. April 2026. In den meisten anderen bleiben es 30 Nächte. 82 Stellungnahmen gingen ein, die meisten gegen die Senkung.\n\nDie Formel. Ein Quartier rückt nach, wenn drei Dinge zusammenkommen: Mindestens 30 Prozent der Haushalte berichten von Belästigung durch Ferienvermietung, der Druck durch Tourismus gilt als zu hoch, und es werden mehr Nächte gemeldet als im städtischen Schnitt von 15 pro 100 Wohnungen. Für 2025 kam die Helmersbuurt auf 47 Nächte und, zusammen mit der Vondelparkbuurt gemessen, auf 33 Prozent. Knapp unter der Schwelle liegen die Nieuwe Pijp (37 Nächte, 29 Prozent) und die Bellamybuurt (41 Nächte, 28 Prozent). Überschreiten 80 Prozent der Quartiere eines Stadtteils die Werte, kann es auch andere mit hohem Druck treffen.\n\nWie es weitergeht. Geprüft wird alle zwei Jahre. Nach zwei guten Ergebnissen in Folge kann die Grenze zurück auf 30 Nächte steigen. Wird es schlechter, kann die Stadt die Ferienvermietung im Quartier ganz verbieten. Drei solche Verbote von 2020 hob das Gericht auf, weil mildere Mittel nicht geprüft waren.\n\nBestehende Buchungen. Die Stadt schreibt, die frühe Ankündigung gebe Gästen und Vermietern genug Zeit, geplante Buchungen zu ändern oder abzusagen. Eine Ausnahme für schon gebuchte Nächte fand die Redaktion im Entscheid nicht. Wer eine Stellungnahme eingereicht hat, kann innert sechs Wochen vor Gericht gehen.",
+   "short": "Amsterdam: 15 Nächte in Helmersbuurt",
+   "desk": [
+    "Lex"
+   ],
+   "stat_text": "15 Nächte pro Kalenderjahr statt 30 darf eine Wohnung in der Helmersbuurt ab 1. Januar 2027 an Touristen vermietet werden (Gemeenteblad 600804, 24. Dezember)"
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "Regulierung · Wien",
+   "headline": "Das Register startet morgen, eine Adresse nennt die Stadt auch am Vortag nicht",
+   "text": "Die Aussendung vom 30. Dezember sagt nur, die Registrierung erfolge elektronisch. Auch zur Gebühr steht dort nichts. Neue Angebote brauchen die Nummer ab morgen. Bei der Frist für bestehende widersprechen sich die Quellen: Die Aussendung nennt den 31. März, das Gesetz «längstens 1. April». Der 31. März ist das frühere der beiden Daten.",
+   "sources": [
+    "Stadt Wien (OTS)",
+    "Wiener Landesgesetzblatt"
+   ],
+   "short": "Wien: Register startet ohne Adresse"
+  },
+  {
+   "kicker": "Märkte · Bali",
+   "headline": "Hotels in Karangasem zu 60 Prozent belegt, im Vorjahr waren es laut Verband 90 bis 100",
+   "text": "Das sagte der Vorsitzende des Hotelverbands PHRI im Osten der Insel am 30. Dezember. Es kämen 40 Prozent weniger Gäste aus dem Ausland. Als Gründe nennt er teure Flüge und den Stau an der Fähre von Java. Es ist die Angabe eines Verbands, keine amtliche Zahl.",
+   "sources": [
+    "Bali Tribune"
+   ],
+   "short": "Karangasem: Hotels zu 60 Prozent voll"
+  },
+  {
+   "kicker": "Bali · Erdbeben",
+   "headline": "Beben der Stärke 6,8 südlich von Java war heute auch auf Bali zu spüren",
+   "text": "Es ereignete sich um 10.16 Uhr Ortszeit, rund 178 Kilometer südöstlich von Trenggalek. Eine Tsunami-Gefahr besteht laut der Behörde BMKG nicht. Schäden waren bei Redaktionsschluss nicht gemeldet. Zum Flughafen fand die Redaktion keine Angaben.",
+   "sources": [
+    "ANTARA",
+    "CNN Indonesia"
+   ],
+   "short": "Beben der Stärke 6,8, auf Bali spürbar"
+  },
+  {
+   "kicker": "Booking.com · Schnittstelle",
+   "headline": "Benachrichtigungen mit einfachem Passwort enden nach dem 31. Mai",
+   "text": "Betroffen sind Software-Partner, die Meldungen von Booking.com an eigene Adressen schicken lassen und noch «basic authentication» nutzen. Als Ersatz empfiehlt das Portal signierte Nachrichten, geplant ab 11. Januar. Sie brauchen keinen eigenen Anmeldeserver. Heute enden ausserdem die alten Content-Endpunkte (hier am 29. Dezember).",
+   "sources": [
+    "Booking.com Developers"
+   ],
+   "short": "Booking.com: Passwort-Login endet"
+  },
+  {
+   "kicker": "PMS · Guesty",
+   "headline": "Guesty bucht Provision und Zahlungsgebühr von Booking.com bald als eigene Zeile",
+   "text": "Das gilt für Auszahlungen, bei denen Booking.com die Kosten schon abgezogen hat. Bestehende und künftige Buchungen rechnet Guesty neu. Ausserdem lässt sich ein Objekt künftig auf einem Kanal ausblenden und auf den anderen zeigen. Beides kommt in Etappen, ohne Datum.",
+   "sources": [
+    "Guesty"
+   ],
+   "short": "Guesty: Booking-Gebühren als Zeile"
+  },
+  {
+   "kicker": "KI · Haftung",
+   "headline": "Deutsches Gericht: Falsche Aussagen eines Chatbots muss sich die Firma zurechnen lassen",
+   "text": "Das Urteil des Oberlandesgerichts Hamm ist vom 12. Mai und fehlte hier. Ein Chatbot hatte Ärzten Facharzttitel zugeschrieben, die es nicht gibt. Die Revision zum Bundesgerichtshof war zugelassen; ob sie läuft, ist der Redaktion nicht bekannt. Um Vermietung ging es nicht, der Gedanke dürfte aber auch für Auskünfte an Gäste zählen.",
+   "sources": [
+    "Legal Tribune Online"
+   ],
+   "short": "Hamm: Firma haftet für Chatbot"
+  },
+  {
+   "kicker": "Betrieb · Reinigung",
+   "headline": "Breezeway verlangt auf Wunsch Videos statt Fotos",
+   "text": "Seit 21. Dezember können Verwalter in Aufgaben ein Video vorschreiben und ein Muster hinterlegen. Gäste können Sprachnachrichten über SMS und WhatsApp schicken. Eine automatische Prüfung der Videos beschreibt Breezeway nicht. Am 29. Dezember verglichen wir, wer Reinigungsfotos per KI prüft.",
+   "sources": [
+    "Breezeway"
+   ],
+   "short": "Breezeway: Videos statt Fotos"
+  },
+  {
+   "kicker": "Airbnb · Frühsignal",
+   "headline": "Die Stelle für den Hotelvertrieb im DACH-Raum ist verschwunden, die fünf anderen beobachteten sind noch offen",
+   "text": "Der «Market Manager DACH (Hotels)» (hier am 8. Dezember) fehlt in Airbnbs Stellenliste. Ob die Stelle besetzt oder gestrichen ist, ist nicht bekannt. Weiter gesucht werden unter anderem Leute für Berlin, Bali und die Betreuung der Software-Partner.",
+   "sources": [
+    "Airbnb Careers"
+   ],
+   "short": "Airbnb: Hotelstelle DACH verschwunden"
+  },
+  {
+   "kicker": "Korrektur · Unterschleissheim",
+   "headline": "Die Acht-Wochen-Grenze gilt seit 18. Dezember, nicht erst ab 2027",
+   "text": "So steht es in der Mitteilung der Stadt vom 23. Dezember. Diese Zeitung schrieb seit dem 22. Dezember nach einem Pressebericht «ab 2027». Die Satzung gilt fünf Jahre, Bussen reichen bis 500 000 Euro.",
+   "sources": [
+    "Stadt Unterschleissheim"
+   ],
+   "short": "Unterschleissheim: gilt schon"
+  }
+ ],
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.78,
+   "move": "↑",
+   "why": "Vorher 75. Ein Verordnungsentwurf der Provinz sieht drei Monate Frist für Geschäftsbauten ohne Bewilligung vor. Er ist nicht beschlossen und nennt in den Berichten weder Villen noch Plattformen.",
+   "moved": true
+  },
+  {
+   "name": "KI-Autopilot bei Lodgify oder Smoobu",
+   "p": 0.55,
+   "move": "→",
+   "moved": false,
+   "why": ""
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.7,
+   "move": "→",
+   "moved": false,
+   "why": ""
+  }
+ ],
+ "heard": [],
+ "letter": "Zum Jahresende dreimal dieselbe Beobachtung: Das Wichtige steht im Kleingedruckten. Bali redet über Hochhäuser und schreibt eine Frist für Bauten ohne Bewilligung in denselben Entwurf. Enso Connect wirbt mit 95 Prozent und nennt auf einer anderen Seite 52. Und Booking.com ändert den Ablauf einer Anfrage, was man vor allem merkt, wenn der Kalender plötzlich zu ist. Zwei Dinge muss ich richtigstellen oder nachholen: Unterschleissheims Regel gilt schon seit dem 18. Dezember, und der neue Anfrageweg bei Hostaway fehlte hier drei Wochen lang. Morgen ist Freitag und Neujahr, die Zeitung erscheint wie gewohnt; dann schaue ich nach, ob Wien sein Register geöffnet hat. Fragen habe ich heute keine neuen, die zum Widget ist noch offen. Guten Rutsch!",
+ "letter_questions": [],
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Griechenland und Portugal: Athen ist zu Silvester zu einem Drittel gebucht, Rom zur Hälfte, und Portugal verliert im November Gäste",
+  "deck": "Donnerstag gehört den EU-Märkten. Neu sind Portugals Novemberzahlen, der Jahresbericht des griechischen Instituts INSETE und ein eigener Abruf für drei Städte.",
+  "stat": {
+   "num": "+18 %",
+   "text": "mehr Einnahmen aus Airbnb-Buchungen in Griechenland 2025, bei nur 6 Prozent mehr Nächten: 3,9 statt 3,3 Milliarden Euro (INSETE, vorläufig, ohne Aufenthalte ab 28 Nächten)"
+  },
+  "paragraphs": [
+   "Griechenland, Rückblick auf 2025. Im Juli zählte INSETE 245 944 Kurzzeitunterkünfte mit 1,08 Millionen Betten auf vier Plattformen. Hotels haben laut Dimokratiki 902 328 Betten. Der Vergleich ist grob: Ob Unterkünfte, die auf mehreren Plattformen stehen, nur einmal zählen, sagt die gelesene Stelle nicht. Der Preis pro Airbnb-Nacht stieg von 204 auf 227 Euro. In Attika mit Athen wuchsen die Einnahmen um 32 Prozent. In der Athener Innenstadt ist die Neuregistrierung bis Ende 2027 gesperrt.",
+   "Portugal, November. Die Übernachtungen sanken um 3,2 Prozent auf 4,9 Millionen, der stärkste Rückgang seit April 2024. Briten minus 9,2 Prozent, Deutsche minus 5,8, Spanier plus 2,3. Der Zimmerpreis stieg um 1,6 Prozent auf 98,60 Euro, der Ertrag pro verfügbarem Zimmer sank um 2,7 Prozent auf 45,90 Euro. Die Algarve verlor 8,3 Prozent, Lissabon hielt sich (INE via ECO). Vermieter mit weniger als zehn Betten fehlen in dieser Statistik.",
+   "Buchungsstand, Modellwerte von AirROI vom 31. Dezember. Nacht auf den 1. Januar: Rom 49 Prozent, Lissabon 41, Athen 33. Vom 4. bis 14. Januar: Rom 16, Lissabon 14, Athen 10. Februar: Rom 12, Lissabon 9, Athen 6. In der Karwoche vom 22. bis 28. März sind in Rom 11 Prozent gebucht, zu 244 Euro im Schnitt; freie Nächte stehen bei 232. Ein Vorjahreswert fehlt."
+  ],
+  "outlook": "Einschätzung der Redaktion: Für Griechenland passen Rückblick und Vorschau nicht zusammen. 2025 stiegen die Einnahmen kräftig, für Januar bis März 2027 planen die Airlines 1,9 Prozent weniger Sitze, aus Deutschland 7,9 Prozent weniger (INSETE via Greek City Times). Athen selbst liegt leicht im Plus. Bleibt es dabei, dürfte der Winter vor allem in Thessaloniki und Chania schwächer werden; dort fallen 24 und 41,5 Prozent der Sitze weg. Für Portugal ist ein schwacher November noch kein Trend, von Januar bis November liegen die Übernachtungen 1,4 Prozent im Plus. Wenn die Briten weiter ausbleiben, trifft das zuerst die Algarve und Madeira. In Funchal verdoppelt sich ab morgen zudem die Kurtaxe auf 4 Euro. Bei gebuchten Osternächten über dem Preis der freien könnten sich in Rom die teureren Objekte zuerst verkauft haben; ein Zeichen für Knappheit ist das bei 11 Prozent noch nicht.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "31. Dezember · Portugal · Frist",
+    "headline": "Heute enden die befristeten Registrierungsstopps für Alojamento Local; Frist für eigene Regeln der Gemeinden",
+    "text": "Eine Verlängerung fand die Redaktion nicht. Ob ab morgen neu registriert werden kann, entscheidet das Reglement der Gemeinde; hier am 30. Dezember.",
+    "sources": [
+     "Diário da República",
+     "Executive Digest"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Booking.com · beschlossen",
+    "headline": "Alte Content-API-Endpunkte werden abgeschaltet",
+    "text": "Das ist heute. Das Reviews-iFrame folgt am 15. Februar, Messaging-Endpunkte am 31. März.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "31. Dezember · Hürth · Frist laut Presse",
+    "headline": "Betriebe, auch Ferienwohnungen, müssen für die neue Beherbergungssteuer registriert sein",
+    "text": "Die Satzung nennt kein Datum, die Pflicht entsteht «unmittelbar nach Erlass». Höchstens 21 Nächte werden besteuert.",
+    "sources": [
+     "Stadt Hürth",
+     "Rheinische Anzeigenblätter"
+    ]
+   },
+   {
+    "kicker": "in Kraft · Athen, Thessaloniki",
+    "headline": "Die Sperre für neue Registrierungen gilt bis 31. Dezember 2027",
+    "text": "Hier am 29. Dezember.",
+    "sources": [
+     "Greek City Times"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Nordrhein-Westfalen · beschlossen",
+    "headline": "Genehmigungsfreie Kurzzeitvermietung sinkt auf 56 Nächte",
+    "text": "Nur in Gemeinden mit eigener Satzung; hier am 24. Dezember.",
+    "sources": [
+     "Landtag NRW"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit 18. Dezember · Unterschleissheim · Korrektur",
+    "headline": "Genehmigung nötig ab acht Wochen Ferienvermietung im Jahr",
+    "text": "Siehe Kurz notiert.",
+    "sources": [
+     "Stadt Unterschleissheim"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Moos (Bodensee) · beschlossen",
+    "headline": "Genehmigung nötig für mehr als zehn Wochen Ferienvermietung im Jahr",
+    "text": "Hier am 24. Dezember.",
+    "sources": [
+     "Gemeinde Moos"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Slowenien · in Kraft tretend",
+    "headline": "Tageslimits für Kurzzeitvermietung in 14 Gemeinden",
+    "text": "Die erneuerte Anwendung des Registers soll laut Wirtschaftsministerium voraussichtlich im Februar kommen, einen Monat nach den Limits.",
+    "sources": [
+     "Večer",
+     "Bloomberg Adria"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Wien, Hamburg, Finnland · beschlossen",
+    "headline": "Registrierungsnummer im Inserat (Wien), Acht-Wochen-Grenze (Hamburg), 90-Tage-Schwelle (Finnland)",
+    "text": "In Wien brauchen neue Angebote die Nummer sofort. Zur Frist für bestehende siehe Kurz notiert.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "Nordisk Post"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Amsterdam · beschlossen · neu",
+    "headline": "Helmersbuurt: höchstens 15 statt 30 Nächte im Jahr",
+    "text": "Siehe Seite 5.",
+    "sources": [
+     "Gemeenteblad"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Brüssel · beschlossen",
+    "headline": "Keine Städtebau-Bescheinigung mehr für die Vermietung im eigenen Hauptwohnsitz",
+    "text": "Eine Lockerung; die Registrierung bleibt Pflicht.",
+    "sources": [
+     "Region Brüssel"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bilbao · beschlossen",
+    "headline": "Übernachtungssteuer: 6,50 Euro für Ferienwohnungen, 3,50 Euro für Touristenapartments",
+    "text": "Höchstens sechs Nächte.",
+    "sources": [
+     "Deia"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Regensburg, Bielefeld · beschlossen",
+    "headline": "Registrierungsnummer (Regensburg), Registrierungsverfahren (Bielefeld)",
+    "text": "Das Online-Verfahren in Regensburg kommt voraussichtlich im März.",
+    "sources": [
+     "Stadt Regensburg",
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Italien · beschlossen",
+    "headline": "Haushalt 2027: zwei Prozent der Kurtaxe für den, der sie abführt; höhere Obergrenzen bleiben",
+    "text": "Hier am 30. Dezember.",
+    "sources": [
+     "Il Sole 24 Ore",
+     "Milano Finanza"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Malta · Entwurf laut Behörde",
+    "headline": "Abgabe von 10 Euro pro Nacht in Kurzzeitvermietungen",
+    "text": "Eine Verabschiedung des Gesetzes fand die Redaktion bis 30. Dezember nicht belegt; die Behörde kündigt die Abgabe trotzdem an.",
+    "sources": [
+     "Malta Tourism Authority"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Deutschland, Österreich, Schweiz, Niederlande · beschlossen",
+    "headline": "Neue oder höhere Abgaben pro Nacht, auch für Ferienwohnungen",
+    "text": "Schwäbisch Gmünd 3 Euro, Stein (AR) 1,50 Franken, Tujetsch und Disentis Gästetaxe plus 30 Prozent. Dazu Göttingen und Brandenburg an der Havel 5 Prozent, Titisee-Neustadt bis 4 Euro, Stadt Salzburg 3,50 Euro, Baiersbronn 3,50 Euro (2027), Esslingen, Duisburg, Bielefeld und Neuss 3 Euro, Hürth 2,50 Euro, Weingarten 2 Euro (Anmeldung bis 15. Januar), Kevelaer und Messstetten 2 Euro, Stendal 1,50 Euro, Niederösterreich höhere Taxe, Willisau 3 Franken, Ettiswil mit Meldepflicht für Online-Anbieter, Amsterdam 16 Prozent.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Funchal (Madeira) · beschlossen · neu",
+    "headline": "Kurtaxe verdoppelt sich auf 4 Euro pro Nacht, auch für Alojamento Local",
+    "text": "Höchstens sieben Nächte, Kinder bis 12 Jahre sind befreit.",
+    "sources": [
+     "Portugal Resident"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Kärnten, Kroatien, Lofoten, Kopenhagen · beschlossen",
+    "headline": "Zweitwohnungsabgabe (Kärnten), höhere Bettensteuer (Kroatien), Abgabe von drei Prozent (Lofoten), Taskforce (Kopenhagen)",
+    "text": "In Kroatien müssen Gemeinden ihre Sätze bis 1. März anpassen.",
+    "sources": [
+     "news.at",
+     "Narodne novine",
+     "web.de",
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Bali · beschlossen",
+    "headline": "Neue Mindestlöhne",
+    "text": "Badung 4 900 000 Rupiah im Monat, Denpasar 4 787 251, Tabanan 4 589 011,78.",
+    "sources": [
+     "CNBC Indonesia",
+     "Bisnis Bali"
+    ]
+   },
+   {
+    "kicker": "2027 · Bali · angekündigt · neu",
+    "headline": "Verordnungsentwurf zur Raumnutzung: drei Monate für Bauten ohne Bewilligung",
+    "text": "Ein Datum fehlt. Zugleich will die Provinz das Verbot, Reisfelder umzunutzen, ab 2027 streng anwenden; siehe Seite 2.",
+    "sources": [
+     "ANTARA",
+     "NusaBali"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Indonesien · beschlossen",
+    "headline": "Ende der pauschalen Steuer von 0,5 Prozent auf den Umsatz für Firmen (CV, gewöhnliche PT), deren Übergangszeit 2026 abläuft",
+    "text": "Sie versteuern dann nach Buchführung. Die Regel gilt für alle Branchen, nicht eigens für Vermieter.",
+    "sources": [
+     "Radar Bojonegoro"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Slowakei · verschoben",
+    "headline": "Register für Kurzzeitvermietung öffnet",
+    "text": "Grund war eine Abschaltung beim Katasteramt. Auf der heute gelesenen Startseite steht der 4. Januar nicht mehr, nur die Pflicht ab 1. Januar. Bestehende Gastgeber haben bis 28. Februar Zeit.",
+    "sources": [
+     "rpku.sk"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Stadt Zürich · Frist",
+    "headline": "Stadtrat legt den Gegenvorschlag zur Airbnb-Initiative (90 Nächte) vor",
+    "text": "Bis 30. Dezember nichts Veröffentlichtes gefunden; die Seite mit den Medienmitteilungen war nicht lesbar.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "6. Januar · Indonesien · angekündigt",
+    "headline": "Visa-Anträge werden wieder bearbeitet",
+    "text": "Vom 1. bis 5. Januar ruht die Bearbeitung, das Visum bei der Einreise läuft weiter. Das meldet eine Beratungsfirma, nicht die Behörde.",
+    "sources": [
+     "LMI Consultancy"
+    ]
+   },
+   {
+    "kicker": "7. Januar · Polen · beschlossen",
+    "headline": "Register CWTON und ID-Nummer in jedem Inserat",
+    "text": "Für schon eingetragene Unterkünfte gilt die Pflicht erst nach der Übertragung ins neue Register (hier am 28. Dezember). Danach: etwa 7. April Übertragung der alten Einträge, etwa 7. Mai Anpassung der Einträge.",
+    "sources": [
+     "Sejm"
+    ]
+   },
+   {
+    "kicker": "11. Januar · Booking.com · geplant · neu",
+    "headline": "Signierte Benachrichtigungen für Software-Partner",
+    "text": "Die alte Anmeldung mit Passwort endet nach dem 31. Mai; siehe Kurz notiert.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "Januar · Bern · beschlossen",
+    "headline": "Lex Airbnb für die Altstadt frühestens in Kraft",
+    "text": "Weiterhin ohne festes Datum.",
+    "sources": [
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "Januar · Spanien · erwartet",
+    "headline": "Abstimmung über eine Regierung von Alberto Núñez Feijóo",
+    "text": "Danach entscheidet sich, ob die Mehrwertsteuer auf Ferienwohnungen bleibt; hier am 28. Dezember.",
+    "sources": [
+     "Qué!"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Sitzung",
+    "headline": "Wettbewerbskommission berät Zusagen von Booking.com",
+    "text": "Unter anderem zur Preisparität.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20. Januar · München, Luzern · beschlossen und Frist",
+    "headline": "Registrierungspflicht in München startet; Sammelfrist der SP-Initiative gegen Business-Apartments in Luzern",
+    "text": "Für München ist noch keine Portaladresse bekannt (Stand Infoblatt Juli). In Luzern sind 800 Unterschriften nötig.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "25. Januar · Glasgow · beschlossen",
+    "headline": "Übernachtungsabgabe von 5 Prozent",
+    "text": "Unverändert.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "frühestens 29. Januar · Deutschland · vom Bundestag beschlossen",
+    "headline": "Bundesrat berät das Mietrecht: Kurzzeitmiete höchstens sechs Monate, Möblierungszuschlag offengelegt",
+    "text": "Das Datum nennt nur ein Bericht.",
+    "sources": [
+     "Börse Express"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU · Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Auch Verwalter ausserhalb der EU mit Objekten in der EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "31. Januar · Esslingen · Frist",
+    "headline": "Bestehende Betriebe müssen sich für die Beherbergungssteuer anmelden",
+    "text": "Die Steuer von 3 Euro gilt ab 1. Januar, auch für Ferienwohnungen.",
+    "sources": [
+     "Stadt Esslingen"
+    ]
+   },
+   {
+    "kicker": "1. Februar · Booking.com · angekündigt von Guesty · neu",
+    "headline": "Berechtigte Guesty-Inserate wechseln auf den neuen Anfrageweg",
+    "text": "Siehe Seite 1.",
+    "sources": [
+     "Guesty"
+    ]
+   },
+   {
+    "kicker": "1. und 2. Februar · Spanien, Irland · Frist",
+    "headline": "Erste Mehrwertsteuer-Erklärung für Ferienvermietung (Spanien); Registrierung bis 1. Februar, Nummer im Inserat ab 2. Februar (Irland)",
+    "text": "Irland: Registrierung und Nummer sind zwei getrennte Schritte an zwei Tagen.",
+    "sources": [
+     "Sur in English",
+     "enterprise.gov.ie"
+    ]
+   },
+   {
+    "kicker": "Februar · Vrbo · beschlossen",
+    "headline": "Aufenthaltsstandards: Check-in bis 16 Uhr, kein WLAN-Zuschlag, weniger Abreise-Pflichten",
+    "text": "Den genauen Tag nennt Vrbo nicht.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "23. Februar und 15. März · Browser, weltweit · angekündigt",
+    "headline": "Windows streicht P-256-Wurzelzertifikate, Chrome misstraut ab März allen P-256-Ausstellern",
+    "text": "Relevant für Buchungsseiten; hier am 22. Dezember.",
+    "sources": [
+     "Google",
+     "ChillSSL"
+    ]
+   },
+   {
+    "kicker": "1. März und 1. April · Einsiedeln, Matten · Termin laut Suchtreffer und beschlossen",
+    "headline": "Höhere Kurtaxen",
+    "text": "Einsiedeln 4,90 statt 2,60 Franken; das Ergebnis der Abstimmung vom 29. November ist nicht aus erster Hand belegt. Matten bei Interlaken 2,50 statt 2,20 Franken ab 1. April.",
+    "sources": [
+     "Bezirk Einsiedeln",
+     "Gemeinde Matten"
+    ]
+   },
+   {
+    "kicker": "1. März · St. Gallen · Vernehmlassung",
+    "headline": "Ende der Vernehmlassung zur Abschaffung des Eigenmietwerts",
+    "text": "Steuer auf Zweitliegenschaften nur in sechs Gemeinden.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "März · Tirol, Venedig, Bund · beschlossen und vorgeschlagen",
+    "headline": "Registrierungspflicht in Tirol, Höchst-Kurtaxe 9,50 Euro in Venedig, Tourismusstrategie des Bundesrats",
+    "text": "Das Land Tirol bestätigte den März am 30. Dezember. Im Landesgesetzblatt ist das Gesetz weiterhin nicht zu finden.",
+    "sources": [
+     "Salzburger Nachrichten (APA)",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "1. Quartal · Frankreich · geplant",
+    "headline": "Nationales Register für Ferienwohnungen soll öffnen",
+    "text": "Der Start wurde auf 2027 verschoben; das schreibt eine Kanzlei mit Verweis auf die Wirtschaftsbehörde DGE.",
+    "sources": [
+     "Kohen Avocats"
+    ]
+   },
+   {
+    "kicker": "bis März · Airbnb · läuft",
+    "headline": "Erste Prüfung aller Inserate auf die neuen Hausregeln",
+    "text": "Die Regeln gelten seit 20. November. Wer eine Aufforderung erhält, hat mindestens 20 Tage zum Anpassen oder für einen Einspruch.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "8. bis 15. März · Bali · Feiertage",
+    "headline": "Nyepi am 8. März, Idulfitri am 10. und 11. März",
+    "text": "Zwei Feste in einer Woche, das betrifft Anreisen und Personalplanung.",
+    "sources": [
+     "Setneg"
+    ]
+   },
+   {
+    "kicker": "9. März · Airbnb · Stichtag",
+    "headline": "Verbleibende Software-Nutzer wechseln auf die einheitliche Gebühr von 15,5 Prozent",
+    "text": "Hier am 23. Dezember.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "23. März · England · beschlossen",
+    "headline": "Register für Kurzzeitvermietung startet",
+    "text": "Gebühr und Frist für bestehende Unterkünfte sind noch nicht bekannt.",
+    "sources": [
+     "Hansard"
+    ]
+   },
+   {
+    "kicker": "31. März · Budapest · verlängert",
+    "headline": "Moratorium für neue Kurzzeitunterkünfte gilt drei Monate länger",
+    "text": "Laut Világgazdaság am 23. Dezember verkündet. Economx nannte die Verlängerung am 25. Dezember noch einen Entwurf; das Amtsblatt selbst hat die Redaktion nicht gelesen.",
+    "sources": [
+     "Világgazdaság",
+     "Economx"
+    ]
+   },
+   {
+    "kicker": "1. Mai · Kroatien · beschlossen, nach dem Fenster",
+    "headline": "Registrierungsnummer wird Pflicht",
+    "text": "Hier am 21. Dezember.",
+    "sources": [
+     "HRT"
+    ]
+   },
+   {
+    "kicker": "Juni 2027 · Indonesien · geplant, nach dem Fenster",
+    "headline": "Portale prüfen Lizenzen per Schnittstelle",
+    "text": "Hier am 29. Dezember.",
+    "sources": [
+     "Klik Sumut"
+    ]
+   }
+  ],
+  "sources": [
+   "INSETE",
+   "Dimokratiki",
+   "INE via ECO",
+   "Observador",
+   "AirROI",
+   "Greek City Times"
+  ]
+ },
+ "links": [
+  {
+   "url": "https://developers.booking.com/connectivity/docs/request-to-book/rtb-2.0/overview",
+   "title": "Booking.com Developers: Anfragebuchung 2.0, Überblick"
+  },
+  {
+   "url": "https://developers.booking.com/connectivity/docs/request-to-book/rtb-2.0/eligibility",
+   "title": "Booking.com Developers: Wer berechtigt ist"
+  },
+  {
+   "url": "https://developers.booking.com/connectivity/docs/request-to-book/rtb-2.0/availability-management",
+   "title": "Booking.com Developers: Kalender sperren und freigeben"
+  },
+  {
+   "url": "https://www.guesty.com/product-releases/",
+   "title": "Guesty: Neuerungen und Ankündigungen"
+  },
+  {
+   "url": "https://support.hostaway.com/hc/en-us/articles/19131426972571-Booking-com-Request-to-Book",
+   "title": "Hostaway: Anfragen von Booking.com"
+  },
+  {
+   "url": "https://help.hospitable.com/en/articles/9029329-requests-to-book-on-booking-com",
+   "title": "Hospitable: Anfragen von Booking.com"
+  },
+  {
+   "url": "https://www.ownerrez.com/support/articles/channel-management-api-integrations-bookingcom-common-issues-questions",
+   "title": "OwnerRez: Häufige Fragen zu Booking.com"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/422822/bali-buka-peluang-tinggi-bangunan-bisa-capai-45-meter-di-kek-kura-kura",
+   "title": "ANTARA: Verordnungsentwurf auf Bali"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/240384/bangunan-tinggi-45-meter-berpeluang-di-3-kawasan-khusus",
+   "title": "NusaBali: Drei Sonderzonen, drei Monate Toleranz"
+  },
+  {
+   "url": "https://majalahfakta.id/susun-draf-44-pasal-tata-ruang-bali-guru-besar-unud-tolak-pemutihan-otomatis-bangunan-liar/",
+   "title": "Majalah Fakta: Keine automatische Legalisierung"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/240381/15590-hektare-sawah-di-bali-beralih-fungsi",
+   "title": "NusaBali: 15 590 Hektar umgenutzt"
+  },
+  {
+   "url": "https://www.nusabali.com/berita/240369/pemkot-bidik-wajib-pajak-hotel-dan-restoran-tersembunyi",
+   "title": "NusaBali: Denpasar sucht Steuerpflichtige"
+  },
+  {
+   "url": "https://ensoconnect.com/resources/suiteop-vs-enso-connect-for-vacation-rentals-and-boutique-hotels",
+   "title": "Enso Connect: Vergleich mit SuiteOp (52 Prozent)"
+  },
+  {
+   "url": "https://ensoconnect.com/resources/ai-agents-for-vacation-rentals",
+   "title": "Enso Connect: KI-Agenten (bis 95 Prozent)"
+  },
+  {
+   "url": "https://www.hostbuddy.ai/",
+   "title": "HostBuddy AI"
+  },
+  {
+   "url": "https://www.conduit.ai/blog/best-ai-guest-messaging-software-short-term-rentals",
+   "title": "Conduit: Vergleich der Anbieter"
+  },
+  {
+   "url": "https://www.akia.com/",
+   "title": "Akia"
+  },
+  {
+   "url": "https://www.hostaway.com/blog/24-7-guest-communication-scheduled-messages/",
+   "title": "Hostaway: Nachrichten rund um die Uhr"
+  },
+  {
+   "url": "https://www.hostfully.com/assist/",
+   "title": "Hostfully Assist"
+  },
+  {
+   "url": "https://www.travolution.com/news/travel-sectors/accommodation/hospitable-reveals-str-hosts-turn-to-ai-for-guest-messaging-45-more-this-year/",
+   "title": "Travolution: Hospitable über KI-Vorschläge"
+  },
+  {
+   "url": "https://help.hosthub.com/en/article/ai-co-host-p2vf11/",
+   "title": "Hosthub: AI Co Host"
+  },
+  {
+   "url": "https://www.airbnb.com/help/article/4168",
+   "title": "Airbnb: Angemessene Hausregeln"
+  },
+  {
+   "url": "https://www.airbnb.com/resources/hosting-homes/a/important-changes-to-house-rules-21",
+   "title": "Airbnb: Änderungen bei den Hausregeln"
+  },
+  {
+   "url": "https://support.hostaway.com/hc/en-us/articles/360039550853-Airbnb-Update-Listing-Content",
+   "title": "Hostaway: Inhalte zu Airbnb übertragen"
+  },
+  {
+   "url": "https://www.ownerrez.com/support/articles/airbnb-house-rules",
+   "title": "OwnerRez: Airbnb-Hausregeln"
+  },
+  {
+   "url": "https://www.ownerrez.com/support/articles/email-blast-2026-10-28-airbnb-policy-changes-coming-soon",
+   "title": "OwnerRez: Kundenmail vom 28. Oktober"
+  },
+  {
+   "url": "https://help.hostfully.com/en/articles/4573136-set-airbnb-check-in-method-check-in-instructions-and-check-out-instructions",
+   "title": "Hostfully: Check-out-Anweisungen"
+  },
+  {
+   "url": "https://www.thehostreport.com/articles/airbnb-top-rated-guest-discount-house-rules-pms-perk-api",
+   "title": "The Host Report: Aufschub für PMS-Nutzer"
+  },
+  {
+   "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-600804.pdf",
+   "title": "Gemeente Amsterdam: Entscheid zur Helmersbuurt"
+  },
+  {
+   "url": "https://www.ots.at/presseaussendung/OTS_20261230_OTS0017/ludwighanel-torsch-neues-register-fuer-kurzzeitvermietungen-in-wien-startet-mit-1-jaenner-2027",
+   "title": "Stadt Wien: Register startet"
+  },
+  {
+   "url": "https://www.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_WI_20261109_40/LGBLA_WI_20261109_40.pdf",
+   "title": "Wiener Landesgesetzblatt 40/2026"
+  },
+  {
+   "url": "https://balitribune.co.id/content/kunjungan-wisatawan-turun-drastis-okupansi-hotel-di-karangasem-merosot-40-persen",
+   "title": "Bali Tribune: Hotels in Karangasem"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/422873/gempa-magnitudo-68-di-trenggalek-jatim-terasa-di-bali-kamis-pagi",
+   "title": "ANTARA: Erdbeben"
+  },
+  {
+   "url": "https://www.cnnindonesia.com/nasional/20261231093957-20-1444732/gempa-m-68-trenggalek-bergetar-kuat-hingga-bali",
+   "title": "CNN Indonesia: Erdbeben"
+  },
+  {
+   "url": "https://developers.booking.com/connectivity/docs/notification-service/authentication",
+   "title": "Booking.com Developers: Anmeldung für Benachrichtigungen"
+  },
+  {
+   "url": "https://www.lto.de/recht/nachrichten/n/olg-hamm-aerzte-haften-chatbot-falsche-facharztbezeichnung-ki-uwg",
+   "title": "Legal Tribune Online: OLG Hamm zum Chatbot"
+  },
+  {
+   "url": "https://help.breezeway.io/en/articles/18778631-release-notes-december-2026",
+   "title": "Breezeway: Neuerungen im Dezember"
+  },
+  {
+   "url": "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs",
+   "title": "Airbnb: Offene Stellen"
+  },
+  {
+   "url": "https://www.unterschleissheim.de/pressemitteilungen/pressemeldung/satzung-ueber-das-verbot-der-zweckentfremdung-von-wohnraum-kurzinformation",
+   "title": "Stadt Unterschleissheim: Satzung"
+  },
+  {
+   "url": "https://www.unterschleissheim.de/Bilder_Dokumente/Satzungen-Verordnungen/Bauen_Planen_Wohnen_Umwelt_Klima/Zweckentfremdungssatzung.pdf",
+   "title": "Stadt Unterschleissheim: Text der Satzung"
+  },
+  {
+   "url": "https://insete.gr/wp-content/uploads/2026/12/26-12_Greece.pdf",
+   "title": "INSETE: Jahresbericht 2025"
+  },
+  {
+   "url": "https://www.dimokratiki.gr/30-12-2026/vrachychronies-misthosis-me-176-000-perissoteres-klines-apo-ta-ellinika-xenodochia/",
+   "title": "Dimokratiki: Betten im Vergleich"
+  },
+  {
+   "url": "https://eco.sapo.pt/2026/12/30/dormidas-registam-em-novembro-a-maior-queda-desde-abril-de-2024/",
+   "title": "ECO: Portugals November"
+  },
+  {
+   "url": "https://observador.pt/2026/12/30/hospedes-em-alojamento-turistico-sobem-17-ate-novembro-para-3105-milhoes/",
+   "title": "Observador: Portugal bis November"
+  },
+  {
+   "url": "https://greekcitytimes.com/2026/12/24/airlines-schedule-fewer-seats-to-greece-early-2027/",
+   "title": "Greek City Times: Weniger Flugsitze"
+  },
+  {
+   "url": "https://www.portugalresident.com/funchal-doubles-tourist-tax-to-e4-per-night-from-january/",
+   "title": "Portugal Resident: Kurtaxe in Funchal"
+  },
+  {
+   "url": "https://si.bloombergadria.com/politika/splosno/120056/sobodajalci-pozor-s-1-januarjem-omejitve-oddajanja-v-14-obcinah/news",
+   "title": "Bloomberg Adria: Slowenien"
+  },
+  {
+   "url": "https://www.sn.at/wirtschaft/oesterreich/wien-und-tirol-setzen-register-zu-kurzzeitvermietungen-um-art-691795",
+   "title": "Salzburger Nachrichten: Wien und Tirol"
+  },
+  {
+   "url": "https://www.economx.hu/ingatlan/2026/12/25/budapesten-folytatodik-az-amokfutas-kivegzik-az-egesz-iparagat-vagy-elni-hagyjak-az-airbnb-t/",
+   "title": "Economx: Budapest"
+  }
+ ],
+ "cover_date": "Donnerstag, 31. Dezember 2026",
+ "lang": "de"
+}
