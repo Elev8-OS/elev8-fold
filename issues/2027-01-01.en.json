@@ -1,0 +1,633 @@
+{
+ "stories": [
+  {
+   "kicker": "PMS · AI access",
+   "headline": "Hostaway opens its PMS to Claude and ChatGPT, read-only but door codes included: how six providers handle it",
+   "deck": "Three of the six only let the assistant look, three also let it act. At Hospitable, messages to guests can go out without further approval, according to its own page.",
+   "stat": {
+    "num": "3 of 6",
+    "text": "PMS with official AI access also allow changes: Hospitable, OwnerRez and Uplisting. Hostaway, Lodgify and Guesty allow reading only (the providers’ own pages, accessed on 1 January)"
+   },
+   "paragraphs": [
+    "What is new. In a help page dated 17 December, Hostaway describes how customers connect their account to Claude or ChatGPT. The assistant answers questions on occupancy, tasks, reviews and revenue. It cannot change, cancel or send anything. According to the page, Hostaway is «coming soon» to the directories of the two assistants; the editors have not checked whether the listing is now live.",
+    "What it sees. The same as the logged-in user: guest contacts, messages, financial reports, owner statements and «Listings and their details, including door codes and Wi-Fi name and password». Hostaway warns against storing card or ID data in messages and notes.",
+    "Read only: Lodgify on all plans, with a paid subscription to Claude or ChatGPT. Guesty as an early beta, of which it says: «Do not rely on it for any production use»; API credentials are required.",
+    "Acting too: at OwnerRez, «View and make changes» is preselected, and the assistant may then change data and write to guests. Only account owners and administrators with full rights may connect, and OwnerRez advises approving changes one by one. Uplisting lets users choose permissions individually. Of some of its tools, Hospitable writes that messages are «delivered immediately with no extra approval step». Whether Claude or ChatGPT ask first depends on their own settings. At Smoobu, Hostfully, Beds24 and Avantio the editors found no official access."
+   ],
+   "from_memory": "On 30 November it was reported here that Hospitable has its own MCP server, by its own account the first PMS for short-term rentals to do so. Today Hospitable still writes that in October there was no official one from Hostaway.",
+   "my_read": "Access for outside assistants is becoming an expected feature of a PMS. The difference lies in the permissions. Read-only sounds harmless, but with a PMS it is not entirely so: a door code in a chat history is still a door code, and the PMS does not control who sees that history later. With writing, the risk is a different one, a wrong message to the guest or a wrong price. OwnerRez shows how reading and writing can be separated: with a switch in the PMS that applies even if the assistant is set more generously. It does not help against codes in the chat. For Elev8 this raises two product questions: do door codes and Wi-Fi passwords belong in the standard access at all, and what is preselected? One can object that the assistant only sees what the user sees anyway, and that Hostaway names the door codes at the point of connecting. None of the providers says on the pages read how many managers use such access.",
+   "sources": [
+    "Hostaway",
+    "Lodgify",
+    "Guesty",
+    "OwnerRez",
+    "Uplisting",
+    "Hospitable"
+   ]
+  },
+  {
+   "kicker": "Regulation · Poland",
+   "headline": "Poland: from today private landlords, too, must collect the spa tax themselves and are liable if they forget",
+   "deck": "Until now, municipalities could appoint someone to collect it. Now every accommodation provider is responsible by law, in all municipalities with such a charge.",
+   "stat": {
+    "num": "15 February",
+    "text": "2027: by then landlords must report and transfer the charge for January, and after that every month by the 15th (Journal of Laws 2026, item 1354; Infor, 30 December)"
+   },
+   "paragraphs": [
+    "Who is affected. Hotels, guesthouses, campsites and flats let by the night, including by private individuals without a business (Infor). No contract with the municipality is needed. The duty applies only where the municipal council has introduced the charge. The old resolutions on it have lapsed, and municipalities must pass new ones.",
+    "What it costs. At most 5 zloty per person per night, 5.50 in protected areas around spa towns and 6.86 in the spa town itself. Gdynia charges 5 zloty, Powidz 2.50. Anyone staying more than 29 nights in a row pays nothing. The purpose of the trip no longer matters, business travellers pay too.",
+    "What the landlord must do. Calculate, collect and receipt the charge. Keep a register for each property, with the guest’s name and address, rate or reason for exemption, nights and amount. The return goes to the municipality electronically, until the end of 2029 also on paper. Those who pay on time keep 10 percent, in Augustów and Powidz 20.",
+    "What applies to mistakes. According to Infor, landlords are liable with all their assets even for charges they did not collect, unless the guest is at fault. For stays over New Year, the old rules apply until 31 December and the new ones from today. The editors have not checked whether Airbnb or Booking.com take over the collection."
+   ],
+   "from_memory": "On 1 December it was only reported here that Poland would probably cap the municipal charge at 5 zloty. The number requirement for listings is a different law and starts on 7 January (here on 28 December).",
+   "my_read": "The sum is small, the work is not. In a flat with two guests and 15 occupied nights, 5 zloty comes to 150 zloty a month, of which the landlord keeps 15. That takes the address of every guest, which a booking from a portal does not necessarily include. A PMS can handle this well: nights, persons and property are already there; what is missing is the rate, reason for exemption, receipt and monthly return. The catch is the rates. Every municipality passes a new resolution, and anyone still collecting the old rate today could be wrong. Together with the number requirement, landlords in Poland get two new tasks in one week. For Elev8 this counts as soon as customers let there; the model of making the landlord liable could also find favour elsewhere.",
+   "sources": [
+    "Dziennik Ustaw",
+    "Infor",
+    "CEO Magazyn"
+   ]
+  },
+  {
+   "kicker": "Platforms · France",
+   "headline": "France: platforms are to deduct social contributions from payouts from today, Airbnb only starts on 1 July",
+   "deck": "The duty concerns hosts registered as micro-entrepreneurs. On the page read, Booking.com gives 1 January as the start, while Airbnb cites a postponement by the authority.",
+   "stat": {
+    "num": "1 July",
+    "text": "2027: «URSSAF has delayed the start of withholding until July 1, 2027» (Airbnb help, accessed on 1 January)"
+   },
+   "paragraphs": [
+    "What applies. Platforms must calculate the social contributions of these small businesses, deduct them from the payout and transfer them to the Urssaf fund. The basis is the social security law for 2024. The government site Service Public gives 1 January 2027. A decree of 18 December sets out the details (TPE Actu).",
+    "Who starts when. Airbnb says 1 July, as do the freelancer platform Malt and the ride service Uber, according to TPE Actu. Booking.com writes that it applies the rate to payments via «Payments by Booking.com», «starting on January 1, 2027». That page is dated August, so a later postponement is possible. The editors found nothing on Vrbo and its French portal Abritel.",
+    "What hosts must provide. Airbnb asks, among other things, for the SIREN business number, date of birth and place of birth. At Booking.com, partners choose an activity in the extranet for each property, for example guest rooms, or «Not in scope». Urssaf sets the rate.",
+    "What does not change. The contributions do not go up, they are only collected earlier. Anyone not registered as a micro-entrepreneur is not affected. Hosts must still declare directly paid bookings themselves, and, as long as a platform does not deduct, its income too."
+   ],
+   "from_memory": "On 17 December it was reported here that an appeal court had raised the fine against Booking.com for visitor’s tax not passed on in Oléron to 900,000 euros. There too, the point was that the state collects through the platform.",
+   "my_read": "For bookkeeping, the staggered introduction is more awkward than the deduction itself. If a host has two channels, less may arrive in the account from one than from the other at the same booking price, and from July that changes again. A PMS that reconciles payouts with bookings should show the deduction as a separate item; otherwise it looks like a higher commission. For managers who receive payouts into their own account, the question is who counts as the contracting party: at Booking.com it is the person or company that signed the contract; Urssaf checks them. Only customers with properties in France are affected.",
+   "sources": [
+    "Airbnb",
+    "Booking.com",
+    "Service Public",
+    "TPE Actu"
+   ]
+  },
+  {
+   "kicker": "Switzerland · Visitor’s taxes",
+   "headline": "Zweisimmen raises the visitor’s tax for holiday flats: three rooms now cost 783 instead of 450 francs a year",
+   "deck": "The new regulations apply from today. Each further room costs as much as the first, and the flat rate is no longer the general rule.",
+   "stat": {
+    "num": "+74%",
+    "text": "for a holiday flat with three rooms: 3 × 261 francs instead of 250 + 2 × 100 (own calculation based on the 2027 ordinance and the 2020 tariff, counting rooms the same way)"
+   },
+   "paragraphs": [
+    "The figures. The annual flat rate is now 261 francs for the first and for each further room. Until now it was 250 and 100. A one-room flat thus pays 4 percent more, one with two rooms 49 percent. Living rooms, bedrooms and studies count as rooms, kitchen and bathroom do not.",
+    "Per night. Those who settle night by night pay 5.80 francs per person, the same in hotels and holiday flats. For hotels it was 3.70 until now. Children under 12 pay nothing, those aged 12 to 15 half.",
+    "What changes in the system. Until now, owners and long-term tenants were charged the flat rate ‘grundsätzlich’ (as a rule). Now they ‘kann’ (may) be charged it. Everyone else settles according to actual overnight stays and keeps exact records of them. Those who pay a flat rate need not report their guests. For the guest card with free public transport, the details of every guest aged 6 or over are still needed.",
+    "What is open. The regulations do not say when the municipality grants the flat rate, for instance in commercial letting. Gstaad Saanenland Tourismus handles assessment and collection. The editors found no media reports; everything comes from the municipality’s regulations. No referendum was called."
+   ],
+   "from_memory": "On 7 December it was reported here that in the Willisau region, too, the annual flat rate for second homes now depends on the number of rooms. From today Ettiswil bans it altogether for flats let on 90 or more days (here on 29 December).",
+   "my_read": "Arithmetically, 783 francs equals 135 adult overnight stays at 5.80 francs, or 34 nights a year for a party of four. Above that, the flat rate brings the municipality less than night-by-night settlement. For landlords the comparison is different: the owner pays the flat rate, while the per-night tax is charged to the guests. The regulations leave open whether owners may choose. For managers the work lies elsewhere: with night-by-night settlement, the number of guests per night becomes the basis for billing, and children must be separated by age. This is one village and not a trend. But Zweisimmen, Willisau and Ettiswil show, within one month, three different rules for the same charge. A PMS for Switzerland needs more than one amount per municipality for this: the method of settlement, the rate, the number of rooms and the age limits.",
+   "sources": [
+    "Gemeinde Zweisimmen",
+    "Gemeinde Ettiswil"
+   ]
+  },
+  {
+   "kicker": "AI in guest service · Switzerland",
+   "headline": "Switzerland: there will be no AI law in 2027 either, but the data protection commissioner says guests already have a right to know whether a machine is writing",
+   "deck": "The Confederation only wants to put new rules out to consultation in the spring. Until then the supervisory authority relies on the Data Protection Act. Neither is new, but both were missing here.",
+   "stat": {
+    "num": "Spring",
+    "text": "2027: the consultation on the binding AI rules is then due to begin (Federal Council, 28 October 2026)"
+   },
+   "paragraphs": [
+    "What applies today. The Federal Data Protection Commissioner (FDPIC) has written since May 2025 that the Data Protection Act applies directly to AI. Anyone communicating with a language model has ‘ein gesetzliches Recht zu erfahren, ob sie mit einer Maschine sprechen oder korrespondieren’ (a legal right to know whether they are speaking or corresponding with a machine). This also includes whether their own input is used further for training or other purposes.",
+    "How firm this is. It is the supervisory authority’s interpretation, not a court ruling. The editors have not checked whether experts disagree. In the text, the right sits with the user; the FDPIC does not set out there how and when a provider must give the notice.",
+    "What is coming. The Federal Office of Justice is drafting the rules on the Council of Europe’s AI Convention: transparency, data protection, non-discrimination, oversight. Since October there has been a template for a voluntary AI code for industries.",
+    "The difference from the EU. There the duty to inform has applied explicitly since 2 August 2026, and it falls on the provider of the system. The FDPIC addresses manufacturers, providers and users."
+   ],
+   "from_memory": "On 24 and 30 December it was reported here that the AI notice at Conduit and Duve is switched off by default. Hostfully advised hosts not to mention the AI even when asked (here on 29 December).",
+   "my_read": "For Swiss customers, the convenient reading that without EU law the notice is voluntary is wrong. Anyone who conceals the AI when asked goes against the published position of the supervisory authority. It cannot be inferred from this that fines will soon follow. In practice there is much to be said for one rule instead of two: a short notice at the start of the conversation is likely to meet the core of both requirements, and a provider would not have to distinguish by country. For Elev8 the second half of this interpretation is almost more important. If guest messages are sent to a model and used further, the guest has a right to information about that too, and the answer depends on the contract with the model provider.",
+   "sources": [
+    "EDÖB",
+    "Bundesrat (BAKOM)",
+    "EU-Kommission"
+   ]
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "AI · Costs",
+   "headline": "Google doubles the prices of Gemini 3.6 and 3.8 Flash today",
+   "text": "A million tokens now cost 1.50 instead of 0.75 dollars for input and 7.50 instead of 3.75 for output. The 3.8 Flash TTS voice output also costs twice as much, 18 instead of 9 dollars. These were introductory prices; their end was reported here on 29 December. Anyone using these models in guest communication pays more from today.",
+   "sources": [
+    "Google"
+   ]
+  },
+  {
+   "kicker": "Regulation · Vienna",
+   "headline": "The registration requirement applies, but today, too, the editors found no address for the register",
+   "text": "By law the city must announce it on gemeinderecht.wien.gv.at; the list there could not be read out. The number is issued immediately once the details are entered. Important for managers: if they act only in the owners’ name, the owners are registered as hosts. If they offer in their own name, they are the hosts themselves.",
+   "sources": [
+    "Stadt Wien",
+    "Wiener Landesgesetzblatt"
+   ]
+  },
+  {
+   "kicker": "Figures · Airbnb",
+   "headline": "‘Almost half’ of all Airbnb listings in Europe is 43 percent",
+   "text": "That is what the source behind this week’s reports says, an analysis by Inside Airbnb for October to December 2025: 3.6 of 8.3 million. Switzerland 43,877 listings, Austria 40,827, Germany 251,025, Indonesia 90,475. In Switzerland 53 percent come from providers with several listings, in Indonesia 80. The project is critical of Airbnb, and the figures are a snapshot of public data.",
+   "sources": [
+    "Inside Airbnb",
+    "Euronews",
+    "GTP Headlines"
+   ]
+  },
+  {
+   "kicker": "PMS · Guesty",
+   "headline": "Fees from the interface are not charged without assignment, and Guesty shows no error",
+   "text": "This concerns account-level fees created via the Open API. After the changeover they must be assigned to properties: «Until a fee is assigned, it will not be charged, and no error is shown.» It is coming in stages, with no date per account. Existing fees move over automatically.",
+   "sources": [
+    "Guesty"
+   ]
+  },
+  {
+   "kicker": "Pricing · Hostaway",
+   "headline": "Its own pricing tool now shows how a price comes about",
+   "text": "Hostaway cites more than ten settings, a preview of up to 180 days and an explanation of the base price. It costs existing users nothing extra. The announcement dates from December and was missing here.",
+   "sources": [
+    "Hostaway"
+   ]
+  },
+  {
+   "kicker": "AI · Conduit",
+   "headline": "Internal AI agents propose changes, the team decides",
+   "text": "This has applied in all accounts since 31 December. The proposals concern knowledge articles, limits and procedures and are graded safe, cautious or risky. It has nothing to do with approving individual replies to guests. Voice messages on WhatsApp are now converted into text.",
+   "sources": [
+    "Conduit"
+   ]
+  },
+  {
+   "kicker": "Bali · Reporting duty",
+   "headline": "Deportation detention centre reminds villas to report foreign guests",
+   "text": "The centre in Denpasar says it deported 214 people from 52 countries in 2026, 81 of them for an expired residence permit. On 31 December its head urged hotels, villas and other accommodation to report their guests via the immigration authority’s app. This is not a new rule.",
+   "sources": [
+    "ANTARA"
+   ]
+  },
+  {
+   "kicker": "Switzerland · Arosa",
+   "headline": "Accommodation levy rises with inflation",
+   "text": "From today it is 425 francs per property plus 23.30 per square metre. In addition there is a tourism promotion levy of 210 francs plus 3.70 per square metre. The editors did not find the previous rates. The adjustment was decided in October 2025.",
+   "sources": [
+    "Arosa Tourismus"
+   ]
+  },
+  {
+   "kicker": "AI · Telephone",
+   "headline": "OpenAI ends Whisper and older speech recognition models on 26 February",
+   "text": "Affected are whisper-1 and the gpt-4o-transcribe models. This counts for providers who use them to convert guests’ calls or voice messages into text themselves. For voice output, which ends on 6 January, the recommended replacement does not run through the same interface.",
+   "sources": [
+    "OpenAI"
+   ]
+  }
+ ],
+ "markets": {
+  "kicker": "Markets and outlook",
+  "headline": "Fifteen markets, one week, hardly any movement: Bali is thinly booked for the first half of January, Zermatt almost half",
+  "deck": "Friday belongs to the market with the biggest movement. The editors queried all of this week’s markets once more and found none that had moved measurably in booking status. Hence the comparison of all fifteen and an outlook for Bali.",
+  "stat": {
+   "num": "under 1 point",
+   "text": "is the change in all fifteen markets since the first query between 29 and 31 December, for the same periods (AirROI, model values of 1 January)"
+  },
+  "paragraphs": [
+   "First half of January, share booked from 4 to 14 January. Zermatt 47 percent, Davos 34, Kitzbühel 28, Garmisch 24, Seminyak 21, Pecatu with Uluwatu 19, Rome 16, Interlaken 15, Vienna 15, Canggu 14, Lisbon 14, Berlin 13, Zurich 11, Athens 10, Ubud 10. Mountain resorts are booked earlier than cities and Bali; the ranking therefore says little about the final result.",
+   "Bali, what the nights cost. From 4 to 14 January, booked nights in Canggu average 3.67 million rupiah, free ones 2.73. In Seminyak it is 5.48 and 4.32, in Ubud 1.97 and 1.55, in Pecatu 4.29 and 3.58 million. This could be pricier villas going first, or price cuts for free nights; the data do not separate the two.",
+   "Bali, arrivals. From 23 to 29 December, 312,264 people came by ferry from Java, 3.5 percent more than a year earlier (ASDP via Radar Banyuwangi). At the airport there were 1.6 percent fewer up to 28 December, 3.5 percent fewer international (here on 30 December). The editors found no measured occupancy rate for the whole of Bali for New Year’s Eve.",
+   "Thessaloniki, postscript. Hotels were 70.1 percent occupied from January to November, 1.4 percent less than a year earlier, five-star hotels 4.6 percent less. A double room costs around 111 euros, a short-term rental 65 to 80 (GBR Consulting and Beyond via eKathimerini)."
+  ],
+  "outlook": "The editors’ assessment: for February, 5.5 percent is booked in Canggu, 9 in Seminyak, 5 in Ubud and 7 in Pecatu. That sounds like little, but it is early. In Canggu the median booking lead time in February last year was 15 days, and the month ended at 43 percent. Around Chinese New Year on 6 February the values are hardly higher, so no peak can be seen so far. If this stays so until mid-January, pressure on the prices of free nights is likely to increase. In March, Nyepi (8 March) and Idulfitri (10 and 11 March) fall in the same week; 10 percent is booked for it in Seminyak, 4 to 6 in the other three markets. On Nyepi the island stays still for a day, and there are no arrivals on that day. The dates for Idulfitri still have to be confirmed by the Ministry of Religious Affairs. If the draft regulation on land use (here on 31 December) is adopted during this period, operators without a permit would face a deadline on top.",
+  "radar_title": "Regulation radar · next 90 days",
+  "radar": [
+   {
+    "kicker": "in force from today · Poland · new",
+    "headline": "Accommodation providers collect spa and local tax themselves",
+    "text": "First settlement by 15 February; see page 2.",
+    "sources": [
+     "Dziennik Ustaw"
+    ]
+   },
+   {
+    "kicker": "in force from today · Zweisimmen, Arosa · new",
+    "headline": "Higher visitor’s tax (Zweisimmen), higher accommodation levy (Arosa)",
+    "text": "See page 4 and In brief.",
+    "sources": [
+     "Gemeinde Zweisimmen",
+     "Arosa Tourismus"
+    ]
+   },
+   {
+    "kicker": "in force from today · France · new",
+    "headline": "Platforms deduct social contributions of micro-entrepreneurs",
+    "text": "Airbnb starts on 1 July; see page 3.",
+    "sources": [
+     "Service Public",
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "in force from today · Vienna, Hamburg, Finland",
+    "headline": "Registration number in the listing (Vienna), eight-week limit (Hamburg), 90-day threshold (Finland)",
+    "text": "Vienna: according to the city, existing listings have until 31 March, according to the law until 1 April at the latest.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "Nordisk Post"
+    ]
+   },
+   {
+    "kicker": "in force from today · Slovenia",
+    "headline": "Daily limits for short-term letting in 14 municipalities",
+    "text": "The register’s new application is not yet available; the ministry named February.",
+    "sources": [
+     "AJPES",
+     "Bloomberg Adria"
+    ]
+   },
+   {
+    "kicker": "in force from today · North Rhine-Westphalia, Moos (Lake Constance)",
+    "headline": "Permit-free now only 56 nights (NRW), permit needed above ten weeks (Moos)",
+    "text": "In NRW only in municipalities with their own by-law; here on 24 December.",
+    "sources": [
+     "Landtag NRW",
+     "Gemeinde Moos"
+    ]
+   },
+   {
+    "kicker": "in force from today · Amsterdam",
+    "headline": "Helmersbuurt: at most 15 instead of 30 nights a year",
+    "text": "Here on 31 December.",
+    "sources": [
+     "Gemeenteblad"
+    ]
+   },
+   {
+    "kicker": "in force from today · Brussels, Bilbao",
+    "headline": "No more urban planning certificate for one’s own main residence (Brussels), overnight tax (Bilbao)",
+    "text": "Bilbao: 6.50 euros for holiday flats, 3.50 euros for tourist apartments, at most six nights.",
+    "sources": [
+     "Region Brüssel",
+     "Deia"
+    ]
+   },
+   {
+    "kicker": "in force from today · Regensburg, Bielefeld",
+    "headline": "Registration number (Regensburg), registration procedure (Bielefeld)",
+    "text": "The online procedure in Regensburg is expected to arrive in March.",
+    "sources": [
+     "Stadt Regensburg",
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "in force from today · Italy",
+    "headline": "2027 budget: two percent of the tourist tax for whoever pays it over; higher ceilings remain",
+    "text": "According to Short Term Rentalz, the law has been in the official gazette since 30 December; the editors have not read the gazette itself.",
+    "sources": [
+     "Short Term Rentalz",
+     "Il Sole 24 Ore"
+    ]
+   },
+   {
+    "kicker": "1 January · Malta · Draft according to the authority",
+    "headline": "Charge of 10 euros per night in short-term rentals",
+    "text": "There is still no evidence that it has been passed; the authority announces the charge nonetheless.",
+    "sources": [
+     "Malta Tourism Authority"
+    ]
+   },
+   {
+    "kicker": "in force from today · Germany, Austria, Switzerland, Netherlands",
+    "headline": "New or higher charges per night, for holiday flats too",
+    "text": "Schwäbisch Gmünd 3 euros, Stein (AR) 1.50 francs, Tujetsch and Disentis guest tax plus 30 percent. Also Göttingen and Brandenburg an der Havel 5 percent, Titisee-Neustadt up to 4 euros, City of Salzburg 3.50 euros, Baiersbronn 3.50 euros (2027), Esslingen, Duisburg, Bielefeld and Neuss 3 euros, Hürth 2.50 euros, Weingarten 2 euros (registration by 15 January), Kevelaer and Messstetten 2 euros, Stendal 1.50 euros, Lower Austria a higher tax, Willisau 3 francs, Ettiswil with a reporting duty for online providers, Amsterdam 16 percent.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "in force from today · Funchal (Madeira)",
+    "headline": "Tourist tax doubles to 4 euros a night, for Alojamento Local too",
+    "text": "At most seven nights; children up to 12 are exempt.",
+    "sources": [
+     "Portugal Resident"
+    ]
+   },
+   {
+    "kicker": "in force from today · Carinthia, Croatia, Lofoten, Copenhagen",
+    "headline": "Second-home levy (Carinthia), higher bed tax (Croatia), charge of three percent (Lofoten), task force (Copenhagen)",
+    "text": "In Croatia, municipalities must adjust their rates by 1 March.",
+    "sources": [
+     "news.at",
+     "Narodne novine",
+     "web.de",
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "in force from today · Bali, Indonesia",
+    "headline": "New minimum wages (Bali), end of the flat tax of 0.5 percent on turnover for companies whose transition period expired in 2026",
+    "text": "Badung 4,900,000 rupiah a month, Denpasar 4,787,251, Tabanan 4,589,011.78. The tax rule applies to all sectors.",
+    "sources": [
+     "CNBC Indonesia",
+     "Bisnis Bali",
+     "Radar Bojonegoro"
+    ]
+   },
+   {
+    "kicker": "expired on 31 December · Portugal",
+    "headline": "Temporary registration freezes for Alojamento Local have ended",
+    "text": "Limits in the municipalities’ regulations remain unaffected by this. The editors found no new resolutions.",
+    "sources": [
+     "Diário da República"
+    ]
+   },
+   {
+    "kicker": "in force · Athens, Thessaloniki, Unterschleissheim",
+    "headline": "Block on new registrations until the end of 2027 (Greece), permit needed from eight weeks (Unterschleissheim)",
+    "text": "Here on 29 and 31 December.",
+    "sources": [
+     "Greek City Times",
+     "Stadt Unterschleissheim"
+    ]
+   },
+   {
+    "kicker": "2027 · Bali · announced",
+    "headline": "Draft regulation on land use: three months for buildings without a permit",
+    "text": "No date given; here on 31 December.",
+    "sources": [
+     "ANTARA",
+     "NusaBali"
+    ]
+   },
+   {
+    "kicker": "4 January · Slovakia · postponed",
+    "headline": "Register for short-term letting opens",
+    "text": "Today the start page only said that registration is possible once the system is available. The editors last found 4 January there on 29 December. Existing hosts have until 28 February.",
+    "sources": [
+     "rpku.sk"
+    ]
+   },
+   {
+    "kicker": "4 January · City of Zurich · Deadline",
+    "headline": "City council presents the counter-proposal to the Airbnb initiative (90 nights)",
+    "text": "Nothing published found as of today.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "6 January · Indonesia · announced",
+    "headline": "Visa applications are processed again",
+    "text": "From 1 to 5 January processing is paused; the visa on arrival continues. This is reported by a consultancy, not the authority.",
+    "sources": [
+     "LMI Consultancy"
+    ]
+   },
+   {
+    "kicker": "7 January · Poland · adopted",
+    "headline": "CWTON register and ID number in every listing",
+    "text": "For accommodation already registered, the obligation applies only after the transfer to the new register (here on 28 December). Then: around 7 April transfer of the old entries, around 7 May adjustment of the entries.",
+    "sources": [
+     "Sejm"
+    ]
+   },
+   {
+    "kicker": "11 January · Booking.com · planned",
+    "headline": "Signed notifications for software partners",
+    "text": "The old password login ends after 31 May. The Reviews iFrame follows on 15 February, old messaging endpoints on 31 March.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "January · Bern · adopted",
+    "headline": "Lex Airbnb for the old town in force at the earliest",
+    "text": "Still without a fixed date.",
+    "sources": [
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "January · Spain · expected",
+    "headline": "Vote on a government under Alberto Núñez Feijóo",
+    "text": "After that it will be decided whether the VAT on holiday flats stays; here on 28 December.",
+    "sources": [
+     "Qué!"
+    ]
+   },
+   {
+    "kicker": "19 January · Greece · Meeting",
+    "headline": "Competition commission discusses commitments by Booking.com",
+    "text": "Among other things on price parity.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20 January · Munich, Lucerne · adopted and deadline",
+    "headline": "Registration requirement starts in Munich; collection deadline of the SP initiative against business apartments in Lucerne",
+    "text": "No portal address is known yet for Munich (as of the July information sheet). In Lucerne, 800 signatures are needed.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "21 January · Switzerland · Referendum deadline",
+    "headline": "Special VAT rate for accommodation: deadline expires",
+    "text": "It concerns the extension of the rate of 3.8 percent. Nothing changes today.",
+    "sources": [
+     "Bund"
+    ]
+   },
+   {
+    "kicker": "25 January · Glasgow · adopted",
+    "headline": "Overnight charge of 5 percent",
+    "text": "Unchanged.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "29 January at the earliest · Germany · passed by the Bundestag",
+    "headline": "Bundesrat debates tenancy law: short-term rent for at most six months, furnishing surcharge disclosed",
+    "text": "Only one report gives the date.",
+    "sources": [
+     "Börse Express"
+    ]
+   },
+   {
+    "kicker": "31 January · EU · Deadline",
+    "headline": "DAC7 reporting by platforms for 2026",
+    "text": "Also managers outside the EU with properties in the EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "31 January · Esslingen · Deadline",
+    "headline": "Existing establishments must register for the accommodation tax",
+    "text": "The tax of 3 euros applies from 1 January, to holiday flats too.",
+    "sources": [
+     "Stadt Esslingen"
+    ]
+   },
+   {
+    "kicker": "1 February · Booking.com · announced by Guesty",
+    "headline": "Eligible Guesty listings switch to the new request flow",
+    "text": "Here on 31 December.",
+    "sources": [
+     "Guesty"
+    ]
+   },
+   {
+    "kicker": "1 and 2 February · Spain, Ireland · Deadline",
+    "headline": "First VAT return for holiday letting (Spain); registration by 1 February, number in the listing from 2 February (Ireland)",
+    "text": "Ireland: registration and number are two separate steps on two days.",
+    "sources": [
+     "Sur in English",
+     "enterprise.gov.ie"
+    ]
+   },
+   {
+    "kicker": "February · Vrbo · adopted",
+    "headline": "Stay standards: check-in by 4 pm, no Wi-Fi surcharge, fewer departure duties",
+    "text": "Vrbo does not name the exact day.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "23 February and 15 March · Browsers, worldwide · announced",
+    "headline": "Windows removes P-256 root certificates, Chrome distrusts all P-256 issuers from March",
+    "text": "Relevant for booking pages; here on 22 December.",
+    "sources": [
+     "Google",
+     "ChillSSL"
+    ]
+   },
+   {
+    "kicker": "1 March and 1 April · Einsiedeln, Matten · Date according to a search result and adopted",
+    "headline": "Higher tourist taxes",
+    "text": "Einsiedeln 4.90 instead of 2.60 francs; the result of the vote of 29 November is not confirmed first-hand. Matten near Interlaken 2.50 instead of 2.20 francs from 1 April.",
+    "sources": [
+     "Bezirk Einsiedeln",
+     "Gemeinde Matten"
+    ]
+   },
+   {
+    "kicker": "1 March · St. Gallen · Consultation",
+    "headline": "End of the consultation on abolishing the imputed rental value",
+    "text": "Tax on second properties in only six municipalities.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "March · Tyrol, Venice, Confederation · adopted and proposed",
+    "headline": "Registration requirement in Tyrol, maximum tourist tax of 9.50 euros in Venice, the Federal Council’s tourism strategy",
+    "text": "The state of Tyrol confirmed March on 30 December. The law still cannot be found in the state law gazette.",
+    "sources": [
+     "Salzburger Nachrichten (APA)",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "1st quarter · France · planned",
+    "headline": "National register for holiday flats is due to open",
+    "text": "The start was postponed to 2027; so writes a law firm, citing the economic authority DGE.",
+    "sources": [
+     "Kohen Avocats"
+    ]
+   },
+   {
+    "kicker": "by March · Airbnb · ongoing",
+    "headline": "First check of all listings against the new house rules",
+    "text": "The rules have applied since 20 November. Anyone who receives a request has at least 20 days to adjust or to appeal.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "8 to 15 March · Bali · Holidays",
+    "headline": "Nyepi on 8 March, Idulfitri on 10 and 11 March",
+    "text": "Two festivals in one week; this affects arrivals and staff planning.",
+    "sources": [
+     "Setneg"
+    ]
+   },
+   {
+    "kicker": "9 March · Airbnb · Cut-off date",
+    "headline": "Remaining software users switch to the single fee of 15.5 percent",
+    "text": "Here on 23 December.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "23 March · England · adopted",
+    "headline": "Register for short-term letting starts",
+    "text": "Fee and deadline for existing accommodation are not yet known.",
+    "sources": [
+     "Hansard"
+    ]
+   },
+   {
+    "kicker": "31 March · Budapest · extended",
+    "headline": "Moratorium on new short-term accommodation applies three months longer",
+    "text": "Promulgated on 23 December according to Világgazdaság. On 25 December Economx still called the extension a bill; the editors have not read the gazette itself.",
+    "sources": [
+     "Világgazdaság",
+     "Economx"
+    ]
+   },
+   {
+    "kicker": "Spring · Switzerland · planned · new",
+    "headline": "Consultation on binding AI rules",
+    "text": "See page 5.",
+    "sources": [
+     "Bundesrat (BAKOM)"
+    ]
+   },
+   {
+    "kicker": "1 May · Croatia · adopted, outside the window",
+    "headline": "Registration number becomes mandatory",
+    "text": "Here on 21 December.",
+    "sources": [
+     "HRT"
+    ]
+   },
+   {
+    "kicker": "1 July · France · announced, outside the window · new",
+    "headline": "Airbnb starts deducting social contributions",
+    "text": "See page 3.",
+    "sources": [
+     "Airbnb"
+    ]
+   }
+  ],
+  "sources": [
+   "AirROI",
+   "ASDP via Radar Banyuwangi",
+   "eKathimerini",
+   "Setneg"
+  ]
+ },
+ "theses": [],
+ "letter": "Happy New Year! So many rules take effect today that the radar consists almost entirely of ‘from today’. Two of them follow the same pattern: in Poland the landlord is liable for the guests’ charge, in France the platform deducts contributions. In both cases someone becomes a cashier who was not one before. In Zweisimmen things are simpler, there it just gets more expensive. On the markets page I wanted to show the market with the biggest movement, and there was none; it says so there too. I checked Vienna as promised: the requirement applies, but once again I found no address for the register. I had to catch up on two things that could already be read in December, Hostaway’s new pricing tool and the AI access there. I have no new questions; the one about the widget is still open. Tomorrow I tend the memory, and on Sunday comes the week ahead.",
+ "links": [],
+ "cover_date": "Friday, 1 January 2027",
+ "date": "2027-01-01",
+ "lang": "en"
+}

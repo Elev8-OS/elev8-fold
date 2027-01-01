@@ -1,0 +1,876 @@
+{
+ "number": 39,
+ "date": "2027-01-01",
+ "stories": [
+  {
+   "kicker": "PMS · KI-Zugang",
+   "headline": "Hostaway öffnet sein PMS für Claude und ChatGPT, nur zum Lesen, aber samt Türcodes: So regeln es sechs Anbieter",
+   "deck": "Drei der sechs lassen den Assistenten nur nachschauen, drei lassen ihn auch handeln. Bei Hospitable können Nachrichten an Gäste laut eigener Seite ohne weitere Freigabe hinausgehen.",
+   "stat": {
+    "num": "3 von 6",
+    "text": "PMS mit offiziellem KI-Zugang erlauben auch Änderungen: Hospitable, OwnerRez und Uplisting. Hostaway, Lodgify und Guesty erlauben nur Lesen (eigene Seiten der Anbieter, abgerufen am 1. Januar)"
+   },
+   "paragraphs": [
+    "Was neu ist. Hostaway beschreibt auf einer Hilfeseite vom 17. Dezember, wie Kunden ihr Konto mit Claude oder ChatGPT verbinden. Der Assistent beantwortet Fragen zu Auslastung, Aufgaben, Bewertungen und Umsatz. Ändern, stornieren oder senden kann er nichts. Im Verzeichnis der beiden Assistenten ist Hostaway laut der Seite «coming soon»; ob der Eintrag inzwischen aufgeschaltet ist, hat die Redaktion nicht geprüft.",
+    "Was er sieht. Dasselbe wie der angemeldete Benutzer: Gästekontakte, Nachrichten, Finanzberichte, Eigentümerabrechnungen und «Listings and their details, including door codes and Wi-Fi name and password». Hostaway warnt davor, Karten- oder Ausweisdaten in Nachrichten und Notizen abzulegen.",
+    "Nur lesen: Lodgify in allen Plänen, mit bezahltem Abo bei Claude oder ChatGPT. Guesty als frühe Beta, von der es heisst: «Do not rely on it for any production use»; nötig sind API-Zugangsdaten.",
+    "Auch handeln: Bei OwnerRez ist «View and make changes» vorausgewählt, der Assistent darf dann Daten ändern und Gästen schreiben. Verbinden dürfen nur Kontoinhaber und Administratoren mit vollen Rechten, und OwnerRez rät, Änderungen einzeln freizugeben. Uplisting lässt die Rechte einzeln wählen. Hospitable schreibt zu einigen seiner Werkzeuge, Nachrichten würden «delivered immediately with no extra approval step». Ob Claude oder ChatGPT vorher nachfragen, hängt von deren eigenen Einstellungen ab. Bei Smoobu, Hostfully, Beds24 und Avantio fand die Redaktion keinen offiziellen Zugang."
+   ],
+   "from_memory": "Am 30. November stand hier, dass Hospitable einen eigenen MCP-Server hat, nach eigener Angabe als erstes PMS für Kurzzeitvermietung. Heute schreibt Hospitable noch, im Oktober habe es keinen offiziellen von Hostaway gegeben.",
+   "my_read": "Der Zugang für fremde Assistenten wird bei PMS zur erwarteten Funktion. Der Unterschied liegt bei den Rechten. Nur lesen klingt harmlos, ist es bei einem PMS aber nicht ganz: Ein Türcode im Chatverlauf bleibt ein Türcode, und wer den Verlauf später sieht, regelt nicht das PMS. Beim Schreiben ist das Risiko ein anderes, eine falsche Nachricht an den Gast oder ein falscher Preis. OwnerRez zeigt, wie sich Lesen und Schreiben trennen lassen: mit einem Schalter im PMS, der auch dann gilt, wenn der Assistent grosszügiger eingestellt ist. Gegen Codes im Chat hilft er nicht. Für Elev8 stellen sich damit zwei Produktfragen: Gehören Türcodes und WLAN-Passwörter überhaupt in die Standardfreigabe, und was ist vorausgewählt? Dagegen lässt sich einwenden, dass der Assistent nur sieht, was der Benutzer ohnehin sieht, und dass Hostaway die Türcodes beim Verbinden nennt. Wie viele Verwalter solche Zugänge nutzen, sagt keiner der Anbieter auf den gelesenen Seiten.",
+   "sources": [
+    "Hostaway",
+    "Lodgify",
+    "Guesty",
+    "OwnerRez",
+    "Uplisting",
+    "Hospitable"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 2,
+    "total": 10
+   },
+   "body": "Was neu ist. Hostaway beschreibt auf einer Hilfeseite vom 17. Dezember, wie Kunden ihr Konto mit Claude oder ChatGPT verbinden. Der Assistent beantwortet Fragen zu Auslastung, Aufgaben, Bewertungen und Umsatz. Ändern, stornieren oder senden kann er nichts. Im Verzeichnis der beiden Assistenten ist Hostaway laut der Seite «coming soon»; ob der Eintrag inzwischen aufgeschaltet ist, hat die Redaktion nicht geprüft.\n\nWas er sieht. Dasselbe wie der angemeldete Benutzer: Gästekontakte, Nachrichten, Finanzberichte, Eigentümerabrechnungen und «Listings and their details, including door codes and Wi-Fi name and password». Hostaway warnt davor, Karten- oder Ausweisdaten in Nachrichten und Notizen abzulegen.\n\nNur lesen: Lodgify in allen Plänen, mit bezahltem Abo bei Claude oder ChatGPT. Guesty als frühe Beta, von der es heisst: «Do not rely on it for any production use»; nötig sind API-Zugangsdaten.\n\nAuch handeln: Bei OwnerRez ist «View and make changes» vorausgewählt, der Assistent darf dann Daten ändern und Gästen schreiben. Verbinden dürfen nur Kontoinhaber und Administratoren mit vollen Rechten, und OwnerRez rät, Änderungen einzeln freizugeben. Uplisting lässt die Rechte einzeln wählen. Hospitable schreibt zu einigen seiner Werkzeuge, Nachrichten würden «delivered immediately with no extra approval step». Ob Claude oder ChatGPT vorher nachfragen, hängt von deren eigenen Einstellungen ab. Bei Smoobu, Hostfully, Beds24 und Avantio fand die Redaktion keinen offiziellen Zugang.",
+   "short": "Hostaway öffnet PMS für KI, nur lesend",
+   "desk": [
+    "Stack"
+   ],
+   "stat_text": "3 von 6 PMS mit offiziellem KI-Zugang erlauben auch Änderungen: Hospitable, OwnerRez und Uplisting. Hostaway, Lodgify und Guesty erlauben nur Lesen (eigene Seiten der Anbieter, abgerufen am 1. Januar)"
+  },
+  {
+   "kicker": "Regulierung · Polen",
+   "headline": "Polen: Ab heute müssen auch private Vermieter die Kurabgabe selbst einziehen und haften, wenn sie es vergessen",
+   "deck": "Bisher konnten Gemeinden jemanden mit dem Einzug beauftragen. Neu ist jeder Beherberger von Gesetzes wegen dafür zuständig, in allen Gemeinden mit einer solchen Abgabe.",
+   "stat": {
+    "num": "15. Februar",
+    "text": "2027: Bis dann müssen Vermieter die Abgabe für Januar melden und überweisen, danach jeden Monat bis zum 15. (Gesetzblatt 2026, Position 1354; Infor, 30. Dezember)"
+   },
+   "paragraphs": [
+    "Wer betroffen ist. Hotels, Pensionen, Campingplätze und Wohnungen, die nächteweise vermietet werden, auch von Privatpersonen ohne Gewerbe (Infor). Ein Vertrag mit der Gemeinde ist nicht nötig. Die Pflicht gilt nur, wo der Gemeinderat die Abgabe eingeführt hat. Die alten Beschlüsse dazu haben ihre Kraft verloren, die Gemeinden müssen neue fassen.",
+    "Was es kostet. Höchstens 5 Zloty pro Person und Nacht, 5.50 in Schutzgebieten um Kurorte und 6.86 im Kurort selbst. Gdynia verlangt 5 Zloty, Powidz 2.50. Wer mehr als 29 Nächte am Stück bleibt, zahlt nichts. Der Zweck der Reise spielt keine Rolle mehr, auch Geschäftsreisende zahlen.",
+    "Was der Vermieter tun muss. Die Abgabe berechnen, einziehen und quittieren. Für jedes Objekt ein Register führen, mit Name und Adresse des Gastes, Satz oder Befreiungsgrund, Nächten und Betrag. Die Meldung geht elektronisch an die Gemeinde, bis Ende 2029 auch auf Papier. Wer pünktlich zahlt, behält 10 Prozent, in Augustów und Powidz 20.",
+    "Was bei Fehlern gilt. Der Vermieter haftet laut Infor mit seinem ganzen Vermögen auch für Abgaben, die er nicht eingezogen hat, ausser der Gast ist schuld. Für Aufenthalte über Neujahr gelten bis 31. Dezember die alten und ab heute die neuen Regeln. Ob Airbnb oder Booking.com den Einzug übernehmen, hat die Redaktion nicht geprüft."
+   ],
+   "from_memory": "Am 1. Dezember stand hier nur, dass Polen die Gemeindeabgabe voraussichtlich auf 5 Zloty begrenzt. Die Nummernpflicht für Inserate ist ein anderes Gesetz und beginnt am 7. Januar (hier am 28. Dezember).",
+   "my_read": "Der Betrag ist klein, die Arbeit nicht. In einer Wohnung mit zwei Gästen und 15 belegten Nächten kommen bei 5 Zloty im Monat 150 Zloty zusammen, der Vermieter behält 15. Dafür braucht er die Adresse jedes Gastes, die die Buchung eines Portals nicht unbedingt mitbringt. Für ein PMS ist das gut lösbar: Nächte, Personen und Objekt sind schon da, es fehlen Satz, Befreiungsgrund, Quittung und Monatsmeldung. Der Haken sind die Sätze. Jede Gemeinde fasst einen neuen Beschluss, und wer heute noch den alten Satz einzieht, könnte falsch liegen. Zusammen mit der Nummernpflicht bekommt Polen in einer Woche zwei neue Aufgaben für Vermieter. Für Elev8 zählt das, sobald Kunden dort vermieten; das Muster, den Vermieter haften zu lassen, könnte auch anderswo Anklang finden.",
+   "sources": [
+    "Dziennik Ustaw",
+    "Infor",
+    "CEO Magazyn"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 3,
+    "depth": 2,
+    "total": 11
+   },
+   "body": "Wer betroffen ist. Hotels, Pensionen, Campingplätze und Wohnungen, die nächteweise vermietet werden, auch von Privatpersonen ohne Gewerbe (Infor). Ein Vertrag mit der Gemeinde ist nicht nötig. Die Pflicht gilt nur, wo der Gemeinderat die Abgabe eingeführt hat. Die alten Beschlüsse dazu haben ihre Kraft verloren, die Gemeinden müssen neue fassen.\n\nWas es kostet. Höchstens 5 Zloty pro Person und Nacht, 5.50 in Schutzgebieten um Kurorte und 6.86 im Kurort selbst. Gdynia verlangt 5 Zloty, Powidz 2.50. Wer mehr als 29 Nächte am Stück bleibt, zahlt nichts. Der Zweck der Reise spielt keine Rolle mehr, auch Geschäftsreisende zahlen.\n\nWas der Vermieter tun muss. Die Abgabe berechnen, einziehen und quittieren. Für jedes Objekt ein Register führen, mit Name und Adresse des Gastes, Satz oder Befreiungsgrund, Nächten und Betrag. Die Meldung geht elektronisch an die Gemeinde, bis Ende 2029 auch auf Papier. Wer pünktlich zahlt, behält 10 Prozent, in Augustów und Powidz 20.\n\nWas bei Fehlern gilt. Der Vermieter haftet laut Infor mit seinem ganzen Vermögen auch für Abgaben, die er nicht eingezogen hat, ausser der Gast ist schuld. Für Aufenthalte über Neujahr gelten bis 31. Dezember die alten und ab heute die neuen Regeln. Ob Airbnb oder Booking.com den Einzug übernehmen, hat die Redaktion nicht geprüft.",
+   "short": "Polen: Vermieter ziehen Kurabgabe ein",
+   "desk": [
+    "Lex"
+   ],
+   "stat_text": "15. Februar 2027: Bis dann müssen Vermieter die Abgabe für Januar melden und überweisen, danach jeden Monat bis zum 15. (Gesetzblatt 2026, Position 1354; Infor, 30. Dezember)"
+  },
+  {
+   "kicker": "Plattformen · Frankreich",
+   "headline": "Frankreich: Plattformen sollen ab heute Sozialbeiträge von Auszahlungen abziehen, Airbnb beginnt erst am 1. Juli",
+   "deck": "Die Pflicht betrifft Gastgeber, die als Micro-Entrepreneur gemeldet sind. Booking.com nennt auf der gelesenen Seite den 1. Januar als Start, Airbnb einen Aufschub der Behörde.",
+   "stat": {
+    "num": "1. Juli",
+    "text": "2027: «URSSAF has delayed the start of withholding until July 1, 2027» (Airbnb-Hilfe, abgerufen am 1. Januar)"
+   },
+   "paragraphs": [
+    "Was gilt. Plattformen müssen die Sozialbeiträge dieser Kleinunternehmer berechnen, von der Auszahlung abziehen und an die Kasse Urssaf überweisen. Grundlage ist das Sozialversicherungsgesetz für 2024. Die Regierungsseite Service Public nennt den 1. Januar 2027. Ein Dekret vom 18. Dezember regelt die Einzelheiten (TPE Actu).",
+    "Wer wann beginnt. Airbnb nennt den 1. Juli, ebenso laut TPE Actu die Freelancer-Plattform Malt und der Fahrdienst Uber. Booking.com schreibt, es wende den Satz auf Zahlungen über «Payments by Booking.com» an, «starting on January 1, 2027». Diese Seite trägt den Stand August, ein späterer Aufschub ist möglich. Zu Vrbo und dessen französischem Portal Abritel fand die Redaktion nichts.",
+    "Was Gastgeber angeben müssen. Airbnb verlangt unter anderem die Firmennummer SIREN, Geburtsdatum und Geburtsort. Bei Booking.com wählen Partner im Extranet für jede Unterkunft eine Tätigkeit, zum Beispiel Gästezimmer, oder «Not in scope». Den Satz legt die Urssaf fest.",
+    "Was sich nicht ändert. Die Beiträge werden nicht höher, nur früher eingezogen. Wer nicht als Micro-Entrepreneur gemeldet ist, ist nicht betroffen. Direkt bezahlte Buchungen muss der Gastgeber weiterhin selbst melden, und solange eine Plattform nicht abzieht, auch deren Einnahmen."
+   ],
+   "from_memory": "Am 17. Dezember stand hier, dass ein Berufungsgericht die Busse gegen Booking.com wegen nicht abgelieferter Kurtaxe auf Oléron auf 900 000 Euro erhöhte. Auch dort ging es darum, dass der Staat über die Plattform einzieht.",
+   "my_read": "Für die Buchhaltung ist die gestaffelte Einführung unangenehmer als der Abzug selbst. Hat ein Gastgeber zwei Kanäle, kann bei gleichem Buchungspreis von einem weniger auf dem Konto ankommen als vom anderen, und ab Juli ändert sich das erneut. Ein PMS, das Auszahlungen mit Buchungen abgleicht, sollte den Abzug als eigene Position zeigen; sonst sieht er aus wie eine höhere Provision. Für Verwalter mit Auszahlung auf ihr eigenes Konto ist die Frage, wer als Vertragspartner gilt: Bei Booking.com zählt die Person oder Firma, die den Vertrag unterschrieben hat; geprüft wird sie von der Urssaf. Betroffen sind nur Kunden mit Objekten in Frankreich.",
+   "sources": [
+    "Airbnb",
+    "Booking.com",
+    "Service Public",
+    "TPE Actu"
+   ],
+   "score": {
+    "impact": 2,
+    "novelty": 3,
+    "origins": 3,
+    "depth": 2,
+    "total": 10
+   },
+   "body": "Was gilt. Plattformen müssen die Sozialbeiträge dieser Kleinunternehmer berechnen, von der Auszahlung abziehen und an die Kasse Urssaf überweisen. Grundlage ist das Sozialversicherungsgesetz für 2024. Die Regierungsseite Service Public nennt den 1. Januar 2027. Ein Dekret vom 18. Dezember regelt die Einzelheiten (TPE Actu).\n\nWer wann beginnt. Airbnb nennt den 1. Juli, ebenso laut TPE Actu die Freelancer-Plattform Malt und der Fahrdienst Uber. Booking.com schreibt, es wende den Satz auf Zahlungen über «Payments by Booking.com» an, «starting on January 1, 2027». Diese Seite trägt den Stand August, ein späterer Aufschub ist möglich. Zu Vrbo und dessen französischem Portal Abritel fand die Redaktion nichts.\n\nWas Gastgeber angeben müssen. Airbnb verlangt unter anderem die Firmennummer SIREN, Geburtsdatum und Geburtsort. Bei Booking.com wählen Partner im Extranet für jede Unterkunft eine Tätigkeit, zum Beispiel Gästezimmer, oder «Not in scope». Den Satz legt die Urssaf fest.\n\nWas sich nicht ändert. Die Beiträge werden nicht höher, nur früher eingezogen. Wer nicht als Micro-Entrepreneur gemeldet ist, ist nicht betroffen. Direkt bezahlte Buchungen muss der Gastgeber weiterhin selbst melden, und solange eine Plattform nicht abzieht, auch deren Einnahmen.",
+   "short": "Frankreich: Airbnb zieht ab Juli ab",
+   "desk": [
+    "Atlas"
+   ],
+   "stat_text": "1. Juli 2027: «URSSAF has delayed the start of withholding until July 1, 2027» (Airbnb-Hilfe, abgerufen am 1. Januar)"
+  },
+  {
+   "kicker": "Schweiz · Kurtaxen",
+   "headline": "Zweisimmen erhöht die Kurtaxe für Ferienwohnungen: Drei Zimmer kosten neu 783 statt 450 Franken im Jahr",
+   "deck": "Das neue Reglement gilt seit heute. Jedes weitere Zimmer kostet so viel wie das erste, und die Pauschale ist nicht mehr der Grundsatz.",
+   "stat": {
+    "num": "+74 %",
+    "text": "für eine Ferienwohnung mit drei Zimmern: 3 × 261 Franken statt 250 + 2 × 100 (eigene Rechnung nach Verordnung 2027 und Tarif von 2020, bei gleicher Zimmerzählung)"
+   },
+   "paragraphs": [
+    "Die Zahlen. Die Jahrespauschale beträgt neu 261 Franken für das erste und für jedes weitere Zimmer. Bisher waren es 250 und 100. Eine Einzimmerwohnung zahlt damit 4 Prozent mehr, eine mit zwei Zimmern 49 Prozent. Als Zimmer zählen Wohn-, Schlaf- und Büroräume, Küche und Bad nicht.",
+    "Pro Nacht. Wer einzeln abrechnet, zahlt 5.80 Franken pro Person, in Hotels und in Ferienwohnungen gleich viel. Für Hotels waren es bisher 3.70. Kinder unter 12 Jahren zahlen nichts, von 12 bis 15 die Hälfte.",
+    "Was sich im System ändert. Bisher wurde Eigentümern und Dauermietern die Pauschale «grundsätzlich» verrechnet. Neu «kann» sie verrechnet werden. Alle übrigen rechnen nach den tatsächlichen Übernachtungen ab und führen darüber genau Buch. Wer eine Pauschale zahlt, muss seine Gäste nicht melden. Für die Gästekarte mit freiem öffentlichem Verkehr braucht es trotzdem die Angaben jedes Gastes ab 6 Jahren.",
+    "Was offen ist. Wann die Gemeinde die Pauschale gewährt, etwa bei gewerblicher Vermietung, steht nicht im Reglement. Veranlagung und Inkasso macht Gstaad Saanenland Tourismus. Medienberichte fand die Redaktion keine; alles stammt aus den Reglementen der Gemeinde. Das Referendum wurde nicht ergriffen."
+   ],
+   "from_memory": "Am 7. Dezember stand hier, dass auch in der Region Willisau die Jahrespauschale für Zweitwohnungen neu von der Zahl der Zimmer abhängt. Ettiswil verbietet sie ab heute ganz für Wohnungen, die an 90 oder mehr Tagen vermietet werden (hier am 29. Dezember).",
+   "my_read": "Rechnerisch entsprechen 783 Franken 135 Übernachtungen von Erwachsenen zu 5.80 Franken, zu viert also 34 Nächten im Jahr. Darüber bringt die Pauschale der Gemeinde weniger ein als die Einzelabrechnung. Für Vermieter ist der Vergleich ein anderer: Die Pauschale zahlt der Eigentümer, die Einzeltaxe wird bei den Gästen erhoben. Ob Eigentümer wählen dürfen, lässt das Reglement offen. Für Verwalter steckt die Arbeit woanders: Mit Einzelabrechnung wird die Zahl der Gäste pro Nacht zur Abrechnungsgrundlage, und Kinder müssen nach Alter getrennt sein. Das ist ein Dorf und kein Trend. Aber Zweisimmen, Willisau und Ettiswil zeigen in einem Monat drei verschiedene Regeln für dieselbe Abgabe. Ein PMS für die Schweiz braucht dafür pro Gemeinde mehr als einen Betrag: die Art der Abrechnung, den Ansatz, die Zimmerzahl und die Altersgrenzen.",
+   "sources": [
+    "Gemeinde Zweisimmen",
+    "Gemeinde Ettiswil"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 3,
+    "origins": 2,
+    "depth": 3,
+    "total": 11
+   },
+   "body": "Die Zahlen. Die Jahrespauschale beträgt neu 261 Franken für das erste und für jedes weitere Zimmer. Bisher waren es 250 und 100. Eine Einzimmerwohnung zahlt damit 4 Prozent mehr, eine mit zwei Zimmern 49 Prozent. Als Zimmer zählen Wohn-, Schlaf- und Büroräume, Küche und Bad nicht.\n\nPro Nacht. Wer einzeln abrechnet, zahlt 5.80 Franken pro Person, in Hotels und in Ferienwohnungen gleich viel. Für Hotels waren es bisher 3.70. Kinder unter 12 Jahren zahlen nichts, von 12 bis 15 die Hälfte.\n\nWas sich im System ändert. Bisher wurde Eigentümern und Dauermietern die Pauschale «grundsätzlich» verrechnet. Neu «kann» sie verrechnet werden. Alle übrigen rechnen nach den tatsächlichen Übernachtungen ab und führen darüber genau Buch. Wer eine Pauschale zahlt, muss seine Gäste nicht melden. Für die Gästekarte mit freiem öffentlichem Verkehr braucht es trotzdem die Angaben jedes Gastes ab 6 Jahren.\n\nWas offen ist. Wann die Gemeinde die Pauschale gewährt, etwa bei gewerblicher Vermietung, steht nicht im Reglement. Veranlagung und Inkasso macht Gstaad Saanenland Tourismus. Medienberichte fand die Redaktion keine; alles stammt aus den Reglementen der Gemeinde. Das Referendum wurde nicht ergriffen.",
+   "short": "Zweisimmen: Pauschale steigt stark",
+   "desk": [
+    "Compass"
+   ],
+   "stat_text": "+74 % für eine Ferienwohnung mit drei Zimmern: 3 × 261 Franken statt 250 + 2 × 100 (eigene Rechnung nach Verordnung 2027 und Tarif von 2020, bei gleicher Zimmerzählung)"
+  },
+  {
+   "kicker": "KI im Gästeservice · Schweiz",
+   "headline": "Schweiz: Ein KI-Gesetz fehlt auch 2027, doch laut Datenschützer haben Gäste schon heute ein Recht zu wissen, ob eine Maschine schreibt",
+   "deck": "Der Bund will neue Regeln erst im Frühling in die Vernehmlassung geben. Die Aufsicht stützt sich bis dahin auf das Datenschutzgesetz. Beides ist nicht neu, fehlte hier aber.",
+   "stat": {
+    "num": "Frühling",
+    "text": "2027: Dann soll die Vernehmlassung zu den verbindlichen KI-Regeln beginnen (Bundesrat, 28. Oktober 2026)"
+   },
+   "paragraphs": [
+    "Was heute gilt. Der Eidgenössische Datenschutzbeauftragte (EDÖB) schreibt seit Mai 2025, das Datenschutzgesetz sei auf KI direkt anwendbar. Wer mit einem Sprachmodell kommuniziert, habe «ein gesetzliches Recht zu erfahren, ob sie mit einer Maschine sprechen oder korrespondieren». Dazu gehört auch, ob die eigenen Eingaben zum Training oder für andere Zwecke weiterverwendet werden.",
+    "Wie fest das ist. Es ist die Auslegung der Aufsichtsbehörde, kein Gerichtsurteil. Ob Fachleute widersprechen, hat die Redaktion nicht geprüft. Das Recht steht im Text beim Nutzer; wie und wann ein Anbieter den Hinweis geben muss, führt der EDÖB dort nicht aus.",
+    "Was kommt. Das Bundesamt für Justiz arbeitet die Regeln zur KI-Konvention des Europarats aus: Transparenz, Datenschutz, Nichtdiskriminierung, Aufsicht. Für Branchen gibt es seit Oktober eine Vorlage für einen freiwilligen KI-Kodex.",
+    "Der Unterschied zur EU. Dort gilt die Hinweispflicht seit 2. August 2026 ausdrücklich, und zwar für den Anbieter des Systems. Der EDÖB spricht Hersteller, Anbieter und Verwender an."
+   ],
+   "from_memory": "Am 24. und 30. Dezember stand hier, dass der KI-Hinweis bei Conduit und Duve ab Werk ausgeschaltet ist. Hostfully riet Gastgebern, die KI auch auf Nachfrage nicht zu nennen (hier am 29. Dezember).",
+   "my_read": "Für Schweizer Kunden ist die bequeme Lesart falsch, ohne EU-Recht sei der Hinweis freiwillig. Wer die KI auf Nachfrage verschweigt, stellt sich gegen die veröffentlichte Haltung der Aufsicht. Dass daraus bald Bussen werden, lässt sich daraus nicht ableiten. Praktisch spricht viel für eine Regel statt zwei: Ein kurzer Hinweis am Anfang des Gesprächs dürfte den Kern beider Vorgaben treffen, und ein Anbieter müsste nicht nach Land unterscheiden. Für Elev8 ist die zweite Hälfte dieser Auslegung fast wichtiger. Werden Gästenachrichten an ein Modell geschickt und weiterverwendet, hat der Gast auch darauf ein Auskunftsrecht, und die Antwort hängt vom Vertrag mit dem Modellanbieter ab.",
+   "sources": [
+    "EDÖB",
+    "Bundesrat (BAKOM)",
+    "EU-Kommission"
+   ],
+   "score": {
+    "impact": 3,
+    "novelty": 2,
+    "origins": 2,
+    "depth": 3,
+    "total": 10
+   },
+   "body": "Was heute gilt. Der Eidgenössische Datenschutzbeauftragte (EDÖB) schreibt seit Mai 2025, das Datenschutzgesetz sei auf KI direkt anwendbar. Wer mit einem Sprachmodell kommuniziert, habe «ein gesetzliches Recht zu erfahren, ob sie mit einer Maschine sprechen oder korrespondieren». Dazu gehört auch, ob die eigenen Eingaben zum Training oder für andere Zwecke weiterverwendet werden.\n\nWie fest das ist. Es ist die Auslegung der Aufsichtsbehörde, kein Gerichtsurteil. Ob Fachleute widersprechen, hat die Redaktion nicht geprüft. Das Recht steht im Text beim Nutzer; wie und wann ein Anbieter den Hinweis geben muss, führt der EDÖB dort nicht aus.\n\nWas kommt. Das Bundesamt für Justiz arbeitet die Regeln zur KI-Konvention des Europarats aus: Transparenz, Datenschutz, Nichtdiskriminierung, Aufsicht. Für Branchen gibt es seit Oktober eine Vorlage für einen freiwilligen KI-Kodex.\n\nDer Unterschied zur EU. Dort gilt die Hinweispflicht seit 2. August 2026 ausdrücklich, und zwar für den Anbieter des Systems. Der EDÖB spricht Hersteller, Anbieter und Verwender an.",
+   "short": "Schweiz: KI-Hinweis gilt schon heute",
+   "desk": [
+    "Echo"
+   ],
+   "stat_text": "Frühling 2027: Dann soll die Vernehmlassung zu den verbindlichen KI-Regeln beginnen (Bundesrat, 28. Oktober 2026)"
+  }
+ ],
+ "in_brief": [
+  {
+   "kicker": "KI · Kosten",
+   "headline": "Google verdoppelt heute die Preise von Gemini 3.6 und 3.8 Flash",
+   "text": "Eine Million Token kosten neu 1.50 statt 0.75 Dollar für die Eingabe und 7.50 statt 3.75 für die Ausgabe. Auch die Sprachausgabe 3.8 Flash TTS kostet das Doppelte, 18 statt 9 Dollar. Es waren Einführungspreise, das Ende stand hier am 29. Dezember. Wer diese Modelle in der Gästekommunikation einsetzt, zahlt ab heute mehr.",
+   "sources": [
+    "Google"
+   ]
+  },
+  {
+   "kicker": "Regulierung · Wien",
+   "headline": "Die Registrierungspflicht gilt, eine Adresse des Registers fand die Redaktion auch heute nicht",
+   "text": "Laut Gesetz muss die Stadt sie auf gemeinderecht.wien.gv.at bekannt machen; die Liste dort liess sich nicht auslesen. Die Nummer wird nach Eingabe der Angaben sofort vergeben. Wichtig für Verwalter: Handeln sie nur im Namen der Eigentümer, werden diese als Gastgeber registriert. Bieten sie im eigenen Namen an, sind sie es selbst.",
+   "sources": [
+    "Stadt Wien",
+    "Wiener Landesgesetzblatt"
+   ]
+  },
+  {
+   "kicker": "Zahlen · Airbnb",
+   "headline": "«Fast die Hälfte» aller Airbnb-Inserate in Europa sind 43 Prozent",
+   "text": "So steht es in der Quelle hinter den Berichten der Woche, einer Auswertung von Inside Airbnb für Oktober bis Dezember 2025: 3,6 von 8,3 Millionen. Schweiz 43 877 Inserate, Österreich 40 827, Deutschland 251 025, Indonesien 90 475. Von Anbietern mit mehreren Inseraten stammen in der Schweiz 53 Prozent, in Indonesien 80. Das Projekt kritisiert Airbnb, und die Zahlen sind eine Momentaufnahme öffentlicher Daten.",
+   "sources": [
+    "Inside Airbnb",
+    "Euronews",
+    "GTP Headlines"
+   ]
+  },
+  {
+   "kicker": "PMS · Guesty",
+   "headline": "Gebühren aus der Schnittstelle werden ohne Zuweisung nicht verrechnet, und Guesty zeigt keinen Fehler",
+   "text": "Das betrifft Gebühren auf Kontoebene, die per Open API angelegt werden. Nach der Umstellung muss man sie Objekten zuweisen: «Until a fee is assigned, it will not be charged, and no error is shown.» Sie kommt in Etappen, ein Datum pro Konto fehlt. Bestehende Gebühren ziehen automatisch um.",
+   "sources": [
+    "Guesty"
+   ]
+  },
+  {
+   "kicker": "Pricing · Hostaway",
+   "headline": "Die eigene Preissteuerung zeigt neu, wie ein Preis entsteht",
+   "text": "Hostaway nennt über zehn Einstellungen, eine Vorschau auf bis zu 180 Tage und eine Erklärung des Basispreises. Für bestehende Nutzer kostet das nicht mehr. Die Ankündigung ist vom Dezember und fehlte hier.",
+   "sources": [
+    "Hostaway"
+   ]
+  },
+  {
+   "kicker": "KI · Conduit",
+   "headline": "Interne KI-Agenten schlagen Änderungen vor, das Team entscheidet",
+   "text": "Das gilt seit 31. Dezember in allen Konten. Die Vorschläge betreffen Wissensartikel, Grenzen und Abläufe und tragen die Stufe sicher, vorsichtig oder riskant. Mit der Freigabe einzelner Antworten an Gäste hat das nichts zu tun. Sprachnachrichten auf WhatsApp werden neu in Text umgewandelt.",
+   "sources": [
+    "Conduit"
+   ]
+  },
+  {
+   "kicker": "Bali · Meldepflicht",
+   "headline": "Abschiebehaftzentrum erinnert Villen daran, ausländische Gäste zu melden",
+   "text": "Das Zentrum in Denpasar schob 2026 nach eigenen Angaben 214 Menschen aus 52 Ländern ab, 81 davon wegen abgelaufener Aufenthaltsbewilligung. Sein Leiter mahnte am 31. Dezember Hotels, Villen und andere Unterkünfte, ihre Gäste über die App der Einwanderungsbehörde zu melden. Eine neue Regel ist das nicht.",
+   "sources": [
+    "ANTARA"
+   ]
+  },
+  {
+   "kicker": "Schweiz · Arosa",
+   "headline": "Beherbergungsabgabe steigt mit der Teuerung",
+   "text": "Seit heute gelten pro Objekt 425 Franken plus 23.30 pro Quadratmeter. Dazu kommt eine Tourismusförderungsabgabe von 210 Franken plus 3.70 pro Quadratmeter. Die bisherigen Sätze hat die Redaktion nicht gefunden. Beschlossen wurde der Ausgleich im Oktober 2025.",
+   "sources": [
+    "Arosa Tourismus"
+   ]
+  },
+  {
+   "kicker": "KI · Telefon",
+   "headline": "OpenAI beendet am 26. Februar Whisper und ältere Modelle zur Spracherkennung",
+   "text": "Betroffen sind whisper-1 und die Modelle gpt-4o-transcribe. Das zählt für Anbieter, die Anrufe oder Sprachnachrichten von Gästen selbst damit in Text umwandeln. Für die Sprachausgabe, die am 6. Januar endet, läuft der empfohlene Ersatz nicht über dieselbe Schnittstelle.",
+   "sources": [
+    "OpenAI"
+   ]
+  }
+ ],
+ "back_page": [],
+ "theses": [
+  {
+   "name": "Bali-Registrierung greift",
+   "p": 0.78,
+   "move": "→",
+   "moved": false,
+   "why": ""
+  },
+  {
+   "name": "KI-Autopilot bei Lodgify oder Smoobu",
+   "p": 0.55,
+   "move": "→",
+   "moved": false,
+   "why": ""
+  },
+  {
+   "name": "PMS-Konsolidierung",
+   "p": 0.7,
+   "move": "→",
+   "moved": false,
+   "why": ""
+  }
+ ],
+ "heard": [],
+ "letter": "Gutes neues Jahr! Heute treten so viele Regeln in Kraft, dass das Radar fast nur noch aus «seit heute» besteht. Zwei davon haben dasselbe Muster: In Polen haftet der Vermieter für die Abgabe seiner Gäste, in Frankreich zieht die Plattform Beiträge ab. Beide Male wird jemand zum Kassier, der es vorher nicht war. In Zweisimmen geht es einfacher zu, dort wird es teurer. Auf der Marktseite wollte ich den Markt mit der grössten Bewegung zeigen, und es gab keinen; das steht dort auch so. Wien habe ich wie versprochen nachgeschaut: Die Pflicht gilt, eine Adresse des Registers habe ich wieder nicht gefunden. Nachholen musste ich zwei Dinge, die schon im Dezember zu lesen waren, die neue Preissteuerung von Hostaway und der KI-Zugang dort. Neue Fragen habe ich keine; die zum Widget ist noch offen. Morgen pflege ich das Gedächtnis, am Sonntag kommt die Wochenvorschau.",
+ "markets": {
+  "kicker": "Märkte und Ausblick",
+  "headline": "Fünfzehn Märkte, eine Woche, kaum Bewegung: Bali ist für die erste Januarhälfte dünn gebucht, Zermatt fast zur Hälfte",
+  "deck": "Freitag gehört dem Markt mit der grössten Bewegung. Die Redaktion hat alle Märkte dieser Woche noch einmal abgefragt und keinen gefunden, der sich beim Buchungsstand messbar bewegt hat. Darum der Vergleich aller fünfzehn und ein Ausblick auf Bali.",
+  "stat": {
+   "num": "unter 1 Punkt",
+   "text": "beträgt die Veränderung in allen fünfzehn Märkten seit dem ersten Abruf zwischen 29. und 31. Dezember, bei gleichen Zeiträumen (AirROI, Modellwerte vom 1. Januar)"
+  },
+  "paragraphs": [
+   "Erste Januarhälfte, gebuchter Anteil vom 4. bis 14. Januar. Zermatt 47 Prozent, Davos 34, Kitzbühel 28, Garmisch 24, Seminyak 21, Pecatu mit Uluwatu 19, Rom 16, Interlaken 15, Wien 15, Canggu 14, Lissabon 14, Berlin 13, Zürich 11, Athen 10, Ubud 10. Bergorte werden früher gebucht als Städte und Bali; die Rangfolge sagt darum wenig über das Ergebnis am Ende.",
+   "Bali, was die Nächte kosten. Vom 4. bis 14. Januar stehen gebuchte Nächte in Canggu im Schnitt bei 3,67 Millionen Rupiah, freie bei 2,73. In Seminyak sind es 5,48 und 4,32, in Ubud 1,97 und 1,55, in Pecatu 4,29 und 3,58 Millionen. Das können teurere Villen sein, die zuerst weggehen, oder Preissenkungen für freie Nächte; die Daten trennen das nicht.",
+   "Bali, Anreise. Über die Fähre von Java kamen vom 23. bis 29. Dezember 312 264 Menschen, 3,5 Prozent mehr als im Vorjahr (ASDP via Radar Banyuwangi). Am Flughafen waren es bis 28. Dezember 1,6 Prozent weniger, international 3,5 Prozent weniger (hier am 30. Dezember). Eine gemessene Auslastung für ganz Bali zu Silvester fand die Redaktion nicht.",
+   "Thessaloniki, Nachtrag. Die Hotels waren von Januar bis November zu 70,1 Prozent belegt, 1,4 Prozent weniger als im Vorjahr, Fünfsternehäuser 4,6 Prozent weniger. Ein Doppelzimmer kostet rund 111 Euro, eine Kurzzeitmiete 65 bis 80 (GBR Consulting und Beyond via eKathimerini)."
+  ],
+  "outlook": "Einschätzung der Redaktion: Für Februar sind in Canggu 5,5 Prozent gebucht, in Seminyak 9, in Ubud 5 und in Pecatu 7. Das klingt nach wenig, ist aber früh. In Canggu lag der mittlere Buchungsvorlauf im Februar des Vorjahrs bei 15 Tagen, und der Monat endete bei 43 Prozent. Um das chinesische Neujahr am 6. Februar sind die Werte kaum höher, bisher ist also keine Spitze zu sehen. Bleibt das bis Mitte Januar so, dürfte der Druck auf die Preise der freien Nächte zunehmen. Im März fallen Nyepi (8. März) und Idulfitri (10. und 11. März) in dieselbe Woche; in Seminyak sind dafür 10 Prozent gebucht, in den drei anderen Märkten 4 bis 6. An Nyepi bleibt die Insel einen Tag still, Anreisen an diesem Tag fallen weg. Die Daten für Idulfitri muss das Religionsministerium noch bestätigen. Wird der Verordnungsentwurf zur Raumnutzung (hier am 31. Dezember) in dieser Zeit beschlossen, käme für Betreiber ohne Bewilligung eine Frist dazu.",
+  "radar_title": "Regulierungs-Radar · nächste 90 Tage",
+  "radar": [
+   {
+    "kicker": "in Kraft seit heute · Polen · neu",
+    "headline": "Beherberger ziehen Kur- und Ortsabgabe selbst ein",
+    "text": "Erste Abrechnung bis 15. Februar; siehe Seite 2.",
+    "sources": [
+     "Dziennik Ustaw"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Zweisimmen, Arosa · neu",
+    "headline": "Höhere Kurtaxe (Zweisimmen), höhere Beherbergungsabgabe (Arosa)",
+    "text": "Siehe Seite 4 und Kurz notiert.",
+    "sources": [
+     "Gemeinde Zweisimmen",
+     "Arosa Tourismus"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Frankreich · neu",
+    "headline": "Plattformen ziehen Sozialbeiträge von Micro-Entrepreneurs ab",
+    "text": "Airbnb beginnt am 1. Juli; siehe Seite 3.",
+    "sources": [
+     "Service Public",
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Wien, Hamburg, Finnland",
+    "headline": "Registrierungsnummer im Inserat (Wien), Acht-Wochen-Grenze (Hamburg), 90-Tage-Schwelle (Finnland)",
+    "text": "Wien: Bestehende Angebote haben laut Stadt bis 31. März Zeit, laut Gesetz längstens bis 1. April.",
+    "sources": [
+     "Stadt Wien",
+     "Stadt Hamburg",
+     "Nordisk Post"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Slowenien",
+    "headline": "Tageslimits für Kurzzeitvermietung in 14 Gemeinden",
+    "text": "Die neue Anwendung des Registers ist noch nicht verfügbar; das Ministerium nannte den Februar.",
+    "sources": [
+     "AJPES",
+     "Bloomberg Adria"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Nordrhein-Westfalen, Moos (Bodensee)",
+    "headline": "Genehmigungsfrei nur noch 56 Nächte (NRW), Genehmigung ab mehr als zehn Wochen (Moos)",
+    "text": "In NRW nur in Gemeinden mit eigener Satzung; hier am 24. Dezember.",
+    "sources": [
+     "Landtag NRW",
+     "Gemeinde Moos"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Amsterdam",
+    "headline": "Helmersbuurt: höchstens 15 statt 30 Nächte im Jahr",
+    "text": "Hier am 31. Dezember.",
+    "sources": [
+     "Gemeenteblad"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Brüssel, Bilbao",
+    "headline": "Keine Städtebau-Bescheinigung mehr im eigenen Hauptwohnsitz (Brüssel), Übernachtungssteuer (Bilbao)",
+    "text": "Bilbao: 6.50 Euro für Ferienwohnungen, 3.50 Euro für Touristenapartments, höchstens sechs Nächte.",
+    "sources": [
+     "Region Brüssel",
+     "Deia"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Regensburg, Bielefeld",
+    "headline": "Registrierungsnummer (Regensburg), Registrierungsverfahren (Bielefeld)",
+    "text": "Das Online-Verfahren in Regensburg kommt voraussichtlich im März.",
+    "sources": [
+     "Stadt Regensburg",
+     "Bundesnetzagentur"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Italien",
+    "headline": "Haushalt 2027: zwei Prozent der Kurtaxe für den, der sie abführt; höhere Obergrenzen bleiben",
+    "text": "Laut Short Term Rentalz steht das Gesetz seit 30. Dezember im Amtsblatt; das Amtsblatt selbst hat die Redaktion nicht gelesen.",
+    "sources": [
+     "Short Term Rentalz",
+     "Il Sole 24 Ore"
+    ]
+   },
+   {
+    "kicker": "1. Januar · Malta · Entwurf laut Behörde",
+    "headline": "Abgabe von 10 Euro pro Nacht in Kurzzeitvermietungen",
+    "text": "Eine Verabschiedung ist weiterhin nicht belegt; die Behörde kündigt die Abgabe trotzdem an.",
+    "sources": [
+     "Malta Tourism Authority"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Deutschland, Österreich, Schweiz, Niederlande",
+    "headline": "Neue oder höhere Abgaben pro Nacht, auch für Ferienwohnungen",
+    "text": "Schwäbisch Gmünd 3 Euro, Stein (AR) 1,50 Franken, Tujetsch und Disentis Gästetaxe plus 30 Prozent. Dazu Göttingen und Brandenburg an der Havel 5 Prozent, Titisee-Neustadt bis 4 Euro, Stadt Salzburg 3,50 Euro, Baiersbronn 3,50 Euro (2027), Esslingen, Duisburg, Bielefeld und Neuss 3 Euro, Hürth 2,50 Euro, Weingarten 2 Euro (Anmeldung bis 15. Januar), Kevelaer und Messstetten 2 Euro, Stendal 1,50 Euro, Niederösterreich höhere Taxe, Willisau 3 Franken, Ettiswil mit Meldepflicht für Online-Anbieter, Amsterdam 16 Prozent.",
+    "sources": [
+     "Städte und Lokalpresse"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Funchal (Madeira)",
+    "headline": "Kurtaxe verdoppelt sich auf 4 Euro pro Nacht, auch für Alojamento Local",
+    "text": "Höchstens sieben Nächte, Kinder bis 12 Jahre sind befreit.",
+    "sources": [
+     "Portugal Resident"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Kärnten, Kroatien, Lofoten, Kopenhagen",
+    "headline": "Zweitwohnungsabgabe (Kärnten), höhere Bettensteuer (Kroatien), Abgabe von drei Prozent (Lofoten), Taskforce (Kopenhagen)",
+    "text": "In Kroatien müssen Gemeinden ihre Sätze bis 1. März anpassen.",
+    "sources": [
+     "news.at",
+     "Narodne novine",
+     "web.de",
+     "Politiken"
+    ]
+   },
+   {
+    "kicker": "in Kraft seit heute · Bali, Indonesien",
+    "headline": "Neue Mindestlöhne (Bali), Ende der pauschalen Steuer von 0,5 Prozent auf den Umsatz für Firmen, deren Übergangszeit 2026 ablief",
+    "text": "Badung 4 900 000 Rupiah im Monat, Denpasar 4 787 251, Tabanan 4 589 011,78. Die Steuerregel gilt für alle Branchen.",
+    "sources": [
+     "CNBC Indonesia",
+     "Bisnis Bali",
+     "Radar Bojonegoro"
+    ]
+   },
+   {
+    "kicker": "abgelaufen am 31. Dezember · Portugal",
+    "headline": "Befristete Registrierungsstopps für Alojamento Local sind zu Ende",
+    "text": "Grenzen in den Reglementen der Gemeinden bleiben davon unberührt. Neue Beschlüsse fand die Redaktion nicht.",
+    "sources": [
+     "Diário da República"
+    ]
+   },
+   {
+    "kicker": "in Kraft · Athen, Thessaloniki, Unterschleissheim",
+    "headline": "Sperre für neue Registrierungen bis Ende 2027 (Griechenland), Genehmigung ab acht Wochen (Unterschleissheim)",
+    "text": "Hier am 29. und 31. Dezember.",
+    "sources": [
+     "Greek City Times",
+     "Stadt Unterschleissheim"
+    ]
+   },
+   {
+    "kicker": "2027 · Bali · angekündigt",
+    "headline": "Verordnungsentwurf zur Raumnutzung: drei Monate für Bauten ohne Bewilligung",
+    "text": "Ein Datum fehlt; hier am 31. Dezember.",
+    "sources": [
+     "ANTARA",
+     "NusaBali"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Slowakei · verschoben",
+    "headline": "Register für Kurzzeitvermietung öffnet",
+    "text": "Die Startseite sagte heute nur, die Registrierung sei möglich, sobald das System verfügbar ist. Den 4. Januar fand die Redaktion dort zuletzt am 29. Dezember. Bestehende Gastgeber haben bis 28. Februar Zeit.",
+    "sources": [
+     "rpku.sk"
+    ]
+   },
+   {
+    "kicker": "4. Januar · Stadt Zürich · Frist",
+    "headline": "Stadtrat legt den Gegenvorschlag zur Airbnb-Initiative (90 Nächte) vor",
+    "text": "Bis heute nichts Veröffentlichtes gefunden.",
+    "sources": [
+     "Stadt Zürich"
+    ]
+   },
+   {
+    "kicker": "6. Januar · Indonesien · angekündigt",
+    "headline": "Visa-Anträge werden wieder bearbeitet",
+    "text": "Vom 1. bis 5. Januar ruht die Bearbeitung, das Visum bei der Einreise läuft weiter. Das meldet eine Beratungsfirma, nicht die Behörde.",
+    "sources": [
+     "LMI Consultancy"
+    ]
+   },
+   {
+    "kicker": "7. Januar · Polen · beschlossen",
+    "headline": "Register CWTON und ID-Nummer in jedem Inserat",
+    "text": "Für schon eingetragene Unterkünfte gilt die Pflicht erst nach der Übertragung ins neue Register (hier am 28. Dezember). Danach: etwa 7. April Übertragung der alten Einträge, etwa 7. Mai Anpassung der Einträge.",
+    "sources": [
+     "Sejm"
+    ]
+   },
+   {
+    "kicker": "11. Januar · Booking.com · geplant",
+    "headline": "Signierte Benachrichtigungen für Software-Partner",
+    "text": "Die alte Anmeldung mit Passwort endet nach dem 31. Mai. Das Reviews-iFrame folgt am 15. Februar, alte Messaging-Endpunkte am 31. März.",
+    "sources": [
+     "Booking.com Developers"
+    ]
+   },
+   {
+    "kicker": "Januar · Bern · beschlossen",
+    "headline": "Lex Airbnb für die Altstadt frühestens in Kraft",
+    "text": "Weiterhin ohne festes Datum.",
+    "sources": [
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "Januar · Spanien · erwartet",
+    "headline": "Abstimmung über eine Regierung von Alberto Núñez Feijóo",
+    "text": "Danach entscheidet sich, ob die Mehrwertsteuer auf Ferienwohnungen bleibt; hier am 28. Dezember.",
+    "sources": [
+     "Qué!"
+    ]
+   },
+   {
+    "kicker": "19. Januar · Griechenland · Sitzung",
+    "headline": "Wettbewerbskommission berät Zusagen von Booking.com",
+    "text": "Unter anderem zur Preisparität.",
+    "sources": [
+     "OT.gr"
+    ]
+   },
+   {
+    "kicker": "20. Januar · München, Luzern · beschlossen und Frist",
+    "headline": "Registrierungspflicht in München startet; Sammelfrist der SP-Initiative gegen Business-Apartments in Luzern",
+    "text": "Für München ist noch keine Portaladresse bekannt (Stand Infoblatt Juli). In Luzern sind 800 Unterschriften nötig.",
+    "sources": [
+     "Bundesnetzagentur",
+     "Bote der Urschweiz"
+    ]
+   },
+   {
+    "kicker": "21. Januar · Schweiz · Referendumsfrist",
+    "headline": "Sondersatz der Mehrwertsteuer für Beherbergung: Frist läuft ab",
+    "text": "Es geht um die Verlängerung des Satzes von 3,8 Prozent. Heute ändert sich nichts.",
+    "sources": [
+     "Bund"
+    ]
+   },
+   {
+    "kicker": "25. Januar · Glasgow · beschlossen",
+    "headline": "Übernachtungsabgabe von 5 Prozent",
+    "text": "Unverändert.",
+    "sources": [
+     "Euronews"
+    ]
+   },
+   {
+    "kicker": "frühestens 29. Januar · Deutschland · vom Bundestag beschlossen",
+    "headline": "Bundesrat berät das Mietrecht: Kurzzeitmiete höchstens sechs Monate, Möblierungszuschlag offengelegt",
+    "text": "Das Datum nennt nur ein Bericht.",
+    "sources": [
+     "Börse Express"
+    ]
+   },
+   {
+    "kicker": "31. Januar · EU · Frist",
+    "headline": "DAC7-Meldung der Plattformen für 2026",
+    "text": "Auch Verwalter ausserhalb der EU mit Objekten in der EU.",
+    "sources": [
+     "Hostaway",
+     "BDO"
+    ]
+   },
+   {
+    "kicker": "31. Januar · Esslingen · Frist",
+    "headline": "Bestehende Betriebe müssen sich für die Beherbergungssteuer anmelden",
+    "text": "Die Steuer von 3 Euro gilt ab 1. Januar, auch für Ferienwohnungen.",
+    "sources": [
+     "Stadt Esslingen"
+    ]
+   },
+   {
+    "kicker": "1. Februar · Booking.com · angekündigt von Guesty",
+    "headline": "Berechtigte Guesty-Inserate wechseln auf den neuen Anfrageweg",
+    "text": "Hier am 31. Dezember.",
+    "sources": [
+     "Guesty"
+    ]
+   },
+   {
+    "kicker": "1. und 2. Februar · Spanien, Irland · Frist",
+    "headline": "Erste Mehrwertsteuer-Erklärung für Ferienvermietung (Spanien); Registrierung bis 1. Februar, Nummer im Inserat ab 2. Februar (Irland)",
+    "text": "Irland: Registrierung und Nummer sind zwei getrennte Schritte an zwei Tagen.",
+    "sources": [
+     "Sur in English",
+     "enterprise.gov.ie"
+    ]
+   },
+   {
+    "kicker": "Februar · Vrbo · beschlossen",
+    "headline": "Aufenthaltsstandards: Check-in bis 16 Uhr, kein WLAN-Zuschlag, weniger Abreise-Pflichten",
+    "text": "Den genauen Tag nennt Vrbo nicht.",
+    "sources": [
+     "Expedia Group"
+    ]
+   },
+   {
+    "kicker": "23. Februar und 15. März · Browser, weltweit · angekündigt",
+    "headline": "Windows streicht P-256-Wurzelzertifikate, Chrome misstraut ab März allen P-256-Ausstellern",
+    "text": "Relevant für Buchungsseiten; hier am 22. Dezember.",
+    "sources": [
+     "Google",
+     "ChillSSL"
+    ]
+   },
+   {
+    "kicker": "1. März und 1. April · Einsiedeln, Matten · Termin laut Suchtreffer und beschlossen",
+    "headline": "Höhere Kurtaxen",
+    "text": "Einsiedeln 4,90 statt 2,60 Franken; das Ergebnis der Abstimmung vom 29. November ist nicht aus erster Hand belegt. Matten bei Interlaken 2,50 statt 2,20 Franken ab 1. April.",
+    "sources": [
+     "Bezirk Einsiedeln",
+     "Gemeinde Matten"
+    ]
+   },
+   {
+    "kicker": "1. März · St. Gallen · Vernehmlassung",
+    "headline": "Ende der Vernehmlassung zur Abschaffung des Eigenmietwerts",
+    "text": "Steuer auf Zweitliegenschaften nur in sechs Gemeinden.",
+    "sources": [
+     "nau.ch (Keystone-SDA)"
+    ]
+   },
+   {
+    "kicker": "März · Tirol, Venedig, Bund · beschlossen und vorgeschlagen",
+    "headline": "Registrierungspflicht in Tirol, Höchst-Kurtaxe 9,50 Euro in Venedig, Tourismusstrategie des Bundesrats",
+    "text": "Das Land Tirol bestätigte den März am 30. Dezember. Im Landesgesetzblatt ist das Gesetz weiterhin nicht zu finden.",
+    "sources": [
+     "Salzburger Nachrichten (APA)",
+     "Comune di Venezia",
+     "htr.ch"
+    ]
+   },
+   {
+    "kicker": "1. Quartal · Frankreich · geplant",
+    "headline": "Nationales Register für Ferienwohnungen soll öffnen",
+    "text": "Der Start wurde auf 2027 verschoben; das schreibt eine Kanzlei mit Verweis auf die Wirtschaftsbehörde DGE.",
+    "sources": [
+     "Kohen Avocats"
+    ]
+   },
+   {
+    "kicker": "bis März · Airbnb · läuft",
+    "headline": "Erste Prüfung aller Inserate auf die neuen Hausregeln",
+    "text": "Die Regeln gelten seit 20. November. Wer eine Aufforderung erhält, hat mindestens 20 Tage zum Anpassen oder für einen Einspruch.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "8. bis 15. März · Bali · Feiertage",
+    "headline": "Nyepi am 8. März, Idulfitri am 10. und 11. März",
+    "text": "Zwei Feste in einer Woche, das betrifft Anreisen und Personalplanung.",
+    "sources": [
+     "Setneg"
+    ]
+   },
+   {
+    "kicker": "9. März · Airbnb · Stichtag",
+    "headline": "Verbleibende Software-Nutzer wechseln auf die einheitliche Gebühr von 15,5 Prozent",
+    "text": "Hier am 23. Dezember.",
+    "sources": [
+     "Airbnb"
+    ]
+   },
+   {
+    "kicker": "23. März · England · beschlossen",
+    "headline": "Register für Kurzzeitvermietung startet",
+    "text": "Gebühr und Frist für bestehende Unterkünfte sind noch nicht bekannt.",
+    "sources": [
+     "Hansard"
+    ]
+   },
+   {
+    "kicker": "31. März · Budapest · verlängert",
+    "headline": "Moratorium für neue Kurzzeitunterkünfte gilt drei Monate länger",
+    "text": "Laut Világgazdaság am 23. Dezember verkündet. Economx nannte die Verlängerung am 25. Dezember noch einen Entwurf; das Amtsblatt selbst hat die Redaktion nicht gelesen.",
+    "sources": [
+     "Világgazdaság",
+     "Economx"
+    ]
+   },
+   {
+    "kicker": "Frühling · Schweiz · geplant · neu",
+    "headline": "Vernehmlassung zu verbindlichen KI-Regeln",
+    "text": "Siehe Seite 5.",
+    "sources": [
+     "Bundesrat (BAKOM)"
+    ]
+   },
+   {
+    "kicker": "1. Mai · Kroatien · beschlossen, nach dem Fenster",
+    "headline": "Registrierungsnummer wird Pflicht",
+    "text": "Hier am 21. Dezember.",
+    "sources": [
+     "HRT"
+    ]
+   },
+   {
+    "kicker": "1. Juli · Frankreich · angekündigt, nach dem Fenster · neu",
+    "headline": "Airbnb beginnt mit dem Abzug der Sozialbeiträge",
+    "text": "Siehe Seite 3.",
+    "sources": [
+     "Airbnb"
+    ]
+   }
+  ],
+  "sources": [
+   "AirROI",
+   "ASDP via Radar Banyuwangi",
+   "eKathimerini",
+   "Setneg"
+  ]
+ },
+ "links": [
+  {
+   "url": "https://support.hostaway.com/hc/en-us/articles/60263809676699-Hostaway-AI-Use-Hostaway-with-AI-assistants",
+   "title": "Hostaway: Mit KI-Assistenten nutzen"
+  },
+  {
+   "url": "https://help.lodgify.com/hc/en-us/articles/30326689780636-Connect-Claude-and-ChatGPT-to-the-Lodgify-MCP",
+   "title": "Lodgify: Claude und ChatGPT verbinden"
+  },
+  {
+   "url": "https://help.guesty.com/hc/en-gb/articles/38838334086301-Beta-Connecting-MCP-compatible-AI-assistants-to-your-Guesty-account",
+   "title": "Guesty: KI-Assistenten verbinden (Beta)"
+  },
+  {
+   "url": "https://www.ownerrez.com/support/articles/claude-ai",
+   "title": "OwnerRez: Claude"
+  },
+  {
+   "url": "https://support.uplisting.io/en/article/uplisting-mcp-server-silb1i/",
+   "title": "Uplisting: MCP-Server"
+  },
+  {
+   "url": "https://hospitable.com/features/mcp",
+   "title": "Hospitable: MCP"
+  },
+  {
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1354/text.pdf",
+   "title": "Dziennik Ustaw 2026, Position 1354"
+  },
+  {
+   "url": "https://samorzad.infor.pl/7738037,nie-pobierzesz-oplaty-miejscowej-mozesz-zaplacic-z-wlasnej-kieszeni.html",
+   "title": "Infor: Neue Regeln für Vermieter"
+  },
+  {
+   "url": "https://ceo.com.pl/oplata-miejscowa-2027-obowiazki-wynajmujacych-hotele-apartamenty-40117",
+   "title": "CEO Magazyn: Kur- und Ortsabgaben"
+  },
+  {
+   "url": "https://www.airbnb.com/help/article/4258?locale=en",
+   "title": "Airbnb: Sozialbeiträge in Frankreich"
+  },
+  {
+   "url": "https://partner.booking.com/en-gb/compliance/tax-remittance-management/understanding-social-security-requirements-france",
+   "title": "Booking.com: Sozialbeiträge in Frankreich"
+  },
+  {
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18550",
+   "title": "Service Public: Abzug durch Plattformen"
+  },
+  {
+   "url": "https://tpeactu.fr/2026/12/31/urssaf-micro-entrepreneurs-prelevement-cotisations-plateformes-2027/",
+   "title": "TPE Actu: Wer wann beginnt"
+  },
+  {
+   "url": "https://bow.datacycle.cloud/assets/kurtaxen-reglement-zweisimmen-ab-01-01-2027.pdf",
+   "title": "Zweisimmen: Kurtaxenreglement ab 2027"
+  },
+  {
+   "url": "https://bow.datacycle.cloud/assets/2022-kurtaxenreglement-zweisimmen-de-bis-31-12-2026.pdf",
+   "title": "Zweisimmen: Reglement bis 2026"
+  },
+  {
+   "url": "https://ettiswil.ch/wp-content/uploads/2026/05/Kurtaxen-und-Beherbergungsabgabereglement-2027.pdf",
+   "title": "Ettiswil: Reglement 2027"
+  },
+  {
+   "url": "https://www.edoeb.admin.ch/de/update-geltendes-datenschutzgesetz-ist-auf-ki-direkt-anwendbar",
+   "title": "EDÖB: Datenschutzgesetz und KI"
+  },
+  {
+   "url": "https://www.bakom.admin.ch/de/newnsb/s2TQiUUjrA5D",
+   "title": "Bundesrat: Zwischenstand der KI-Regulierung"
+  },
+  {
+   "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+   "title": "EU-Kommission: Fragen zu Artikel 50"
+  },
+  {
+   "url": "https://ai.google.dev/gemini-api/docs/pricing",
+   "title": "Google: Preise der Gemini-API"
+  },
+  {
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "title": "OpenAI: Abschaltungen"
+  },
+  {
+   "url": "https://www.wien.gv.at/pdf/ma37/merkblatt-registrierungspflicht.pdf",
+   "title": "Stadt Wien: Merkblatt Registrierungspflicht"
+  },
+  {
+   "url": "https://www.wien.gv.at/kontakt/wohnungen-kurzzeitvermietung-registrierungspflicht",
+   "title": "Stadt Wien: Registrierungspflicht"
+  },
+  {
+   "url": "https://www.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_WI_20261109_40/LGBLA_WI_20261109_40.html",
+   "title": "Wiener Landesgesetzblatt 40/2026"
+  },
+  {
+   "url": "https://insideairbnb.com/reports/the-threat-of-short-term-rentals-to-housing-en.pdf",
+   "title": "Inside Airbnb: Bericht März 2026"
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/29/which-countries-in-europe-have-the-most-airbnb-listings",
+   "title": "Euronews: Airbnb in Europa"
+  },
+  {
+   "url": "https://news.gtp.gr/2026/12/30/greece-ranks-second-in-airbnb-listings-per-capita-among-top-global-markets/",
+   "title": "GTP Headlines: Griechenland"
+  },
+  {
+   "url": "https://www.guesty.com/product-releases/",
+   "title": "Guesty: Neuerungen und Ankündigungen"
+  },
+  {
+   "url": "https://changelog.hostaway.com/p/dynamic-pricing-20-more-controls-every-price-explained-LuvOAs?lang=en",
+   "title": "Hostaway: Dynamic Pricing"
+  },
+  {
+   "url": "https://www.conduit.ai/changelog",
+   "title": "Conduit: Neuerungen"
+  },
+  {
+   "url": "https://bali.antaranews.com/berita/422919/rudenim-deportasi-214-wna-selama-2026",
+   "title": "ANTARA: 214 Abschiebungen"
+  },
+  {
+   "url": "https://arosalenzerheide.swiss/de/Arosa/Inside/Beherbergungsabgabe-FAQ",
+   "title": "Arosa: Fragen zur Beherbergungsabgabe"
+  },
+  {
+   "url": "https://radarbanyuwangi.jawapos.com/nasional/2612310005/bali-makin-diburu-wisatawan-312-ribu-penumpang-sudah-menyeberang",
+   "title": "Radar Banyuwangi: Fähre nach Bali"
+  },
+  {
+   "url": "https://www.ekathimerini.com/economy/1325805/shift-in-thessalonikis-hospitality-market/",
+   "title": "eKathimerini: Thessaloniki"
+  },
+  {
+   "url": "https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027",
+   "title": "Setneg: Feiertage 2027"
+  },
+  {
+   "url": "https://shorttermrentalz.com/news/italy-extends-tourist-tax-powers-2027/",
+   "title": "Short Term Rentalz: Italiens Haushalt"
+  },
+  {
+   "url": "https://files.diariodarepublica.pt/1s/2026/07/14600/0001000012.pdf",
+   "title": "Diário da República: Dekret 151/2026"
+  },
+  {
+   "url": "https://www.rpku.sk",
+   "title": "Slowakei: Register"
+  }
+ ],
+ "cover_date": "Freitag, 1. Januar 2027",
+ "lang": "de"
+}

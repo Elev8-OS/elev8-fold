@@ -1,0 +1,183 @@
+{
+ "kind": "issue",
+ "date": "2027-01-01",
+ "start": "2027-01-01T03:46:00Z",
+ "end": "2027-01-01T04:07:35Z",
+ "engine": "submodule (vom SessionStart-Hook ausgecheckt)",
+ "engine_version": "v0.5.1",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "installed",
+  "audio_extra": "installed",
+  "voice_model": "fetching",
+  "seconds": 42,
+  "hook_ran": true
+ },
+ "environment_cached": false,
+ "sync": {
+  "switched": "claude/eager-volta-emklhp -> main",
+  "conflicts": []
+ },
+ "replies": {
+  "replies": 0,
+  "answers": 0,
+  "reactions": 0
+ },
+ "sources": {
+  "read": 21,
+  "ok": 21,
+  "failed": [],
+  "new_items": 205,
+  "undated_backlog_dropped": 245
+ },
+ "browser": "verfügbar, von fetch.py genutzt",
+ "podcasts": {
+  "episodes": 0
+ },
+ "name_search": "nur montags",
+ "reporters": {
+  "Lex": "Wien, Polen (Kurabgabe), Slowakei, Italien, Portugal",
+  "Compass": "Zweisimmen, Arosa, Bali, Radar",
+  "Atlas": "Frankreich (Urssaf), Inside Airbnb",
+  "Stack": "KI-Zugang bei sechs PMS, Guesty, Hostaway",
+  "Echo": "Schweizer KI-Recht, Gemini, OpenAI, Conduit",
+  "Tide": "AirROI-Vergleich von 15 Märkten, Bali, Thessaloniki"
+ },
+ "candidates": [
+  {
+   "c": "Hostaway öffnet sein PMS für Claude und ChatGPT, nur zum Lesen, aber samt Türcodes: So regeln es sechs Anbieter",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 2,
+   "total": 10,
+   "result": "story 1"
+  },
+  {
+   "c": "Polen: Ab heute müssen auch private Vermieter die Kurabgabe selbst einziehen und haften, wenn sie es vergessen",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 2,
+   "total": 11,
+   "result": "story 2"
+  },
+  {
+   "c": "Frankreich: Plattformen sollen ab heute Sozialbeiträge von Auszahlungen abziehen, Airbnb beginnt erst am 1. Juli",
+   "impact": 2,
+   "novelty": 3,
+   "origins": 3,
+   "depth": 2,
+   "total": 10,
+   "result": "story 3"
+  },
+  {
+   "c": "Zweisimmen erhöht die Kurtaxe für Ferienwohnungen: Drei Zimmer kosten neu 783 statt 450 Franken im Jahr",
+   "impact": 3,
+   "novelty": 3,
+   "origins": 2,
+   "depth": 3,
+   "total": 11,
+   "result": "story 4"
+  },
+  {
+   "c": "Schweiz: Ein KI-Gesetz fehlt auch 2027, doch laut Datenschützer haben Gäste schon heute ein Recht zu wissen, ob eine Maschine schreibt",
+   "impact": 3,
+   "novelty": 2,
+   "origins": 2,
+   "depth": 3,
+   "total": 10,
+   "result": "story 5"
+  },
+  {
+   "c": "Google verdoppelt heute die Preise von Gemini 3.6 und 3.8 Flash",
+   "result": "in brief"
+  },
+  {
+   "c": "Die Registrierungspflicht gilt, eine Adresse des Registers fand die Redaktion auch heute nicht",
+   "result": "in brief"
+  },
+  {
+   "c": "«Fast die Hälfte» aller Airbnb-Inserate in Europa sind 43 Prozent",
+   "result": "in brief"
+  },
+  {
+   "c": "Gebühren aus der Schnittstelle werden ohne Zuweisung nicht verrechnet, und Guesty zeigt keinen Fehler",
+   "result": "in brief"
+  },
+  {
+   "c": "Die eigene Preissteuerung zeigt neu, wie ein Preis entsteht",
+   "result": "in brief"
+  },
+  {
+   "c": "Interne KI-Agenten schlagen Änderungen vor, das Team entscheidet",
+   "result": "in brief"
+  },
+  {
+   "c": "Abschiebehaftzentrum erinnert Villen daran, ausländische Gäste zu melden",
+   "result": "in brief"
+  },
+  {
+   "c": "Beherbergungsabgabe steigt mit der Teuerung",
+   "result": "in brief"
+  },
+  {
+   "c": "OpenAI beendet am 26. Februar Whisper und ältere Modelle zur Spracherkennung",
+   "result": "in brief"
+  }
+ ],
+ "corroboration": {
+  "p1": "sechs Anbieterseiten; fünf davon von der Redaktion selbst gelesen, Uplisting durch Stack und Proof",
+  "p2": "Gesetz im Original und Infor gelesen; CEO Magazyn stützt sich auf dasselbe Ministerium",
+  "p3": "Airbnb, Service Public, TPE Actu gelesen; Booking.com hinter CAPTCHA, nur Text mit Stand 4.8. aus dem Cache, möglicher Aufschub auf 1.4. nicht bestätigt und nicht gedruckt",
+  "p4": "beide Reglemente gelesen, kein Medienbericht gefunden",
+  "p5": "EDÖB und BAKOM gelesen"
+ },
+ "dossiers": "hostaway+hospitable+ownerrez, pl-oplata-miejscowa+pl-hotel-services-act, airbnb+booking-com, zweisimmen, conduit+duve",
+ "patterns": "PMS-Listenpreise und Flughafen Bali, beide schon gedruckt",
+ "desk_check": "Proof: 10 Punkte, alle übernommen (u.a. ANTARA 81 statt «die meisten», Urssaf statt Booking.com prüft, Satz zu Italien/Spanien gestrichen, Interlaken 15, Glasgow-Reihenfolge)",
+ "rival_read": "Contra zu p1 und p4: beide My read geändert (p4: kein Wahlrecht belegt, Einzeltaxe zahlen die Gäste; p1: unbelegter Satz gestrichen)",
+ "translation": "Lingua; Meridian las den englischen Text ausser dem Radar, sieben Stellen korrigiert",
+ "grounding_refusals": [],
+ "rules_counted": 6,
+ "rules_added": [],
+ "theses": "unverändert",
+ "questions": {
+  "asked": []
+ },
+ "signals": {
+  "published": 0,
+  "checked": "keines fällig"
+ },
+ "publish": {
+  "tool": "claude-artifacts publish_files",
+  "version": "1798776407-a1cf"
+ },
+ "widget": "Einstellung ask, Frage vom 28.12. offen, nicht fällig",
+ "audio": {
+  "seconds": 217.2,
+  "words": 623,
+  "took_s": 86.0,
+  "hints_applied": 0,
+  "pronunciations_applied": 0,
+  "remembered": 0,
+  "asset_id": "53d45c8e8d78894768559072865b680c",
+  "skipped_reason": null
+ },
+ "audio_retention": "Folge vom 17.12. samt Asset gelöscht",
+ "problems": [
+  "Kein Markt mit messbarer Bewegung; Marktseite sagt das und vergleicht stattdessen 15 Märkte",
+  "Wiener Liste auf gemeinderecht.wien.gv.at nicht auslesbar",
+  "Rental Scale-Up 403, zwei Artikel vom 31.12. ungelesen",
+  "Nachzügler: Hostaways KI-Zugang (17.12.) und Dynamic Pricing (Dezember)",
+  "core_installed: installed, das gecachte Setup enthielt die Pakete nicht",
+  "react-Leisten standen erst doppelt auf den Seiten (site.py setzt sie selbst), vor dem Publizieren behoben",
+  "Doppelknoten zum Wiener Gesetz bestehen weiter (Samstag)",
+  "Radar «in Kraft seit heute» nur stichprobenweise nachgeprüft"
+ ],
+ "engine_issues": [],
+ "do_differently": "Changelogs der PMS wöchentlich fest einplanen. Montag: Register Slowakei und Wien, Zürcher Gegenvorschlag, Polen ab 7. Januar.",
+ "website": null,
+ "sync_push": null
+}
