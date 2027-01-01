@@ -2,7 +2,7 @@
  "kind": "issue",
  "date": "2027-01-01",
  "start": "2027-01-01T03:46:00Z",
- "end": "2027-01-01T04:07:35Z",
+ "end": "2027-01-01T04:08:58Z",
  "engine": "submodule (vom SessionStart-Hook ausgecheckt)",
  "engine_version": "v0.5.1",
  "session_start": {
@@ -178,6 +178,17 @@
  ],
  "engine_issues": [],
  "do_differently": "Changelogs der PMS wöchentlich fest einplanen. Montag: Register Slowakei und Wien, Zürcher Gegenvorschlag, Polen ab 7. Januar.",
- "website": null,
- "sync_push": null
+ "website": {
+  "trigger": "connect-service-source",
+  "latest": "2027-01-01",
+  "issues": 33,
+  "built": "2027-01-01T04:08:32Z"
+ },
+ "sync_push": {
+  "pushed": [
+   "main"
+  ],
+  "conflicts": [],
+  "prune_failed": "claude/eager-volta-4dy02y: remote end hung up"
+ }
 }
