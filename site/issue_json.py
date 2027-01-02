@@ -121,6 +121,10 @@ def main():
         for s in data["stories"]:
             if isinstance(s.get("stat"), dict):
                 s["stat_text"] = s["stat"]["num"] + " " + s["stat"]["text"]
+        # the pages don't carry a brief's short and page (the widget needs them): keep them from the run's file
+        old_briefs = {b.get("headline"): b for b in old.get("in_brief", [])}
+        for b in data["in_brief"]:
+            b.update({k: v for k, v in old_briefs.get(b["headline"], {}).items() if k not in b})
         old_theses = {t.get("name"): t for t in old.get("theses", [])}
         for t in data["theses"]:
             t.update({k: v for k, v in old_theses.get(t["name"], {}).items() if k not in t})

@@ -1,0 +1,287 @@
+{
+ "date": "2027-01-02",
+ "kind": "dreaming",
+ "start": "2027-01-02T03:46:24Z",
+ "end": "2027-01-02T03:53:55Z",
+ "engine": "submodule über den SessionStart-Hook; aktualisiert v0.5.1 -> v0.6.1",
+ "engine_version": "v0.6.1",
+ "session_start": {
+  "python": "3.13.18",
+  "engine_initialised": true,
+  "core_installed": "present",
+  "audio_extra": "present",
+  "voice_model": "fetching",
+  "seconds": 7,
+  "hook_ran": true
+ },
+ "environment_cached": true,
+ "sync": {
+  "switched": "claude/eager-volta-2x69p6 -> main",
+  "merged": [],
+  "conflicts": []
+ },
+ "replies": "none new (replies 0, answers 0, reactions 0)",
+ "reading": {
+  "editions": 9,
+  "opened": 4,
+  "back_page": 3,
+  "audio_started": 0,
+  "note": "Lesedaten seit 23.12.; seit dem 28.12. keine Ausgabe auf der Artifact-Seite geöffnet, Website nicht gemessen. Frage audio-keep für Montag angelegt; issue-shorter und week-ahead-keep noch zu wenig Daten"
+ },
+ "weak_facts": {
+  "checked": 60,
+  "confirmed": 49,
+  "corrected": 10,
+  "deleted": 1,
+  "weak_count": "338 -> 277",
+  "by": "Mnemo (2 Sonnet-Agenten)",
+  "caveat": "e:9b6a8009bace11dc (AirROI-API) trägt verified, war aber nicht nachprüfbar"
+ },
+ "editor_fixes": [
+  "Irland: amtliche Frist 1.2.2027 (Registrierung) und 2.2.2027 (Nummer), drei widersprüchliche Angaben ungültig",
+  "Wien: Bauordnungsnovelle in Kraft seit 10.11.2026 (LGBl. 40/2026), nicht ab 1.1.2027 und nicht mehr «vorgeschlagen»; gedruckt war das nicht falsch",
+  "27 Regeln auf in Kraft gesetzt, allein nach beschlossenem Datum; Unterschleissheim seit 18.12.2026",
+  "Airbnb-Rabatttest: doppelte Kante ungültig",
+  "12 Topics mit Zahl im Namen umbenannt, 1 gelöscht (Engine-Regel)",
+  "Canary-Fakt auf anderes Thema"
+ ],
+ "merges": [
+  "policy:wkvrg (2)",
+  "Wien: 2 Ereignispaare",
+  "Glasgow",
+  "Booking Partner Division",
+  "Brandenburg an der Havel",
+  "Nyepi",
+  "Booking Basic Auth",
+  "Tirol (3 zu 1)",
+  "Portugal AL-Frist",
+  "BFS 15.1.",
+  "Griechenland Registrierungssperre"
+ ],
+ "not_same_as": [
+  "Hostaway Dynamic Pricing / 2.0"
+ ],
+ "conflicts_kept": [
+  "Morgenshtern: CEO Agoda und Booking Partner Division, beides richtig",
+  "Flughafen Bali Nataru 1,38 vs 1,5 Mio.",
+  "Ulun Danu -26 % vs 5-10 %"
+ ],
+ "orphans_kept": [
+  "company:elev8",
+  "company:guestway",
+  "company:redawning"
+ ],
+ "summaries": "147 Texte neu (2 Agenten, Meridian OpenAI und Funchal); 20 Eingaben enthielten durch einen Filterfehler auch ungültige Fakten, alle 20 nachgelesen, keine falsche Aussage übernommen",
+ "theses": "keine bewegt, keine aufgelöst; alle drei haben Datum und Prüfkriterium. Suche nach PMS-Übernahmen im Dezember: nichts Neues",
+ "signals": "6 offen, keines fällig",
+ "rules": {
+  "added": [
+   "rule:pms-changelogs-montags"
+  ],
+  "sharpened": [
+   "rule:zweisprachige-ausgabe",
+   "rule:unlesbare-links-original-suchen"
+  ],
+  "retired": []
+ },
+ "sources_review": {
+  "added": [
+   "source:hostaway-changelog (active)",
+   "source:wheelhouse-changelog (candidate)"
+  ],
+  "note": "Rest unverändert; phocuswire, Nürnberg, Vrbo-Hilfe, WienTourismus bleiben dead"
+ },
+ "podcasts": "keine Podcast-Quellen",
+ "instance_edits": [
+  "sources.json: Änderungsprotokolle von Hostaway und Wheelhouse",
+  "site/issue_json.py: --merge behält short und page der Kurzmeldungen"
+ ],
+ "engine_update": {
+  "from": "v0.5.1",
+  "to": "v0.6.1",
+  "verify": "ok",
+  "instance_changes": [
+   "graph/vectors.npz nicht mehr in git",
+   ".gitignore",
+   "Hooks in .claude/settings.json"
+  ],
+  "templates": "ohne Warnung gebaut, web/build.js ok"
+ },
+ "quality_gate": {
+  "gate": "skipped",
+  "reason": "the old engine has no evals.py"
+ },
+ "labels": 0,
+ "audio": {
+  "skipped_reason": "no edition today"
+ },
+ "audio_assets": "13 Assets, 13 Docs, keine verwaisten; die Folge vom 18.12. ist 15 Tage alt, die Aufräumung macht der Lauf morgen",
+ "writes_refused": [
+  "drei Regeln, weil props.source auf ein noch nicht vorhandenes Run-Log zeigte; nach Anlegen des Logs gespeichert"
+ ],
+ "problems": [
+  "Engine-Update lief, während vier Agenten in den Graphen schrieben; keine Fehler, nächstes Mal erst danach"
+ ],
+ "engine_issues": [
+  {
+   "issue": "audit rule_breaks flags sources whose real name equals their id slug (e.g. an outlet spelled in lower case) as placeholder names",
+   "seen_on": "v0.6.1"
+  },
+  {
+   "issue": "a Rule's props.source must name a run log that exists, but RUN.md has the dreaming run write its log only at the end",
+   "seen_on": "v0.6.1"
+  }
+ ],
+ "engine_feedback": "off: nicht gesendet",
+ "do_differently": "Sonntag: PreCompact-Hook und Vektoraufbau beim Start prüfen. Montag: Widget-Frage fällig, audio-keep stellen, Changelogs lesen, Registerstart Slowakei, Zürcher Gegenvorschlag.",
+ "evaluation": {
+  "week": [
+   "2026-12-27",
+   "2027-01-02"
+  ],
+  "runs": 6,
+  "manifests": 0,
+  "manifests_failed": 0,
+  "cost": {
+   "kind": "issue",
+   "per_run": null,
+   "per_run_4_weeks_before": null,
+   "roles": {},
+   "jump": null
+  },
+  "compactions": 0,
+  "alarms": [],
+  "addressed_to_ai": 0,
+  "drift": {
+   "skipped": "run_telemetry is not full"
+  },
+  "labels": {
+   "labels": 0,
+   "verdicts": {}
+  },
+  "calibration": {
+   "asked": 0,
+   "answered": 0
+  },
+  "letter": [],
+  "relay": []
+ },
+ "manifest": {
+  "ok": true,
+  "schema": 1,
+  "harness": {
+   "name": "claude-code",
+   "version": "2.1.358"
+  },
+  "engine": {
+   "version": "v0.6.1",
+   "sha": "9bbacb6f196d7e93845cb186841dc57273461761"
+  },
+  "start": "2027-01-02T03:46:24.142Z",
+  "end": "2027-01-02T03:53:53.608Z",
+  "tokens": {
+   "input": 139,
+   "output": 98658,
+   "cache_read": 11594198,
+   "cache_write": 843348,
+   "reasoning": 23618,
+   "input_excludes_cache": true,
+   "messages": 68
+  },
+  "roles": {
+   "editor": {
+    "agents": 1,
+    "requested": [
+     "claude-opus-5-6"
+    ],
+    "served": [
+     "claude-opus-5-6"
+    ],
+    "tokens": {
+     "input": 65,
+     "output": 31000,
+     "cache_read": 8467366,
+     "cache_write": 212798,
+     "reasoning": 4154
+    },
+    "peak_context_tokens": 322137,
+    "prompt_sha256": [
+     "77ac242f5d78e6989fe6bf14012034dd885f8244c23cae0f14d6fab13217d74a"
+    ],
+    "tools": {
+     "Agent": 4,
+     "Bash": 37,
+     "WebSearch": 2,
+     "mcp__claude-artifacts__db_list": 5,
+     "mcp__claude-artifacts__db_query": 3,
+     "mcp__claude-artifacts__get_artifact": 1,
+     "mcp__claude-artifacts__list_assets": 1
+    }
+   },
+   "mnemo": {
+    "agents": 4,
+    "requested": [
+     "claude-sonnet-5-6"
+    ],
+    "served": [
+     "claude-sonnet-5-6"
+    ],
+    "tokens": {
+     "input": 74,
+     "output": 67658,
+     "cache_read": 3126832,
+     "cache_write": 630550,
+     "reasoning": 19464
+    },
+    "peak_context_tokens": 173500,
+    "prompt_sha256": [
+     "cd9175833a820a430a437bc146375a5a8254048edbde5a85f104b09ada498892",
+     "ec9250e5cb0cacf5a17005200806768c7b613cb6a5bc726665208ac1be968456",
+     "5d0872664ba36d528a343988ea6dcbc3f010d366007e0b3a4f23c4a75d2eb1b8",
+     "a2d47c24fd0abe5937398bcc4a6a2ba350ef156a2ec25d7b313b09ed8444609c"
+    ],
+    "tools": {
+     "Bash": 29,
+     "Read": 8,
+     "SubagentHandback": 4,
+     "ToolSearch": 2,
+     "WebSearch": 21
+    }
+   }
+  },
+  "subagents": 4,
+  "compactions": {
+   "count": 0,
+   "source": "transcript",
+   "pre_tokens": []
+  },
+  "rules": {
+   "a2e0faf8105ccd1d6": {
+    "description": "Mnemo: Kurzbeschreibungen 2",
+    "rules": []
+   },
+   "a5c8ef3624a05e67b": {
+    "description": "Mnemo: schwache Fakten 1",
+    "rules": []
+   },
+   "acaddea33fd0ff442": {
+    "description": "Mnemo: schwache Fakten 2",
+    "rules": []
+   },
+   "ad2a1f654a4da7523": {
+    "description": "Mnemo: Kurzbeschreibungen 1",
+    "rules": []
+   }
+  },
+  "failures": {
+   "tool_errors": {
+    "Bash": 3
+   },
+   "unfinished_agents": [],
+   "finish_unknown": []
+  },
+  "session_started_before_run": true,
+  "transcript_source": "session_id",
+  "inputs": {}
+ }
+}

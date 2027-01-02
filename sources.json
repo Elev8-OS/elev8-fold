@@ -277,6 +277,26 @@
       "lang": "en",
       "cadence": "daily",
       "status": "active"
+    },
+    {
+      "id": "source:hostaway-changelog",
+      "name": "Hostaway Changelog",
+      "kind": "feed",
+      "url": "https://changelog.hostaway.com",
+      "feed": "https://changelog.hostaway.com/rss/tab/21461",
+      "lang": "en",
+      "cadence": "weekly",
+      "status": "active"
+    },
+    {
+      "id": "source:wheelhouse-changelog",
+      "name": "Wheelhouse Changelog",
+      "kind": "feed",
+      "url": "https://wheelhouse.canny.io/changelog",
+      "feed": "https://wheelhouse.canny.io/api/changelog/feed.rss",
+      "lang": "en",
+      "cadence": "weekly",
+      "status": "candidate"
     }
   ]
 }
