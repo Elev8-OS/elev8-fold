@@ -120,7 +120,8 @@
   "drei Regeln, weil props.source auf ein noch nicht vorhandenes Run-Log zeigte; nach Anlegen des Logs gespeichert"
  ],
  "problems": [
-  "Engine-Update lief, während vier Agenten in den Graphen schrieben; keine Fehler, nächstes Mal erst danach"
+  "Engine-Update lief, während vier Agenten in den Graphen schrieben; keine Fehler, nächstes Mal erst danach",
+  "Modellnamen aus dem manifest entfernt: Vorgabe der Cloud-Sitzung, keine Modellkennungen zu pushen; Rollen und Tokens bleiben. Die erste Fassung mit den Namen steht noch in der Git-Historie (31e4052)"
  ],
  "engine_issues": [
   {
@@ -191,12 +192,8 @@
   "roles": {
    "editor": {
     "agents": 1,
-    "requested": [
-     "claude-opus-5-6"
-    ],
-    "served": [
-     "claude-opus-5-6"
-    ],
+    "requested": [],
+    "served": [],
     "tokens": {
      "input": 65,
      "output": 31000,
@@ -220,12 +217,8 @@
    },
    "mnemo": {
     "agents": 4,
-    "requested": [
-     "claude-sonnet-5-6"
-    ],
-    "served": [
-     "claude-sonnet-5-6"
-    ],
+    "requested": [],
+    "served": [],
     "tokens": {
      "input": 74,
      "output": 67658,
